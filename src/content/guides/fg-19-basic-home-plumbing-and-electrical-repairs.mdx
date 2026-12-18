@@ -1,0 +1,162 @@
+---
+title: "Basic Home Plumbing & Electrical Repairs"
+subtitle: "Shut It Off, Prove It, Then Open the Joint"
+crumb: Home Repairs
+printLabel: "FG-19  ·  Home Repairs"
+guideId: FG-19
+wing: field-guides
+category: craft-trades
+summary: "Find the main water shutoff, drain a house before a freeze, and make a square repair in PEX, copper, or plastic. On the electrical side, kill the breaker, prove the box dead, and land black on brass, white on silver, and bare on the green screw."
+copyrightProvenance: original
+sourceNote: >
+  Original Mental Bunker field guide and schematic. The habit of treating a circuit as live until a tester and a meter agree follows ordinary U.S. residential practice and public electrical-safety guidance to verify a circuit dead, including a live-dead-live check. Wire colors and the common copper pairings — 14 AWG on a 15-amp breaker, 12 AWG on 20, 10 AWG on 30 — are standard branch-circuit practice. This sheet is not the electrical code. Local rules decide what a homeowner may open. Plumbing steps are ordinary repair practice: shut off, drain, cut square, then test. Gas piping, fuel piping, and aluminum wiring are outside this page.
+revision: A
+updatedDate: 2026-12-18
+tools:
+  - Shutoff
+  - Tester
+  - Meter
+timeEstimate: An afternoon
+skill: Intermediate
+people: "1"
+specs:
+  - label: Verify
+    value: Live-dead-live
+  - label: 14 AWG
+    value: 15 A max
+pdfFilename: fg-19-basic-home-plumbing-and-electrical-repairs.pdf
+---
+
+import Procedure from '../../components/Procedure.astro';
+import Step from '../../components/Step.astro';
+import Warning from '../../components/Warning.astro';
+import Caution from '../../components/Caution.astro';
+import Tip from '../../components/Tip.astro';
+import QuickRef from '../../components/QuickRef.astro';
+import Checklist from '../../components/Checklist.astro';
+import Schematic from '../../components/Schematic.astro';
+
+<p class="intro">Most household repairs are a shutoff you already knew about, a part that matches the old one, and the patience to watch the joint for a minute after the water or the power comes back. The dramatic version — a frozen pipe at dawn, a outlet that smells warm — is the same repair with worse lighting. Learn the shutoffs on a normal Tuesday.</p>
+
+<Warning title="Off is a rumor until a meter says dead.">
+  A switch position is not a test. A breaker handle is not a test. Turn the breaker fully off, tell the house, and prove the box dead. A non-contact tester on a known live outlet first, then on this box, then on the live outlet again so you know the tester did not die mid-job. Then a meter: hot to neutral, and hot to ground, expecting nothing. If you see aluminum wire — dull gray, marked AL — or a burnt box, or more wires than this page describes, stop. This sheet is a like-for-like receptacle or a single-pole switch on copper. It is not the panel interior, not a 240-volt circuit, and not gas pipe.
+</Warning>
+
+<Schematic src="fg-19-receptacle-and-shutoff.svg" sheetId="FG-19-S1" title="Schematic · Fig. 1 · Receptacle and the main" caption="Fig. 1 — Face view of a standard duplex: long slot to white and silver, short slot to black and brass, round hole to bare or green. Prove the box dead before the screwdriver. On the water side, the main is the valve that stops the house, not the stop under the sink. Tape tapered pipe threads clockwise as you look at the male end. Leave ferrules, flares, and cones bare." />
+
+## Water: the main, then the freeze
+
+The main shutoff is where the service enters the house, often just inside the wall from the meter, or beside the meter itself. One of those valves is yours. One of them may belong to the utility. Learn which, in daylight, and make sure it actually turns. A valve that has not moved in ten years is a plan, not a shutoff. The little stop under a toilet is not the main. It only knows about that toilet.
+
+For a hard freeze in a house that will sit cold: shut the main. Open the highest faucet and the lowest one, often a laundry bib or a basement drain. Flush the toilets and leave them open so the tanks and bowls can breathe. Disconnect every hose. A frost-proof sillcock still bursts if a hose is left on, because the water cannot drain back past the valve. If the house will be unheated for days, turn the water heater’s energy off and let it cool before you drain it from the boiler drain. An element fired in an empty tank burns out. A burner under an empty tank is worse. Refill later with the heat still off until the tank is actually full.
+
+A burst often stays quiet until the thaw. At the first wet ceiling, shut the main, then go looking. Open walls after the water is off, not before.
+
+<Procedure id="PROC 01" title="Stop the water, then open a pipe">
+  <Step title="Shut the main.">Confirm a downstairs faucet goes dry. A local stop is a convenience only after the main has proven itself.</Step>
+  <Step title="Drain the stretch you will cut.">Open a faucet below it. Have a bucket and a towel anyway. Pipes hold a surprising cup.</Step>
+  <Step title="Cut the bad section out square.">A tubing cutter on copper, a PEX cutter on PEX. Deburr. The end has to be round, not oval.</Step>
+  <Step title="Join it with the fitting that matches the pipe.">Mark the insertion depth. Full in is the only in that counts.</Step>
+  <Step title="Pressure up and watch.">Dry the joint. A slow weep shows up on a dry surface. Wait. Paper towels are honest.</Step>
+</Procedure>
+
+<QuickRef title="Three ways to join a pipe">
+
+<div class="table-scroll">
+<table class="data">
+  <caption>The fitting and the pipe have to be listed for each other. The bag is the specification.</caption>
+  <thead>
+    <tr><th>Joint</th><th>What actually seals</th><th>The miss</th></tr>
+  </thead>
+  <tbody>
+    <tr><td>PEX crimp or cinch</td><td>The ring, set with its own tool, checked with a go/no-go gauge</td><td>The wrong ring for the tool. Cut it out. Do not “tighten it again.”</td></tr>
+    <tr><td>Push-to-connect</td><td>A square, deburred pipe pushed to the depth mark. PEX usually needs the stiffener</td><td>A fitting not listed for that pipe, or buried when it is not marked for burial</td></tr>
+    <tr><td>Copper compression</td><td>The ferrule crushing onto round, deburred tube</td><td>Tape on the ferrule. A reused ferrule. A nut cranked until it weeps anyway</td></tr>
+    <tr><td>PVC or CPVC solvent</td><td>Primer where it is required, then the cement made for that plastic, a quarter turn, and a hold</td><td>The wrong cement, a wet pressurized pipe, or pressure before the cure time on the can</td></tr>
+  </tbody>
+</table>
+</div>
+
+</QuickRef>
+
+A push-to-connect coupling — the kind sold under trade names such as SharkBite — is the repair when you cannot crimp tonight. It costs more, and it works if the pipe is round, square-cut, deburred, and pushed to the mark, with the insert the fitting wants for PEX. Give it a tug. Copper crimp rings and stainless cinch clamps are both real PEX methods, and they are not the same tool.
+
+PTFE thread-seal tape, the white tape everyone calls Teflon tape, is for tapered pipe threads. Look at the male end and wrap clockwise, two or three turns, starting a thread back from the end so tape does not enter the waterway. Pipe dope goes on the male threads in the direction you will tighten, alone or over the tape, as a thin coat. Do not tape a compression ferrule, a flare, or the cone of a supply tube. Those seal on a surface, not on the threads. Solvent cement is not a substitute for tape, and tape is not a substitute for cement. Ventilate when you weld plastic. The cement is unpleasant and it burns.
+
+<Caution title="The trap may already be full of cleaner.">
+  If someone poured a drain chemical, the P-trap is holding it. Gloves, glasses, and a bucket before the nuts come off. Do not add a second chemical to “help.” Take the trap off, empty it somewhere sensible, and clear the arm with a snake once the chemical is out of the picture.
+</Caution>
+
+## The trap and the toilet, which are allowed to be boring
+
+A P-trap holds a water seal so the sewer does not share the room. Put a bucket under it. The slip nuts are often happier by hand than under pliers that oval them. Clean the trap and the wall arm. Stuff a rag in the open tailpiece while you work, then run water so the trap refills. An empty trap is a smell with a pipe attached.
+
+A toilet that runs is a flapper that does not seal or a fill valve that does not stop. Shut the supply stop on the wall. The chain wants a little slack: tight, and the flapper cannot close; long, and the chain catches under it. If the rubber is warped, replace the flapper with one that matches the seat. The waterline in the tank should sit about an inch below the top of the overflow tube. Water running into the overflow means the float is set high, or the fill valve is tired. Plastic nuts get hand-tight plus a fraction. A cracked tank is a much larger Tuesday.
+
+## The circuit, read before it is touched
+
+A breaker panel’s main is the large breaker, usually at the top. The number on a branch breaker is its amp rating. A single-pole breaker is one 120-volt circuit. A double-pole breaker, two poles tied together, is 240 volts — dryer, range, water heater — and it is not this sheet. A breaker sitting in the middle is tripped, not off. Push it fully off, then on, when you mean to reset it. If the panel is hot, buzzing, rusted, or missing its cover, you are done looking and someone else is starting.
+
+Find the breaker with the tester, not with a guess and a label from 1998. When the tester goes quiet, tape the breaker or lock it, and tell anyone else in the house. Then do the live-dead-live check in the box you are about to open.
+
+<Procedure id="PROC 02" title="Replace a receptacle or a single-pole switch">
+  <Step title="Prove it dead.">Known-live test, this box, known-live test again. Then the meter, hot to neutral and hot to ground.</Step>
+  <Step title="Look before you loosen.">Photograph the wires. A broken tab on the old receptacle means a split outlet. Break the same tab on the new one, or stop if you do not know why it was broken.</Step>
+  <Step title="Land the wires by color.">Black hot to the brass screws. White neutral to the silver screws. Bare or green to the green ground screw. A white wire with tape in a switch box is often a hot in a switch loop. Leave it on a switch screw.</Step>
+  <Step title="One wire to a screw, clockwise.">Pigtail if two wires want the same terminal. Skip the backstab holes. They let go years later.</Step>
+  <Step title="Ground the box if it is metal.">The equipment ground lands on the device and on a metal box. Do not jumper neutral to the ground screw to fake a ground.</Step>
+</Procedure>
+
+A single-pole switch has two brass screws, or two screws of the same color, plus the green ground. The two hots land there. There is often a bundle of whites capped in the back of a newer box. That bundle is the neutral. Leave it capped unless the new device is built to use it and you are sure which wires those are. Three conductors on the switch, not counting ground, means a 3-way. Put it back the way you found it, or stop. This page is the simple switch.
+
+<QuickRef title="Copper wire and the breaker that may protect it">
+
+<div class="table-scroll">
+<table class="data">
+  <caption>Thicker wire on a smaller breaker is fine. Thinner wire on a larger breaker is how a wire becomes a heater.</caption>
+  <thead>
+    <tr><th>Copper</th><th>Breaker</th><th>The plain rule</th></tr>
+  </thead>
+  <tbody>
+    <tr><td>14 AWG</td><td>15 A</td><td>Do not land it on a 20 A breaker</td></tr>
+    <tr><td>12 AWG</td><td>20 A</td><td>Also fine on a 15 A breaker</td></tr>
+    <tr><td>10 AWG</td><td>30 A</td><td>The usual water-heater and dryer territory. Stop and get help if that is the circuit in your hand</td></tr>
+  </tbody>
+</table>
+</div>
+
+</QuickRef>
+
+The breaker protects the wire. A 20-amp receptacle has a T-shaped neutral slot. Matching the old device is the sober move. “Upgrading” a 15-amp outlet to 20 amps is allowed by the wire and the breaker together, not by the faceplate you wish you had.
+
+## A GFCI that will not stay reset
+
+Line and load are the whole personality of a GFCI receptacle. Power from the panel lands on the LINE terminals. The LOAD terminals feed other outlets you want this device to protect. Swap them and the device will not reset, or it will protect the wrong thing. If you are not protecting anything downstream, use LINE only and cap the LOAD wires.
+
+Press TEST. It should click off. Press RESET. Power should return. If TEST does nothing, the device is not protecting anyone. Replace it. If it trips at once, unplug everything on that circuit, including the things on LOAD. If it holds, plug back one device at a time. If it trips with nothing plugged in, the fault is in the wiring, a wet box, or a dead GFCI. Kitchens, baths, garages, and outdoors want GFCI protection. A GFCI can protect you at that device even in an old ungrounded box, and it should be labeled if there is no equipment ground. The label is not permission to bootleg a ground from the neutral.
+
+<Tip title="Write the breaker number inside the cover.">
+  The panel directory lies. A pencil note inside the switch plate, made on the day you proved which breaker it was, saves the next person — often you — twenty minutes and a guess.
+</Tip>
+
+<Checklist title="Before you open a fitting or a box">
+
+- The main water valve located, labeled, and known to turn
+- A bucket, towels, and the fitting that matches the pipe
+- PTFE tape for tapered threads only, wrapped clockwise on the male end
+- A non-contact tester with fresh batteries, and a meter
+- A known live outlet for the live-dead-live check
+- Replacement device that matches the old one, including a broken tab
+- Tape or a lock for the breaker, and a word to the rest of the house
+
+</Checklist>
+
+## Ways a small repair gets large
+
+- Closing the stop under the sink and calling it the main, while a split pipe fills a wall.
+- Leaving a hose on a “frost-proof” bib through a freeze.
+- Tape on a compression ferrule, then a second turn of the wrench.
+- Believing a switch, and skipping the meter.
+- Stacking three wires under one screw, or trusting a backstab.
+- A neutral jumped to the ground screw so the tester lights up.
+- LINE and LOAD swapped, and a GFCI that you keep resetting instead of rereading.

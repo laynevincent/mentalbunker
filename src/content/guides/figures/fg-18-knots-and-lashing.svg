@@ -1,0 +1,103 @@
+<svg viewBox="0 0 720 640" xmlns="http://www.w3.org/2000/svg" font-family="IBM Plex Mono, monospace">
+  <title>Bowline steps, trucker's hitch, and square lashing</title>
+  <defs>
+    <marker id="fg18-arrow" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse">
+      <path d="M0 0 L10 5 L0 10 z" fill="#1C2329"/>
+    </marker>
+    <marker id="fg18-steel" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse">
+      <path d="M0 0 L10 5 L0 10 z" fill="#245682"/>
+    </marker>
+    <marker id="fg18-amber" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse">
+      <path d="M0 0 L10 5 L0 10 z" fill="#D97706"/>
+    </marker>
+  </defs>
+
+  <rect x="548" y="12" width="156" height="46" fill="#FFFFFF" stroke="#1C2329" stroke-width="1.5"/>
+  <path d="M548 34 H704 M636 34 V58" stroke="#1C2329" stroke-width="1"/>
+  <text x="558" y="28" font-size="11" fill="#1C2329">MB · KNOTS</text>
+  <text x="558" y="50" font-size="10" fill="#4B5560">SCALE NTS</text>
+  <text x="646" y="50" font-size="10" fill="#4B5560">REV A</text>
+  <text x="24" y="30" font-size="12" fill="#245682">FIG. 1 · BOWLINE, HITCH, LASHING</text>
+
+  <rect x="16" y="68" width="224" height="196" fill="#FFFFFF" stroke="#1C2329" stroke-width="1.4"/>
+  <rect x="16" y="68" width="224" height="24" fill="#245682"/>
+  <text x="28" y="84" font-size="11" fill="#FFFFFF">1 · MAKE THE HOLE</text>
+  <path d="M78 108 V220" fill="none" stroke="#245682" stroke-width="5" stroke-linecap="round"/>
+  <path d="M78 156 C78 198, 160 198, 160 150 C160 112, 104 108, 86 130 L48 168" fill="none" stroke="#FBFCFB" stroke-width="10" stroke-linecap="round"/>
+  <path d="M78 156 C78 198, 160 198, 160 150 C160 112, 104 108, 86 130 L48 168" fill="none" stroke="#1C2329" stroke-width="5" stroke-linecap="round"/>
+  <path d="M128 176 V148" fill="none" stroke="#D97706" stroke-width="1.8" marker-end="url(#fg18-amber)"/>
+  <text x="96" y="118" font-size="10" fill="#245682">STANDING</text>
+  <text x="28" y="246" font-size="10" fill="#1C2329">WORKING END ON TOP, THEN UP</text>
+
+  <rect x="248" y="68" width="224" height="196" fill="#FFFFFF" stroke="#1C2329" stroke-width="1.4"/>
+  <rect x="248" y="68" width="224" height="24" fill="#245682"/>
+  <text x="260" y="84" font-size="11" fill="#FFFFFF">2 · UP, AROUND, BACK DOWN</text>
+  <path d="M310 108 V168" fill="none" stroke="#245682" stroke-width="5" stroke-linecap="round"/>
+  <circle cx="348" cy="168" r="28" fill="#FFFFFF" stroke="#1C2329" stroke-width="4"/>
+  <path d="M330 210 V150" fill="none" stroke="#D97706" stroke-width="2.2" marker-end="url(#fg18-amber)"/>
+  <path d="M348 140 C390 128, 400 96, 360 96 C320 96, 300 120, 312 140" fill="none" stroke="#D97706" stroke-width="2.2" stroke-dasharray="5 3" marker-end="url(#fg18-amber)"/>
+  <text x="262" y="124" font-size="10" fill="#245682">STANDING</text>
+  <text x="392" y="164" font-size="10" fill="#1C2329">HOLE</text>
+  <text x="262" y="214" font-size="10" fill="#D97706">UP THROUGH</text>
+  <text x="360" y="214" font-size="10" fill="#D97706">AROUND BEHIND</text>
+  <text x="262" y="248" font-size="10" fill="#4B5560">THEN BACK DOWN THE SAME HOLE</text>
+
+  <rect x="480" y="68" width="224" height="196" fill="#FFFFFF" stroke="#1C2329" stroke-width="1.4"/>
+  <rect x="480" y="68" width="224" height="24" fill="#245682"/>
+  <text x="492" y="84" font-size="11" fill="#FFFFFF">3 · DRESSED · LOAD THE EYE</text>
+  <path d="M590 108 V198 C590 226, 670 226, 670 190 V162" fill="none" stroke="#1C2329" stroke-width="5" stroke-linecap="round" stroke-linejoin="round"/>
+  <path d="M670 162 C688 146, 620 132, 568 156" fill="none" stroke="#FBFCFB" stroke-width="10" stroke-linecap="round"/>
+  <path d="M670 162 C688 146, 620 132, 568 156" fill="none" stroke="#245682" stroke-width="5" stroke-linecap="round"/>
+  <path d="M568 156 L528 178" fill="none" stroke="#D97706" stroke-width="4" stroke-linecap="round"/>
+  <text x="600" y="124" font-size="10" fill="#245682">STANDING</text>
+  <text x="492" y="176" font-size="10" fill="#D97706">TAIL</text>
+  <text x="628" y="200" font-size="11" fill="#1C2329">EYE</text>
+  <text x="492" y="248" font-size="10" fill="#1C2329">LOAD THE EYE, NOT THE TAIL</text>
+
+  <rect x="16" y="276" width="688" height="156" fill="#FFFFFF" stroke="#1C2329" stroke-width="1.4"/>
+  <rect x="16" y="276" width="688" height="24" fill="#245682"/>
+  <text x="28" y="292" font-size="11" fill="#FFFFFF">TRUCKER'S HITCH · ABOUT 3:1 BETWEEN LOOP AND ANCHOR</text>
+
+  <rect x="40" y="318" width="16" height="78" fill="#FFFFFF" stroke="#1C2329" stroke-width="1.8"/>
+  <text x="48" y="412" text-anchor="middle" font-size="10" fill="#1C2329">LOAD</text>
+  <rect x="230" y="318" width="16" height="78" fill="#FFFFFF" stroke="#1C2329" stroke-width="1.8"/>
+  <text x="238" y="412" text-anchor="middle" font-size="10" fill="#1C2329">ANCHOR</text>
+  <path d="M56 338 H140" fill="none" stroke="#245682" stroke-width="4" stroke-linecap="round"/>
+  <circle cx="158" cy="338" r="16" fill="#FFFFFF" stroke="#1C2329" stroke-width="2.2"/>
+  <text x="158" y="364" text-anchor="middle" font-size="10" fill="#1C2329">LOOP</text>
+  <path d="M174 330 H230" fill="none" stroke="#245682" stroke-width="3.2" stroke-linecap="round"/>
+  <path d="M246 338 H230 V354 H174" fill="none" stroke="#245682" stroke-width="3.2" stroke-linecap="round" stroke-linejoin="round"/>
+  <path d="M166 354 V400" fill="none" stroke="#D97706" stroke-width="3" stroke-linecap="round" marker-end="url(#fg18-amber)"/>
+  <text x="176" y="388" font-size="11" fill="#D97706">HAUL</text>
+
+  <text x="300" y="330" font-size="11" fill="#1C2329">THREE PARTS SHARE THE PULL</text>
+  <text x="300" y="348" font-size="11" fill="#4B5560">ROPE ON ROPE WASTES SOME OF IT</text>
+  <text x="300" y="366" font-size="11" fill="#245682">A PULLEY IN THE LOOP GIVES IT BACK</text>
+  <text x="300" y="390" font-size="11" fill="#1C2329">FINISH WITH TWO HALF HITCHES</text>
+  <text x="300" y="412" font-size="11" fill="#4B5560">2:1 · FIXED TO THE LOAD, UP A PULLEY, DOWN</text>
+
+  <rect x="16" y="444" width="420" height="180" fill="#FFFFFF" stroke="#1C2329" stroke-width="1.4"/>
+  <rect x="16" y="444" width="420" height="24" fill="#245682"/>
+  <text x="28" y="460" font-size="11" fill="#FFFFFF">SQUARE LASHING · POLES THAT SLIDE</text>
+  <rect x="108" y="482" width="72" height="64" fill="none" stroke="#245682" stroke-width="1.8"/>
+  <rect x="116" y="490" width="56" height="48" fill="none" stroke="#245682" stroke-width="1.8"/>
+  <rect x="124" y="498" width="40" height="32" fill="none" stroke="#245682" stroke-width="1.8"/>
+  <rect x="132" y="474" width="20" height="100" rx="3" fill="#FFFFFF" stroke="#1C2329" stroke-width="2"/>
+  <rect x="64" y="514" width="156" height="18" rx="3" fill="#FFFFFF" stroke="#1C2329" stroke-width="2"/>
+  <path d="M124 540 H160 M124 548 H160 M124 556 H160" stroke="#D97706" stroke-width="2.2" stroke-linecap="round"/>
+  <text x="196" y="492" font-size="10" fill="#245682">3–4 WRAPS</text>
+  <text x="196" y="506" font-size="10" fill="#245682">AROUND BOTH</text>
+  <text x="196" y="548" font-size="10" fill="#D97706">FRAP BETWEEN</text>
+  <text x="28" y="594" font-size="10" fill="#1C2329">START: CLOVE HITCH UNDER THE CROSS</text>
+  <text x="28" y="610" font-size="10" fill="#1C2329">FINISH: CLOVE HITCH AFTER THE FRAPS</text>
+
+  <rect x="448" y="444" width="256" height="180" fill="#FFFFFF" stroke="#1C2329" stroke-width="1.4"/>
+  <rect x="448" y="444" width="256" height="24" fill="#245682"/>
+  <text x="460" y="460" font-size="11" fill="#FFFFFF">DIAGONAL LASHING · AN X</text>
+  <path d="M490 492 L662 568" stroke="#1C2329" stroke-width="8" stroke-linecap="round"/>
+  <path d="M490 568 L662 492" stroke="#1C2329" stroke-width="8" stroke-linecap="round"/>
+  <path d="M520 512 L632 552" stroke="#245682" stroke-width="2"/>
+  <path d="M520 552 L632 512" stroke="#245682" stroke-width="2"/>
+  <text x="464" y="596" font-size="10" fill="#1C2329">TIMBER HITCH FIRST</text>
+  <text x="464" y="612" font-size="10" fill="#4B5560">BOTH DIAGONALS, THEN FRAP</text>
+</svg>

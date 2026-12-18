@@ -1,0 +1,89 @@
+<svg viewBox="0 0 720 520" xmlns="http://www.w3.org/2000/svg" font-family="IBM Plex Mono, monospace">
+  <title>Duplex receptacle wiring and a main-shutoff plumbing repair</title>
+  <defs>
+    <marker id="fg19-arrow" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse">
+      <path d="M0 0 L10 5 L0 10 z" fill="#1C2329"/>
+    </marker>
+    <marker id="fg19-steel" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse">
+      <path d="M0 0 L10 5 L0 10 z" fill="#245682"/>
+    </marker>
+    <marker id="fg19-amber" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse">
+      <path d="M0 0 L10 5 L0 10 z" fill="#D97706"/>
+    </marker>
+  </defs>
+
+  <rect x="548" y="14" width="156" height="46" fill="#FFFFFF" stroke="#1C2329" stroke-width="1.5"/>
+  <path d="M548 36 H704 M636 36 V60" stroke="#1C2329" stroke-width="1"/>
+  <text x="558" y="30" font-size="11" fill="#1C2329">MB · REPAIRS</text>
+  <text x="558" y="52" font-size="10" fill="#4B5560">SCALE NTS</text>
+  <text x="646" y="52" font-size="10" fill="#4B5560">REV A</text>
+  <text x="24" y="32" font-size="12" fill="#245682">FIG. 1 · RECEPTACLE AND THE MAIN</text>
+
+  <rect x="16" y="64" width="340" height="440" fill="#FFFFFF" stroke="#1C2329" stroke-width="1.4"/>
+  <rect x="16" y="64" width="340" height="24" fill="#245682"/>
+  <text x="28" y="80" font-size="11" fill="#FFFFFF">120 V DUPLEX · FACE VIEW · COPPER</text>
+
+  <rect x="36" y="104" width="78" height="108" rx="6" fill="#FFFFFF" stroke="#1C2329" stroke-width="2"/>
+  <rect x="52" y="124" width="12" height="32" fill="#245682"/>
+  <rect x="84" y="130" width="12" height="22" fill="#1C2329"/>
+  <circle cx="74" cy="184" r="8" fill="#FFFFFF" stroke="#1C2329" stroke-width="2"/>
+  <text x="128" y="136" font-size="11" fill="#245682">LONG SLOT</text>
+  <text x="128" y="150" font-size="10" fill="#4B5560">NEUTRAL · WHITE · SILVER</text>
+  <text x="128" y="174" font-size="11" fill="#1C2329">SHORT SLOT</text>
+  <text x="128" y="188" font-size="10" fill="#4B5560">HOT · BLACK · BRASS</text>
+  <text x="128" y="210" font-size="11" fill="#1C2329">ROUND HOLE · GROUND</text>
+
+  <rect x="36" y="236" width="300" height="86" fill="#FEF3E0" stroke="#D97706" stroke-width="1.6"/>
+  <text x="48" y="256" font-size="12" fill="#D97706">VERIFY DEAD · LIVE-DEAD-LIVE</text>
+  <text x="48" y="276" font-size="11" fill="#1C2329">BREAKER OFF. TESTER ON A LIVE OUTLET.</text>
+  <text x="48" y="292" font-size="11" fill="#1C2329">THEN THIS BOX. THEN THE LIVE OUTLET AGAIN.</text>
+  <text x="48" y="310" font-size="11" fill="#1C2329">METER: HOT-NEUTRAL AND HOT-GROUND.</text>
+
+  <text x="36" y="348" font-size="11" fill="#1C2329">BLACK → BRASS SCREWS</text>
+  <text x="36" y="366" font-size="11" fill="#245682">WHITE → SILVER SCREWS</text>
+  <text x="36" y="384" font-size="11" fill="#1C2329">BARE OR GREEN → GREEN SCREW</text>
+  <text x="36" y="406" font-size="10" fill="#4B5560">LOOP CLOCKWISE. ONE WIRE PER SCREW.</text>
+  <text x="36" y="422" font-size="10" fill="#4B5560">PIGTAIL THE REST. SKIP THE BACKSTABS.</text>
+
+  <rect x="36" y="436" width="300" height="52" fill="#FFFFFF" stroke="#1C2329" stroke-width="1.2"/>
+  <text x="48" y="456" font-size="11" fill="#245682">GFCI · PANEL POWER LANDS ON LINE</text>
+  <text x="48" y="474" font-size="10" fill="#4B5560">LOAD FEEDS ONLY THE OUTLETS YOU MEAN</text>
+
+  <rect x="368" y="64" width="336" height="440" fill="#FFFFFF" stroke="#1C2329" stroke-width="1.4"/>
+  <rect x="368" y="64" width="336" height="24" fill="#245682"/>
+  <text x="380" y="80" font-size="11" fill="#FFFFFF">WATER · SHUT THE MAIN, THEN CUT</text>
+
+  <rect x="388" y="104" width="70" height="36" fill="#FFFFFF" stroke="#1C2329" stroke-width="1.5"/>
+  <text x="423" y="126" text-anchor="middle" font-size="11" fill="#1C2329">METER</text>
+  <path d="M458 122 H500" fill="none" stroke="#245682" stroke-width="2" marker-end="url(#fg19-steel)"/>
+  <rect x="500" y="100" width="110" height="44" fill="#FEF3E0" stroke="#D97706" stroke-width="2"/>
+  <text x="555" y="118" text-anchor="middle" font-size="11" fill="#D97706">MAIN</text>
+  <text x="555" y="134" text-anchor="middle" font-size="10" fill="#1C2329">SHUT FIRST</text>
+  <path d="M610 122 H660" fill="none" stroke="#245682" stroke-width="2"/>
+  <text x="630" y="114" text-anchor="middle" font-size="10" fill="#4B5560">HOUSE</text>
+
+  <path d="M555 144 V190" fill="none" stroke="#245682" stroke-width="2"/>
+  <rect x="500" y="190" width="120" height="28" fill="#FFFFFF" stroke="#1C2329" stroke-width="1.4"/>
+  <text x="560" y="208" text-anchor="middle" font-size="10" fill="#1C2329">OPEN HIGH AND LOW</text>
+
+  <path d="M500 204 H430 V250" fill="none" stroke="#1C2329" stroke-width="2"/>
+  <rect x="388" y="250" width="84" height="36" fill="#FFFFFF" stroke="#D97706" stroke-width="1.8"/>
+  <text x="430" y="272" text-anchor="middle" font-size="11" fill="#D97706">BAD PIPE</text>
+  <path d="M472 268 H520" fill="none" stroke="#1C2329" stroke-width="2" marker-end="url(#fg19-arrow)"/>
+  <rect x="520" y="250" width="150" height="36" fill="#E4ECF3" stroke="#245682" stroke-width="1.6"/>
+  <text x="595" y="272" text-anchor="middle" font-size="11" fill="#245682">COUPLING</text>
+
+  <text x="388" y="312" font-size="11" fill="#1C2329">1 SHUT THE MAIN, NOT A FAUCET</text>
+  <text x="388" y="330" font-size="11" fill="#1C2329">2 DRAIN HIGH AND LOW</text>
+  <text x="388" y="348" font-size="11" fill="#1C2329">3 CUT SQUARE. DEBURR. MARK DEPTH</text>
+  <text x="388" y="366" font-size="11" fill="#1C2329">4 CRIMP AND GAUGE, OR PUSH TO MARK</text>
+  <text x="388" y="384" font-size="11" fill="#1C2329">5 PRESSURE ON. WATCH THE JOINT</text>
+
+  <path d="M388 400 H680" stroke="#1C2329" stroke-width="1"/>
+  <text x="388" y="422" font-size="11" fill="#245682">NPT TAPE · CLOCKWISE ON THE MALE END</text>
+  <circle cx="430" cy="456" r="22" fill="#FFFFFF" stroke="#1C2329" stroke-width="1.6"/>
+  <path d="M430 438 A16 16 0 0 1 446 456" fill="none" stroke="#D97706" stroke-width="1.8" marker-end="url(#fg19-amber)"/>
+  <text x="462" y="452" font-size="10" fill="#1C2329">LOOKING AT</text>
+  <text x="462" y="466" font-size="10" fill="#1C2329">THE THREADS</text>
+  <text x="388" y="492" font-size="10" fill="#4B5560">NO TAPE ON A FERRULE, A FLARE, OR A CONE</text>
+</svg>
