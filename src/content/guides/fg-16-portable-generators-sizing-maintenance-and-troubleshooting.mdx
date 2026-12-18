@@ -1,0 +1,151 @@
+---
+title: "Portable Generators: Sizing, Maintenance & Troubleshooting"
+subtitle: Running Watts, a Real Setback, and No Cord With Two Male Ends
+crumb: Generators
+printLabel: "FG-16  ·  Portable Generators"
+guideId: FG-16
+wing: field-guides
+category: craft-trades
+summary: Size a portable generator for running watts and motor surge, keep the exhaust outdoors and 20 feet from every opening, and feed a house only through a transfer switch or interlock.
+copyrightProvenance: original
+sourceNote: >
+  Original Mental Bunker shop manual and schematic. No branded owner’s manual is reproduced. Placement and carbon monoxide rules follow U.S. CDC and CPSC guidance on portable generators: outdoors only, at least 20 feet from doors, windows, and vents, exhaust pointed away, never in a garage, basement, crawlspace, porch, or shed, and never under a cover that traps exhaust, with a carbon monoxide alarm that still works when the power does not. Backfeeding through a dryer outlet or any male-to-male cord is rejected. A transfer switch or a listed interlock and an inlet are the safe way to feed a panel, the same rule as FG-02. Watt figures are typical planning bands for household refrigerators, freezers, and fractional-horsepower well and sump pumps. The nameplate on the appliance and the nameplate on the generator outrank the table. Oil-change hours vary by engine; check oil at every fuel stop during a continuous run and follow the interval printed on that engine. Engine faults that are really fuel, spark, or compression are FG-15.
+revision: A
+updatedDate: 2026-12-18
+tools:
+  - Generator
+  - Heavy cord
+  - CO alarm
+timeEstimate: Plan ahead
+skill: Home shop
+people: Household
+specs:
+  - label: Setback
+    value: 20 ft minimum
+  - label: House feed
+    value: Transfer switch
+pdfFilename: fg-16-portable-generators-sizing-maintenance-and-troubleshooting.pdf
+---
+
+import Procedure from '../../components/Procedure.astro';
+import Step from '../../components/Step.astro';
+import Warning from '../../components/Warning.astro';
+import Caution from '../../components/Caution.astro';
+import Tip from '../../components/Tip.astro';
+import QuickRef from '../../components/QuickRef.astro';
+import Checklist from '../../components/Checklist.astro';
+import Schematic from '../../components/Schematic.astro';
+
+<Warning title="The exhaust is the dangerous part.">
+  A portable generator runs outdoors, at least 20 feet from every door, window, and vent, with the exhaust pointed away from the building and from the neighbor’s openings. A garage, basement, crawlspace, porch, or shed is indoors even with the door open. So is a canopy that holds the plume down. More than 20 feet is better when you have the cord for it. Put a carbon monoxide alarm that works on batteries — not a plug-in alarm with nowhere to plug in — on every level where people sleep, and test it when the outage starts. Refuel only after the machine has cooled. [FG-02](/guides/fg-02-power-outages-and-backup-power) is the short version of this rule. It does not expire because this page is longer.
+</Warning>
+
+<p class="intro">A generator is a small engine that also has to make steady electricity. The engine problems live on <a href="/guides/fg-15-small-2-stroke-and-4-stroke-engine-repair">FG-15</a>. This sheet is the watts, the exhaust, and the way power gets into the house without getting into the lines outside.</p>
+
+<Procedure id="PROC 01" title="Spend the watts on purpose">
+  <Step title="List what must run at the same time.">A fridge, a freezer, a light, a phone. A well pump if the water stops with the power. Write running watts from the labels, not from memory.</Step>
+  <Step title="Add the running watts.">That sum has to fit under the generator’s running watts. A sticker that only shouts a big number is usually the surge.</Step>
+  <Step title="Then the hardest start.">Take the largest motor’s starting watts and add the running watts of everything already on. That total has to fit under the generator’s surge rating.</Step>
+  <Step title="Start one motor, then the next.">A well pump and a refrigerator waking up together is how a generator stalls and a compressor dies young.</Step>
+  <Step title="Feed the house the legal way, or use cords.">A transfer switch or a listed interlock and an inlet. Until that hardware exists, heavy cords to the few loads you chose.</Step>
+</Procedure>
+
+<Schematic src="fg-16-setback-and-transfer.svg" sheetId="FG-16-S1" title="Schematic · Fig. 1 · Setback, interlock, and load budget" caption="Fig. 1 — Twenty feet from openings, exhaust pointed away, garage marked never. The interlock lets the utility breaker or the generator breaker be on, not both. A dryer-outlet backfeed is crossed out. The bars are an example: steel for running watts, amber for surge. Your nameplates win." />
+
+## Running watts and the rude second number
+
+Watts are volts times amps. A common U.S. outlet is 120 volts, so an appliance that draws 8 amps while it runs is about 960 watts. Motors lie a little. For a moment at start they want several times their running watts, and then they settle down and pretend they were always reasonable. Refrigerators, freezers, well pumps, and sump pumps are the household liars. Lights and chargers are rounding error beside a well pump.
+
+<QuickRef title="Planning bands, not nameplates">
+
+<div class="table-scroll">
+<table class="data">
+  <caption>Typical ranges so you can sketch a budget. If the label disagrees, the label is right. Starting watts are the surge, not a second appliance you get to run all night.</caption>
+  <thead>
+    <tr><th>Load</th><th>Running</th><th>Starting</th></tr>
+  </thead>
+  <tbody>
+    <tr><td>Refrigerator, modern</td><td>150–400 W</td><td>800–1,200 W</td></tr>
+    <tr><td>Chest freezer</td><td>150–400 W</td><td>800–1,500 W</td></tr>
+    <tr><td>Sump pump, about 1/3 hp</td><td>800–1,000 W</td><td>1,300–2,200 W</td></tr>
+    <tr><td>Well pump, about 1/2 hp</td><td>750–1,000 W</td><td>1,500–2,500 W</td></tr>
+    <tr><td>Well pump, about 1 hp</td><td>1,400–2,400 W</td><td>3,000–4,500 W</td></tr>
+  </tbody>
+</table>
+</div>
+
+</QuickRef>
+
+A small generator can run a modern fridge and some lights and still be embarrassed by a one-horsepower well pump. Do that math on a calm day. The alternative is discovering it in the dark, with a basement that is filling. If a dual-fuel set has a lower watt rating on propane than on gasoline, budget with the fuel you will actually burn. Propane is often the smaller number and the one that stores.
+
+The cord is part of the budget. An outdoor 12 AWG cord, fully uncoiled, is the usual choice for a 15-amp load. A coiled cord is a heater. A long, thin cord sags the voltage, and motors sulk and overheat. FG-02 has the gauge table. The jacket’s printed amp rating wins if it is lower than your hopes.
+
+<Tip title="Read both nameplates before the weather does.">
+  Write running and starting watts on a piece of tape and stick it on the appliance. Future you, in a hallway with a flashlight, will not want to pull the fridge out to see the back.
+</Tip>
+
+## A transfer switch, not a dryer outlet
+
+A cord with a plug on both ends, jammed into the generator and into a household outlet, backfeeds the panel. People do it at the dryer socket often enough that the socket has become famous for it. The cord can energize the lines outside. Lineworkers treat a dead street as dead. It can energize a neighbor’s house. It can start a fire in the panel. Shutting the main breaker and hoping is not a safety device. It is a hope.
+
+The arrangement that works is a transfer switch, or a listed interlock on the breaker panel, plus an inlet box, installed so the generator breakers and the utility main cannot be on together. That is work for a calm day and for someone qualified to open the panel. Do not invent an interlock out of a bolt. Until the hardware is in the wall, run cords from the generator to the loads. Cords are clumsier. Clumsy and alive is the better pair.
+
+<Warning title="Do not backfeed. Do not rewire the bond on outage night.">
+  Never connect a generator by plugging it into a dryer outlet, a range outlet, or any other household receptacle. A generator used with cords is often bonded neutral-to-ground at the machine. A house is bonded at the main panel. A transfer switch or interlock was designed for one of those facts. Matching them is the installer’s job. Do not lift a bond, or add a second one, because a video sounded sure.
+</Warning>
+
+## Conventional, or inverter
+
+A conventional portable generator holds a high engine speed, often 3,600 rpm, to make 60 hertz. It is louder, thirstier at light load, and its power is electrically dirtier. Many loads do not care. Some furnace boards, some chargers, and some medical devices do.
+
+An inverter generator lets the engine slow down when the load is light, uses less fuel, makes less noise, and builds a cleaner wave. The electronics that do that are also the part that fails as a module. An inverter is not an indoor generator. The exhaust is the same gas. If a device’s own instructions want inverter or “pure sine” power, believe the device. The rest of the house can live on either, provided the watts fit.
+
+## Oil and fuel when the run is measured in days
+
+Check the oil every time you add fuel, on level ground, the way that cap is meant to be read. A low-oil switch that shuts the engine down is a feature. Check the oil before you decide the carburetor died.
+
+During an outage the clock that matters is hours. Three days of continuous run is on the order of seventy hours. “We changed it last month” is not relevant. Follow the interval printed on the engine. A common pattern is a first change somewhere near 20 hours and later changes every 50 to 100. If the sticker is gone, change it on the early side and use the grade on the fill cap. Do not overfill. Hot oil drains better. Used oil does not go in the yard.
+
+<Caution title="Gasoline ages on a schedule of its own.">
+  Date every can. Use the oldest first. Untreated E10 is a poor bet past about a month, especially in a generator tank. Stabilizer, at the rate on its label, often stretches that to the period the bottle names — frequently several months to a year — and still not forever. Ethanol-free fuel stores more politely. Propane cylinders are the long-storage option on a dual-fuel set.
+</Caution>
+
+Do not leave the tank full all season unless you enjoy varnished jets. Stabilize fresh fuel, run it long enough to reach the carburetor, then shut the valve and run the bowl dry, or drain the bowl. Exercise the set about monthly, under a real load, for 15 to 20 minutes. An idle in the driveway does not tell you the surge still works. Store gasoline outside, in an approved can, away from the machine and from any flame. The engine-side details — plugs, carburetors, ethanol-softened line — are FG-15. A generator is not exempt from them.
+
+## No voltage, or an engine that hunts
+
+Hunting is an engine speed that rises and falls instead of sitting still. Voltage and frequency hunt with it. Treat that as a fuel problem first: a partly blocked jet, water in the gasoline, a sticking governor linkage, an air leak. Leave the governor screw alone until the fuel system is actually clean. Overspeeding a generator is how a useful machine becomes pieces.
+
+<Procedure id="PROC 02" title="When the engine runs and the lights do not">
+  <Step title="Is the speed steady?">If it is hunting, stop here and follow FG-15. Electricity will not get cleaner than the rpm.</Step>
+  <Step title="Reset the breaker you forgot.">Generator panels hide a small breaker, and often a GFCI. Both can be open while the engine sounds proud of itself.</Step>
+  <Step title="Turn economy mode off.">Idle control drops rpm at no load. The fridge then starts into a nap. Switch it off, let the engine come up, and try the motor again, alone.</Step>
+  <Step title="Change the cord and the receptacle.">A different known-good cord, fully uncoiled. If one outlet is dead and another is alive, believe the outlet.</Step>
+  <Step title="On an inverter, clear the overload.">Drop the load, reset the way the panel shows. If it trips the moment a pump starts, the surge does not fit. That is sizing, not a failed generator.</Step>
+  <Step title="Then it is parts.">Engine right, breakers closed, still no voltage: brushes, the voltage regulator, or the receptacle on a conventional set. The inverter module on an inverter set. Those are replacements, not a leaner mixture.</Step>
+</Procedure>
+
+Starts, then dies: check the oil, a fuel cap whose vent is clogged, a choke left on, and water in the fuel. A cap that cannot breathe will stall a generator that was fine with the cap loose, which is a clue and also a spill waiting if you leave it loose.
+
+<Checklist title="Before the next outage">
+
+- A carbon monoxide alarm with working batteries, tested, on each sleeping floor
+- An outdoor-rated cord, 12 AWG or heavier, long enough for 20 feet and then some
+- The watt list, written down, with the biggest motor identified
+- A transfer switch or interlock and an inlet, installed on a day that was not an emergency
+- Oil, the right grade, and a pan. Stabilizer, dated cans, and a funnel that does not live in the dirt
+- A plan for propane if that is the fuel that will still be good in a year
+- FG-15’s plug and carburetor habits, because this machine is also an engine
+- The rule, taped to the handle if needed: outside, 20 feet, never a male-to-male cord
+
+</Checklist>
+
+## Ways a generator hurts someone who was only trying to help
+
+- In the garage, “just to keep the rain off.”
+- A cracked door described as ventilation.
+- The dryer outlet, because the cord was already in the drawer.
+- Two motors started at once, and then a third try, harder.
+- Oil checked by the calendar while the hour meter walked past a hundred.
+
+The machine is allowed to be loud, thirsty, and particular. It is not allowed in the house, and it is not allowed to sneak its power back out onto the street. Set it, measure the feet, and spend the watts on the loads you already chose.

@@ -1,0 +1,172 @@
+---
+title: "Small 2-Stroke & 4-Stroke Engine Repair"
+subtitle: Fuel, Spark, Compression, and the Carburetor Between Them
+crumb: Small Engines
+printLabel: "FG-15  ·  Small Engines"
+guideId: FG-15
+wing: field-guides
+category: craft-trades
+summary: When a small engine will not start, check fuel, spark, and compression before you buy parts, then clean a carburetor without drilling the jets.
+copyrightProvenance: original
+sourceNote: >
+  Original Mental Bunker shop manual and schematic. Generic principles for small air-cooled engines. No branded owner’s manual is reproduced. Mix ratios are arithmetic on a U.S. gallon of 128 fluid ounces: 50:1 is 2.6 ounces of two-stroke oil, 40:1 is 3.2 ounces, and 32:1 is 4 ounces. Per liter those are about 20 mL, 25 mL, and 31 mL. The ratio on the engine wins. Ethanol’s effect on older fuel line, primer bulbs, and carburetor diaphragms, and the value of fresh stabilized fuel, are ordinary small-engine practice. Spark-plug color is a clue — tan is a healthy burn, dry soot is rich, a white blistered insulator is lean — not a diagnosis by itself. Valve clearance is a method plus the engine’s own spec. A number without that spec is a guess, and this sheet does not offer one. Carbon monoxide from any engine run indoors is the hazard on FG-16.
+revision: A
+updatedDate: 2026-12-18
+tools:
+  - Plug wrench
+  - Carb cleaner
+  - Feeler gauge
+timeEstimate: An afternoon
+skill: Home shop
+people: "1"
+specs:
+  - label: 50:1 mix
+    value: 2.6 oz / gal
+  - label: Won't start
+    value: Fuel, spark, compression
+pdfFilename: fg-15-small-2-stroke-and-4-stroke-engine-repair.pdf
+---
+
+import Procedure from '../../components/Procedure.astro';
+import Step from '../../components/Step.astro';
+import Warning from '../../components/Warning.astro';
+import Caution from '../../components/Caution.astro';
+import Tip from '../../components/Tip.astro';
+import QuickRef from '../../components/QuickRef.astro';
+import Checklist from '../../components/Checklist.astro';
+import Schematic from '../../components/Schematic.astro';
+
+<Warning title="Fuel, a spark, and a blade are a complete accident.">
+  Let the engine cool before you add fuel. Keep the spark plug you are testing away from an open plug hole so you do not light a vapor leak, and ground the plug’s metal shell on the engine — not in your fingers. Pull the plug cap off before your hands are near a blade, a chain, or a mower. Do not run any of these engines indoors, in a garage, or under a canopy that holds the exhaust. Carbon monoxide is the subject of [FG-16](/guides/fg-16-portable-generators-sizing-maintenance-and-troubleshooting), and a trimmer makes it too. Straight gasoline in a two-stroke, or two-stroke mix in a four-stroke, is how a useful machine becomes a seized one or a smoky one.
+</Warning>
+
+<p class="intro">An engine that will not start is almost never a mystery. It is fuel, spark, or compression, and air and the exhaust are the two doors those three walk through. The carburetor is a proud little machine that fails in the same few ways every time.</p>
+
+<Procedure id="PROC 01" title="The order that saves parts">
+  <Step title="Make it allowed to run.">Kill switch and safety bail in “run,” fuel valve on, choke where a cold engine wants it. A chainsaw brake and a mower bail are switches. So is a low-oil sensor on many generators.</Step>
+  <Step title="Suspect the fuel.">Fresh fuel, the right mix if it is a two-stroke, and a tank that is actually open to air. Old gasoline smells like varnish. Water beads at the bottom of a clear jar.</Step>
+  <Step title="Check the air and the way out.">A filter full of grass, a mouse nest, or a spark-arrestor screen packed with carbon will imitate a dead engine. A saw that starts and will not rev often has a plugged screen.</Step>
+  <Step title="Look for a spark.">Plug out, cap on, shell grounded to the engine, pull. A fat blue snap is a spark. A weak yellow one, or nothing, is not. Check the switch, a wet plug, and the gap before you buy a carburetor.</Step>
+  <Step title="Feel for compression.">The rope should kick back. A thumb over the plug hole should get a definite push. A rope that pulls like a drawer has no compression. Rings, a valve, or a head gasket. A clean jet will not invent it.</Step>
+</Procedure>
+
+<Schematic src="fg-15-float-carburetor.svg" sheetId="FG-15-S1" title="Schematic · Fig. 1 · Float-bowl carburetor" caption="Fig. 1 — Air passes the choke, speeds up in the venturi, and passes the throttle. Fuel arrives through the inlet, is metered by the needle and float, and is drawn up the main nozzle through the main jet. The pilot port feeds the engine at idle. A drill is not a jet tool." />
+
+## Two-stroke oil is a measurement
+
+A two-stroke burns its oil because the oil was in the fuel. There is no sump to be almost right. Too little oil seizes the piston. Too much oil smokes, fouls the plug, and carbons the exhaust until the engine will not breathe. Use oil made for air-cooled two-stroke engines. Motor oil from a car is the wrong chemistry and the wrong promise.
+
+<QuickRef title="Mix ratios, if the engine does not say">
+
+<div class="table-scroll">
+<table class="data">
+  <caption>The plate on the engine wins. These are the arithmetic for a U.S. gallon and for one liter. Level measuring, then a label with the ratio and the date.</caption>
+  <thead>
+    <tr><th>Ratio</th><th>Per gallon</th><th>Per liter</th></tr>
+  </thead>
+  <tbody>
+    <tr><td>50:1</td><td>2.6 fl oz</td><td>20 mL</td></tr>
+    <tr><td>40:1</td><td>3.2 fl oz</td><td>25 mL</td></tr>
+    <tr><td>32:1</td><td>4.0 fl oz</td><td>31 mL</td></tr>
+  </tbody>
+</table>
+</div>
+
+</QuickRef>
+
+Mix what a month or two will actually burn. Older mix separates in spirit even when it has not separated in the can, and ethanol makes the wait less rewarding. Mark the can. Store it where nobody will pour it into a four-stroke generator that wanted straight gasoline.
+
+Ethanol-blended fuel, the ordinary E10 at a roadside pump, dries out older rubber fuel line, primer bulbs, and the thin diaphragms in a saw or trimmer carburetor. Line that has gone gummy or cracked gets replaced with line rated for ethanol-blended gasoline. A cracked diaphragm does not soak back to life. Ethanol-free fuel is the kinder choice for anything that sits.
+
+## Four-strokes: oil you can see, valves you should not guess
+
+A four-stroke keeps its oil in a sump. Check it on level ground, the way the cap describes — some dipsticks are read seated, some are not. The first change on a new engine is often early, and later changes often fall somewhere between 50 and 100 hours. The sticker is the schedule. If the sticker is gone, change it on the early side of that range rather than inventing a longer one. Use the grade printed on the fill cap. Do not overfill. Extra oil is not kindness. It is a foamy sump and a smoky plug.
+
+Valve clearance is a cold-engine job with a feeler gauge and the specification for that engine. Turn the engine, plug out, until the piston is at the top of the compression stroke and both valves have a little play. The overlap position, where both valves are open as the piston passes the top, will lie to you. The feeler the spec names should drag slightly. Too tight and a valve burns. Too loose and the engine ticks and gives away the stroke.
+
+<Caution title="No spec, no adjustment.">
+  A forum’s favorite thousandth of an inch is how a valve gets adjusted into retirement. If the number is not on the engine and not in a sheet you trust for that engine, leave the locknuts alone until you have it. Cleaning the carburetor does not require a valve opinion.
+</Caution>
+
+## The carburetor, without heroics
+
+Float-bowl carburetors live on many mowers, tillers, and generators. Diaphragm carburetors live on most saws and trimmers. The circuits in Fig. 1 are the idea either way: a choke plate to richen a cold start, a throttle plate for air, a main jet for power, a pilot circuit for idle, and a valve that stops the fuel when the bowl is full. On a diaphragm carb that valve is a needle against a diaphragm, not a float. The failures rhyme.
+
+Runs only with the choke on: the engine is lean. A jet is still partly blocked, or air is leaking past a gasket, a warped bowl, or a loose intake. Floods, drips, or will not shut off: the needle, the seat, or a float that cannot rise. Surges: a jet that is almost clean, water in the fuel, or a governor linkage that is sticky. Fix the fuel side before you turn the governor screw. That screw is how an engine gets oversped.
+
+<Procedure id="PROC 02" title="Open the bowl, do not resize it">
+  <Step title="Fuel off, and drain into a can.">Not onto the ground, and not onto a hot muffler. Note how the linkages sit, or take a picture. Springs enjoy leaving.</Step>
+  <Step title="Bowl off, float pin out the way it came.">The needle comes with the float. A groove in the tip, or a bit of grit on the seat, means it will not shut.</Step>
+  <Step title="Jets out. Clean, do not enlarge.">Carb cleaner and a soft bristle. Air from the inside out if you have a compressor. A drill, a knife, or a wire that ovalizes the hole is a permanent rich mixture.</Step>
+  <Step title="Diaphragms get replaced, not revived.">Ethanol stiffens them. Gaskets go back in the order they came, including the tiny screen. A crushed bowl gasket gets a new one. Snug is enough.</Step>
+  <Step title="Fresh fuel, then a start.">If it still needs the choke to run, you are still lean. Look again at the pilot jet and at every gasket that meets air.</Step>
+</Procedure>
+
+<Tip title="The filter lies in both directions.">
+  A filter soaked in fuel, or “cleaned” with gasoline and put back dripping, is a rich condition you built. A filter with a hole in it is an invitation to grit. Tap it clean or replace it. Oil a foam filter only if that engine’s design wants oil, and then only lightly.
+</Tip>
+
+## What the plug is trying to say
+
+Match the old plug’s reach and thread. A plug that “almost” fits and is too long can meet the piston. The gap is the number on the engine or on the plug’s own chart. Many small engines land somewhere near 0.020 to 0.030 inch. That sentence is not a spec. Set the gap the engine asks for.
+
+<QuickRef title="A plug, read in daylight">
+
+<div class="table-scroll">
+<table class="data">
+  <caption>One plug is a clue. A new plug that looks the same after an hour is a clue you can trust a little more.</caption>
+  <thead>
+    <tr><th>Look</th><th>Often means</th><th>Do not</th></tr>
+  </thead>
+  <tbody>
+    <tr><td>Tan, light brown, or gray-brown</td><td>A healthy burn</td><td>Improve it</td></tr>
+    <tr><td>Dry black soot</td><td>Rich, choked too long, dirty filter, or too much two-stroke oil</td><td>Just buy a hotter plug</td></tr>
+    <tr><td>Wet and black</td><td>Flooded</td><td>Keep pulling with the choke on</td></tr>
+    <tr><td>White, blistered, or eroded</td><td>Lean, an air leak, or an engine running hot</td><td>Keep running it that way</td></tr>
+    <tr><td>Oily</td><td>Too much two-stroke oil, or worn rings</td><td>Confuse the two</td></tr>
+  </tbody>
+</table>
+</div>
+
+</QuickRef>
+
+A flooded cylinder clears by pulling the engine with the plug out, the switch off, and the choke open, until it stops spitting fuel. Then a dry plug, and a shorter choke next time.
+
+## A starter rope, and a spring that can leave
+
+Remove the housing and see the rope’s path before you cut anything. Hold the pulley. If the spring is still wound, a free spin will whip the rope or throw the spring. Cut the old rope, unspool on purpose, and put the new rope in at the same diameter. Melt the end so it does not fray. A large blob will not enter the hole.
+
+Wind the pulley the way the old rope came off, with a little extra preload so the handle returns all the way home. Seat the knot in its pocket. Pull once, slowly, and watch that the rope tracks.
+
+<Warning title="A starter spring is a coil with opinions.">
+  If the spring jumps out of its case, stop. It can cut. Eye protection was the right idea before the cover came off. Ease it back into its retainer. Do not chase a free spring with bare fingers, and do not stuff it into the housing in a new shape you invented.
+</Warning>
+
+## Putting it away so next season is dull
+
+Add stabilizer at the rate on the stabilizer’s label, into fresh fuel, and write the date on the can. Untreated E10 is tired in about a month. A stabilizer’s promise is whatever that bottle prints, often several months to a year, and still not forever. Run the engine a few minutes so the treated fuel actually reaches the carburetor. Then shut the fuel valve and run the bowl dry, or drain the bowl into a can. A full tank all winter feels tidy and varnishes the one passage you just cleaned.
+
+Ethanol-free fuel is worth it for engines that sit. So is a monthly start under a real load, which is the same habit a generator wants on FG-16. Store cans outside the house, capped, and not in the sun.
+
+<Checklist title="On the bench">
+
+- The ratio and the oil the engine actually asks for, and a marked measuring cup
+- Fresh fuel, stabilizer, and a can you are willing to drain into
+- Plug wrench, a new plug of the right reach, and a gap gauge
+- Carb cleaner, a soft brush, new bowl or diaphragm gaskets, and a tray for tiny parts
+- Ethanol-rated fuel line if the old line has gone soft or cracked
+- Feeler gauges, used only with the engine’s valve spec in hand
+- Eye protection, and a plug cap you put back on before the blade goes anywhere
+- A note of the hours, because “last spring” is not an oil-change interval
+
+</Checklist>
+
+## Ways a small engine gets a large repair
+
+- Mix by eye, in a can that used to be the other ratio.
+- A jet opened with a drill “just until it ran.”
+- The governor screw as the first move, and an engine that then revs like it is late.
+- Automotive oil in a two-stroke, or two-stroke mix in the generator.
+- A starter spring pursued across the bench.
+
+Fuel, spark, compression. Then the jet you can see through, at the size the factory drilled. Most “won’t start” afternoons end there, which is the point of doing them in that order.

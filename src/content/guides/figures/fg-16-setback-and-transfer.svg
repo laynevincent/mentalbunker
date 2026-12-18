@@ -1,0 +1,83 @@
+<svg viewBox="0 0 720 460" xmlns="http://www.w3.org/2000/svg" font-family="IBM Plex Mono, monospace">
+  <title>Generator setback, transfer-switch interlock, and an example load budget</title>
+  <defs>
+    <marker id="fg16-arrow" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse">
+      <path d="M0 0 L10 5 L0 10 z" fill="#1C2329"/>
+    </marker>
+    <marker id="fg16-dim" viewBox="0 0 10 10" refX="5" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse">
+      <path d="M0 0 L10 5 L0 10 z" fill="#245682"/>
+    </marker>
+  </defs>
+
+  <rect x="548" y="14" width="156" height="46" fill="#FFFFFF" stroke="#1C2329" stroke-width="1.5"/>
+  <path d="M548 36 H704 M636 36 V60" stroke="#1C2329" stroke-width="1"/>
+  <text x="558" y="30" font-size="11" fill="#1C2329">MB · GENERATOR</text>
+  <text x="558" y="52" font-size="10" fill="#4B5560">SCALE NTS</text>
+  <text x="646" y="52" font-size="10" fill="#4B5560">REV A</text>
+
+  <text x="24" y="32" font-size="12" fill="#245682">FIG. 1 · SETBACK + FEED</text>
+
+  <polygon points="36,118 130,78 224,118" fill="#FFFFFF" stroke="#1C2329" stroke-width="1.8"/>
+  <rect x="48" y="118" width="164" height="92" fill="#FFFFFF" stroke="#1C2329" stroke-width="2"/>
+  <rect x="62" y="132" width="28" height="22" fill="#E4ECF3" stroke="#245682" stroke-width="1.3"/>
+  <rect x="110" y="132" width="28" height="22" fill="#E4ECF3" stroke="#245682" stroke-width="1.3"/>
+  <rect x="158" y="132" width="28" height="22" fill="#E4ECF3" stroke="#245682" stroke-width="1.3"/>
+  <rect x="108" y="168" width="36" height="42" fill="#FFFFFF" stroke="#1C2329" stroke-width="1.4"/>
+  <circle cx="78" cy="186" r="11" fill="#FFFFFF" stroke="#245682" stroke-width="1.6"/>
+  <text x="78" y="190" text-anchor="middle" font-size="8" fill="#245682">CO</text>
+  <text x="130" y="228" text-anchor="middle" font-size="11" fill="#1C2329">HOUSE</text>
+
+  <path d="M224 164 H400" fill="none" stroke="#245682" stroke-width="1.4"/>
+  <path d="M224 156 V172 M400 156 V172" fill="none" stroke="#245682" stroke-width="1.4"/>
+  <rect x="286" y="152" width="78" height="16" fill="#FFFFFF"/>
+  <text x="325" y="164" text-anchor="middle" font-size="11" fill="#245682">20 FT MIN</text>
+
+  <rect x="412" y="140" width="78" height="44" fill="#FFFFFF" stroke="#1C2329" stroke-width="2"/>
+  <path d="M424 152 H448 M424 164 H440" stroke="#1C2329" stroke-width="1.3"/>
+  <circle cx="470" cy="158" r="6" fill="#FFFFFF" stroke="#1C2329" stroke-width="1.4"/>
+  <path d="M490 156 H560" fill="none" stroke="#1C2329" stroke-width="1.6" marker-end="url(#fg16-arrow)"/>
+  <text x="451" y="202" text-anchor="middle" font-size="11" fill="#1C2329">GENERATOR</text>
+  <text x="566" y="150" font-size="11" fill="#1C2329">EXHAUST</text>
+  <text x="566" y="166" font-size="11" fill="#1C2329">AWAY</text>
+
+  <rect x="36" y="236" width="120" height="52" fill="#FFFFFF" stroke="#1C2329" stroke-width="1.6"/>
+  <path d="M36 236 L156 288 M156 236 L36 288" stroke="#D97706" stroke-width="2.2"/>
+  <text x="96" y="258" text-anchor="middle" font-size="11" fill="#1C2329">GARAGE</text>
+  <text x="96" y="274" text-anchor="middle" font-size="12" fill="#D97706">NEVER</text>
+
+  <rect x="176" y="236" width="520" height="206" fill="#FFFFFF" stroke="#1C2329" stroke-width="1.5"/>
+  <rect x="176" y="236" width="520" height="26" fill="#245682"/>
+  <text x="188" y="254" font-size="12" fill="#FFFFFF">LEGAL FEED · AND A BUDGET</text>
+
+  <rect x="190" y="278" width="70" height="36" fill="#E4ECF3" stroke="#245682" stroke-width="1.3"/>
+  <text x="225" y="300" text-anchor="middle" font-size="10" fill="#1C2329">UTILITY</text>
+  <path d="M260 296 H286" fill="none" stroke="#1C2329" stroke-width="1.4" marker-end="url(#fg16-arrow)"/>
+  <rect x="290" y="278" width="78" height="36" fill="#FFFFFF" stroke="#1C2329" stroke-width="1.4"/>
+  <text x="329" y="294" text-anchor="middle" font-size="10" fill="#1C2329">MAIN</text>
+  <text x="329" y="308" text-anchor="middle" font-size="10" fill="#4B5560">BREAKER</text>
+  <rect x="372" y="274" width="16" height="44" fill="#245682"/>
+  <rect x="392" y="278" width="78" height="36" fill="#FFFFFF" stroke="#1C2329" stroke-width="1.4"/>
+  <text x="431" y="294" text-anchor="middle" font-size="10" fill="#1C2329">GEN</text>
+  <text x="431" y="308" text-anchor="middle" font-size="10" fill="#4B5560">BREAKER</text>
+  <path d="M470 296 H496" fill="none" stroke="#1C2329" stroke-width="1.4" marker-end="url(#fg16-arrow)"/>
+  <rect x="500" y="278" width="64" height="36" fill="#E4ECF3" stroke="#245682" stroke-width="1.3"/>
+  <text x="532" y="300" text-anchor="middle" font-size="10" fill="#1C2329">INLET</text>
+  <text x="300" y="332" font-size="10" fill="#245682">INTERLOCK: BOTH CANNOT BE ON</text>
+
+  <rect x="190" y="346" width="200" height="80" fill="#FFFFFF" stroke="#D97706" stroke-width="1.6"/>
+  <path d="M190 346 L390 426 M390 346 L190 426" stroke="#D97706" stroke-width="2"/>
+  <text x="290" y="378" text-anchor="middle" font-size="12" fill="#1C2329">DRYER OUTLET</text>
+  <text x="290" y="396" text-anchor="middle" font-size="12" fill="#D97706">NEVER BACKFEED</text>
+  <text x="290" y="414" text-anchor="middle" font-size="10" fill="#4B5560">NO MALE-TO-MALE CORD</text>
+
+  <text x="410" y="366" font-size="11" fill="#1C2329">STEEL RUN · AMBER SURGE</text>
+  <rect x="410" y="374" width="70" height="14" fill="#245682"/>
+  <rect x="480" y="374" width="90" height="14" fill="#D97706"/>
+  <text x="578" y="386" font-size="10" fill="#4B5560">FRIDGE</text>
+  <rect x="410" y="394" width="110" height="14" fill="#245682"/>
+  <rect x="520" y="394" width="120" height="14" fill="#D97706"/>
+  <text x="648" y="406" font-size="10" fill="#4B5560">WELL</text>
+  <rect x="410" y="414" width="80" height="14" fill="#245682"/>
+  <rect x="490" y="414" width="70" height="14" fill="#D97706"/>
+  <text x="568" y="426" font-size="10" fill="#4B5560">SUMP</text>
+</svg>
