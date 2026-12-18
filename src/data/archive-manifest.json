@@ -1,12 +1,12 @@
 {
   "version": "2026-12-18",
   "buildDate": "2026-12-18",
-  "fieldGuideCount": 21,
+  "fieldGuideCount": 26,
   "vaultCount": 5,
-  "pdfCount": 26,
-  "totalPdfBytes": 1664617,
-  "zipBytes": 1566368,
-  "zipSha256": "a2ef150905731673d947d57e926e571491a2d1cc019640ee3b3d317f37e30f56",
+  "pdfCount": 31,
+  "totalPdfBytes": 1960186,
+  "zipBytes": 1846304,
+  "zipSha256": "59c47f368187f874c4fe59216aab71994edfe7ea3ba750827d02f2293e873902",
   "files": [
     {
       "guideId": "FG-01",
@@ -196,6 +196,51 @@
       "bytes": 67504,
       "pages": 6,
       "sha256": "3284860c77db721fc3b54ff0bf79adddd0bd80fdf1f0750edbefc894b4f9aba6"
+    },
+    {
+      "guideId": "FG-22",
+      "wing": "field-guides",
+      "title": "Ham Radio, GMRS, and Off-Grid Messaging",
+      "filename": "fg-22-ham-radio-gmrs-and-off-grid-messaging.pdf",
+      "bytes": 61675,
+      "pages": 7,
+      "sha256": "e8c82c2f1642e7fef099da405a8835eecb6b01f36a7c74e51b7c96b79a6eba07"
+    },
+    {
+      "guideId": "FG-23",
+      "wing": "field-guides",
+      "title": "Practical Shop Math, Weights, and Measures",
+      "filename": "fg-23-practical-shop-math-weights-and-measures.pdf",
+      "bytes": 58935,
+      "pages": 6,
+      "sha256": "dbfed771d0889db05efae8260fa3b1771f12cc4588d9ef7ec9f32ad6408316a8"
+    },
+    {
+      "guideId": "FG-24",
+      "wing": "field-guides",
+      "title": "Everyday Chemistry and Useful Materials",
+      "filename": "fg-24-everyday-chemistry-and-useful-materials.pdf",
+      "bytes": 59386,
+      "pages": 6,
+      "sha256": "65470cf424cc2dd8480f3636044754780ae936cfe4923aa01f6496390022f912"
+    },
+    {
+      "guideId": "FG-25",
+      "wing": "field-guides",
+      "title": "Cold Metalworking, Basic Blacksmithing, and Sharpening",
+      "filename": "fg-25-cold-metalworking-blacksmithing-and-sharpening.pdf",
+      "bytes": 60385,
+      "pages": 6,
+      "sha256": "d3e02b0783b2f68c4e4209401e3bcdada6a749ecc818b08c35d2c95fe1d988d0"
+    },
+    {
+      "guideId": "FG-26",
+      "wing": "field-guides",
+      "title": "Neighborhood Mutual Aid, Barter, and Local Organization",
+      "filename": "fg-26-neighborhood-mutual-aid-barter-and-local-organization.pdf",
+      "bytes": 55188,
+      "pages": 5,
+      "sha256": "94f4f46a9c28403e1d587fde8d5bf96520de4276390707d79e11ac77004d39c0"
     },
     {
       "guideId": "V-01",

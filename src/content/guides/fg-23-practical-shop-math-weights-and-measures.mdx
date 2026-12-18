@@ -1,0 +1,229 @@
+---
+title: Practical Shop Math, Weights, and Measures
+subtitle: The Card That Belongs on the Wall Above the Pencil
+crumb: Shop Math
+printLabel: "FG-23  ·  Shop Math"
+guideId: FG-23
+wing: field-guides
+category: rebuilding-civilization
+summary: Convert customary and metric units, square a corner with a 3-4-5, and turn a roof pitch, a stair, a board, a slab, and a tank into numbers you can cut.
+copyrightProvenance: original
+sourceNote: >
+  Original Mental Bunker field guide and schematic. Length, mass, and volume conversions use the international inch of exactly 25.4 millimeters, the avoirdupois pound of exactly 0.45359237 kilograms, and the U.S. gallon of exactly 231 cubic inches. A cubic foot is 1,728/231 U.S. gallons, about 7.48. Temperature conversion is the standard Fahrenheit and Celsius relation. Board feet use the ordinary lumber formula, nominal size for what the yard bills and actual size for what you cut. Roof factors are the hypotenuse of rise and run. The stair comfort rule, twice the rise plus the tread near 24 to 25 inches, is the shop form of Blondel’s relation; many U.S. residential codes also cap risers near 7 3/4 inches and want treads of at least 10 inches, which the local code can change. Bag yields for concrete are typical label figures and the bag wins. Cylinder gallons follow geometry. This sheet is shop arithmetic, not an engineering stamp.
+revision: A
+updatedDate: 2026-12-18
+tools:
+  - Tape
+  - Pencil
+  - Square
+timeEstimate: Post it
+skill: Beginner
+people: "1"
+specs:
+  - label: One inch
+    value: 25.4 mm
+  - label: One cu ft
+    value: 7.48 gal
+pdfFilename: fg-23-practical-shop-math-weights-and-measures.pdf
+---
+
+import Procedure from '../../components/Procedure.astro';
+import Step from '../../components/Step.astro';
+import Caution from '../../components/Caution.astro';
+import Tip from '../../components/Tip.astro';
+import QuickRef from '../../components/QuickRef.astro';
+import Checklist from '../../components/Checklist.astro';
+import Schematic from '../../components/Schematic.astro';
+
+<p class="intro">Most shop mistakes are not mystery. They are a fraction somebody remembered wrong, a corner that was “close,” or a slab ordered by hope. The numbers below are the ones worth painting on a scrap of plywood. A calculator is allowed. A guess is how you buy the second load.</p>
+
+<Schematic src="fg-23-shop-geometry.svg" sheetId="FG-23-S1" title="Schematic · Fig. 1 · Square, pitch, and gallons" caption="Fig. 1 — A 3-4-5 triangle is a right angle you can measure. A roof pitch is rise over run; the rafter is the long side, and the run is the flat distance. A vertical tank’s gallons scale with the liquid height. The inch formula uses diameter and height in inches." />
+
+## The conversions you actually touch
+
+These are exact where the law of units made them exact, and rounded where a tape does not care about the next digit.
+
+<QuickRef title="Length">
+
+<div class="table-scroll">
+<table class="data">
+  <caption>Multiply inches by 25.4 for millimeters. A meter is 3.281 feet.</caption>
+  <thead>
+    <tr><th>From</th><th>To</th></tr>
+  </thead>
+  <tbody>
+    <tr><td>1 inch</td><td>25.4 mm exactly</td></tr>
+    <tr><td>1 foot</td><td>0.3048 m exactly</td></tr>
+    <tr><td>1 meter</td><td>3.281 feet, or 39.37 inches</td></tr>
+    <tr><td>1 mile</td><td>1.609 km</td></tr>
+    <tr><td>1 kilometer</td><td>0.621 mile</td></tr>
+  </tbody>
+</table>
+</div>
+
+</QuickRef>
+
+<QuickRef title="Area, volume, weight, temperature, pressure, torque">
+
+<div class="table-scroll">
+<table class="data">
+  <caption>A U.S. gallon is 231 cubic inches. Torque here is a twist on a bolt, pound-feet, not a unit of energy you spend.</caption>
+  <thead>
+    <tr><th>From</th><th>Shop figure</th></tr>
+  </thead>
+  <tbody>
+    <tr><td>1 square foot</td><td>144 square inches, or 0.0929 square meters</td></tr>
+    <tr><td>1 acre</td><td>43,560 square feet, about 0.405 hectare</td></tr>
+    <tr><td>1 cubic foot</td><td>7.48 U.S. gallons, or 28.32 liters</td></tr>
+    <tr><td>1 U.S. gallon</td><td>3.785 liters</td></tr>
+    <tr><td>1 pound</td><td>0.454 kg. 1 kg is 2.205 pounds</td></tr>
+    <tr><td>Water freezes / boils</td><td>32°F / 212°F, and 0°C / 100°C</td></tr>
+    <tr><td>1 psi</td><td>6.89 kPa. 1 bar is about 14.5 psi</td></tr>
+    <tr><td>1 pound-foot</td><td>1.36 newton-meters. 1 N·m is 0.74 pound-feet</td></tr>
+  </tbody>
+</table>
+</div>
+
+</QuickRef>
+
+Ten feet of water standing above a tap is about 4.3 psi. A tank on the ground does not push water upstairs. A tank on a stand does, modestly. Atmospheric pressure is about 14.7 psi, which is a fact about the sky and not a tire pressure.
+
+°F = °C × 9/5 + 32. °C = (°F − 32) × 5/9. The mental versions are in the last table. Use them to check a result, then trust the thermometer if the casserole or the quench cares.
+
+<QuickRef title="Fractions a drill actually meets">
+
+<div class="table-scroll">
+<table class="data">
+  <caption>Decimal inches times 25.4 is millimeters. Past this list, do that multiplication instead of remembering.</caption>
+  <thead>
+    <tr><th>Fraction</th><th>Decimal in</th><th>mm</th></tr>
+  </thead>
+  <tbody>
+    <tr><td>1/16</td><td>0.0625</td><td>1.59</td></tr>
+    <tr><td>1/8</td><td>0.125</td><td>3.18</td></tr>
+    <tr><td>3/16</td><td>0.1875</td><td>4.76</td></tr>
+    <tr><td>1/4</td><td>0.250</td><td>6.35</td></tr>
+    <tr><td>5/16</td><td>0.3125</td><td>7.94</td></tr>
+    <tr><td>3/8</td><td>0.375</td><td>9.53</td></tr>
+    <tr><td>7/16</td><td>0.4375</td><td>11.11</td></tr>
+    <tr><td>1/2</td><td>0.500</td><td>12.70</td></tr>
+    <tr><td>5/8</td><td>0.625</td><td>15.88</td></tr>
+    <tr><td>3/4</td><td>0.750</td><td>19.05</td></tr>
+  </tbody>
+</table>
+</div>
+
+</QuickRef>
+
+## A right angle you can prove
+
+Three, four, and five are a right triangle because 9 + 16 = 25. Six, eight, and ten are the same triangle in larger steps, and the larger one is kinder to a tired tape. Measure both legs from the same corner, both inside or both outside, never one of each.
+
+If the diagonal comes out long, the corner is open, past 90 degrees. If it comes out short, the corner is closed. Move the wall that is not your reference until the diagonal lands. On a rectangle, the two diagonals match when the corners are square and the opposite sides already match. A framing square checks a joint. The triangle checks a room.
+
+The same idea is the Pythagorean theorem for any brace: the long side is the square root of the sum of the squares of the other two. A frame 4 feet by 8 feet wants a diagonal of the square root of 80, about 8 feet 11 inches. Mark it. Do not spring the frame and hope.
+
+<Procedure id="PROC 01" title="Square a corner before you nail it">
+  <Step title="Pick the leg you trust.">A foundation line, a chalk line, something already straight.</Step>
+  <Step title="Mark 6 feet along it and 8 feet along the other leg.">Use 3 and 4 only when the work is too small for 6 and 8. Nine and 12 are better on a slab.</Step>
+  <Step title="Pull the diagonal.">It should be 10 feet for a 6-8 corner, 15 for a 9-12, 5 for a 3-4.</Step>
+  <Step title="Read long or short.">Long means open. Short means closed. Shift the free leg.</Step>
+  <Step title="Check the other diagonal.">On a rectangle they agree. If they do not, a side is the problem, not the square.</Step>
+</Procedure>
+
+## Roof pitch and a stair that does not surprise your knee
+
+Pitch is rise over run. In the U.S. the run is stated per 12 inches. A 6/12 roof rises 6 inches for every 12 inches of horizontal run. The rafter, along the slope, is the square root of rise squared plus run squared. For 6 and 12 that is the square root of 180, about 13.4 inches of rafter per foot of run, a factor near 1.12. Multiply the horizontal run. A measurement you already took along the slope is not the run.
+
+<QuickRef title="Common pitches">
+
+<div class="table-scroll">
+<table class="data">
+  <caption>Factors multiply horizontal run to get the sloped line. Overhang past the wall is extra lumber. The birdsmouth is a notch, not a reason to change the factor.</caption>
+  <thead>
+    <tr><th>Pitch</th><th>Angle</th><th>Multiply run by</th></tr>
+  </thead>
+  <tbody>
+    <tr><td>4/12</td><td>about 18°</td><td>1.05</td></tr>
+    <tr><td>6/12</td><td>about 27°</td><td>1.12</td></tr>
+    <tr><td>8/12</td><td>about 34°</td><td>1.20</td></tr>
+    <tr><td>12/12</td><td>45°</td><td>1.41</td></tr>
+  </tbody>
+</table>
+</div>
+
+</QuickRef>
+
+A worked roof: 6/12, horizontal run 14 feet. The line length is about 14 × 1.12, near 15.7 feet, and then you add the tail past the wall. Order the tail on purpose.
+
+Stairs are the same triangle with a code looking over your shoulder. Measure finished floor to finished floor. Choose a riser that divides that height into a whole number, in the band of about 7 to 7 3/4 inches. Many U.S. residential codes cap the riser near 7 3/4 inches and want a tread of at least 10 inches. Your inspector is the last word. A shop ladder is not this formula.
+
+Twice the rise plus the tread should land near 24 to 25 inches. Between two floors, the upper floor is the last tread, so you build one fewer tread than you have risers. Every riser matches. A short one at the top is how people fall while insisting the math worked out.
+
+<Procedure id="PROC 02" title="Lay out a stair from the floor, not from a guess">
+  <Step title="Measure the total rise.">Finished floor to finished floor, in inches. 8 feet 9 inches is 105.</Step>
+  <Step title="Divide until the riser is a whole count.">105 divided by 14 is 7.5 inches. If it does not divide cleanly, change the riser, not the last step.</Step>
+  <Step title="Pick the tread.">Twice 7.5 plus a 10-inch tread is 25. Ten inches is a common minimum. Eleven is more generous if you have the run.</Step>
+  <Step title="Count treads as risers minus one.">Fourteen risers and a 10-inch tread need 13 treads, 130 inches of run, 10 feet 10 inches.</Step>
+  <Step title="Leave headroom.">Often 6 feet 8 inches above the nosing in a house. A stair that fits the opening on paper and meets your forehead is not done.</Step>
+</Procedure>
+
+<Tip title="Write the units next to every number.">
+  A 6 that might be inches or feet has ruined more lumber than a dull saw. The tape does not know which one you meant.
+</Tip>
+
+## Board feet, concrete, and the tank
+
+Board feet bill the nominal size. An 8-foot 2×4 is (2 × 4 × 8) / 12, which is 5.33 board feet, even though the stick in your hand is 1 1/2 by 3 1/2. Pay the yard in nominal. Cut a box in actual. Mixing the two in one total is how the estimate and the scrap pile disagree.
+
+Thickness in inches, times width in inches, times length in feet, divided by 12. If you insist on inches for the length too, divide by 144 instead.
+
+Concrete is cubic yards. Length in feet, times width in feet, times thickness in feet, divided by 27. If the thickness is in inches, length times width times inches, divided by 324, because 27 × 12 = 324.
+
+A 10-by-10-foot slab, 4 inches thick: 10 × 10 × 4 / 324 is about 1.23 cubic yards. That is about 33 cubic feet. A typical 80-pound bag yields about 0.60 cubic feet, and a 60-pound bag about 0.45. Read the bag. Thirty-three divided by 0.60 is about 56 of the large bags, and you still want about 10 percent extra for a thick spot and the shovel that never quite empties. Past about a yard, a truck is kinder than a trunk. A short load is how you get a cold joint through the middle of the slab.
+
+<Caution title="The bag yield is a label, not a law of nature.">
+  Mixes differ. A bag that says 0.60 cubic feet gets that number. Do not invent a tenth of a yard because the last pour “felt like less.”
+</Caution>
+
+A rectangular tank is the easy volume. Cubic inches divided by 231, or cubic feet times 7.48, is U.S. gallons.
+
+A vertical cylinder is the next one. Volume is pi times radius squared times height. With diameter D and height H both in inches, gallons are about 0.00340 × D × D × H. Both in feet, gallons are about 5.88 × D × D × H. A tank 4 feet across and 5 feet tall holds about 5.88 × 16 × 5, near 470 gallons. On a vertical tank the gallons scale with the liquid height. Half the height is half the tank.
+
+A horizontal cylinder does not do you that favor. Half the depth is half the volume only at the midpoint. Everywhere else, use a chart or accept that the sight glass is lying by a little. A drum near 22 inches across and 33 inches tall landing around 55 gallons is a sanity check, not a new constant.
+
+<QuickRef title="Mental math when the pencil is in the other room">
+
+<div class="table-scroll">
+<table class="data">
+  <caption>These are checks. A foundation, a dose, and a torque spec still get the real formula.</caption>
+  <thead>
+    <tr><th>Want</th><th>Do this</th></tr>
+  </thead>
+  <tbody>
+    <tr><td>Inches to mm</td><td>Times 25, then add two-fifths of the inches. 6 inches is 150 + 2.4 = 152.4</td></tr>
+    <tr><td>°C to °F</td><td>Double it, subtract a tenth of that, add 32. 20°C is 40 − 4 + 32 = 68</td></tr>
+    <tr><td>°F to °C</td><td>Subtract 32, halve it, add a tenth of that half. Close. Boiling will read about 99, not 100</td></tr>
+    <tr><td>kg to pounds</td><td>Double it, then add a tenth of that doubled number. 10 kg is 22</td></tr>
+    <tr><td>Pounds to kg</td><td>Halve it, then subtract a tenth of that half. 10 pounds is 4.5</td></tr>
+    <tr><td>Square’s diagonal</td><td>Side times 1.41. A 10-foot square is 14.1 on the corner</td></tr>
+    <tr><td>Ten percent extra</td><td>Move the decimal. Concrete, fasteners, and seed all want it</td></tr>
+  </tbody>
+</table>
+</div>
+
+</QuickRef>
+
+<Checklist title="Worth posting">
+
+- Inch equals 25.4 mm, and the fraction row you use every week
+- 3-4-5, and the note that a long diagonal means an open corner
+- One roof factor you actually build, with “multiply the flat run”
+- Board feet on nominal size, cut list on actual size
+- Concrete as length times width times inches, divided by 324
+- Gallons from a cylinder, and which tanks are vertical
+- A pencil that lives on the same nail as the card
+
+</Checklist>
+
+The tape and this card will outlast a dead phone. They will not outlast a number with no unit next to it.

@@ -6,8 +6,8 @@
   "workCount": 43,
   "zip": {
     "filename": "shakespeare-complete.zip",
-    "bytes": 9029131,
-    "sha256": "6d3a580dc5657f4a440364cc631a3374fbe68245014a3dc25f884627af4da714",
+    "bytes": 9490442,
+    "sha256": "8adecb1f4c6eef949803b5fb6d6e198908f17c1a3bff13798c7865db5a7106d7",
     "contents": "README.txt, manifest.json, and pdfs/ \u2014 one US Letter PDF for every work. The four omnibus volumes are separate downloads, not inside this ZIP."
   },
   "omnibus": [

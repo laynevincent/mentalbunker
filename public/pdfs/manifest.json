@@ -154,5 +154,35 @@
     "pages": 22,
     "guideId": "V-05",
     "title": "The Art of War"
+  },
+  "fg-22-ham-radio-gmrs-and-off-grid-messaging.pdf": {
+    "bytes": 61675,
+    "pages": 7,
+    "guideId": "FG-22",
+    "title": "Ham Radio, GMRS, and Off-Grid Messaging"
+  },
+  "fg-23-practical-shop-math-weights-and-measures.pdf": {
+    "bytes": 58935,
+    "pages": 6,
+    "guideId": "FG-23",
+    "title": "Practical Shop Math, Weights, and Measures"
+  },
+  "fg-24-everyday-chemistry-and-useful-materials.pdf": {
+    "bytes": 59386,
+    "pages": 6,
+    "guideId": "FG-24",
+    "title": "Everyday Chemistry and Useful Materials"
+  },
+  "fg-25-cold-metalworking-blacksmithing-and-sharpening.pdf": {
+    "bytes": 60385,
+    "pages": 6,
+    "guideId": "FG-25",
+    "title": "Cold Metalworking, Basic Blacksmithing, and Sharpening"
+  },
+  "fg-26-neighborhood-mutual-aid-barter-and-local-organization.pdf": {
+    "bytes": 55188,
+    "pages": 5,
+    "guideId": "FG-26",
+    "title": "Neighborhood Mutual Aid, Barter, and Local Organization"
   }
 }
