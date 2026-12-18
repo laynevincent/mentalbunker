@@ -5,7 +5,7 @@ import PdfButton from '../../components/PdfButton.astro';
 import SpecBar from '../../components/SpecBar.astro';
 import { allGuides, categoryOf, specCells, type GuideEntry } from '../../lib/guides';
 import { formatDate } from '../../lib/pdf';
-import { provenanceLabel, wings } from '../../data/taxonomy';
+import { pagefindWing, provenanceLabel, wings } from '../../data/taxonomy';
 
 export async function getStaticPaths() {
   const guides = await allGuides();
@@ -30,7 +30,7 @@ const crumb = entry.data.crumb ?? entry.data.title;
     <div class="wrap">
       <article class="sheet" data-pagefind-body data-pagefind-weight="3">
         <span class="visually-hidden" data-pagefind-meta={`guide:${entry.data.guideId}`}></span>
-        <span class="visually-hidden" data-pagefind-filter={`wing:${wing.title}`}></span>
+        <span class="visually-hidden" data-pagefind-filter={`wing:${pagefindWing[entry.data.wing]}`}></span>
         <span class="visually-hidden" data-pagefind-filter={`category:${category.title}`}></span>
         <header class="sheet-hd">
           <div>

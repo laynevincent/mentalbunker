@@ -1,0 +1,97 @@
+---
+import { renderInline, type WorkDocument } from '../lib/collections';
+
+interface Props {
+  work: WorkDocument;
+}
+
+const { work } = Astro.props;
+const sonnetStarts = new Set<number>();
+if (work.kind === 'sonnets') {
+  const last = work.sonnets?.[work.sonnets.length - 1]?.n ?? 1;
+  for (let start = 1; start <= last; start += 20) sonnetStarts.add(start);
+}
+---
+
+<div class="drama" data-pagefind-weight="0.25">
+  {
+    work.kind === 'play' && work.persons && work.persons.length > 0 && (
+      <section class="persons-block" aria-labelledby="dramatis">
+        <h2 id="dramatis">Dramatis personae</h2>
+        {work.locale && <p class="setting">Scene: {work.locale}</p>}
+        <ul class="persons">
+          {work.persons.map((person) => (
+            <li>{person}</li>
+          ))}
+        </ul>
+      </section>
+    )
+  }
+
+  {
+    work.kind === 'play' &&
+      work.acts?.map((act) => (
+        <section class="act-block" id={act.id}>
+          <h2>{act.label}</h2>
+          {act.scenes.map((scene) => (
+            <section class="scene-block" id={scene.id}>
+              {!(act.scenes.length === 1 && scene.label === act.label) && <h3>{scene.label}</h3>}
+              {scene.setting && <p class="setting">{scene.setting}</p>}
+              {scene.blocks.map((block) => {
+                if (block.type === 'direction') return <p class="direction">{block.text}</p>;
+                if (block.type === 'speech') {
+                  return (
+                    <div class:list={['speech', { italic: block.italic }]}>
+                      <p class="speaker">{block.speaker}</p>
+                      {block.lines.map((line) => (
+                        <p class:list={['line', { indent: line.startsWith('  ') }]} set:html={renderInline(line.trim())} />
+                      ))}
+                    </div>
+                  );
+                }
+                return null;
+              })}
+            </section>
+          ))}
+        </section>
+      ))
+  }
+
+  {
+    work.kind === 'sonnets' &&
+      work.sonnets?.map((sonnet) => (
+        <article class="sonnet" id={`sonnet-${sonnet.n}`}>
+          {sonnetStarts.has(sonnet.n) && <span id={`sonnets-${sonnet.n}`} class="range-anchor" />}
+          <p class="num">Sonnet {sonnet.n}</p>
+          {sonnet.lines.map((line) => (
+            <p class:list={['line', { indent: line.startsWith('  ') }]} set:html={renderInline(line.trim())} />
+          ))}
+        </article>
+      ))
+  }
+
+  {
+    work.kind === 'poem' &&
+      work.sections?.map((section) => (
+        <section class="poem-section" id={section.id}>
+          <h2>{section.label}</h2>
+          {section.blocks.map((block) => {
+            if (block.type === 'heading') return <h3 set:html={renderInline(block.text)} />;
+            if (block.type === 'prose') {
+              return block.paragraphs.map((paragraph) => <p class="prose-line" set:html={renderInline(paragraph)} />);
+            }
+            if (block.type === 'verse') {
+              return (
+                <div class:list={['stanza', { italic: block.italic }]}>
+                  {block.lines.map((line) => (
+                    <p class:list={['line', { indent: line.startsWith('  ') }]} set:html={renderInline(line.trim())} />
+                  ))}
+                </div>
+              );
+            }
+            return null;
+          })}
+        </section>
+      ))
+  }
+</div>

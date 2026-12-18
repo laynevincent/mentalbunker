@@ -17,6 +17,12 @@ export const wings = {
 
 export type WingId = keyof typeof wings;
 
+/** Pagefind wing filter values. Field guide pages must stay findable beside long Vault texts. */
+export const pagefindWing: Record<WingId, string> = {
+  'field-guides': 'Field Guides',
+  vault: 'The Vault',
+};
+
 export interface Category {
   slug: string;
   code: string;

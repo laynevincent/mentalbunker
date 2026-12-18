@@ -9,7 +9,12 @@ import Base from '../layouts/Base.astro';
       <span>Pagefind index</span>
     </div>
     <h1>Search the bunker</h1>
-    <p>Part numbers, tools, titles, and the words inside a sheet. The index is built with the site, so it matches what was published.</p>
+    <p>Part numbers, tools, titles, and the words inside a sheet. Field guides stay ahead of the long Vault texts. The index is built with the site, so it matches what was published.</p>
+    <div class="wing-pills" role="group" aria-label="Wing">
+      <button type="button" data-wing="" aria-pressed="true">All</button>
+      <button type="button" data-wing="Field Guides">Field Guides</button>
+      <button type="button" data-wing="The Vault">The Vault</button>
+    </div>
     <form class="search" id="search-form" action="/search" method="get" role="search" style="margin-top:16px">
       <span class="ico" aria-hidden="true">
         <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2">
@@ -18,7 +23,7 @@ import Base from '../layouts/Base.astro';
         </svg>
       </span>
       <label class="visually-hidden" for="q">Search</label>
-      <input id="q" name="q" placeholder="Try FG-01, bleach, constitution…" />
+      <input id="q" name="q" placeholder="Try water, Hamlet, FG-01…" />
       <button type="submit">Search</button>
     </form>
     <p class="search-status" id="search-status" aria-live="polite"></p>
@@ -33,8 +38,18 @@ import Base from '../layouts/Base.astro';
   const results = document.getElementById('results');
   const params = new URLSearchParams(window.location.search);
   if (params.get('q')) input.value = params.get('q');
+  let wing = params.get('wing') || '';
+  const pills = document.querySelectorAll('.wing-pills button');
+
+  function paintPills() {
+    pills.forEach((pill) => {
+      pill.setAttribute('aria-pressed', pill.getAttribute('data-wing') === wing ? 'true' : 'false');
+    });
+  }
+  paintPills();
 
   let pagefind;
+  let searchGeneration = 0;
   async function load() {
     if (pagefind) return pagefind;
     try {
@@ -48,6 +63,7 @@ import Base from '../layouts/Base.astro';
   }
 
   async function run(query) {
+    const generation = ++searchGeneration;
     results.innerHTML = '';
     const trimmed = query.trim();
     if (!trimmed) {
@@ -56,15 +72,27 @@ import Base from '../layouts/Base.astro';
     }
     status.textContent = 'Searching…';
     const engine = await load();
-    if (!engine) return;
-    const search = await engine.search(trimmed);
+    if (!engine || generation !== searchGeneration) return;
+    const options = wing ? { filters: { wing: [wing] } } : {};
+    const words = trimmed.split(/\s+/).filter(Boolean);
+    let search = await engine.search(trimmed, options);
+    if (generation !== searchGeneration) return;
+    // A long query is usually a line. Prefer the exact phrase when the index has it,
+    // so "to be or not to be" opens Hamlet instead of every page that says "be".
+    if (words.length >= 4) {
+      const phrase = await engine.search(`"${trimmed.replaceAll('"', '')}"`, options);
+      if (generation !== searchGeneration) return;
+      if (phrase.results.length) search = phrase;
+    }
     if (!search.results.length) {
       status.textContent = 'No sheet matched that.';
       return;
     }
     status.textContent = search.results.length === 1 ? '1 sheet' : `${search.results.length} sheets`;
     for (const result of search.results) {
+      if (generation !== searchGeneration) return;
       const data = await result.data();
+      if (generation !== searchGeneration) return;
       const guide = data.meta && data.meta.guide ? data.meta.guide : '';
       const anchor = document.createElement('a');
       anchor.className = 'result';
@@ -81,11 +109,27 @@ import Base from '../layouts/Base.astro';
     }
   }
 
+  function remember() {
+    const url = new URL(window.location.href);
+    if (input.value) url.searchParams.set('q', input.value);
+    else url.searchParams.delete('q');
+    if (wing) url.searchParams.set('wing', wing);
+    else url.searchParams.delete('wing');
+    history.replaceState(null, '', url);
+  }
+
+  pills.forEach((pill) => {
+    pill.addEventListener('click', () => {
+      wing = pill.getAttribute('data-wing') || '';
+      paintPills();
+      remember();
+      if (input.value.trim()) run(input.value);
+    });
+  });
+
   form.addEventListener('submit', (event) => {
     event.preventDefault();
-    const url = new URL(window.location.href);
-    url.searchParams.set('q', input.value);
-    history.replaceState(null, '', url);
+    remember();
     run(input.value);
   });
 

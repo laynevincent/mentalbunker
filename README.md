@@ -54,9 +54,10 @@ Optional environment variables, read at **build** time. Leave them unset for loc
 ```bash
 PUBLIC_PDF_BASE_URL=https://downloads.mentalbunker.com/pdfs
 PUBLIC_ARCHIVE_URL=https://downloads.mentalbunker.com/archives/mental-bunker-whole-bunker-latest.zip
+PUBLIC_COLLECTIONS_BASE_URL=https://downloads.mentalbunker.com/collections
 ```
 
-`.github/workflows/deploy.yml` sets both for the production build. `PUBLIC_PDF_BASE_URL` is joined to each guide’s `pdfFilename`, with no trailing slash required. `PUBLIC_ARCHIVE_URL` defaults in code to the URL above when it is unset. Changing either means rebuilding the site. See `.env.example`.
+`.github/workflows/deploy.yml` sets these for the production build. `PUBLIC_PDF_BASE_URL` is joined to each guide’s `pdfFilename`, with no trailing slash required. `PUBLIC_ARCHIVE_URL` and `PUBLIC_COLLECTIONS_BASE_URL` default in code to the live downloads host when unset. Changing them means rebuilding the site. See `.env.example`.
 
 The offline bundle itself is built with `npm run build:archive` (after `npm run pdfs`) and is not committed. The small summary at `src/data/archive-manifest.json` is committed so the homepage and `/archive` can show counts, sizes, and SHA-256 checksums without a runtime fetch. Upload `dist-archive/mental-bunker-whole-bunker-latest.zip` to the `archives/` key and `dist-archive/manifest.json` to the bucket root when you refresh R2.
 
@@ -85,6 +86,7 @@ Sheets on the shelf so far:
 - **V-03** — U.S. Army Survival Manual, FM 21-76 (1992), core field edition (U.S. government work).
 - **V-04** — U.S. Army First Aid, FM 4-25.11 (2002), core field edition (U.S. government work).
 - **V-05** — Sun Tzŭ, *The Art of War*, the 1910 Lionel Giles translation (U.S. public domain, pre-1931).
+- **V-06** — The Complete Works of William Shakespeare, a Vault collection: 37 plays (the First Folio plus Pericles), the 154 Sonnets, and the narrative poems. Text from Project Gutenberg eBook #100 with the Gutenberg header, footer, license, and trademark removed. Web pages are generated from per-work JSON. The PDFs and ZIP are built locally and are not committed.
 
 Shop manuals will be original generic sheets. Branded owner’s manuals are not hosted. See [About & copyright](src/pages/about.astro).
 
@@ -132,5 +134,7 @@ public/pdfs/            committed print-ready PDFs
 src/data/archive-manifest.json   counts, sizes, SHA-256 for the site
 scripts/build-pdfs.py   WeasyPrint pipeline
 scripts/build-archive.py  offline ZIP and manifests
+scripts/build-shakespeare.py  collection PDFs, omnibus volumes, ZIP
 scripts/print.css       paper stylesheet
+dist-collections/       gitignored collection PDFs and ZIPs
 ```

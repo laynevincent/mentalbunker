@@ -1,0 +1,162 @@
+---
+import Drama from './Drama.astro';
+import {
+  collectionHref,
+  manifestWork,
+  prettyFullTitle,
+  sceneJumpLabel,
+  workHref,
+  workNeighbors,
+  workPdfHref,
+  workStat,
+  type CollectionRecord,
+  type WorkDocument,
+} from '../lib/collections';
+import { formatBytes } from '../lib/pdf';
+import { provenanceLabel } from '../data/taxonomy';
+
+interface Props {
+  collection: CollectionRecord;
+  work: WorkDocument;
+}
+
+const { collection, work } = Astro.props;
+const file = manifestWork(collection, work.slug);
+const { prev, next } = workNeighbors(collection, work.slug);
+const subtitle = prettyFullTitle(work.fullTitle, work.title);
+const pdfHref = workPdfHref(collection, work.slug);
+const indexWork = collection.works.find((item) => item.slug === work.slug);
+
+const jumps: { href: string; label: string; strong?: boolean; title?: string }[] = [];
+if (work.kind === 'play') {
+  for (const act of work.acts ?? []) {
+    jumps.push({ href: `#${act.id}`, label: act.label, strong: true });
+    const lone = act.scenes.length === 1 && act.scenes[0].label === act.label;
+    if (lone) continue;
+    for (const scene of act.scenes) {
+      jumps.push({
+        href: `#${scene.id}`,
+        label: sceneJumpLabel(act.label, scene.label),
+        title: scene.setting || scene.label,
+      });
+    }
+  }
+} else if (work.kind === 'sonnets') {
+  const last = work.sonnets?.[work.sonnets.length - 1]?.n ?? 1;
+  for (let start = 1; start <= last; start += 20) {
+    const end = Math.min(start + 19, last);
+    jumps.push({ href: `#sonnet-${start}`, label: `${start}–${end}` });
+  }
+} else {
+  for (const section of work.sections ?? []) {
+    jumps.push({ href: `#${section.id}`, label: section.label, strong: true });
+  }
+}
+---
+
+<section class="guide-wrap">
+  <div class="wrap">
+    <article class="sheet work-sheet" data-pagefind-body>
+      <span class="visually-hidden" data-pagefind-meta={`guide:${collection.guideId}`}></span>
+      <span class="visually-hidden" data-pagefind-meta={`title:${work.title}`}></span>
+      <span class="visually-hidden" data-pagefind-filter="wing:The Vault"></span>
+      <header class="sheet-hd">
+        <div>
+          <div class="crumbs">
+            <a href="/vault">The Vault</a>
+            {' / '}
+            <a href={collectionHref(collection)}>{collection.guideId} Complete Works</a>
+            {' / '}
+            <b>{work.title}</b>
+          </div>
+          <div class="tags">
+            <span class="tag fg">{collection.guideId}</span>
+            <span class="tag">{provenanceLabel['us-public-domain-pre-1931']}</span>
+            <span class="tag">{indexWork ? workStat(indexWork) : work.kind}</span>
+          </div>
+          <h1>{work.title}</h1>
+          {subtitle && <p class="subtitle">{subtitle}</p>}
+        </div>
+        <div class="dl">
+          <a class="pdf-btn" href={pdfHref}>
+            <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" aria-hidden="true">
+              <path d="M12 3v12m0 0-4.5-4.5M12 15l4.5-4.5M4 21h16"></path>
+            </svg>
+            <span>Download PDF</span>
+            {file && file.bytes > 0 && <span class="sz">({formatBytes(file.bytes)})</span>}
+          </a>
+          <p class="pdf-meta">
+            {file && file.pages > 0 ? `${file.pages} ${file.pages === 1 ? 'page' : 'pages'} · ` : ''}US Letter · Public domain
+          </p>
+        </div>
+      </header>
+
+      <div class="sheet-body">
+        <nav class="work-nav" aria-label="Works">
+          {
+            prev ? (
+              <a class="prev" href={workHref(collection, prev.slug)}>
+                <span>Previous</span>
+                <strong>{prev.title}</strong>
+              </a>
+            ) : (
+              <span></span>
+            )
+          }
+          {
+            next ? (
+              <a class="next" href={workHref(collection, next.slug)}>
+                <span>Next</span>
+                <strong>{next.title}</strong>
+              </a>
+            ) : (
+              <span></span>
+            )
+          }
+        </nav>
+
+        {
+          jumps.length > 0 && (
+            <nav class="jumpbar" aria-label={work.kind === 'sonnets' ? 'Sonnet ranges' : 'Acts and scenes'}>
+              {jumps.map((jump) => (
+                <a class:list={{ act: jump.strong }} href={jump.href} title={jump.title}>
+                  {jump.label}
+                </a>
+              ))}
+            </nav>
+          )
+        }
+
+        <Drama work={work} />
+
+        <nav class="work-nav" aria-label="Works">
+          {
+            prev ? (
+              <a class="prev" href={workHref(collection, prev.slug)}>
+                <span>Previous</span>
+                <strong>{prev.title}</strong>
+              </a>
+            ) : (
+              <span></span>
+            )
+          }
+          {
+            next ? (
+              <a class="next" href={workHref(collection, next.slug)}>
+                <span>Next</span>
+                <strong>{next.title}</strong>
+              </a>
+            ) : (
+              <span></span>
+            )
+          }
+        </nav>
+      </div>
+
+      <footer class="sheet-source">
+        <div class="k">{provenanceLabel['us-public-domain-pre-1931']} · {collection.guideId}</div>
+        <p>{collection.sourceNote}</p>
+      </footer>
+    </article>
+  </div>
+</section>

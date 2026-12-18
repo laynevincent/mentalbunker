@@ -1,0 +1,440 @@
+{
+  "collectionId": "v-06",
+  "slug": "v-06-complete-works-of-shakespeare",
+  "title": "The Complete Works of William Shakespeare",
+  "generated": "2026-12-18",
+  "workCount": 43,
+  "zip": {
+    "filename": "shakespeare-complete.zip",
+    "bytes": 9029131,
+    "sha256": "6d3a580dc5657f4a440364cc631a3374fbe68245014a3dc25f884627af4da714",
+    "contents": "README.txt, manifest.json, and pdfs/ \u2014 one US Letter PDF for every work. The four omnibus volumes are separate downloads, not inside this ZIP."
+  },
+  "omnibus": [
+    {
+      "id": "comedies",
+      "title": "Comedies",
+      "filename": "shakespeare-comedies.pdf",
+      "bytes": 2704137,
+      "pages": 1152,
+      "sha256": "83c341786fd1757828b103d33f5155c9b107b613ee5f74935d3ac021c8999e3c",
+      "works": 14
+    },
+    {
+      "id": "histories",
+      "title": "Histories",
+      "filename": "shakespeare-histories.pdf",
+      "bytes": 2339241,
+      "pages": 965,
+      "sha256": "d1484d535b1beb9b2be59dfeb0fc2f5e15eea900fdc12b0871582d42ee71380f",
+      "works": 10
+    },
+    {
+      "id": "tragedies",
+      "title": "Tragedies",
+      "filename": "shakespeare-tragedies.pdf",
+      "bytes": 3105488,
+      "pages": 1350,
+      "sha256": "9580ba75723626165d6ea9d113e4ac1e028600620eb29bc01d28bfe15ff18152",
+      "works": 13
+    },
+    {
+      "id": "poetry",
+      "title": "Poetry & Sonnets",
+      "filename": "shakespeare-poetry.pdf",
+      "bytes": 416524,
+      "pages": 167,
+      "sha256": "6133ea451b82b4139884099b2174592ebfb6ff3f00fdb2f9e617e4d8d895eca6",
+      "works": 6
+    }
+  ],
+  "works": [
+    {
+      "slug": "the-tempest",
+      "title": "The Tempest",
+      "shelf": "comedies",
+      "filename": "the-tempest.pdf",
+      "bytes": 188136,
+      "pages": 73,
+      "sha256": "cfbf6d3545dfbe6b51b02953b4598a9a2e500a9247f66584a3271c5c2023d695"
+    },
+    {
+      "slug": "the-two-gentlemen-of-verona",
+      "title": "The Two Gentlemen of Verona",
+      "shelf": "comedies",
+      "filename": "the-two-gentlemen-of-verona.pdf",
+      "bytes": 192433,
+      "pages": 79,
+      "sha256": "fe491d13e98a2337269836e53dc41507cbab80ed37fb2bf38b3f60b5a7bd7720"
+    },
+    {
+      "slug": "the-merry-wives-of-windsor",
+      "title": "The Merry Wives of Windsor",
+      "shelf": "comedies",
+      "filename": "the-merry-wives-of-windsor.pdf",
+      "bytes": 225334,
+      "pages": 85,
+      "sha256": "81992fefd1b71663041efb92f77442faa6e8706c7d56b35a60a2333f6659bbb7"
+    },
+    {
+      "slug": "measure-for-measure",
+      "title": "Measure for Measure",
+      "shelf": "comedies",
+      "filename": "measure-for-measure.pdf",
+      "bytes": 226162,
+      "pages": 91,
+      "sha256": "d0dd5be08eb6b2f9eec54cb01d8396e2b1ebb283a8316b894bc541f384e0cff6"
+    },
+    {
+      "slug": "the-comedy-of-errors",
+      "title": "The Comedy of Errors",
+      "shelf": "comedies",
+      "filename": "the-comedy-of-errors.pdf",
+      "bytes": 161011,
+      "pages": 61,
+      "sha256": "e67e5cde03a2810857ccc12d6495587a6ce1337e011f5aeab96cfb5feb0000a0"
+    },
+    {
+      "slug": "much-ado-about-nothing",
+      "title": "Much Ado About Nothing",
+      "shelf": "comedies",
+      "filename": "much-ado-about-nothing.pdf",
+      "bytes": 211242,
+      "pages": 81,
+      "sha256": "8b8edc6ce68807a8d4000da1d41ccbcef56d84a13cc891be37427cadd2ebadf5"
+    },
+    {
+      "slug": "loves-labours-lost",
+      "title": "Love\u2019s Labour\u2019s Lost",
+      "shelf": "comedies",
+      "filename": "loves-labours-lost.pdf",
+      "bytes": 231287,
+      "pages": 93,
+      "sha256": "db20c32c65322665ee24262921dbd331aa54d78d97abf2da578cf175e387d495"
+    },
+    {
+      "slug": "a-midsummer-nights-dream",
+      "title": "A Midsummer Night\u2019s Dream",
+      "shelf": "comedies",
+      "filename": "a-midsummer-nights-dream.pdf",
+      "bytes": 175087,
+      "pages": 66,
+      "sha256": "d0bea81ab625b4f49c8651d57c58ff446f29ed5fb756376048f9351169f22aa4"
+    },
+    {
+      "slug": "the-merchant-of-venice",
+      "title": "The Merchant of Venice",
+      "shelf": "comedies",
+      "filename": "the-merchant-of-venice.pdf",
+      "bytes": 212209,
+      "pages": 81,
+      "sha256": "a693c20412a27cca91961f9ff5c20c064fe0f8f37b00341f22f44899dc132205"
+    },
+    {
+      "slug": "as-you-like-it",
+      "title": "As You Like It",
+      "shelf": "comedies",
+      "filename": "as-you-like-it.pdf",
+      "bytes": 212435,
+      "pages": 82,
+      "sha256": "42f69e70ea65e4b65999e126537818f6180e23aff7054a7c1b3b40bbbb2b332e"
+    },
+    {
+      "slug": "the-taming-of-the-shrew",
+      "title": "The Taming of the Shrew",
+      "shelf": "comedies",
+      "filename": "the-taming-of-the-shrew.pdf",
+      "bytes": 226301,
+      "pages": 91,
+      "sha256": "669c74e96720e4882e82cff288907b71622937db172eddeb05e928981a6523bb"
+    },
+    {
+      "slug": "alls-well-that-ends-well",
+      "title": "All\u2019s Well That Ends Well",
+      "shelf": "comedies",
+      "filename": "alls-well-that-ends-well.pdf",
+      "bytes": 235928,
+      "pages": 92,
+      "sha256": "0fb1570b86175201c15aa2f28ca0f460cfc1a2db1e168157ac53b6484783518a"
+    },
+    {
+      "slug": "twelfth-night",
+      "title": "Twelfth Night",
+      "shelf": "comedies",
+      "filename": "twelfth-night.pdf",
+      "bytes": 206191,
+      "pages": 80,
+      "sha256": "8e72faf6240a59b8b192ec9fa9779ba69af98d576d2690f548b5ec1c99a2f257"
+    },
+    {
+      "slug": "the-winters-tale",
+      "title": "The Winter\u2019s Tale",
+      "shelf": "comedies",
+      "filename": "the-winters-tale.pdf",
+      "bytes": 251871,
+      "pages": 95,
+      "sha256": "f6bb00144208b348fafbb01541957839fcec75e44fd386fab7bc02a306702e61"
+    },
+    {
+      "slug": "king-john",
+      "title": "King John",
+      "shelf": "histories",
+      "filename": "king-john.pdf",
+      "bytes": 215094,
+      "pages": 82,
+      "sha256": "e3d009ea873d8ce8a5aa44f5e634c52c48e52da00febea0a33a807dd0b39013a"
+    },
+    {
+      "slug": "richard-ii",
+      "title": "Richard II",
+      "shelf": "histories",
+      "filename": "richard-ii.pdf",
+      "bytes": 228079,
+      "pages": 87,
+      "sha256": "fe9601e2af21ac73d0ee80a0e527fdb60478e86d259172d483650381050ad053"
+    },
+    {
+      "slug": "henry-iv-part-1",
+      "title": "Henry IV, Part 1",
+      "shelf": "histories",
+      "filename": "henry-iv-part-1.pdf",
+      "bytes": 239984,
+      "pages": 90,
+      "sha256": "9c243abd7426dcfce5954632b72a807080ebcf38d2e83a236c2fd9bf3913c0f9"
+    },
+    {
+      "slug": "henry-iv-part-2",
+      "title": "Henry IV, Part 2",
+      "shelf": "histories",
+      "filename": "henry-iv-part-2.pdf",
+      "bytes": 254674,
+      "pages": 95,
+      "sha256": "8505c63751561218a30b8feda89d4db920527b8006d0ea36decdb4dea039586a"
+    },
+    {
+      "slug": "henry-v",
+      "title": "Henry V",
+      "shelf": "histories",
+      "filename": "henry-v.pdf",
+      "bytes": 252307,
+      "pages": 93,
+      "sha256": "567f864b558e420a76a564e7fac2b100f4458c732d01df9e46b2561da5a613d3"
+    },
+    {
+      "slug": "henry-vi-part-1",
+      "title": "Henry VI, Part 1",
+      "shelf": "histories",
+      "filename": "henry-vi-part-1.pdf",
+      "bytes": 238415,
+      "pages": 92,
+      "sha256": "4b1a116520c1fddf16354f5e983195c8f1573e42556fbd3b7a29ebaf0613ea78"
+    },
+    {
+      "slug": "henry-vi-part-2",
+      "title": "Henry VI, Part 2",
+      "shelf": "histories",
+      "filename": "henry-vi-part-2.pdf",
+      "bytes": 262950,
+      "pages": 99,
+      "sha256": "16c5fd9c6fcb18623f471f545a20c015c46547c75c6b28c3070105716a8484e5"
+    },
+    {
+      "slug": "henry-vi-part-3",
+      "title": "Henry VI, Part 3",
+      "shelf": "histories",
+      "filename": "henry-vi-part-3.pdf",
+      "bytes": 256816,
+      "pages": 99,
+      "sha256": "4af9911cf872b6277744c88b9a21e903b21abdadea96d8fdde0a8d7ef4b90334"
+    },
+    {
+      "slug": "richard-iii",
+      "title": "Richard III",
+      "shelf": "histories",
+      "filename": "richard-iii.pdf",
+      "bytes": 307167,
+      "pages": 125,
+      "sha256": "2a962944b70a6a93c67bf8a5440c3100f319f4b87ec398f98d3c982145179698"
+    },
+    {
+      "slug": "henry-viii",
+      "title": "Henry VIII",
+      "shelf": "histories",
+      "filename": "henry-viii.pdf",
+      "bytes": 259218,
+      "pages": 101,
+      "sha256": "860609762a676bca9e8be73bf89204b12462f2529130aaddebc1f8478ccab0a9"
+    },
+    {
+      "slug": "troilus-and-cressida",
+      "title": "Troilus and Cressida",
+      "shelf": "tragedies",
+      "filename": "troilus-and-cressida.pdf",
+      "bytes": 281899,
+      "pages": 116,
+      "sha256": "47916eafcaf035749a872378896a3607da241e3f92579091a631e47c53a3b0fd"
+    },
+    {
+      "slug": "coriolanus",
+      "title": "Coriolanus",
+      "shelf": "tragedies",
+      "filename": "coriolanus.pdf",
+      "bytes": 296636,
+      "pages": 121,
+      "sha256": "350fbc45a1d7dca7759570204d723a8909d2099c491158c3ab1039af09fdc341"
+    },
+    {
+      "slug": "titus-andronicus",
+      "title": "Titus Andronicus",
+      "shelf": "tragedies",
+      "filename": "titus-andronicus.pdf",
+      "bytes": 213688,
+      "pages": 82,
+      "sha256": "5b8f54a3d966e7651a4ed7f3b422e1e948e47eab88f7f6429f6d9d55a59b7e3a"
+    },
+    {
+      "slug": "romeo-and-juliet",
+      "title": "Romeo and Juliet",
+      "shelf": "tragedies",
+      "filename": "romeo-and-juliet.pdf",
+      "bytes": 251924,
+      "pages": 101,
+      "sha256": "1e618dfe5e77e3cbd5db18393c74b07dab1843e0e6ed87d1dea1d2aadc13b105"
+    },
+    {
+      "slug": "timon-of-athens",
+      "title": "Timon of Athens",
+      "shelf": "tragedies",
+      "filename": "timon-of-athens.pdf",
+      "bytes": 207768,
+      "pages": 82,
+      "sha256": "50fe915689cedb953201a56f79c643a533b41a2d1b3ddb8f07a9442670f59224"
+    },
+    {
+      "slug": "julius-caesar",
+      "title": "Julius Caesar",
+      "shelf": "tragedies",
+      "filename": "julius-caesar.pdf",
+      "bytes": 216048,
+      "pages": 90,
+      "sha256": "e88d2381a8ec7457e03f0db4c27a7e873c20c1c0f976231e504de54e1ba0848e"
+    },
+    {
+      "slug": "macbeth",
+      "title": "Macbeth",
+      "shelf": "tragedies",
+      "filename": "macbeth.pdf",
+      "bytes": 200366,
+      "pages": 80,
+      "sha256": "c148a72672dbd9edb1bd6983804bf3e66a274a2a9f309a2ede7d35e877ebd0ef"
+    },
+    {
+      "slug": "hamlet",
+      "title": "Hamlet",
+      "shelf": "tragedies",
+      "filename": "hamlet.pdf",
+      "bytes": 311165,
+      "pages": 128,
+      "sha256": "356e56e3338dd78517a581f246b8f3a710f13e7291e9fe29ef538f4b050ca693"
+    },
+    {
+      "slug": "king-lear",
+      "title": "King Lear",
+      "shelf": "tragedies",
+      "filename": "king-lear.pdf",
+      "bytes": 280249,
+      "pages": 113,
+      "sha256": "e2ab986b9de4f659a5f05a6cc6cd9c9499b5dadee25206bfd9fd7e9ebd74bccd"
+    },
+    {
+      "slug": "othello",
+      "title": "Othello",
+      "shelf": "tragedies",
+      "filename": "othello.pdf",
+      "bytes": 280523,
+      "pages": 119,
+      "sha256": "a232752c1650466907b91d9d8f19693e77cffccefbe5dfb8e45580e6ad6168bc"
+    },
+    {
+      "slug": "antony-and-cleopatra",
+      "title": "Antony and Cleopatra",
+      "shelf": "tragedies",
+      "filename": "antony-and-cleopatra.pdf",
+      "bytes": 293752,
+      "pages": 124,
+      "sha256": "b462cf03b98ae8d9e2498d33cf0bd5a9f7bd525d728789d9ec1ad8982b01c710"
+    },
+    {
+      "slug": "cymbeline",
+      "title": "Cymbeline",
+      "shelf": "tragedies",
+      "filename": "cymbeline.pdf",
+      "bytes": 286613,
+      "pages": 113,
+      "sha256": "f88c1a8b7f454cc5b7919a6ca66822f580f6ec700ae56250f61c40c8b3c6c8d4"
+    },
+    {
+      "slug": "pericles",
+      "title": "Pericles",
+      "shelf": "tragedies",
+      "filename": "pericles.pdf",
+      "bytes": 201973,
+      "pages": 79,
+      "sha256": "72adae684d5bc2e50c0f0feb22ba906122da04102adadb0b532cff56c9778275"
+    },
+    {
+      "slug": "the-sonnets",
+      "title": "The Sonnets",
+      "shelf": "poetry",
+      "filename": "the-sonnets.pdf",
+      "bytes": 147598,
+      "pages": 53,
+      "sha256": "0ce6bb8b2f043b51fa58e65eb116e0d34dbc741ee530c3846822a9c8044407db"
+    },
+    {
+      "slug": "venus-and-adonis",
+      "title": "Venus and Adonis",
+      "shelf": "poetry",
+      "filename": "venus-and-adonis.pdf",
+      "bytes": 95257,
+      "pages": 31,
+      "sha256": "5f810300e21570924b636a6d8b3178f2edd0171d9b70bc6d313ec9b52cc8c7c6"
+    },
+    {
+      "slug": "the-rape-of-lucrece",
+      "title": "The Rape of Lucrece",
+      "shelf": "poetry",
+      "filename": "the-rape-of-lucrece.pdf",
+      "bytes": 132556,
+      "pages": 47,
+      "sha256": "3f23a33ca647daa1d7945aff5dbe6deed825e1b3e37c64bec9d5094ee4ac0c58"
+    },
+    {
+      "slug": "a-lovers-complaint",
+      "title": "A Lover\u2019s Complaint",
+      "shelf": "poetry",
+      "filename": "a-lovers-complaint.pdf",
+      "bytes": 36966,
+      "pages": 9,
+      "sha256": "b333a2c6bf44923467a68702bd06c9296c0fca29acee0e73777ece4af379ca5d"
+    },
+    {
+      "slug": "the-passionate-pilgrim",
+      "title": "The Passionate Pilgrim",
+      "shelf": "poetry",
+      "filename": "the-passionate-pilgrim.pdf",
+      "bytes": 49923,
+      "pages": 22,
+      "sha256": "4f4ff6732666fdceec2eee1321d2cfad63a76dbab04d17934be31aa4debbc5fc"
+    },
+    {
+      "slug": "the-phoenix-and-the-turtle",
+      "title": "The Phoenix and the Turtle",
+      "shelf": "poetry",
+      "filename": "the-phoenix-and-the-turtle.pdf",
+      "bytes": 19821,
+      "pages": 3,
+      "sha256": "3cb132dd868fff3112494bf36320fd8b8d8321d34a0c58013ee700469c084004"
+    }
+  ]
+}

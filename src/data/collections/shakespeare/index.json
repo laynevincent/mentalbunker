@@ -1,0 +1,781 @@
+{
+  "source": "Project Gutenberg eBook #100, The Complete Works of William Shakespeare",
+  "sourceNote": "Parsed from the U.S. public-domain text of Project Gutenberg eBook #100. The Gutenberg header, footer, license, and trademark are not included. The Two Noble Kinsmen is excluded: this shelf is the 36 First Folio plays, plus Pericles, plus the Sonnets and five other poetic works (43 works).",
+  "excluded": [
+    "The Two Noble Kinsmen"
+  ],
+  "workCount": 43,
+  "playCount": 37,
+  "poetryCount": 6,
+  "works": [
+    {
+      "slug": "the-tempest",
+      "title": "The Tempest",
+      "fullTitle": "THE TEMPEST",
+      "kind": "play",
+      "shelf": "comedies",
+      "order": 1,
+      "words": 18469,
+      "acts": 5,
+      "parts": [
+        "Act I",
+        "Act II",
+        "Act III",
+        "Act IV",
+        "Act V"
+      ],
+      "scenes": 10
+    },
+    {
+      "slug": "the-two-gentlemen-of-verona",
+      "title": "The Two Gentlemen of Verona",
+      "fullTitle": "THE TWO GENTLEMEN OF VERONA",
+      "kind": "play",
+      "shelf": "comedies",
+      "order": 2,
+      "words": 19566,
+      "acts": 5,
+      "parts": [
+        "Act I",
+        "Act II",
+        "Act III",
+        "Act IV",
+        "Act V"
+      ],
+      "scenes": 20
+    },
+    {
+      "slug": "the-merry-wives-of-windsor",
+      "title": "The Merry Wives of Windsor",
+      "fullTitle": "THE MERRY WIVES OF WINDSOR",
+      "kind": "play",
+      "shelf": "comedies",
+      "order": 3,
+      "words": 25225,
+      "acts": 5,
+      "parts": [
+        "Act I",
+        "Act II",
+        "Act III",
+        "Act IV",
+        "Act V"
+      ],
+      "scenes": 23
+    },
+    {
+      "slug": "measure-for-measure",
+      "title": "Measure for Measure",
+      "fullTitle": "MEASURE FOR MEASURE",
+      "kind": "play",
+      "shelf": "comedies",
+      "order": 4,
+      "words": 24112,
+      "acts": 5,
+      "parts": [
+        "Act I",
+        "Act II",
+        "Act III",
+        "Act IV",
+        "Act V"
+      ],
+      "scenes": 17
+    },
+    {
+      "slug": "the-comedy-of-errors",
+      "title": "The Comedy of Errors",
+      "fullTitle": "THE COMEDY OF ERRORS",
+      "kind": "play",
+      "shelf": "comedies",
+      "order": 5,
+      "words": 16976,
+      "acts": 5,
+      "parts": [
+        "Act I",
+        "Act II",
+        "Act III",
+        "Act IV",
+        "Act V"
+      ],
+      "scenes": 11
+    },
+    {
+      "slug": "much-ado-about-nothing",
+      "title": "Much Ado About Nothing",
+      "fullTitle": "MUCH ADO ABOUT NOTHING",
+      "kind": "play",
+      "shelf": "comedies",
+      "order": 6,
+      "words": 23877,
+      "acts": 5,
+      "parts": [
+        "Act I",
+        "Act II",
+        "Act III",
+        "Act IV",
+        "Act V"
+      ],
+      "scenes": 13
+    },
+    {
+      "slug": "loves-labours-lost",
+      "title": "Love’s Labour’s Lost",
+      "fullTitle": "LOVE’S LABOUR’S LOST",
+      "kind": "play",
+      "shelf": "comedies",
+      "order": 7,
+      "words": 23941,
+      "acts": 5,
+      "parts": [
+        "Act I",
+        "Act II",
+        "Act III",
+        "Act IV",
+        "Act V"
+      ],
+      "scenes": 9
+    },
+    {
+      "slug": "a-midsummer-nights-dream",
+      "title": "A Midsummer Night’s Dream",
+      "fullTitle": "A MIDSUMMER NIGHT’S DREAM",
+      "kind": "play",
+      "shelf": "comedies",
+      "order": 8,
+      "words": 18097,
+      "acts": 5,
+      "parts": [
+        "Act I",
+        "Act II",
+        "Act III",
+        "Act IV",
+        "Act V"
+      ],
+      "scenes": 9
+    },
+    {
+      "slug": "the-merchant-of-venice",
+      "title": "The Merchant of Venice",
+      "fullTitle": "THE MERCHANT OF VENICE",
+      "kind": "play",
+      "shelf": "comedies",
+      "order": 9,
+      "words": 23232,
+      "acts": 5,
+      "parts": [
+        "Act I",
+        "Act II",
+        "Act III",
+        "Act IV",
+        "Act V"
+      ],
+      "scenes": 20
+    },
+    {
+      "slug": "as-you-like-it",
+      "title": "As You Like It",
+      "fullTitle": "AS YOU LIKE IT",
+      "kind": "play",
+      "shelf": "comedies",
+      "order": 10,
+      "words": 24187,
+      "acts": 5,
+      "parts": [
+        "Act I",
+        "Act II",
+        "Act III",
+        "Act IV",
+        "Act V"
+      ],
+      "scenes": 23
+    },
+    {
+      "slug": "the-taming-of-the-shrew",
+      "title": "The Taming of the Shrew",
+      "fullTitle": "THE TAMING OF THE SHREW",
+      "kind": "play",
+      "shelf": "comedies",
+      "order": 11,
+      "words": 23506,
+      "acts": 5,
+      "parts": [
+        "Induction",
+        "Act I",
+        "Act II",
+        "Act III",
+        "Act IV",
+        "Act V"
+      ],
+      "scenes": 14
+    },
+    {
+      "slug": "alls-well-that-ends-well",
+      "title": "All’s Well That Ends Well",
+      "fullTitle": "ALL’S WELL THAT ENDS WELL",
+      "kind": "play",
+      "shelf": "comedies",
+      "order": 12,
+      "words": 25731,
+      "acts": 5,
+      "parts": [
+        "Act I",
+        "Act II",
+        "Act III",
+        "Act IV",
+        "Act V"
+      ],
+      "scenes": 23
+    },
+    {
+      "slug": "twelfth-night",
+      "title": "Twelfth Night",
+      "fullTitle": "TWELFTH NIGHT; OR, WHAT YOU WILL",
+      "kind": "play",
+      "shelf": "comedies",
+      "order": 13,
+      "words": 22566,
+      "acts": 5,
+      "parts": [
+        "Act I",
+        "Act II",
+        "Act III",
+        "Act IV",
+        "Act V"
+      ],
+      "scenes": 18
+    },
+    {
+      "slug": "the-winters-tale",
+      "title": "The Winter’s Tale",
+      "fullTitle": "THE WINTER’S TALE",
+      "kind": "play",
+      "shelf": "comedies",
+      "order": 14,
+      "words": 27206,
+      "acts": 5,
+      "parts": [
+        "Act I",
+        "Act II",
+        "Act III",
+        "Act IV",
+        "Act V"
+      ],
+      "scenes": 15
+    },
+    {
+      "slug": "king-john",
+      "title": "King John",
+      "fullTitle": "THE LIFE AND DEATH OF KING JOHN",
+      "kind": "play",
+      "shelf": "histories",
+      "order": 1,
+      "words": 22765,
+      "acts": 5,
+      "parts": [
+        "Act I",
+        "Act II",
+        "Act III",
+        "Act IV",
+        "Act V"
+      ],
+      "scenes": 16
+    },
+    {
+      "slug": "richard-ii",
+      "title": "Richard II",
+      "fullTitle": "THE LIFE AND DEATH OF KING RICHARD THE SECOND",
+      "kind": "play",
+      "shelf": "histories",
+      "order": 2,
+      "words": 24325,
+      "acts": 5,
+      "parts": [
+        "Act I",
+        "Act II",
+        "Act III",
+        "Act IV",
+        "Act V"
+      ],
+      "scenes": 19
+    },
+    {
+      "slug": "henry-iv-part-1",
+      "title": "Henry IV, Part 1",
+      "fullTitle": "THE FIRST PART OF KING HENRY THE FOURTH",
+      "kind": "play",
+      "shelf": "histories",
+      "order": 3,
+      "words": 26940,
+      "acts": 5,
+      "parts": [
+        "Act I",
+        "Act II",
+        "Act III",
+        "Act IV",
+        "Act V"
+      ],
+      "scenes": 19
+    },
+    {
+      "slug": "henry-iv-part-2",
+      "title": "Henry IV, Part 2",
+      "fullTitle": "THE SECOND PART OF KING HENRY THE FOURTH",
+      "kind": "play",
+      "shelf": "histories",
+      "order": 4,
+      "words": 28915,
+      "acts": 5,
+      "parts": [
+        "Induction",
+        "Act I",
+        "Act II",
+        "Act III",
+        "Act IV",
+        "Act V"
+      ],
+      "scenes": 21
+    },
+    {
+      "slug": "henry-v",
+      "title": "Henry V",
+      "fullTitle": "THE LIFE OF KING HENRY THE FIFTH",
+      "kind": "play",
+      "shelf": "histories",
+      "order": 5,
+      "words": 28601,
+      "acts": 5,
+      "parts": [
+        "Prologue",
+        "Act I",
+        "Act II",
+        "Act III",
+        "Act IV",
+        "Act V"
+      ],
+      "scenes": 29
+    },
+    {
+      "slug": "henry-vi-part-1",
+      "title": "Henry VI, Part 1",
+      "fullTitle": "THE FIRST PART OF HENRY THE SIXTH",
+      "kind": "play",
+      "shelf": "histories",
+      "order": 6,
+      "words": 23921,
+      "acts": 5,
+      "parts": [
+        "Act I",
+        "Act II",
+        "Act III",
+        "Act IV",
+        "Act V"
+      ],
+      "scenes": 27
+    },
+    {
+      "slug": "henry-vi-part-2",
+      "title": "Henry VI, Part 2",
+      "fullTitle": "THE SECOND PART OF KING HENRY THE SIXTH",
+      "kind": "play",
+      "shelf": "histories",
+      "order": 7,
+      "words": 28115,
+      "acts": 5,
+      "parts": [
+        "Act I",
+        "Act II",
+        "Act III",
+        "Act IV",
+        "Act V"
+      ],
+      "scenes": 24
+    },
+    {
+      "slug": "henry-vi-part-3",
+      "title": "Henry VI, Part 3",
+      "fullTitle": "THE THIRD PART OF KING HENRY THE SIXTH",
+      "kind": "play",
+      "shelf": "histories",
+      "order": 8,
+      "words": 27282,
+      "acts": 5,
+      "parts": [
+        "Act I",
+        "Act II",
+        "Act III",
+        "Act IV",
+        "Act V"
+      ],
+      "scenes": 28
+    },
+    {
+      "slug": "richard-iii",
+      "title": "Richard III",
+      "fullTitle": "KING RICHARD THE THIRD",
+      "kind": "play",
+      "shelf": "histories",
+      "order": 9,
+      "words": 32888,
+      "acts": 5,
+      "parts": [
+        "Act I",
+        "Act II",
+        "Act III",
+        "Act IV",
+        "Act V"
+      ],
+      "scenes": 25
+    },
+    {
+      "slug": "henry-viii",
+      "title": "Henry VIII",
+      "fullTitle": "KING HENRY THE EIGHTH",
+      "kind": "play",
+      "shelf": "histories",
+      "order": 10,
+      "words": 26963,
+      "acts": 5,
+      "parts": [
+        "Prologue",
+        "Act I",
+        "Act II",
+        "Act III",
+        "Act IV",
+        "Act V"
+      ],
+      "scenes": 17
+    },
+    {
+      "slug": "troilus-and-cressida",
+      "title": "Troilus and Cressida",
+      "fullTitle": "TROILUS AND CRESSIDA",
+      "kind": "play",
+      "shelf": "tragedies",
+      "order": 1,
+      "words": 29179,
+      "acts": 5,
+      "parts": [
+        "Prologue",
+        "Act I",
+        "Act II",
+        "Act III",
+        "Act IV",
+        "Act V"
+      ],
+      "scenes": 25
+    },
+    {
+      "slug": "coriolanus",
+      "title": "Coriolanus",
+      "fullTitle": "THE TRAGEDY OF CORIOLANUS",
+      "kind": "play",
+      "shelf": "tragedies",
+      "order": 2,
+      "words": 30965,
+      "acts": 5,
+      "parts": [
+        "Act I",
+        "Act II",
+        "Act III",
+        "Act IV",
+        "Act V"
+      ],
+      "scenes": 29
+    },
+    {
+      "slug": "titus-andronicus",
+      "title": "Titus Andronicus",
+      "fullTitle": "THE TRAGEDY OF TITUS ANDRONICUS",
+      "kind": "play",
+      "shelf": "tragedies",
+      "order": 3,
+      "words": 22536,
+      "acts": 5,
+      "parts": [
+        "Act I",
+        "Act II",
+        "Act III",
+        "Act IV",
+        "Act V"
+      ],
+      "scenes": 14
+    },
+    {
+      "slug": "romeo-and-juliet",
+      "title": "Romeo and Juliet",
+      "fullTitle": "THE TRAGEDY OF ROMEO AND JULIET",
+      "kind": "play",
+      "shelf": "tragedies",
+      "order": 4,
+      "words": 27206,
+      "acts": 5,
+      "parts": [
+        "Opening",
+        "Prologue",
+        "Act I",
+        "Act II",
+        "Act III",
+        "Act IV",
+        "Act V"
+      ],
+      "scenes": 27
+    },
+    {
+      "slug": "timon-of-athens",
+      "title": "Timon of Athens",
+      "fullTitle": "THE LIFE OF TIMON OF ATHENS",
+      "kind": "play",
+      "shelf": "tragedies",
+      "order": 5,
+      "words": 20833,
+      "acts": 5,
+      "parts": [
+        "Act I",
+        "Act II",
+        "Act III",
+        "Act IV",
+        "Act V"
+      ],
+      "scenes": 18
+    },
+    {
+      "slug": "julius-caesar",
+      "title": "Julius Caesar",
+      "fullTitle": "THE TRAGEDY OF JULIUS CAESAR",
+      "kind": "play",
+      "shelf": "tragedies",
+      "order": 6,
+      "words": 22027,
+      "acts": 5,
+      "parts": [
+        "Opening",
+        "Act I",
+        "Act II",
+        "Act III",
+        "Act IV",
+        "Act V"
+      ],
+      "scenes": 19
+    },
+    {
+      "slug": "macbeth",
+      "title": "Macbeth",
+      "fullTitle": "THE TRAGEDY OF MACBETH",
+      "kind": "play",
+      "shelf": "tragedies",
+      "order": 7,
+      "words": 19352,
+      "acts": 5,
+      "parts": [
+        "Act I",
+        "Act II",
+        "Act III",
+        "Act IV",
+        "Act V"
+      ],
+      "scenes": 28
+    },
+    {
+      "slug": "hamlet",
+      "title": "Hamlet",
+      "fullTitle": "THE TRAGEDY OF HAMLET, PRINCE OF DENMARK",
+      "kind": "play",
+      "shelf": "tragedies",
+      "order": 8,
+      "words": 33608,
+      "acts": 5,
+      "parts": [
+        "Act I",
+        "Act II",
+        "Act III",
+        "Act IV",
+        "Act V"
+      ],
+      "scenes": 20
+    },
+    {
+      "slug": "king-lear",
+      "title": "King Lear",
+      "fullTitle": "THE TRAGEDY OF KING LEAR",
+      "kind": "play",
+      "shelf": "tragedies",
+      "order": 9,
+      "words": 29137,
+      "acts": 5,
+      "parts": [
+        "Act I",
+        "Act II",
+        "Act III",
+        "Act IV",
+        "Act V"
+      ],
+      "scenes": 26
+    },
+    {
+      "slug": "othello",
+      "title": "Othello",
+      "fullTitle": "THE TRAGEDY OF OTHELLO, THE MOOR OF VENICE",
+      "kind": "play",
+      "shelf": "tragedies",
+      "order": 10,
+      "words": 29461,
+      "acts": 5,
+      "parts": [
+        "Opening",
+        "Act I",
+        "Act II",
+        "Act III",
+        "Act IV",
+        "Act V"
+      ],
+      "scenes": 16
+    },
+    {
+      "slug": "antony-and-cleopatra",
+      "title": "Antony and Cleopatra",
+      "fullTitle": "THE TRAGEDY OF ANTONY AND CLEOPATRA",
+      "kind": "play",
+      "shelf": "tragedies",
+      "order": 11,
+      "words": 28298,
+      "acts": 5,
+      "parts": [
+        "Act I",
+        "Act II",
+        "Act III",
+        "Act IV",
+        "Act V"
+      ],
+      "scenes": 42
+    },
+    {
+      "slug": "cymbeline",
+      "title": "Cymbeline",
+      "fullTitle": "CYMBELINE",
+      "kind": "play",
+      "shelf": "tragedies",
+      "order": 12,
+      "words": 30151,
+      "acts": 5,
+      "parts": [
+        "Act I",
+        "Act II",
+        "Act III",
+        "Act IV",
+        "Act V"
+      ],
+      "scenes": 29
+    },
+    {
+      "slug": "pericles",
+      "title": "Pericles",
+      "fullTitle": "PERICLES, PRINCE OF TYRE",
+      "kind": "play",
+      "shelf": "tragedies",
+      "order": 13,
+      "words": 20657,
+      "acts": 5,
+      "parts": [
+        "Act I",
+        "Act II",
+        "Act III",
+        "Act IV",
+        "Act V"
+      ],
+      "scenes": 25
+    },
+    {
+      "slug": "the-sonnets",
+      "title": "The Sonnets",
+      "fullTitle": "THE SONNETS",
+      "kind": "sonnets",
+      "shelf": "poetry",
+      "order": 1,
+      "words": 17641,
+      "sonnets": 154
+    },
+    {
+      "slug": "venus-and-adonis",
+      "title": "Venus and Adonis",
+      "fullTitle": "VENUS AND ADONIS",
+      "kind": "poem",
+      "shelf": "poetry",
+      "order": 2,
+      "words": 10180,
+      "sections": [
+        "Epigraph",
+        "Dedication",
+        "Venus and Adonis"
+      ]
+    },
+    {
+      "slug": "the-rape-of-lucrece",
+      "title": "The Rape of Lucrece",
+      "fullTitle": "THE RAPE OF LUCRECE",
+      "kind": "poem",
+      "shelf": "poetry",
+      "order": 3,
+      "words": 15435,
+      "sections": [
+        "Dedication",
+        "The Argument",
+        "The Rape of Lucrece"
+      ]
+    },
+    {
+      "slug": "a-lovers-complaint",
+      "title": "A Lover’s Complaint",
+      "fullTitle": "A LOVER’S COMPLAINT",
+      "kind": "poem",
+      "shelf": "poetry",
+      "order": 4,
+      "words": 2640,
+      "sections": [
+        "A Lover’s Complaint"
+      ]
+    },
+    {
+      "slug": "the-passionate-pilgrim",
+      "title": "The Passionate Pilgrim",
+      "fullTitle": "THE PASSIONATE PILGRIM",
+      "kind": "poem",
+      "shelf": "poetry",
+      "order": 5,
+      "words": 3238,
+      "sections": [
+        "I",
+        "II",
+        "III",
+        "IV",
+        "V",
+        "VI",
+        "VII",
+        "VIII",
+        "IX",
+        "X",
+        "XI",
+        "XII",
+        "XIII",
+        "XIV",
+        "XV",
+        "XVI",
+        "XVII",
+        "XVIII",
+        "XIX",
+        "XX"
+      ]
+    },
+    {
+      "slug": "the-phoenix-and-the-turtle",
+      "title": "The Phoenix and the Turtle",
+      "fullTitle": "THE PHOENIX AND THE TURTLE",
+      "kind": "poem",
+      "shelf": "poetry",
+      "order": 6,
+      "words": 398,
+      "sections": [
+        "The Phoenix and the Turtle",
+        "Threnos"
+      ]
+    }
+  ]
+}

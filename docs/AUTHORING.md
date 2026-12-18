@@ -171,6 +171,42 @@ Before a sheet is done, all of these are true:
 - Vault text is U.S. public domain or an open license, and the license credit is in the source note in the form the license asks for.
 - If it does not fit `original`, public domain, or an open license, it does not go in the file.
 
+## Vault collections
+
+A Vault collection is a multi-volume public-domain work that is too large for one MDX sheet. V-06, the Complete Works of William Shakespeare, is the pattern. Field guides and the single-volume Vault editions (V-01 through V-05) stay MDX. A collection does not.
+
+### Files
+
+| Path | What it is |
+| --- | --- |
+| `src/data/collections/<name>/collection.json` | Title, shelf blurbs, the original “why this still matters” note, provenance, and the R2 file names. |
+| `src/data/collections/<name>/works/<slug>.json` | One work. Plays keep acts, scenes, speeches, and stage directions. Poems keep sections. Never one giant MDX file. |
+| `src/data/collections/<name>/index.json` | The ordered shelf list: titles, counts, word counts. No body text. |
+| `src/data/collections/<name>-manifest.json` | Page counts, byte sizes, and SHA-256. The site reads this. The PDFs are not in git. |
+| `src/lib/collections.ts` | The registry. Add the next collection here and the hub, the archive, and the homepage pick it up. |
+| `src/pages/vault/<collection-slug>/` | A thin route that renders the shared hub and work reader. |
+
+The route is a real folder, not a `[collection]` param, because `/vault/<category>` is already the category index. A new collection is a new folder of two short pages plus a registry entry.
+
+### Text
+
+Use a U.S. public-domain source from before 1931, or a U.S. government work. Strip any Project Gutenberg header, footer, license, and trademark. Do not carry modern footnotes or a copyrighted introduction. The “why this still matters” note is original Mental Bunker writing. Say, in the collection record, exactly which works are included and which nearby works were left out.
+
+### Print
+
+PDFs and the ZIP go to `dist-collections/` (gitignored), then to R2 under `PUBLIC_COLLECTIONS_BASE_URL` (default `https://downloads.mentalbunker.com/collections`).
+
+```bash
+pip install -r scripts/requirements.txt
+npm run build:shakespeare
+```
+
+That writes individual US Letter PDFs, four omnibus volumes, `shakespeare-complete.zip`, and refreshes the committed manifest. The ZIP holds the individual PDFs, a README, and a manifest. Omnibus volumes stay separate downloads so the archive is one copy of each work. Check a few pages with `pdftoppm` before you trust a manifest: running header, no clipped line, provenance footer.
+
+### Search
+
+Wing 1 pages carry `data-pagefind-filter="wing:Field Guides"`. Wing 2 pages, including every collection page, carry `data-pagefind-filter="wing:The Vault"`. The body of a long collection work is `data-pagefind-weight="0.25"`. Titles stay at the normal weight, and field-guide sheets stay higher, so a search for “water” or “fire” still surfaces the practical sheets.
+
 ## Voice
 
 Direct, practical, and accurate, with a light dry wit. Useful when the power is out. Fine to read on a normal Tuesday. Safety warnings stay plain. Do not dress up a hazard as a joke, and do not write as if the week is already over.
