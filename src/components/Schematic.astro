@@ -1,0 +1,28 @@
+---
+interface Props {
+  src: string;
+  sheetId: string;
+  title: string;
+  caption?: string;
+}
+const { src, sheetId, title, caption } = Astro.props;
+const figures = import.meta.glob('../content/guides/figures/*.svg', {
+  query: '?raw',
+  import: 'default',
+  eager: true,
+});
+const key = Object.keys(figures).find((entry) => entry.endsWith(`/${src}`));
+if (!key) {
+  throw new Error(`Missing schematic ${src}`);
+}
+const svg = figures[key] as string;
+---
+
+<figure class="schematic">
+  <div class="schematic-hd">
+    <span>{title}</span>
+    <span>{sheetId}</span>
+  </div>
+  <div class="schematic-svg" set:html={svg} />
+  {caption && <figcaption>{caption}</figcaption>}
+</figure>

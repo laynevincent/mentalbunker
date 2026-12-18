@@ -1,0 +1,90 @@
+<svg viewBox="0 0 520 400" xmlns="http://www.w3.org/2000/svg" font-family="IBM Plex Mono, monospace">
+        <defs>
+          <marker id="fg01-dm" viewBox="0 0 10 10" refX="5" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse"><path d="M0 0L10 5L0 10z" fill="#245682"/></marker>
+          <marker id="fg01-fl" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse"><path d="M0 0L10 5L0 10z" fill="#1C2329"/></marker>
+          <pattern id="fg01-hw" width="6" height="6" patternUnits="userSpaceOnUse" patternTransform="rotate(45)"><line x1="0" y1="0" x2="0" y2="6" stroke="#245682" stroke-width="1" opacity=".45"/></pattern>
+          <pattern id="fg01-cw" width="6" height="6" patternUnits="userSpaceOnUse"><path d="M0 0h6M0 3h6M0 0v6M3 0v6" stroke="#245682" stroke-width=".5" opacity=".45"/></pattern>
+        </defs>
+
+        <!-- support frame: left post + arm -->
+        <g stroke="#1C2329" stroke-width="2.4" fill="none" stroke-linecap="square">
+          <path d="M62 34 h128"/>
+          <path d="M70 34 v300"/>
+          <path d="M52 334 h40"/>
+          <path d="M70 70 l24 -36" stroke-width="1.6"/>
+        </g>
+
+        <!-- cloth filter bag hung from arm -->
+        <path d="M136 34 L132 62 M176 34 L180 62" stroke="#1C2329" stroke-width="1.4"/>
+        <path d="M128 62 L184 62 L174 128 Q156 146 138 128 Z" fill="url(#fg01-cw)" stroke="#1C2329" stroke-width="2"/>
+        <path d="M128 62 Q156 70 184 62" fill="none" stroke="#1C2329" stroke-width="1.4"/>
+        <!-- drips -->
+        <g fill="#245682"><path d="M156 148 q-3 5 0 8 q3 -3 0 -8z"/><path d="M156 164 q-3 5 0 8 q3 -3 0 -8z"/></g>
+
+        <!-- receiving jug -->
+        <path d="M128 186 h56 v10 h-4 v80 q0 6 -6 6 h-36 q-6 0 -6 -6 v-80 h-4 z" fill="#fff" stroke="#1C2329" stroke-width="2"/>
+        <rect x="132" y="216" width="48" height="60" fill="url(#fg01-hw)"/>
+        <path d="M132 216 h48" stroke="#245682" stroke-width="1.6"/>
+
+        <!-- flow arrow to pot -->
+        <path d="M192 250 C 222 250, 226 240, 252 240" fill="none" stroke="#1C2329" stroke-width="1.6" marker-end="url(#fg01-fl)"/>
+
+        <!-- pot on stand -->
+        <g stroke="#1C2329" stroke-width="2" fill="#fff">
+          <rect x="266" y="190" width="136" height="84" rx="2"/>
+          <path d="M258 184 h152 v8 h-152 z"/>
+          <path d="M266 208 q-14 0 -14 10 q0 10 14 10" fill="none"/>
+          <path d="M402 208 q14 0 14 10 q0 10 -14 10" fill="none"/>
+        </g>
+        <rect x="268" y="216" width="132" height="56" fill="url(#fg01-hw)"/>
+        <path d="M268 216 h132" stroke="#245682" stroke-width="1.6"/>
+        <g fill="none" stroke="#245682" stroke-width="1.4"><circle cx="296" cy="234" r="4"/><circle cx="324" cy="228" r="3"/><circle cx="354" cy="238" r="5"/><circle cx="312" cy="256" r="3"/><circle cx="342" cy="258" r="4"/></g>
+        <g fill="none" stroke="#4B5560" stroke-width="1.5" stroke-linecap="round"><path d="M308 174 q-7 -9 0 -18 q7 -9 0 -18"/><path d="M334 174 q-7 -9 0 -18 q7 -9 0 -18"/><path d="M360 174 q-7 -9 0 -18 q7 -9 0 -18"/></g>
+        <!-- burner stand -->
+        <g stroke="#1C2329" stroke-width="2.2" fill="none"><path d="M250 280 h168"/><path d="M262 280 l-8 52"/><path d="M406 280 l8 52"/><path d="M258 314 h152"/></g>
+        <path d="M314 314 q-10 -16 4 -30 q-2 10 6 14 q-2 -12 8 -20 q-2 14 8 20 q7 -6 5 -16 q12 16 2 32 z" fill="#D97706"/>
+        <path d="M240 336 h190" stroke="#C9CCC4" stroke-width="1.5"/>
+
+        <!-- dimension line -->
+        <g stroke="#245682" stroke-width="1" fill="none">
+          <path d="M266 366 h136" marker-start="url(#fg01-dm)" marker-end="url(#fg01-dm)"/>
+          <path d="M266 344 v28"/><path d="M402 344 v28"/>
+        </g>
+        <rect x="312" y="358" width="44" height="15" fill="#FBFCFB"/>
+        <text x="334" y="369" text-anchor="middle" font-size="10" fill="#245682">POT ⌀</text>
+
+        <!-- leader lines -->
+        <g stroke="#1C2329" stroke-width="1" stroke-dasharray="3 2" fill="none">
+          <path d="M150 34 L150 22 L236 22"/>
+          <path d="M184 96 L236 96"/>
+          <path d="M166 282 L166 306 L112 306"/>
+          <path d="M262 188 L236 172 L222 172"/>
+          <path d="M372 314 L440 314"/>
+        </g>
+        <!-- balloons -->
+        <g font-size="11" font-weight="600">
+          <circle cx="248" cy="22" r="11" fill="#D97706" stroke="#1C2329" stroke-width="1.5"/><text x="248" y="26" text-anchor="middle">1</text>
+          <circle cx="248" cy="96" r="11" fill="#D97706" stroke="#1C2329" stroke-width="1.5"/><text x="248" y="100" text-anchor="middle">2</text>
+          <circle cx="100" cy="306" r="11" fill="#D97706" stroke="#1C2329" stroke-width="1.5"/><text x="100" y="310" text-anchor="middle">3</text>
+          <circle cx="210" cy="172" r="11" fill="#D97706" stroke="#1C2329" stroke-width="1.5"/><text x="210" y="176" text-anchor="middle">4</text>
+          <circle cx="452" cy="314" r="11" fill="#D97706" stroke="#1C2329" stroke-width="1.5"/><text x="452" y="318" text-anchor="middle">5</text>
+        </g>
+        <g font-size="10.5" fill="#1C2329" letter-spacing=".3">
+          <text x="264" y="26">SUPPORT FRAME</text>
+          <text x="264" y="93">CLOTH FILTER</text>
+          <text x="264" y="106" fill="#4B5560">REMOVES GRIT ONLY</text>
+          <text x="156" y="332" text-anchor="middle">RECEIVING CONTAINER</text>
+          <text x="210" y="152" text-anchor="middle">BOILING POT</text>
+          <text x="452" y="340" text-anchor="middle">HEAT</text>
+          <text x="452" y="353" text-anchor="middle">SOURCE</text>
+        </g>
+
+        <!-- title block -->
+        <g>
+          <rect x="372" y="18" width="132" height="44" fill="#fff" stroke="#1C2329" stroke-width="1.5"/>
+          <path d="M372 40 h132 M440 40 v22" stroke="#1C2329" stroke-width="1"/>
+          <text x="380" y="32" font-size="9.5" fill="#1C2329">MB · WATER RIG</text>
+          <text x="380" y="55" font-size="9.5" fill="#4B5560">SCALE NTS</text>
+          <text x="448" y="55" font-size="9.5" fill="#4B5560">REV A</text>
+        </g>
+      </svg>

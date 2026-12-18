@@ -1,0 +1,67 @@
+---
+import { nav } from '../data/taxonomy';
+
+const path = Astro.url.pathname.replace(/\/$/, '') || '/';
+function current(href: string): 'page' | undefined {
+  if (href === '/') return path === '/' ? 'page' : undefined;
+  return path === href || path.startsWith(`${href}/`) ? 'page' : undefined;
+}
+---
+
+<header class="masthead" data-pagefind-ignore>
+  <div class="wrap top-bar">
+    <a class="logo" href="/">
+      <span class="mark" aria-hidden="true">
+        <svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="#fff" stroke-width="2" stroke-linejoin="round">
+          <path d="M3 20V9l9-6 9 6v11"></path>
+          <path d="M8 20v-6h8v6"></path>
+        </svg>
+      </span>
+      <span>
+        <span class="logo-name">Mental Bunker</span>
+        <span class="logo-sub">Survival &amp; Continuity Reference</span>
+      </span>
+    </a>
+    <button class="nav-toggle" type="button" aria-expanded="false" aria-controls="site-nav">
+      Index
+    </button>
+    <nav class="main-nav" id="site-nav" aria-label="Primary">
+      {
+        nav.map((item) => (
+          <a href={item.href} aria-current={current(item.href)}>
+            {item.label}
+          </a>
+        ))
+      }
+      <a class="archive-pill archive-mobile" href="/archive">
+        <span class="dot" aria-hidden="true"></span>
+        <span class="t"><b>Offline whole-bunker archive</b><span>Planned · Web + PDF bundle</span></span>
+      </a>
+    </nav>
+    <div class="top-spacer"></div>
+    <a class="archive-pill" href="/archive">
+      <span class="dot" aria-hidden="true"></span>
+      <span class="t"><b>Offline whole-bunker archive</b><span>Planned · Web + PDF bundle</span></span>
+    </a>
+  </div>
+</header>
+
+<script>
+  const button = document.querySelector('.nav-toggle');
+  const nav = document.getElementById('site-nav');
+  if (button instanceof HTMLButtonElement && nav) {
+    const setOpen = (open: boolean) => {
+      button.setAttribute('aria-expanded', String(open));
+      nav.classList.toggle('is-open', open);
+    };
+    button.addEventListener('click', () => {
+      setOpen(button.getAttribute('aria-expanded') !== 'true');
+    });
+    nav.querySelectorAll('a').forEach((link) => {
+      link.addEventListener('click', () => setOpen(false));
+    });
+    document.addEventListener('keydown', (event) => {
+      if (event.key === 'Escape') setOpen(false);
+    });
+  }
+</script>

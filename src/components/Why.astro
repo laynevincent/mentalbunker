@@ -1,0 +1,16 @@
+---
+interface Props {
+  title?: string;
+}
+const { title = 'Why this still matters' } = Astro.props;
+---
+
+<section class="why">
+  <div class="blk-h">
+    <span class="n">Wing 2</span>
+    <h3>{title}</h3>
+  </div>
+  <div class="why-body">
+    <slot />
+  </div>
+</section>

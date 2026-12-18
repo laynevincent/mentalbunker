@@ -1,0 +1,14 @@
+---
+interface Props {
+  note?: string;
+}
+const { note = '100% copyright-clean' } = Astro.props;
+---
+
+<footer class="site" data-pagefind-ignore>
+  <div class="wrap">
+    <span>Mental Bunker · MB-000</span>
+    <span>{note}</span>
+    <a href="/about">About &amp; copyright</a>
+  </div>
+</footer>

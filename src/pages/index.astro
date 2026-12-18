@@ -1,0 +1,158 @@
+---
+import Base from '../layouts/Base.astro';
+import WingCatalog from '../components/WingCatalog.astro';
+import Schematic from '../components/Schematic.astro';
+import PdfButton from '../components/PdfButton.astro';
+import { allGuides, guideHref } from '../lib/guides';
+import { categories } from '../data/taxonomy';
+
+const guides = await allGuides();
+const flagship = guides.find((guide) => guide.data.guideId === 'FG-01');
+const indexRows = [
+  categories.find((c) => c.code === 'W1-72'),
+  categories.find((c) => c.code === 'W1-FW'),
+  categories.find((c) => c.code === 'W1-CT'),
+  categories.find((c) => c.code === 'W2-GOV'),
+  categories.find((c) => c.code === 'W2-LIT'),
+].filter((row) => row !== undefined);
+---
+
+<Base footerNote="100% copyright-clean · Original schematic">
+  <div data-pagefind-body>
+    <section class="hero">
+      <div class="wrap hero-grid">
+        <div>
+          <div class="spec-strip">
+            <span class="hl">Doc MB-000</span>
+            <span>Rev. 2026-12</span>
+            <span>100% Copyright-Clean</span>
+            <span>Print-Ready</span>
+          </div>
+          <h1>Know how to fix it,<br /><em>build it, and keep it.</em></h1>
+          <p class="hero-lead">
+            Illustrated field guides and shop manuals, each paired with a print-ready PDF, plus a public-domain vault of classics and government manuals. Built to live in a 3-ring binder.
+          </p>
+          <form class="search" action="/search" method="get" role="search">
+            <span class="ico" aria-hidden="true">
+              <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2">
+                <circle cx="11" cy="11" r="7"></circle>
+                <path d="M20 20 16.2 16.2"></path>
+              </svg>
+            </span>
+            <label class="visually-hidden" for="q">Search</label>
+            <input id="q" name="q" placeholder="Search by skill, part, manual number, or title…" />
+            <button type="submit">Search</button>
+          </form>
+        </div>
+        <aside class="index-card">
+          <div class="hd"><span>Master Index</span><span>Sheet 01</span></div>
+          <table>
+            <tbody>
+              {
+                indexRows.map((row) => (
+                  <tr>
+                    <td class="k">{row.code}</td>
+                    <td>
+                      <a href={`/${row.wing}/${row.slug}`}>{row.title}</a>
+                    </td>
+                    <td class="v">{row.wing === 'field-guides' ? 'Wing 1' : 'Wing 2'}</td>
+                  </tr>
+                ))
+              }
+            </tbody>
+          </table>
+          <div class="ft">
+            <span>Every entry: Web + PDF</span>
+            <a href="/catalog">Open index →</a>
+          </div>
+        </aside>
+      </div>
+    </section>
+
+    <div class="wrap catalog">
+      <WingCatalog wing="field-guides" />
+      <WingCatalog wing="vault" />
+    </div>
+  </div>
+
+  {
+    flagship && (
+      <div data-pagefind-ignore>
+        <div class="band">
+          <div class="wrap">
+            <div class="l"><i aria-hidden="true" />Sample Field Guide · Preview Sheet</div>
+            <div class="r">Section W1-FW · Water</div>
+          </div>
+        </div>
+        <section class="guide-wrap">
+          <div class="wrap">
+            <article class="sheet">
+              <div class="sheet-hd">
+                <div>
+                  <div class="crumbs">
+                    Wing 1 / Field Guides / Food, Water &amp; Wildcraft / <b>Water Purification</b>
+                  </div>
+                  <div class="tags">
+                    <span class="tag fg">FG-01</span>
+                    <span class="tag">100% Original</span>
+                    <span class="tag">Print-Ready</span>
+                    <span class="tag">Rev. A</span>
+                  </div>
+                  <h2>
+                    <a href={guideHref(flagship)} style="text-decoration:none">
+                      Emergency Water Purification
+                      <small class="subtitle">Boiling, Filtering &amp; Chemical Treatment</small>
+                    </a>
+                  </h2>
+                </div>
+                <PdfButton filename={flagship.data.pdfFilename} />
+              </div>
+              <div class="specbar" style="--spec-cols:6">
+                <div><div class="k">Tools</div><div class="v">Pot, Cloth, Fuel</div></div>
+                <div><div class="k">Time</div><div class="v">~45 min</div></div>
+                <div><div class="k">Skill</div><div class="v">Beginner</div></div>
+                <div><div class="k">People</div><div class="v">1</div></div>
+                <div><div class="k">Boil time</div><div class="v">1 min · 3 min high</div></div>
+                <div><div class="k">Stand time</div><div class="v">30 min (bleach)</div></div>
+              </div>
+              <div class="sheet-body">
+                <div class="lede-grid">
+                  <div class="lede-main">
+                    <p class="intro">
+                      Clear water is not the same as safe water. Most of what makes people sick hides in water that looks perfectly fine, so treat anything from an untested source. A pot, a fire, and a clean shirt get you most of the way.
+                    </p>
+                    <section class="procedure">
+                      <div class="blk-h"><span class="n">PROC 01</span><h3>Procedure: Settle, Filter, Disinfect, Store</h3></div>
+                      <div class="steps">
+                        <div class="step"><div class="step-num" aria-hidden="true"></div><div class="step-tx"><strong>Collect and settle.</strong> Draw from the cleanest moving water available and let the grit sink.</div></div>
+                        <div class="step"><div class="step-num" aria-hidden="true"></div><div class="step-tx"><strong>Pre-filter through cloth.</strong> Pour settled water through tightly woven cloth into a clean container. Removes debris, not germs.</div></div>
+                        <div class="step"><div class="step-num" aria-hidden="true"></div><div class="step-tx"><strong>Boil hard.</strong> Keep a rolling boil for at least 1 minute, or 3 minutes above 6,500 ft (2,000 m).</div></div>
+                        <div class="step"><div class="step-num" aria-hidden="true"></div><div class="step-tx"><strong>Or treat with bleach.</strong> Add unscented household bleach at the CDC dose, stir, and let stand 30 minutes.</div></div>
+                        <div class="step"><div class="step-num" aria-hidden="true"></div><div class="step-tx"><strong>Store clean.</strong> Use a covered, sanitized container and ladle water out; never dip cups.</div></div>
+                      </div>
+                    </section>
+                    <aside class="caution">
+                      <div class="caution-label">
+                        <svg class="warn-ico" width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linejoin="round" aria-hidden="true"><path d="M12 3 22 21H2L12 3z"></path><path d="M12 10v5M12 17.5v.5"></path></svg>
+                        Caution
+                      </div>
+                      <div class="caution-body"><strong>A cloth filter is not a purifier.</strong> Straining makes water clearer and helps the next step work, but only boiling or a proper chemical treatment makes it safe to drink. Never use scented, color-safe, or “splash-less” bleach.</div>
+                      <div class="caution-stripe"></div>
+                    </aside>
+                  </div>
+                  <Schematic
+                    src="fg-01-filter-boil.svg"
+                    sheetId="FG-01-S1"
+                    title="Schematic · Fig. 1 · Filter & Boil Rig"
+                    caption="Fig. 1 — Gravity cloth filter over receiver, then rolling boil. Cloth = clarity only."
+                  />
+                </div>
+                <p><a href={guideHref(flagship)}>Open the full sheet →</a></p>
+              </div>
+            </article>
+          </div>
+        </section>
+      </div>
+    )
+  }
+</Base>

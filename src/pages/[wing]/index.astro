@@ -1,0 +1,41 @@
+---
+import Base from '../../layouts/Base.astro';
+import WingCatalog from '../../components/WingCatalog.astro';
+import GuideList from '../../components/GuideList.astro';
+import { wings, type WingId } from '../../data/taxonomy';
+import { allGuides, guidesIn } from '../../lib/guides';
+
+export function getStaticPaths() {
+  return (Object.keys(wings) as WingId[]).map((wing) => ({
+    params: { wing },
+    props: { wing },
+  }));
+}
+
+interface Props {
+  wing: WingId;
+}
+const { wing } = Astro.props;
+const meta = wings[wing];
+const guides = guidesIn(await allGuides(), wing);
+---
+
+<Base title={meta.title} description={meta.lede}>
+  <div class="wrap page-intro" data-pagefind-body>
+    <div class="spec-strip">
+      <span class="hl">{meta.label}</span>
+      <span>{meta.kicker}</span>
+    </div>
+    <h1>{meta.title}</h1>
+    <p>{meta.lede}</p>
+  </div>
+  <div class="wrap catalog">
+    <WingCatalog wing={wing} />
+    <h2 class="wh" style="margin-top:28px">
+      <span class="tag">Sheets</span>
+      <span style="font-family:var(--font-display);text-transform:uppercase">Filed so far</span>
+      <span class="rule"></span>
+    </h2>
+    <GuideList guides={guides} />
+  </div>
+</Base>

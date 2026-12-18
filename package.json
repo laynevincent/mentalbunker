@@ -1,0 +1,24 @@
+{
+  "name": "mental-bunker",
+  "version": "0.1.0",
+  "private": true,
+  "type": "module",
+  "description": "Mental Bunker — a copyright-clean survival and continuity reference. Web sheets and print-ready PDFs.",
+  "scripts": {
+    "dev": "astro dev --host 0.0.0.0",
+    "build": "astro build && pagefind --site dist",
+    "preview": "astro preview --host 0.0.0.0 --port 4321",
+    "pdfs": "python3 scripts/build-pdfs.py"
+  },
+  "engines": {
+    "node": ">=22"
+  },
+  "dependencies": {
+    "@astrojs/mdx": "^8.2.0",
+    "astro": "^7.5.2"
+  },
+  "devDependencies": {
+    "pagefind": "^1.6.0",
+    "typescript": "^5.9.3"
+  }
+}
