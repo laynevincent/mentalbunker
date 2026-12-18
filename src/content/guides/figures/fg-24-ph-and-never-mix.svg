@@ -1,0 +1,59 @@
+<svg viewBox="0 0 720 480" xmlns="http://www.w3.org/2000/svg" font-family="IBM Plex Mono, monospace">
+  <title>pH of everyday materials and three bleach mixes that make a gas</title>
+  <rect x="548" y="12" width="156" height="46" fill="#FFFFFF" stroke="#1C2329" stroke-width="1.5"/>
+  <path d="M548 34 H704 M636 34 V58" stroke="#1C2329" stroke-width="1"/>
+  <text x="558" y="28" font-size="11" fill="#1C2329">MB · CHEM</text>
+  <text x="558" y="50" font-size="10" fill="#4B5560">SCALE NTS</text>
+  <text x="646" y="50" font-size="10" fill="#4B5560">REV A</text>
+  <text x="16" y="28" font-size="12" fill="#245682">FIG. 1 · pH, AND WHAT NOT TO COMBINE</text>
+
+  <rect x="16" y="72" width="250" height="392" fill="#FFFFFF" stroke="#1C2329" stroke-width="1.4"/>
+  <text x="28" y="94" font-size="11" fill="#245682">EVERYDAY pH · ABOUT</text>
+  <rect x="40" y="112" width="28" height="70" fill="#1C2329"/>
+  <rect x="40" y="182" width="28" height="70" fill="#245682"/>
+  <rect x="40" y="252" width="28" height="80" fill="#E4ECF3" stroke="#245682" stroke-width="1"/>
+  <rect x="40" y="332" width="28" height="50" fill="#FFFFFF" stroke="#1C2329" stroke-width="1"/>
+  <rect x="40" y="382" width="28" height="60" fill="#FEF3E0" stroke="#D97706" stroke-width="1"/>
+
+  <text x="78" y="128" font-size="11" fill="#1C2329">14  LYE SOLUTION</text>
+  <text x="78" y="156" font-size="10" fill="#4B5560">13  STILL CAUSTIC</text>
+  <text x="78" y="196" font-size="11" fill="#1C2329">12  SLAKED LIME</text>
+  <text x="78" y="224" font-size="11" fill="#1C2329">11  WASHING SODA</text>
+  <text x="78" y="248" font-size="10" fill="#4B5560">    AMMONIA LIVES HERE TOO</text>
+  <text x="78" y="292" font-size="11" fill="#1C2329">8   BAKING SODA</text>
+  <text x="78" y="348" font-size="11" fill="#1C2329">7   PLAIN WATER</text>
+  <text x="78" y="404" font-size="11" fill="#1C2329">2.5 VINEGAR</text>
+  <text x="78" y="426" font-size="10" fill="#4B5560">2   LEMON JUICE</text>
+  <text x="28" y="454" font-size="10" fill="#4B5560">EACH WHOLE STEP IS TIMES TEN</text>
+
+  <rect x="278" y="72" width="426" height="392" fill="#FFFFFF" stroke="#1C2329" stroke-width="1.4"/>
+  <rect x="290" y="84" width="402" height="28" fill="#1C2329"/>
+  <text x="491" y="103" text-anchor="middle" font-size="12" fill="#FFFFFF">BLEACH MIXES WITH WATER. THAT IS THE LIST.</text>
+
+  <rect x="290" y="124" width="402" height="96" fill="#FFFFFF" stroke="#D97706" stroke-width="1.6"/>
+  <text x="304" y="144" font-size="10" fill="#D97706">NEVER</text>
+  <rect x="304" y="154" width="110" height="28" fill="#FEF3E0" stroke="#1C2329" stroke-width="1.2"/>
+  <text x="359" y="173" text-anchor="middle" font-size="12" fill="#1C2329">BLEACH</text>
+  <text x="424" y="173" font-size="14" fill="#1C2329">+</text>
+  <rect x="444" y="154" width="120" height="28" fill="#FFFFFF" stroke="#1C2329" stroke-width="1.2"/>
+  <text x="504" y="173" text-anchor="middle" font-size="12" fill="#1C2329">AMMONIA</text>
+  <text x="304" y="206" font-size="12" fill="#1C2329">CHLORAMINE GAS</text>
+
+  <rect x="290" y="232" width="402" height="96" fill="#FFFFFF" stroke="#D97706" stroke-width="1.6"/>
+  <text x="304" y="252" font-size="10" fill="#D97706">NEVER</text>
+  <rect x="304" y="262" width="110" height="28" fill="#FEF3E0" stroke="#1C2329" stroke-width="1.2"/>
+  <text x="359" y="281" text-anchor="middle" font-size="12" fill="#1C2329">BLEACH</text>
+  <text x="424" y="281" font-size="14" fill="#1C2329">+</text>
+  <rect x="444" y="262" width="150" height="28" fill="#FFFFFF" stroke="#1C2329" stroke-width="1.2"/>
+  <text x="519" y="281" text-anchor="middle" font-size="12" fill="#1C2329">VINEGAR / ACID</text>
+  <text x="304" y="314" font-size="12" fill="#1C2329">CHLORINE GAS</text>
+
+  <rect x="290" y="340" width="402" height="96" fill="#FFFFFF" stroke="#D97706" stroke-width="1.6"/>
+  <text x="304" y="360" font-size="10" fill="#D97706">NEVER</text>
+  <rect x="304" y="370" width="110" height="28" fill="#FEF3E0" stroke="#1C2329" stroke-width="1.2"/>
+  <text x="359" y="389" text-anchor="middle" font-size="12" fill="#1C2329">BLEACH</text>
+  <text x="424" y="389" font-size="14" fill="#1C2329">+</text>
+  <rect x="444" y="370" width="168" height="28" fill="#FFFFFF" stroke="#1C2329" stroke-width="1.2"/>
+  <text x="528" y="389" text-anchor="middle" font-size="12" fill="#1C2329">RUBBING ALCOHOL</text>
+  <text x="304" y="422" font-size="12" fill="#1C2329">CHLOROFORM</text>
+</svg>

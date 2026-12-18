@@ -1,0 +1,182 @@
+---
+title: Ham Radio, GMRS, and Off-Grid Messaging
+subtitle: Which Service Is Legal, Which Hill Matters, and What to Say
+crumb: Radio
+printLabel: "FG-22  ·  Radio"
+guideId: FG-22
+wing: field-guides
+category: power-comms
+summary: Compare FRS, GMRS, MURS, CB, and ham in plain English, then use antenna height, a calling frequency, and a short message instead of the wattage printed on the box.
+copyrightProvenance: original
+sourceNote: >
+  Original Mental Bunker field guide and schematic. FRS, GMRS, MURS, and CB descriptions follow FCC Part 95 after the 2017 realignment, including the GMRS license for the operator and immediate family, the low-power shared channels, and the CB power and channel habits. Amateur notes follow FCC Part 97: a license is required to transmit, Technician class covers local VHF and UHF, and General class is what opens most HF voice, including NVIS. Simplex calling frequencies 146.520 MHz and 446.000 MHz are the usual U.S. national FM calling channels. NOAA Weather Radio is the National Weather Service VHF broadcast; the seven channels are listed on FG-06. The horizon rule of thumb is the common 4/3-earth approximation, miles about 1.4 times the sum of the square roots of the two antenna heights in feet, over flat ground with no trees. LoRa mesh notes describe license-free low-power text relay in concept, not a product manual. The ITU phonetic alphabet is the international spelling set. Confirm current rules, fees, and radio certification at fcc.gov.
+revision: A
+updatedDate: 2026-12-18
+tools:
+  - Licensed radio
+  - Spare battery
+  - Paper list
+timeEstimate: An evening
+skill: Beginner
+people: Household
+specs:
+  - label: 2 m calling
+    value: 146.520 MHz
+  - label: What wins
+    value: Height first
+pdfFilename: fg-22-ham-radio-gmrs-and-off-grid-messaging.pdf
+---
+
+import Procedure from '../../components/Procedure.astro';
+import Step from '../../components/Step.astro';
+import Warning from '../../components/Warning.astro';
+import Caution from '../../components/Caution.astro';
+import Tip from '../../components/Tip.astro';
+import QuickRef from '../../components/QuickRef.astro';
+import Checklist from '../../components/Checklist.astro';
+import Schematic from '../../components/Schematic.astro';
+
+<p class="intro">A radio is a flashlight with a rulebook. The useful ones are boring: a license where the law asks for one, an antenna that can see the other antenna, and a sentence the other person can write down. The family plan and the weather-radio channels live on <a href="/guides/fg-06-off-grid-comms-and-family-plan">FG-06</a>. This page is which service does which job.</p>
+
+<Warning title="The microphone is the part with a rule.">
+  Listening to weather radio and to amateur bands is legal. Transmitting is not a free-for-all. FRS needs no license and stays on a certified FRS radio. GMRS needs an FCC license; one license covers you and your immediate family. Amateur radio needs a license in your name, and you use amateur frequencies only. Do not key up police, fire, or ambulance channels. A handheld that “does every band” is often legal on none of them until it is certified for that service and you are allowed to transmit there. Confirm the current rule at fcc.gov before you trust a sticker.
+</Warning>
+
+<Schematic src="fg-22-bands-and-paths.svg" sheetId="FG-22-S1" title="Schematic · Fig. 1 · Bands, height, and the path" caption="Fig. 1 — Local services die at the ridge. A repeater on the hill relays what the handhelds cannot see. HF sent steeply (NVIS) can return from the ionosphere inside the region; a shallow skip lands much farther and is not a plan. The mile figure is a flat-earth horizon, not a promise through trees." />
+
+## Five services, and a listen-only sixth
+
+They are not interchangeable hobbies that share a volume knob.
+
+<QuickRef title="United States, plain English">
+
+<div class="table-scroll">
+<table class="data">
+  <caption>Power and antenna rules are per channel. A “50 watt” claim does not apply to every knob position. fcc.gov wins over this table.</caption>
+  <thead>
+    <tr><th>Service</th><th>License</th><th>What it is for</th></tr>
+  </thead>
+  <tbody>
+    <tr><td>FRS</td><td>None, on a certified radio. Fixed antenna. Up to 2 watts, and half a watt on channels 8–14.</td><td>The household across a neighborhood. A few blocks to a couple of miles.</td></tr>
+    <tr><td>GMRS</td><td>FCC license, you and immediate family. Detachable antennas and repeaters are allowed.</td><td>Same idea as FRS, farther when you have height or a repeater you may use. Up to 50 watts only on the main 462 MHz channels.</td></tr>
+    <tr><td>MURS</td><td>None. Five VHF channels near 151–154 MHz, 2 watts, detachable antenna. The rules cap mast height.</td><td>Short business-style local chat. Not a repeater service.</td></tr>
+    <tr><td>CB</td><td>None. About 27 MHz. 4 watts AM, 12 watts PEP on SSB. Channel 19 is the highway habit. Channel 9 is for emergencies.</td><td>A few miles locally. Skip off the ionosphere happens and is luck, not coverage.</td></tr>
+    <tr><td>Amateur (ham)</td><td>Exam and a call sign. Technician for local 2 m and 70 cm. General for most HF voice.</td><td>Town and county on VHF/UHF. Regional on HF, if you have the license and the band is open.</td></tr>
+  </tbody>
+</table>
+</div>
+
+</QuickRef>
+
+NOAA Weather Radio sits beside them and does not transmit. It is a government voice on 162.400 through 162.550 MHz. Put a battery or hand-crank set where you sleep, and use the channel list on FG-06. It will not carry a message to your sister. It will tell you the storm is real.
+
+FRS and GMRS share a lot of blister-pack channel numbers and they are not the same permission. Channels 8 through 14 stay at half a watt for everyone. GMRS channels 1 through 7 are a few watts, not 50. The higher power and the repeaters live on the main 462 MHz channels, the ones blister packs often number 15 through 22. Channel 20 on that numbering is 462.675 MHz, the frequency people treat as a travel channel. Use it simplex: offset off. If the radio is still in repeater mode it is talking 5 MHz higher, on the input, and the other car hears nothing.
+
+<Caution title="A privacy code is not privacy.">
+  CTCSS and DCS tones only decide which conversations your speaker plays. Anyone with the tone turned off can hear you. Do not put a gate code, a medical detail, or an address you would not shout in a message.
+</Caution>
+
+## Height beats wattage
+
+VHF and UHF are line-of-sight radio. They do not bend around a ridge because you bought the larger battery. Over flat ground with nothing in the way, a rough horizon in miles is about 1.4 times the square root of antenna height in feet, added for both ends.
+
+Two people holding radios at 5 feet: about 1.4 times (2.2 + 2.2), near 6 miles, and the trees will take most of that. The honest test is a walk, the same one FG-06 asks for. A repeater whose antenna is 400 feet up has a horizon near 1.4 times 20, about 28 miles, before your own height adds a little. Moving your handheld from a pocket to a second-story window is a smaller gift, and it is still the first thing to try. Doubling power is a barely audible step next to clearing the ridge.
+
+<Procedure id="PROC 01" title="Earn the radio before you need it">
+  <Step title="Pick the service that matches the license you will actually hold.">FRS tonight. GMRS when the license is in hand. Ham after the exam, not before.</Step>
+  <Step title="Write one simplex channel and one backup.">Frequency, not just “channel 3,” because channel 3 is not the same megahertz on every brand.</Step>
+  <Step title="If a repeater is part of the plan, copy offset and tone from a current list.">Most 2-meter repeaters are split by 600 kHz, and most 70-centimeter repeaters by 5 MHz. The listing is the authority, including a closed machine you do not use.</Step>
+  <Step title="Walk until the radio fails.">That distance is your range. Write it down. The number on the package was marketing.</Step>
+  <Step title="Do it on a Tuesday.">A menu you have never opened is not a plan. FG-06 is where the meetup goes when the radio fails too.</Step>
+</Procedure>
+
+## A wire you can roll up
+
+A 2-meter dipole is a clothesline with a job. The free-space starting length, already shortened a little for real wire, is about 468 divided by the frequency in megahertz, in feet. At 146.5 MHz that is about 3.2 feet end to end, about 19 inches on each side of the feedpoint. Hang it broadside to the person you want to reach, as high as the safety of the tree allows, and keep the wire out of your hand while you transmit. Trim only if you can measure. Height still matters more than the last quarter inch.
+
+A J-pole is the same half-wave radiator stood next to a quarter-wave matching stub, so coax can feed it and you do not need radials. The long leg is on the order of three-quarters of a wavelength, the short leg about a quarter. A copper-pipe start for 2 meters is roughly 58 inches and 19 inches, then you slide the feedpoint and trim. Twin-lead versions must be shortened by the velocity factor of that line, often near 0.8, or the antenna is long and deaf. Roll it. Do not transmit with the coil in your pocket.
+
+## What you say, and how you spell it
+
+Listen first. If the channel is busy, wait. Say who you are, where you are, and what you need, then let go of the button. A ham identifies with a call sign at the end of a contact and at least every 10 minutes. GMRS wants the licensed call sign at the end and about every 15 minutes in a long exchange. FRS has no call sign; use a name your household already agreed on.
+
+On 146.520 MHz and 446.000 MHz, make the contact and move. Those are calling frequencies, not a porch. A repeater is a shared machine. Ask if it is in use, leave a gap, and do not kerchunk it to see if your tone works. If someone says the repeater is closed, thank them and leave.
+
+<QuickRef title="Spelling when the channel is noisy">
+
+<div class="table-scroll">
+<table class="data">
+  <caption>ITU spellings. Alfa and Juliett are written that way so a distant ear does not invent a different word.</caption>
+  <thead>
+    <tr><th>Letter</th><th>Word</th><th>Letter</th><th>Word</th></tr>
+  </thead>
+  <tbody>
+    <tr><td>A</td><td>Alfa</td><td>N</td><td>November</td></tr>
+    <tr><td>B</td><td>Bravo</td><td>O</td><td>Oscar</td></tr>
+    <tr><td>C</td><td>Charlie</td><td>P</td><td>Papa</td></tr>
+    <tr><td>D</td><td>Delta</td><td>Q</td><td>Quebec</td></tr>
+    <tr><td>E</td><td>Echo</td><td>R</td><td>Romeo</td></tr>
+    <tr><td>F</td><td>Foxtrot</td><td>S</td><td>Sierra</td></tr>
+    <tr><td>G</td><td>Golf</td><td>T</td><td>Tango</td></tr>
+    <tr><td>H</td><td>Hotel</td><td>U</td><td>Uniform</td></tr>
+    <tr><td>I</td><td>India</td><td>V</td><td>Victor</td></tr>
+    <tr><td>J</td><td>Juliett</td><td>W</td><td>Whiskey</td></tr>
+    <tr><td>K</td><td>Kilo</td><td>X</td><td>X-ray</td></tr>
+    <tr><td>L</td><td>Lima</td><td>Y</td><td>Yankee</td></tr>
+    <tr><td>M</td><td>Mike</td><td>Z</td><td>Zulu</td></tr>
+  </tbody>
+</table>
+</div>
+
+</QuickRef>
+
+Say digits one at a time. “Say again” means you missed it. You do not need “over and out.” Over means your turn. Out means you are done. Together they contradict each other, and on a quiet channel you need neither if you already said your name.
+
+For a real emergency, plain language beats a code you half remember: who, where, what is wrong, what you need. On CB, channel 9 is the emergency channel. Do not practice a distress call.
+
+## Power, programming, and a mesh that only texts
+
+Program the radio at the kitchen table. Keypads get miserable after the tenth memory. A free tool such as CHIRP handles a lot of inexpensive handhelds; the cable is the part that fails. Save the file in two places and tape a channel card in the case. Lock the keypad. Keep one button that returns you to the family channel. Scan is how you miss the person who is calling you on the channel you agreed.
+
+High power is for the hill you still cannot clear. Low power is for the person on the same block, and it is how the battery lasts the day. Carry a charged spare, or the AAs the radio actually accepts. Charge them when you charge the phones. A mobile radio on 12 volts gets a fused lead at the battery, fuse at the battery end, the same idea as <a href="/guides/fg-21-diy-solar-and-off-grid-battery-banks">FG-21</a>. A socket that dies with the ignition is a short hobby.
+
+<Tip title="HF is a different license, not a bigger battery.">
+  Near-vertical incidence skywave (NVIS) is a dipole kept fairly low so energy goes up and the ionosphere bends it back down inside a few hundred miles. It is a regional tool on lower HF, often 40 and 80 meters, and it depends on the time of day. Voice there is a General-class privilege, not something a new Technician handheld can do. Technician class is already a complete local radio: 2 meters, 70 centimeters, and the repeaters your license allows.
+</Tip>
+
+A LoRa mesh, the idea behind projects such as Meshtastic, is the text version of a bucket line. Small radios, in the United States often on the license-free 902–928 MHz band at low power, forward a short message through any other node that can hear them. Each hop is still mostly line of sight. A node in a window is a different instrument from a node in a basement. It is not voice, not a phone, and not private. On that license-free band, write nothing you would not put on a postcard. Move the same idea onto an amateur frequency and Part 97 applies: you need the license, and you do not get to hide the meaning.
+
+<Checklist title="Before the first net">
+
+- The radio is certified for the service, and the license is in hand if the service wants one
+- Family simplex frequency and a backup, written, matching FG-06
+- One repeater, only if you may use it, with offset and tone copied from a current list
+- NOAA channel confirmed on the weather radio, not assumed
+- Spare battery or cells, charged with the phones
+- Channel card taped in the case, keypad lock found once
+- A walk that showed you where the signal actually dies
+
+</Checklist>
+
+<div class="plan">
+  <div class="plan-hd"><span>MB · Radio card</span><span>FG-22 · pen sheet</span></div>
+  <div class="plan-block">
+    <h3>License</h3>
+    <div class="plan-row"><span class="plan-k">Service</span><span class="plan-line">&nbsp;</span></div>
+    <div class="plan-row"><span class="plan-k">Call sign</span><span class="plan-line">&nbsp;</span></div>
+    <div class="plan-row"><span class="plan-k">Expires</span><span class="plan-line">&nbsp;</span></div>
+  </div>
+  <div class="plan-block">
+    <h3>Channels that are yours</h3>
+    <div class="plan-row"><span class="plan-k">Simplex name / MHz</span><span class="plan-line">&nbsp;</span></div>
+    <div class="plan-row"><span class="plan-k">Backup</span><span class="plan-line">&nbsp;</span></div>
+    <div class="plan-row"><span class="plan-k">Repeater / offset / tone</span><span class="plan-line">&nbsp;</span></div>
+    <div class="plan-row"><span class="plan-k">NOAA channel</span><span class="plan-line">&nbsp;</span></div>
+  </div>
+  <div class="plan-block">
+    <h3>When the battery wins</h3>
+    <div class="plan-row"><span class="plan-k">Spare pack lives</span><span class="plan-line">&nbsp;</span></div>
+    <div class="plan-row"><span class="plan-k">Meetup if radio fails</span><span class="plan-line">&nbsp;</span></div>
+    <p class="plan-note">Say who, where, and what you need. Then let go of the button. Family plan is FG-06.</p>
+  </div>
+</div>
