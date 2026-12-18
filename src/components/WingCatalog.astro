@@ -1,0 +1,34 @@
+---
+import { categoriesFor, wings, type WingId } from '../data/taxonomy';
+
+interface Props {
+  wing: WingId;
+}
+const { wing } = Astro.props;
+const meta = wings[wing];
+const items = categoriesFor(wing);
+---
+
+<section class:list={['wing', { vault: wing === 'vault' }]}>
+  <div class="wh">
+    <span class="tag">{meta.label}</span>
+    <h2>{meta.title}</h2>
+    <span class="rule"></span>
+    <span class="cnt">{meta.kicker}</span>
+  </div>
+  <div class="part-grid">
+    {
+      items.map((category) => (
+        <a class="part" href={`/${category.wing}/${category.slug}`}>
+          <div class="pn">
+            <span>{category.code}</span>
+            <span class="sq" aria-hidden="true" />
+          </div>
+          <h3>{category.title}</h3>
+          <p>{category.summary}</p>
+          <div class="ft">{category.track}</div>
+        </a>
+      ))
+    }
+  </div>
+</section>

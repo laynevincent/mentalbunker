@@ -1,0 +1,19 @@
+---
+import type { SpecCell } from '../lib/guides';
+
+interface Props {
+  cells: SpecCell[];
+}
+const { cells } = Astro.props;
+---
+
+<div class="specbar" style={`--spec-cols:${cells.length}`}>
+  {
+    cells.map((cell) => (
+      <div>
+        <div class="k">{cell.label}</div>
+        <div class="v">{cell.value}</div>
+      </div>
+    ))
+  }
+</div>

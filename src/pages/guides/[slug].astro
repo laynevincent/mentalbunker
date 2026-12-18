@@ -1,0 +1,66 @@
+---
+import { render } from 'astro:content';
+import Base from '../../layouts/Base.astro';
+import PdfButton from '../../components/PdfButton.astro';
+import SpecBar from '../../components/SpecBar.astro';
+import { allGuides, categoryOf, specCells, type GuideEntry } from '../../lib/guides';
+import { formatDate } from '../../lib/pdf';
+import { provenanceLabel, wings } from '../../data/taxonomy';
+
+export async function getStaticPaths() {
+  const guides = await allGuides();
+  return guides.map((entry) => ({
+    params: { slug: entry.id },
+    props: { entry },
+  }));
+}
+
+interface Props {
+  entry: GuideEntry;
+}
+const { entry } = Astro.props;
+const { Content } = await render(entry);
+const category = categoryOf(entry);
+const wing = wings[entry.data.wing];
+const crumb = entry.data.crumb ?? entry.data.title;
+---
+
+<Base title={`${entry.data.guideId} ${entry.data.title}`} description={entry.data.summary} footerNote={`${entry.data.guideId} · Rev ${entry.data.revision}`}>
+  <section class="guide-wrap">
+    <div class="wrap">
+      <article class="sheet" data-pagefind-body data-pagefind-weight="3">
+        <span class="visually-hidden" data-pagefind-meta={`guide:${entry.data.guideId}`}></span>
+        <span class="visually-hidden" data-pagefind-filter={`wing:${wing.title}`}></span>
+        <span class="visually-hidden" data-pagefind-filter={`category:${category.title}`}></span>
+        <header class="sheet-hd">
+          <div>
+            <div class="crumbs">
+              <a href={`/${entry.data.wing}`}>{wing.label} / {wing.title}</a>
+              {' / '}
+              <a href={`/${category.wing}/${category.slug}`}>{category.title}</a>
+              {' / '}
+              <b>{crumb}</b>
+            </div>
+            <div class="tags">
+              <span class="tag fg">{entry.data.guideId}</span>
+              <span class="tag">{provenanceLabel[entry.data.copyrightProvenance]}</span>
+              <span class="tag">Print-Ready</span>
+              <span class="tag">Rev. {entry.data.revision}</span>
+            </div>
+            <h1>{entry.data.title}</h1>
+            {entry.data.subtitle && <p class="subtitle">{entry.data.subtitle}</p>}
+          </div>
+          <PdfButton filename={entry.data.pdfFilename} />
+        </header>
+        <SpecBar cells={specCells(entry)} />
+        <div class="sheet-body prose">
+          <Content />
+        </div>
+        <footer class="sheet-source">
+          <div class="k">{provenanceLabel[entry.data.copyrightProvenance]} · Updated {formatDate(entry.data.updatedDate)}</div>
+          <p>{entry.data.sourceNote}</p>
+        </footer>
+      </article>
+    </div>
+  </section>
+</Base>

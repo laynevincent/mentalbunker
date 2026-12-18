@@ -1,0 +1,93 @@
+---
+import Base from '../layouts/Base.astro';
+---
+
+<Base title="Search" description="Search Mental Bunker sheets by skill, part number, or title.">
+  <div class="wrap page-intro">
+    <div class="spec-strip">
+      <span class="hl">Search</span>
+      <span>Pagefind index</span>
+    </div>
+    <h1>Search the bunker</h1>
+    <p>Part numbers, tools, titles, and the words inside a sheet. The index is built with the site, so it matches what was published.</p>
+    <form class="search" id="search-form" action="/search" method="get" role="search" style="margin-top:16px">
+      <span class="ico" aria-hidden="true">
+        <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2">
+          <circle cx="11" cy="11" r="7"></circle>
+          <path d="M20 20 16.2 16.2"></path>
+        </svg>
+      </span>
+      <label class="visually-hidden" for="q">Search</label>
+      <input id="q" name="q" placeholder="Try FG-01, bleach, constitution…" />
+      <button type="submit">Search</button>
+    </form>
+    <p class="search-status" id="search-status" aria-live="polite"></p>
+    <div class="results" id="results"></div>
+  </div>
+</Base>
+
+<script is:inline>
+  const form = document.getElementById('search-form');
+  const input = document.getElementById('q');
+  const status = document.getElementById('search-status');
+  const results = document.getElementById('results');
+  const params = new URLSearchParams(window.location.search);
+  if (params.get('q')) input.value = params.get('q');
+
+  let pagefind;
+  async function load() {
+    if (pagefind) return pagefind;
+    try {
+      pagefind = await import('/pagefind/pagefind.js');
+      await pagefind.init();
+      return pagefind;
+    } catch (error) {
+      status.textContent = 'The search index is built with the site. Run npm run build, then open this page from the preview or the published site.';
+      return null;
+    }
+  }
+
+  async function run(query) {
+    results.innerHTML = '';
+    const trimmed = query.trim();
+    if (!trimmed) {
+      status.textContent = '';
+      return;
+    }
+    status.textContent = 'Searching…';
+    const engine = await load();
+    if (!engine) return;
+    const search = await engine.search(trimmed);
+    if (!search.results.length) {
+      status.textContent = 'No sheet matched that.';
+      return;
+    }
+    status.textContent = search.results.length === 1 ? '1 sheet' : `${search.results.length} sheets`;
+    for (const result of search.results) {
+      const data = await result.data();
+      const guide = data.meta && data.meta.guide ? data.meta.guide : '';
+      const anchor = document.createElement('a');
+      anchor.className = 'result';
+      anchor.href = data.url;
+      const id = document.createElement('div');
+      id.className = 'gid';
+      id.textContent = guide || 'Sheet';
+      const heading = document.createElement('h2');
+      heading.textContent = data.meta && data.meta.title ? data.meta.title : data.url;
+      const excerpt = document.createElement('p');
+      excerpt.innerHTML = data.excerpt || '';
+      anchor.append(id, heading, excerpt);
+      results.append(anchor);
+    }
+  }
+
+  form.addEventListener('submit', (event) => {
+    event.preventDefault();
+    const url = new URL(window.location.href);
+    url.searchParams.set('q', input.value);
+    history.replaceState(null, '', url);
+    run(input.value);
+  });
+
+  if (input.value) run(input.value);
+</script>

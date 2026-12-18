@@ -1,0 +1,44 @@
+---
+import Base from '../layouts/Base.astro';
+import GuideList from '../components/GuideList.astro';
+import { categories, wings, type WingId } from '../data/taxonomy';
+import { allGuides, guidesIn } from '../lib/guides';
+
+const guides = await allGuides();
+const wingIds = Object.keys(wings) as WingId[];
+---
+
+<Base title="Master Index" description="Every Mental Bunker sheet filed so far, by wing and track.">
+  <div class="wrap page-intro">
+    <div class="spec-strip">
+      <span class="hl">Master Index</span>
+      <span>{guides.length} {guides.length === 1 ? 'sheet' : 'sheets'}</span>
+      <span>Web + PDF</span>
+    </div>
+    <h1>Master Index</h1>
+    <p>Every entry on the shelf, whether or not the drawer is full. Empty tracks stay visible so you can see the shape of the bunker before it is finished.</p>
+    {
+      wingIds.map((wing) => (
+        <section>
+          <div class="wh" style="margin-top:22px">
+            <span class="tag">{wings[wing].label}</span>
+            <h2>{wings[wing].title}</h2>
+            <span class="rule"></span>
+          </div>
+          {categories
+            .filter((category) => category.wing === wing)
+            .map((category) => (
+              <section>
+                <h3 style="font-family:var(--font-mono);font-size:13px;letter-spacing:.08em;text-transform:uppercase;color:var(--steel)">
+                  <a href={`/${category.wing}/${category.slug}`} style="color:inherit;text-decoration:none">
+                    {category.code} · {category.title}
+                  </a>
+                </h3>
+                <GuideList guides={guidesIn(guides, wing, category.slug)} />
+              </section>
+            ))}
+        </section>
+      ))
+    }
+  </div>
+</Base>

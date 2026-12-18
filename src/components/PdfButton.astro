@@ -1,0 +1,23 @@
+---
+import { formatBytes, pdfHref, readManifest } from '../lib/pdf';
+
+interface Props {
+  filename: string;
+}
+const { filename } = Astro.props;
+const record = readManifest()[filename];
+const href = pdfHref(filename);
+---
+
+<div class="dl">
+  <a class="pdf-btn" href={href}>
+    <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" aria-hidden="true">
+      <path d="M12 3v12m0 0-4.5-4.5M12 15l4.5-4.5M4 21h16"></path>
+    </svg>
+    <span>Download Print-Ready PDF</span>
+    {record && <span class="sz">({formatBytes(record.bytes)})</span>}
+  </a>
+  <p class="pdf-meta">
+    {record ? `${record.pages} ${record.pages === 1 ? 'page' : 'pages'} · ` : ''}US Letter · B&amp;W friendly
+  </p>
+</div>

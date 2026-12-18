@@ -1,0 +1,35 @@
+---
+import { categoryOf, guideHref, type GuideEntry } from '../lib/guides';
+
+interface Props {
+  guides: GuideEntry[];
+}
+const { guides } = Astro.props;
+---
+
+{
+  guides.length === 0 ? (
+    <div class="empty-drawer">
+      <strong>No sheet filed in this drawer yet.</strong>
+      <p>The track is marked and the PDF slot is waiting. When a guide lands here it will be original writing, a U.S. public-domain text, or a properly attributed open license — and it will bring its own print-ready PDF.</p>
+    </div>
+  ) : (
+    <div class="sheet-list">
+      {guides.map((guide) => {
+        const category = categoryOf(guide);
+        return (
+          <a class="sheet-row" href={guideHref(guide)}>
+            <span class="gid">{guide.data.guideId}</span>
+            <span>
+              <strong>{guide.data.title}</strong>
+              <em>{guide.data.summary}</em>
+            </span>{' '}
+            <span class="gmeta">
+              {category.code} · Rev {guide.data.revision} · PDF
+            </span>
+          </a>
+        );
+      })}
+    </div>
+  )
+}

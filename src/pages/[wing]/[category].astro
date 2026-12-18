@@ -1,0 +1,35 @@
+---
+import Base from '../../layouts/Base.astro';
+import GuideList from '../../components/GuideList.astro';
+import { categories, wings } from '../../data/taxonomy';
+import { allGuides, guidesIn } from '../../lib/guides';
+
+export async function getStaticPaths() {
+  const guides = await allGuides();
+  return categories.map((category) => ({
+    params: { wing: category.wing, category: category.slug },
+    props: { category, guides: guidesIn(guides, category.wing, category.slug) },
+  }));
+}
+
+const { category, guides } = Astro.props;
+const wing = wings[category.wing];
+---
+
+<Base title={category.title} description={category.summary}>
+  <div class="wrap page-intro" data-pagefind-body>
+    <div class="crumbs">
+      <a href={`/${category.wing}`}>{wing.label} / {wing.title}</a>
+      {' / '}
+      <b>{category.code}</b>
+    </div>
+    <div class="spec-strip">
+      <span class="hl">{category.code}</span>
+      <span>{category.track}</span>
+      <span>{wing.label}</span>
+    </div>
+    <h1>{category.title}</h1>
+    <p>{category.summary}</p>
+    <GuideList guides={guides} />
+  </div>
+</Base>

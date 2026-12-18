@@ -1,0 +1,29 @@
+---
+import Base from '../layouts/Base.astro';
+import GuideList from '../components/GuideList.astro';
+import { allGuides, guidesIn } from '../lib/guides';
+
+const guides = guidesIn(await allGuides(), 'field-guides', 'craft-trades');
+---
+
+<Base
+  title="Shop Manuals"
+  description="Original generic shop manuals for the machines people forget how to run. No copyrighted brand manuals."
+>
+  <div class="wrap page-intro" data-pagefind-body>
+    <div class="spec-strip">
+      <span class="hl">W1-CT</span>
+      <span>Shop manuals</span>
+      <span>Original only</span>
+    </div>
+    <h1>Shop Manuals</h1>
+    <p>
+      Craft, trades, and the “vanishing tech” drawer: woodworking, metal, knots, sewing, and generic sheets for the machines a household actually owns. Small engines, carburetors, chainsaws, portable generators, lead-acid and small solar setups, sewing machines, pumps, and ordinary home electrical and plumbing.
+    </p>
+    <p>
+      Branded owner’s manuals stay with their owners. We will not host a Honda, Ford, or DeWalt book verbatim. If a U.S. government technical manual already covers the job and is public domain, it belongs in the Vault under government manuals, with credit. What grows in this drawer is original writing.
+    </p>
+    <p><a href="/field-guides/craft-trades">Open the W1-CT track →</a></p>
+    <GuideList guides={guides} />
+  </div>
+</Base>
