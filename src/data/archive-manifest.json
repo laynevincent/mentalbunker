@@ -1,12 +1,12 @@
 {
   "version": "2026-12-18",
   "buildDate": "2026-12-18",
-  "fieldGuideCount": 11,
+  "fieldGuideCount": 16,
   "vaultCount": 5,
-  "pdfCount": 16,
-  "totalPdfBytes": 1061976,
-  "zipBytes": 998352,
-  "zipSha256": "799814c7d069823ba96cc40bb95610c408934e247f9ad47c633f1d8dcfe0b156",
+  "pdfCount": 21,
+  "totalPdfBytes": 1362376,
+  "zipBytes": 1280905,
+  "zipSha256": "758c8501e7a2596c888c61513af3122734c72f7be2b5c1e930915940ec1de22e",
   "files": [
     {
       "guideId": "FG-01",
@@ -106,6 +106,51 @@
       "bytes": 59660,
       "pages": 5,
       "sha256": "3836b2cf1587508e92c14ca0abaa2d6442ac08ed6076b130be957cc4c909f916"
+    },
+    {
+      "guideId": "FG-12",
+      "wing": "field-guides",
+      "title": "Emergency Sanitation, Hygiene & Waste Disposal",
+      "filename": "fg-12-emergency-sanitation-hygiene-and-waste.pdf",
+      "bytes": 63548,
+      "pages": 6,
+      "sha256": "a1888a47d46357fcd213b13cd9ab05b39c7cedc0ce8224299cce021207c4b15c"
+    },
+    {
+      "guideId": "FG-13",
+      "wing": "field-guides",
+      "title": "Wound Care, Infections & Improvised Splinting",
+      "filename": "fg-13-wound-care-infections-and-improvised-splinting.pdf",
+      "bytes": 55378,
+      "pages": 5,
+      "sha256": "be53779a4cfa838f75cd5f17adca1febb0ae87943ef1e97f4cbe38441f41cfa3"
+    },
+    {
+      "guideId": "FG-14",
+      "wing": "field-guides",
+      "title": "Dental, Eye & Everyday Care When Clinics Are Closed",
+      "filename": "fg-14-dental-eye-and-everyday-care-when-clinics-are-closed.pdf",
+      "bytes": 58204,
+      "pages": 6,
+      "sha256": "733ef4f5e0d40e1d90416afe17385bb3bf1b1508a183f9b2a5e68dcc63da0ea0"
+    },
+    {
+      "guideId": "FG-15",
+      "wing": "field-guides",
+      "title": "Small 2-Stroke & 4-Stroke Engine Repair",
+      "filename": "fg-15-small-2-stroke-and-4-stroke-engine-repair.pdf",
+      "bytes": 61641,
+      "pages": 6,
+      "sha256": "84a82ed530037c1ebed4a54b9080ce7d0101fc2e8db0b508c00a52d65b9249eb"
+    },
+    {
+      "guideId": "FG-16",
+      "wing": "field-guides",
+      "title": "Portable Generators: Sizing, Maintenance & Troubleshooting",
+      "filename": "fg-16-portable-generators-sizing-maintenance-and-troubleshooting.pdf",
+      "bytes": 61629,
+      "pages": 5,
+      "sha256": "eb48cfba98b3762419d3d27948ee5555049f85d676701c05ae14d0bed66d15d6"
     },
     {
       "guideId": "V-01",

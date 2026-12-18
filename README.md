@@ -86,6 +86,11 @@ Sheets on the shelf so far:
 - **FG-09** — Food Preservation Without a Freezer (original). Fermentation salt and temperatures follow the USDA canning guide; canning procedures stay on V-02. Filed under Food, Water & Wildcraft.
 - **FG-10** — Hunting, Fishing, Trapping & Field Dressing Basics (original). Legal-first field care and cooling. Filed under Food, Water & Wildcraft.
 - **FG-11** — Backyard Chickens, Rabbits & Small Livestock (original). Predator mesh and flock basics follow extension guidance. Filed under Food, Water & Wildcraft.
+- **FG-12** — Emergency Sanitation, Hygiene & Waste Disposal (original). Two-bucket toilets, 200-foot latrine setback, and surface bleach mixes follow CDC hygiene guidance and a conservative household setback. Filed under Health & First Aid.
+- **FG-13** — Wound Care, Infections & Improvised Splinting (original). Irrigation, closure limits, and splinting principles align with FG-05 and FM 4-25.11 (V-04). Filed under Health & First Aid.
+- **FG-14** — Dental, Eye & Everyday Care When Clinics Are Closed (original). Avulsed-tooth handling, eye irrigation, and the homemade rehydration mix follow public ADA, ophthalmology, and CDC guidance. Filed under Health & First Aid.
+- **FG-15** — Small 2-Stroke & 4-Stroke Engine Repair (original). Generic fuel, spark, and compression diagnostics. No branded owner’s manual. Filed under Craft, Trades & “Vanishing Tech.”
+- **FG-16** — Portable Generators: Sizing, Maintenance & Troubleshooting (original). CDC and CPSC placement rules, the same backfeed ban as FG-02. Filed under Craft, Trades & “Vanishing Tech.”
 - **V-01** — The Declaration of Independence and the U.S. Constitution, from National Archives transcriptions (U.S. government works, public domain), with a short original introduction.
 - **V-02** — USDA Complete Guide to Home Canning, 2015 revision, core reference (U.S. government work).
 - **V-03** — U.S. Army Survival Manual, FM 21-76 (1992), core field edition (U.S. government work).
