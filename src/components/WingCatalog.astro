@@ -26,7 +26,10 @@ const items = categoriesFor(wing);
           </div>
           <h3>{category.title}</h3>
           <p>{category.summary}</p>
-          <div class="ft">{category.track}</div>
+          <div class="ft">
+            <span class="visually-hidden">{category.code}. </span>
+            {category.track}
+          </div>
         </a>
       ))
     }

@@ -32,7 +32,7 @@ export const categories: Category[] = [
     slug: 'first-72-hours',
     code: 'W1-72',
     title: 'First 72 Hours',
-    summary: 'Water, fire, shelter, and awareness before help arrives.',
+    summary: 'Power, food, temperature, first aid, and a family plan for the first three days.',
     track: 'Fundamentals',
     wing: 'field-guides',
   },

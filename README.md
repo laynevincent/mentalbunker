@@ -25,13 +25,23 @@ npm run preview
 1. `astro build` writes the static site to `dist/`.
 2. Pagefind indexes `dist/` into `dist/pagefind/`, which the search page loads.
 
-No adapter, Wrangler config, or extra Pages plugin is required.
+No adapter or extra Pages plugin is required. GitHub Actions runs the production build and the Pages deploy.
 
 ### Cloudflare Pages
 
+Pushes to `main` run [`.github/workflows/deploy.yml`](.github/workflows/deploy.yml): `npm ci`, `npm run build`, then `wrangler pages deploy dist` into the Pages project **`mentalbunker`**.
+
+The deploy step runs only on `main`. Pull requests run the same install and build and skip deploy. If `CLOUDFLARE_API_TOKEN` or `CLOUDFLARE_ACCOUNT_ID` is not set on the repository, the workflow logs that and skips deploy without failing the build.
+
+| Secret | Purpose |
+| --- | --- |
+| `CLOUDFLARE_API_TOKEN` | API token with Cloudflare Pages edit permission |
+| `CLOUDFLARE_ACCOUNT_ID` | Account that owns the `mentalbunker` Pages project |
+
+You can still attach the repo in the Pages dashboard. If you do, either let GitHub Actions deploy (recommended) or set the dashboard build to the same command and output below — not both, or two builds will race.
+
 | Setting | Value |
 | --- | --- |
-| Framework preset | None (or Astro, if the preset only runs the build above) |
 | Build command | `npm run build` |
 | Build output directory | `dist` |
 | Node version | 22 (`.node-version` is committed) |
@@ -57,24 +67,19 @@ Fonts (Archivo, Barlow Condensed, IBM Plex Sans, IBM Plex Mono) are self-hosted 
 
 ## Content
 
-Guides are MDX files in `src/content/guides/`. The collection schema in `src/content.config.ts` requires:
-
-`title`, `guideId` (`FG-01`, `V-01`), `wing` (`field-guides` or `vault`), `category`, `summary`, `copyrightProvenance`, `sourceNote`, `revision`, `updatedDate`, `tools`, `timeEstimate`, `pdfFilename`.
-
-`copyrightProvenance` is one of `original`, `us-public-domain-pre-1931`, `us-gov-public-domain`, `open-license`.
+Guides are MDX files in `src/content/guides/`. The collection schema, callout components, SVG rules, PDF command, and copyright checklist are in [docs/AUTHORING.md](docs/AUTHORING.md). That is the note for adding the next sheet.
 
 Wing 1 categories: First 72 Hours; Food, Water & Wildcraft; Health & First Aid; Craft, Trades & “Vanishing Tech”; Power & Comms; Rebuilding & Civilization.
 
 Wing 2 categories: Literature & Classics; Foundational Science; Philosophy; Historic Documents; Government & Military Manuals; Homestead & Agriculture.
 
-The vertical slice ships two sheets:
+Sheets on the shelf so far:
 
-- **FG-01** — Emergency Water Purification (original). Boiling and bleach doses follow CDC emergency guidance.
+- **FG-01** — Emergency Water Purification (original). Boiling and bleach doses follow CDC emergency guidance. Filed under Food, Water & Wildcraft.
+- **FG-02 through FG-06** — the First 72 Hours starter pack: backup power, no-grid cooking, staying warm or cool, field first aid, and a family communications plan with a fill-in sheet.
 - **V-01** — The Declaration of Independence and the U.S. Constitution, from National Archives transcriptions (U.S. government works, public domain), with a short original introduction.
 
 Shop manuals will be original generic sheets. Branded owner’s manuals are not hosted. See [About & copyright](src/pages/about.astro).
-
-Components available inside a guide: `Lede`, `Procedure`, `Step`, `Caution`, `Schematic`, `Why`, `Document`. A schematic is an SVG in `src/content/guides/figures/`, referenced by filename.
 
 ## Print-ready PDFs
 
@@ -96,15 +101,18 @@ sudo apt-get install -y libpango-1.0-0 libpangoft2-1.0-0 libharfbuzz0b libcairo2
 
 Commit the regenerated PDFs and the manifest so Cloudflare Pages can serve them. Re-run the script whenever a guide’s body or revision changes.
 
-### GitHub Actions option
+### GitHub Actions
 
-[`.github/workflows/print-pdfs.yml`](.github/workflows/print-pdfs.yml) rebuilds the PDFs on demand (`workflow_dispatch`) and uploads them as an artifact. It does not deploy the site and it does not push commits. Download the artifact and commit `public/pdfs/` when you want the site to pick up the new files.
+[`.github/workflows/deploy.yml`](.github/workflows/deploy.yml) builds the site on pull requests and deploys `main` to Cloudflare Pages.
+
+[`.github/workflows/print-pdfs.yml`](.github/workflows/print-pdfs.yml) rebuilds the PDFs on demand (`workflow_dispatch`) and uploads them as an artifact. It does not deploy the site and it does not push commits. Download the artifact and commit `public/pdfs/` when you want the site to pick up the new files. Locally, `npm run pdfs` does the same job.
 
 ## Project layout
 
 ```
 src/content/guides/     MDX sheets and SVG figures
 src/content.config.ts   collection schema
+docs/AUTHORING.md       how to add a guide
 src/styles/theme.css    design tokens
 src/pages/              routes, including Pagefind search
 public/pdfs/            committed print-ready PDFs

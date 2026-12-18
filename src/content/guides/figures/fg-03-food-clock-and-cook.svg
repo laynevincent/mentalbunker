@@ -1,0 +1,56 @@
+<svg viewBox="0 0 720 400" xmlns="http://www.w3.org/2000/svg" font-family="IBM Plex Mono, monospace">
+  <title>Seventy-two hour food clock and outdoor cooking</title>
+  <defs>
+    <marker id="fg03-arrow" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse">
+      <path d="M0 0 L10 5 L0 10 z" fill="#1C2329"/>
+    </marker>
+  </defs>
+
+  <rect x="548" y="14" width="156" height="46" fill="#fff" stroke="#1C2329" stroke-width="1.5"/>
+  <path d="M548 36 h156 M636 36 v24" stroke="#1C2329" stroke-width="1"/>
+  <text x="558" y="30" font-size="11" fill="#1C2329">MB · FOOD CLOCK</text>
+  <text x="558" y="52" font-size="10" fill="#4B5560">SCALE NTS</text>
+  <text x="646" y="52" font-size="10" fill="#4B5560">REV A</text>
+  <text x="24" y="32" font-size="12" fill="#245682">FIG. 1 · USE ORDER</text>
+
+  <path d="M48 70 v250" stroke="#245682" stroke-width="2"/>
+  <g fill="#245682">
+    <circle cx="48" cy="78" r="6"/>
+    <circle cx="48" cy="148" r="6"/>
+    <circle cx="48" cy="218" r="6"/>
+    <circle cx="48" cy="288" r="6"/>
+  </g>
+  <g font-size="12" fill="#1C2329">
+    <text x="68" y="74">0 H · DOORS SHUT</text>
+    <text x="68" y="92" font-size="11" fill="#4B5560">Fridge and freezer stay closed.</text>
+    <text x="68" y="144">4 H · FRIDGE LINE</text>
+    <text x="68" y="162" font-size="11" fill="#4B5560">Cook them, or discard them.</text>
+    <text x="68" y="214">24 H · HALF FREEZER</text>
+    <text x="68" y="232" font-size="11" fill="#4B5560">Half full. Door stayed shut.</text>
+    <text x="68" y="284">48 H · FULL FREEZER</text>
+    <text x="68" y="302" font-size="11" fill="#4B5560">Full freezer. Then the shelf.</text>
+  </g>
+
+  <path d="M455 64 v250" stroke="#1C2329" stroke-width="3"/>
+  <text x="440" y="86" text-anchor="end" font-size="12" fill="#1C2329">INDOORS</text>
+  <text x="470" y="86" font-size="12" fill="#1C2329">OUTDOORS</text>
+
+  <rect x="348" y="108" width="72" height="34" fill="#fff" stroke="#1C2329" stroke-width="1.6"/>
+  <path d="M348 108 L420 142 M420 108 L348 142" stroke="#D97706" stroke-width="2.2"/>
+  <text x="384" y="162" text-anchor="middle" font-size="11" fill="#D97706">NO GRILL</text>
+  <text x="384" y="176" text-anchor="middle" font-size="11" fill="#D97706">NO CHARCOAL</text>
+
+  <rect x="431" y="148" width="48" height="26" fill="#E4ECF3" stroke="#245682" stroke-width="1.6"/>
+  <text x="455" y="165" text-anchor="middle" font-size="10" fill="#245682">WINDOW</text>
+
+  <rect x="520" y="198" width="78" height="28" fill="#fff" stroke="#1C2329" stroke-width="1.8"/>
+  <path d="M512 198 h94 v6 h-94 z" fill="#1C2329"/>
+  <path d="M598 204 h78" fill="none" stroke="#1C2329" stroke-width="1.6" marker-end="url(#fg03-arrow)"/>
+  <text x="559" y="246" text-anchor="middle" font-size="12" fill="#1C2329">CAMP STOVE</text>
+  <text x="620" y="188" font-size="11" fill="#1C2329">EXHAUST</text>
+  <text x="620" y="204" font-size="11" fill="#1C2329">AWAY</text>
+
+  <rect x="24" y="332" width="680" height="52" fill="#fff" stroke="#1C2329" stroke-width="1.5"/>
+  <text x="36" y="352" font-size="11" fill="#245682">EAT IN THIS ORDER</text>
+  <text x="36" y="372" font-size="12" fill="#1C2329">1 LEFTOVERS AND RAW MEAT   2 OTHER FRIDGE FOOD   3 FREEZER, IF STILL ICY   4 CANS AND DRY FOOD</text>
+</svg>

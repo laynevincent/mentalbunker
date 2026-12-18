@@ -1,0 +1,56 @@
+<svg viewBox="0 0 720 400" xmlns="http://www.w3.org/2000/svg" font-family="IBM Plex Mono, monospace">
+  <title>Single-room warm zone and main water shutoff</title>
+  <defs>
+    <marker id="fg04-arrow" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse">
+      <path d="M0 0 L10 5 L0 10 z" fill="#245682"/>
+    </marker>
+    <pattern id="fg04-hatch" width="6" height="6" patternUnits="userSpaceOnUse" patternTransform="rotate(45)">
+      <line x1="0" y1="0" x2="0" y2="6" stroke="#245682" stroke-width="1.2" opacity="0.55"/>
+    </pattern>
+  </defs>
+
+  <rect x="548" y="14" width="156" height="46" fill="#fff" stroke="#1C2329" stroke-width="1.5"/>
+  <path d="M548 36 h156 M636 36 v24" stroke="#1C2329" stroke-width="1"/>
+  <text x="558" y="30" font-size="11" fill="#1C2329">MB · WARM ZONE</text>
+  <text x="558" y="52" font-size="10" fill="#4B5560">SCALE NTS</text>
+  <text x="646" y="52" font-size="10" fill="#4B5560">REV A</text>
+  <text x="24" y="32" font-size="12" fill="#245682">FIG. 1 · ONE ROOM</text>
+
+  <path d="M36 56 H520 V300 H36 Z" fill="none" stroke="#1C2329" stroke-width="2.4"/>
+  <path d="M36 168 h28 M36 196 h28" stroke="#1C2329" stroke-width="2"/>
+  <path d="M64 168 v28" stroke="#1C2329" stroke-width="2"/>
+  <rect x="40" y="286" width="36" height="10" fill="#D97706" stroke="#1C2329" stroke-width="1"/>
+  <text x="24" y="328" font-size="11" fill="#1C2329">DOOR SHUT</text>
+  <text x="24" y="344" font-size="11" fill="#4B5560">TOWEL AT THE GAP</text>
+
+  <rect x="430" y="78" width="70" height="90" fill="url(#fg04-hatch)" stroke="#245682" stroke-width="1.6"/>
+  <text x="548" y="110" font-size="12" fill="#1C2329">WINDOW</text>
+  <text x="548" y="128" font-size="12" fill="#1C2329">COVERED</text>
+  <text x="548" y="146" font-size="11" fill="#4B5560">AT NIGHT</text>
+
+  <path d="M150 250 Q230 120 330 250" fill="#E4ECF3" stroke="#245682" stroke-width="2"/>
+  <rect x="168" y="228" width="140" height="22" fill="#fff" stroke="#1C2329" stroke-width="1.5"/>
+  <rect x="160" y="248" width="156" height="12" fill="#FEF3E0" stroke="#D97706" stroke-width="1.4"/>
+  <circle cx="210" cy="214" r="8" fill="#fff" stroke="#1C2329" stroke-width="1.4"/>
+  <path d="M198 226 h24 v10 h-24 z" fill="#fff" stroke="#1C2329" stroke-width="1.2"/>
+  <text x="240" y="200" font-size="12" fill="#245682">TENT OR BLANKET</text>
+  <text x="240" y="292" font-size="11" fill="#4B5560">PAD UNDER THE BAG</text>
+
+  <path d="M250 168 v-28" fill="none" stroke="#245682" stroke-width="1.4" marker-end="url(#fg04-arrow)"/>
+  <text x="262" y="152" font-size="11" fill="#245682">BODY HEAT STAYS</text>
+  <text x="150" y="78" font-size="12" fill="#D97706">NO FLAME IN THE TENT</text>
+
+  <circle cx="400" cy="96" r="12" fill="#fff" stroke="#245682" stroke-width="1.6"/>
+  <text x="400" y="100" text-anchor="middle" font-size="9" fill="#245682">CO</text>
+
+  <text x="36" y="376" font-size="12" fill="#4B5560">REST OF THE HOUSE STAYS CLOSED. HEAT ONE ROOM, NOT THE HALL.</text>
+
+  <rect x="520" y="188" width="180" height="150" fill="#fff" stroke="#1C2329" stroke-width="1.5"/>
+  <text x="532" y="210" font-size="11" fill="#245682">MAIN SHUTOFF</text>
+  <path d="M548 246 h124" stroke="#1C2329" stroke-width="3"/>
+  <circle cx="610" cy="246" r="10" fill="#fff" stroke="#1C2329" stroke-width="1.8"/>
+  <path d="M610 246 v-22" stroke="#D97706" stroke-width="3"/>
+  <text x="532" y="278" font-size="11" fill="#1C2329">HANDLE ACROSS</text>
+  <text x="532" y="294" font-size="11" fill="#1C2329">THE PIPE = SHUT</text>
+  <text x="532" y="318" font-size="10" fill="#4B5560">LABEL IT ON A CALM DAY</text>
+</svg>

@@ -1,0 +1,64 @@
+<svg viewBox="0 0 720 420" xmlns="http://www.w3.org/2000/svg" font-family="IBM Plex Mono, monospace">
+  <title>Bleeding control decision flow and tourniquet placement</title>
+  <defs>
+    <marker id="fg05-arrow" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse">
+      <path d="M0 0 L10 5 L0 10 z" fill="#245682"/>
+    </marker>
+    <marker id="fg05-amber" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse">
+      <path d="M0 0 L10 5 L0 10 z" fill="#D97706"/>
+    </marker>
+  </defs>
+
+  <rect x="548" y="14" width="156" height="46" fill="#fff" stroke="#1C2329" stroke-width="1.5"/>
+  <path d="M548 36 h156 M636 36 v24" stroke="#1C2329" stroke-width="1"/>
+  <text x="558" y="30" font-size="11" fill="#1C2329">MB · BLEEDING</text>
+  <text x="558" y="52" font-size="10" fill="#4B5560">EDUCATIONAL</text>
+  <text x="646" y="52" font-size="10" fill="#4B5560">REV A</text>
+  <text x="24" y="32" font-size="12" fill="#245682">FIG. 1 · DECIDE, THEN ACT</text>
+
+  <rect x="24" y="52" width="250" height="36" fill="#1C2329"/>
+  <text x="149" y="75" text-anchor="middle" font-size="13" fill="#fff">SEVERE BLEEDING</text>
+  <path d="M149 88 v16" stroke="#245682" stroke-width="1.6" marker-end="url(#fg05-arrow)"/>
+
+  <rect x="24" y="108" width="250" height="44" fill="#FEF3E0" stroke="#1C2329" stroke-width="1.5"/>
+  <text x="149" y="128" text-anchor="middle" font-size="12" fill="#1C2329">DIRECT PRESSURE</text>
+  <text x="149" y="144" text-anchor="middle" font-size="11" fill="#4B5560">HOLD. ADD CLOTH. DON'T PEEK.</text>
+  <path d="M149 152 v18" stroke="#245682" stroke-width="1.6" marker-end="url(#fg05-arrow)"/>
+
+  <rect x="24" y="174" width="250" height="34" fill="#fff" stroke="#245682" stroke-width="1.5"/>
+  <text x="149" y="196" text-anchor="middle" font-size="12" fill="#245682">DID IT STOP?</text>
+
+  <path d="M149 208 v20" fill="none" stroke="#245682" stroke-width="1.6" marker-end="url(#fg05-arrow)"/>
+  <rect x="24" y="232" width="250" height="40" fill="#E4ECF3" stroke="#245682" stroke-width="1.4"/>
+  <text x="36" y="250" font-size="12" fill="#1C2329">YES · DRESS IT</text>
+  <text x="36" y="266" font-size="11" fill="#4B5560">Watch for bleeding through.</text>
+  <path d="M149 276 v16" fill="none" stroke="#D97706" stroke-width="1.6" marker-end="url(#fg05-amber)"/>
+
+  <rect x="24" y="296" width="250" height="46" fill="#FEF3E0" stroke="#D97706" stroke-width="1.6"/>
+  <text x="36" y="316" font-size="12" fill="#1C2329">NO · LIMB</text>
+  <text x="36" y="332" font-size="11" fill="#4B5560">Tourniquet 2–3 in above the wound.</text>
+
+  <rect x="24" y="360" width="250" height="46" fill="#fff" stroke="#1C2329" stroke-width="1.5"/>
+  <text x="36" y="380" font-size="12" fill="#1C2329">NO · NOT A LIMB</text>
+  <text x="36" y="396" font-size="11" fill="#4B5560">Pack a junction. Not chest or belly.</text>
+
+  <text x="560" y="78" text-anchor="middle" font-size="12" fill="#1C2329">LIMB · TOURNIQUET</text>
+  <text x="560" y="96" text-anchor="middle" font-size="11" fill="#4B5560">2–3 IN ABOVE THE WOUND</text>
+
+  <rect x="400" y="118" width="130" height="26" rx="10" fill="#F2C58A" stroke="#1C2329" stroke-width="1.6"/>
+  <rect x="455" y="110" width="16" height="42" fill="#D97706" stroke="#1C2329" stroke-width="1.4"/>
+  <circle cx="546" cy="131" r="16" fill="#F2C58A" stroke="#1C2329" stroke-width="1.6"/>
+  <rect x="558" y="120" width="100" height="22" rx="8" fill="#F2C58A" stroke="#1C2329" stroke-width="1.6"/>
+  <circle cx="630" cy="131" r="7" fill="#fff" stroke="#D97706" stroke-width="2"/>
+
+  <text x="463" y="172" text-anchor="middle" font-size="11" fill="#D97706">BAND</text>
+  <text x="546" y="172" text-anchor="middle" font-size="11" fill="#4B5560">JOINT</text>
+  <text x="630" y="172" text-anchor="middle" font-size="11" fill="#1C2329">WOUND</text>
+  <text x="560" y="196" text-anchor="middle" font-size="11" fill="#4B5560">NOT ON THE JOINT</text>
+
+  <text x="430" y="230" font-size="12" fill="#1C2329">WRITE THE TIME</text>
+  <rect x="430" y="238" width="200" height="24" fill="#fff" stroke="#1C2329" stroke-width="1.2"/>
+  <text x="440" y="255" font-size="12" fill="#4B5560">TIME ________</text>
+  <text x="430" y="284" font-size="11" fill="#4B5560">Leave it on. A clinician takes it off.</text>
+  <text x="430" y="308" font-size="12" fill="#D97706">CALL 911 WHEN YOU CAN.</text>
+</svg>

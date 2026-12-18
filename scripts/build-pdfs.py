@@ -2,9 +2,10 @@
 """Build print-ready Mental Bunker PDFs with WeasyPrint.
 
 Reads MDX guides from src/content/guides, renders the same components the
-site uses (Procedure, Step, Caution, Schematic, Lede, Why, Document), and
-writes US Letter PDFs to public/pdfs. Cloudflare Pages serves those files
-as static assets, so the Pages build does not need Python.
+site uses (Procedure, Step, Caution, Warning, Tip, QuickRef, Checklist,
+Schematic, Lede, Why, Document), and writes US Letter PDFs to public/pdfs.
+Cloudflare Pages serves those files as static assets, so the Pages build
+does not need Python.
 
 Optional environment variable PUBLIC_PDF_BASE_URL is not used here — it is
 read by the Astro site when it links to the finished files. This script
@@ -30,7 +31,25 @@ OUT = ROOT / "public" / "pdfs"
 THEME = ROOT / "src" / "styles" / "theme.css"
 PRINT = ROOT / "scripts" / "print.css"
 
-KNOWN = {"Procedure", "Step", "Caution", "Schematic", "Lede", "Why", "Document"}
+KNOWN = {
+    "Procedure",
+    "Step",
+    "Caution",
+    "Warning",
+    "Tip",
+    "QuickRef",
+    "Checklist",
+    "Schematic",
+    "Lede",
+    "Why",
+    "Document",
+}
+
+WARN_SVG = (
+    '<svg class="warn-ico" width="12" height="12" viewBox="0 0 24 24" fill="none" '
+    'stroke="currentColor" stroke-width="2.2" aria-hidden="true">'
+    '<path d="M12 3 22 21H2L12 3z"></path><path d="M12 10v5M12 17.5v.5"></path></svg>'
+)
 TAG = re.compile(r"<(/?)([A-Za-z][A-Za-z0-9]*)\b([^<>]*?)(/?)>", re.S)
 ATTR = re.compile(r'([\w:-]+)\s*=\s*"([^"]*)"')
 
@@ -136,6 +155,21 @@ def render_nodes(nodes: list[Node]) -> str:
     return "".join(pieces)
 
 
+def render_inner(node: Node) -> str:
+    if any(child.kind == "el" for child in node.children):
+        return render_nodes(node.children)
+    return md(node.inner)
+
+
+def callout(label: str, title: str, inner: str, kind: str, stripe: bool) -> str:
+    title_html = f'<p class="callout-title">{esc(title)}</p>' if title else ""
+    stripe_html = '<div class="callout-stripe"></div>' if stripe else ""
+    return (
+        f'<aside class="callout {kind}"><div class="callout-label">{label}</div>'
+        f'<div class="callout-body">{title_html}{inner}</div>{stripe_html}</aside>'
+    )
+
+
 def render_el(node: Node) -> str:
     name = node.name
     if name == "Document":
@@ -191,6 +225,30 @@ def render_el(node: Node) -> str:
             '<path d="M12 3 22 21H2L12 3z"></path><path d="M12 10v5M12 17.5v.5"></path></svg>'
             f'Caution</div><div class="caution-body">{strong}{md_inline(node.inner)}</div>'
             '<div class="caution-stripe"></div></aside>'
+        )
+    if name == "Warning":
+        return callout(
+            f"{WARN_SVG} Safety Warning",
+            node.attrs.get("title", ""),
+            render_inner(node),
+            "warning",
+            True,
+        )
+    if name == "Tip":
+        return callout("Tip", node.attrs.get("title", ""), render_inner(node), "tip", False)
+    if name == "QuickRef":
+        body = render_inner(node)
+        return (
+            '<section class="quickref"><div class="blk-h"><span class="n">Quick Ref</span>'
+            f'<h3>{esc(node.attrs.get("title", ""))}</h3></div>'
+            f'<div class="quickref-body">{body}</div></section>'
+        )
+    if name == "Checklist":
+        title = node.attrs.get("title") or "Materials and tools"
+        body = render_inner(node)
+        return (
+            '<aside class="checklist"><div class="blk-h"><span class="n">Checklist</span>'
+            f"<h3>{esc(title)}</h3></div><div class=\"checklist-body\">{body}</div></aside>"
         )
     if name == "Schematic":
         src = node.attrs.get("src", "")

@@ -1,0 +1,74 @@
+<svg viewBox="0 0 720 408" xmlns="http://www.w3.org/2000/svg" font-family="IBM Plex Mono, monospace">
+  <title>Generator setback and example load budget</title>
+  <defs>
+    <marker id="fg02-arrow" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse">
+      <path d="M0 0 L10 5 L0 10 z" fill="#1C2329"/>
+    </marker>
+    <marker id="fg02-dim" viewBox="0 0 10 10" refX="5" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse">
+      <path d="M0 0 L10 5 L0 10 z" fill="#245682"/>
+    </marker>
+  </defs>
+
+  <rect x="548" y="14" width="156" height="46" fill="#fff" stroke="#1C2329" stroke-width="1.5"/>
+  <path d="M548 36 h156 M636 36 v24" stroke="#1C2329" stroke-width="1"/>
+  <text x="558" y="30" font-size="11" fill="#1C2329">MB · SETBACK</text>
+  <text x="558" y="52" font-size="10" fill="#4B5560">SCALE NTS</text>
+  <text x="646" y="52" font-size="10" fill="#4B5560">REV A</text>
+
+  <text x="24" y="32" font-size="12" fill="#245682">FIG. 1 · PLAN</text>
+
+  <rect x="28" y="58" width="210" height="132" fill="#fff" stroke="#1C2329" stroke-width="2"/>
+  <rect x="52" y="50" width="34" height="16" fill="#fff" stroke="#245682" stroke-width="1.6"/>
+  <rect x="116" y="50" width="34" height="16" fill="#fff" stroke="#245682" stroke-width="1.6"/>
+  <rect x="176" y="50" width="34" height="16" fill="#fff" stroke="#245682" stroke-width="1.6"/>
+  <rect x="108" y="178" width="44" height="12" fill="#FBFCFB" stroke="#1C2329" stroke-width="1.6"/>
+  <text x="133" y="92" text-anchor="middle" font-size="13" fill="#1C2329">HOUSE</text>
+  <text x="133" y="112" text-anchor="middle" font-size="10" fill="#4B5560">OPENINGS MARKED</text>
+  <circle cx="64" cy="156" r="13" fill="#fff" stroke="#245682" stroke-width="1.8"/>
+  <text x="64" y="160" text-anchor="middle" font-size="10" fill="#245682">CO</text>
+  <text x="84" y="160" font-size="10" fill="#4B5560">ALARM INSIDE</text>
+
+  <path d="M246 118 H452" fill="none" stroke="#245682" stroke-width="1.4"/>
+  <path d="M246 110 v16 M452 110 v16" fill="none" stroke="#245682" stroke-width="1.4"/>
+  <rect x="308" y="106" width="92" height="16" fill="#FBFCFB"/>
+  <text x="354" y="118" text-anchor="middle" font-size="12" fill="#245682">20 FT MIN</text>
+
+  <g stroke="#1C2329" stroke-width="2" fill="#fff">
+    <rect x="468" y="92" width="86" height="52"/>
+    <path d="M480 104 h28 M480 116 h18" stroke-width="1.4"/>
+    <circle cx="530" cy="112" r="6"/>
+  </g>
+  <path d="M554 110 h78" fill="none" stroke="#1C2329" stroke-width="1.8" marker-end="url(#fg02-arrow)"/>
+  <text x="511" y="164" text-anchor="middle" font-size="12" fill="#1C2329">GENERATOR</text>
+  <text x="636" y="100" font-size="11" fill="#1C2329">EXHAUST</text>
+  <text x="636" y="114" font-size="11" fill="#1C2329">AWAY</text>
+  <text x="354" y="146" text-anchor="middle" font-size="10" fill="#4B5560">FROM DOORS, WINDOWS, VENTS</text>
+
+  <rect x="28" y="214" width="168" height="86" fill="#fff" stroke="#1C2329" stroke-width="2"/>
+  <path d="M28 214 L196 300 M196 214 L28 300" stroke="#D97706" stroke-width="2.4"/>
+  <rect x="46" y="238" width="132" height="36" fill="#fff"/>
+  <text x="112" y="254" text-anchor="middle" font-size="13" fill="#1C2329">GARAGE</text>
+  <text x="112" y="270" text-anchor="middle" font-size="12" fill="#D97706">NEVER</text>
+
+  <rect x="214" y="214" width="490" height="176" fill="#fff" stroke="#1C2329" stroke-width="1.5"/>
+  <rect x="214" y="214" width="490" height="28" fill="#245682"/>
+  <text x="228" y="233" font-size="12" fill="#fff">LOAD BUDGET · EXAMPLE ONLY</text>
+
+  <text x="228" y="264" font-size="12" fill="#1C2329">WATTS = VOLTS × AMPS</text>
+  <text x="228" y="282" font-size="11" fill="#4B5560">120 V × 15 A = 1,800 W ceiling. Continuous: near 80%.</text>
+
+  <rect x="228" y="296" width="140" height="40" fill="#E4ECF3" stroke="#245682" stroke-width="1.4"/>
+  <text x="298" y="312" text-anchor="middle" font-size="11" fill="#245682">MEDICAL</text>
+  <text x="298" y="328" text-anchor="middle" font-size="12" fill="#1C2329">80 W RUN</text>
+
+  <rect x="380" y="296" width="150" height="40" fill="#E4ECF3" stroke="#245682" stroke-width="1.4"/>
+  <text x="455" y="312" text-anchor="middle" font-size="11" fill="#245682">FRIDGE</text>
+  <text x="455" y="328" text-anchor="middle" font-size="12" fill="#1C2329">150 RUN + SURGE</text>
+
+  <rect x="542" y="296" width="146" height="40" fill="#FEF3E0" stroke="#D97706" stroke-width="1.4"/>
+  <text x="615" y="312" text-anchor="middle" font-size="11" fill="#D97706">LIGHTS</text>
+  <text x="615" y="328" text-anchor="middle" font-size="12" fill="#1C2329">40 W RUN</text>
+
+  <text x="228" y="358" font-size="12" fill="#1C2329">ON TOGETHER: 270 W RUNNING. Clear that sum.</text>
+  <text x="228" y="376" font-size="11" fill="#4B5560">Starting watts: biggest motor, plus the others already on.</text>
+</svg>

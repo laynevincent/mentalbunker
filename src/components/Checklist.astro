@@ -1,0 +1,16 @@
+---
+interface Props {
+  title?: string;
+}
+const { title = 'Materials and tools' } = Astro.props;
+---
+
+<aside class="checklist">
+  <div class="blk-h">
+    <span class="n">Checklist</span>
+    <h3>{title}</h3>
+  </div>
+  <div class="checklist-body">
+    <slot />
+  </div>
+</aside>
