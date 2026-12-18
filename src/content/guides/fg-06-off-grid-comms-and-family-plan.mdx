@@ -1,0 +1,201 @@
+---
+title: Off-Grid Comms and a Family Plan
+subtitle: Texts, Weather Radio, Walkie-Talkies, and a Sheet You Fill In
+crumb: Family Comms
+guideId: FG-06
+wing: field-guides
+category: first-72-hours
+summary: Text before you call, keep a weather radio that does not need the cell tower, and write the meetup plan while everyone is still in the same kitchen.
+copyrightProvenance: original
+sourceNote: >
+  Original Mental Bunker field guide, schematic, and fill-in family plan. Text-before-calling follows Ready.gov and FEMA guidance. NOAA Weather Radio frequencies and SAME alerts are the public National Weather Service channels. FRS and GMRS notes follow FCC rules after the 2017 realignment, including the GMRS license. Confirm current rules at fcc.gov.
+revision: A
+updatedDate: 2026-12-18
+tools:
+  - Weather radio
+  - Paper
+  - Walkie-talkie
+timeEstimate: 30 min to fill
+skill: Beginner
+people: Household
+specs:
+  - label: Try first
+    value: Text, not voice
+  - label: Weather band
+    value: 162.400–162.550
+pdfFilename: fg-06-off-grid-comms-and-family-plan.pdf
+---
+
+import Procedure from '../../components/Procedure.astro';
+import Step from '../../components/Step.astro';
+import Warning from '../../components/Warning.astro';
+import Caution from '../../components/Caution.astro';
+import Tip from '../../components/Tip.astro';
+import QuickRef from '../../components/QuickRef.astro';
+import Checklist from '../../components/Checklist.astro';
+import Schematic from '../../components/Schematic.astro';
+
+<p class="intro">The network usually clogs before it dies. Voice calls are the heavy traffic. A short text often walks through a crowd that a phone call cannot. Radios and a paper plan still work when the battery does not. Fill the sheet at the end on a normal evening. A plan you invent in a parking lot is just shouting with extra steps.</p>
+
+<Procedure id="PROC 01" title="Set the plan before the day">
+  <Step title="Pick one out-of-area contact.">Someone far enough away to be on a different piece of the phone system. Everyone texts that person.</Step>
+  <Step title="Name three meetup points.">Near home, in the neighborhood, and outside the area. Include who waits, and how long.</Step>
+  <Step title="Put a weather radio in the kitchen.">Battery or hand-crank, on the NOAA channel you can actually hear, with SAME set for your county if the radio has it.</Step>
+  <Step title="Agree a radio channel.">FRS if you do not have a GMRS license. The same channel, and a backup, written on the sheet.</Step>
+  <Step title="Write it down twice.">One copy in the house, one in the go-bag or the car. Phones are a convenience, not the record.</Step>
+</Procedure>
+
+<Schematic src="fg-06-comms-pyramid.svg" sheetId="FG-06-S1" title="Schematic · Fig. 1 · Comms stack and contact flow" caption="Fig. 1 — Voice fails first when the tower is busy. Move down the stack. Everyone texts the same out-of-area person, then uses the meetup if that fails too." />
+
+## The phone, while it lasts
+
+In a flood, a fire, or a regional outage, a lot of people pick up the phone at once. The tower is still there and already full. A voice call holds a lane open. A text uses a sliver and can wait its turn. Text first. Call when the text cannot carry it — a medical emergency, a child you cannot find, a fire.
+
+Keep the message boring and complete: who you are, where you are, whether you are hurt, and where you will go next. “We’re ok, at the school, heading to Jordan’s” is a useful text. “Call me!!!” is a hobby. SMS, the green-bubble kind that does not need a data plan, is the resilient one. A rich-media message that requires data may sit there looking sent. If you can, send real SMS when the network is sick.
+
+Save battery like it is the last one, because it might be. Low-power mode. Screen down. Airplane mode between checks, then off airplane long enough to send and receive. A car charger and a battery pack belong on the same list as the radio. A dead phone is a pocket mirror.
+
+<Tip title="ICE is not a plan, but it is a courtesy.">
+  Put an “in case of emergency” contact in the phone under the name ICE, and the same name on the paper sheet. A stranger with your phone can use one of those. They cannot guess.
+</Tip>
+
+## Weather radio
+
+NOAA Weather Radio is a government broadcast, not an app. It does not need the cell network. A Specific Area Message Encoding (SAME) radio can sit quiet until an alert is issued for the county code you programmed, which is the difference between a useful alarm and a radio you muted in March.
+
+<QuickRef title="The seven national weather channels">
+
+<div class="table-scroll">
+<table class="data">
+  <caption>One of these will be the station you can hear. Program the clearest one, and write it on the family sheet.</caption>
+  <thead>
+    <tr><th>Channel</th><th>Frequency</th></tr>
+  </thead>
+  <tbody>
+    <tr><td>WX1</td><td>162.550 MHz</td></tr>
+    <tr><td>WX2</td><td>162.400 MHz</td></tr>
+    <tr><td>WX3</td><td>162.475 MHz</td></tr>
+    <tr><td>WX4</td><td>162.425 MHz</td></tr>
+    <tr><td>WX5</td><td>162.450 MHz</td></tr>
+    <tr><td>WX6</td><td>162.500 MHz</td></tr>
+    <tr><td>WX7</td><td>162.525 MHz</td></tr>
+  </tbody>
+</table>
+</div>
+
+</QuickRef>
+
+Test it. You should hear a forecast, not static. Many areas send a weekly test, often on Wednesday, so you learn what the alert sounds like before it means something. Replace the batteries when you change the smoke-alarm batteries. A hand-crank or solar charge is the version that survives a week. Hang the radio where you will hear it at night, which is another vote for the one-room plan on [FG-04](/guides/fg-04-staying-warm-or-cool-without-the-grid).
+
+## Walkie-talkies
+
+Two services cover the radios sold in blister packs. They share some channels and they are not the same hobby.
+
+<QuickRef title="FRS and GMRS, United States">
+
+<div class="table-scroll">
+<table class="data">
+  <caption>Rules change. Check fcc.gov before you rely on a radio that boasts a long range or a detachable antenna.</caption>
+  <thead>
+    <tr><th></th><th>FRS</th><th>GMRS</th></tr>
+  </thead>
+  <tbody>
+    <tr><td>License</td><td>None for a certified FRS radio</td><td>FCC license required. One license covers the licensee and immediate family.</td></tr>
+    <tr><td>Power</td><td>Low. Channels 8–14 are half a watt. The others are up to about 2 watts.</td><td>Higher power allowed, including mobile radios and repeaters on the pairs built for them.</td></tr>
+    <tr><td>Antenna</td><td>Fixed. You do not swap it.</td><td>Detachable antennas are part of the service, on gear that is actually GMRS.</td></tr>
+    <tr><td>Honest range</td><td>A few blocks to a couple of miles, line of sight. The “30 miles” on the box is fiction.</td><td>Better, and much better through a repeater you are allowed to use. Hills and buildings still count.</td></tr>
+  </tbody>
+</table>
+</div>
+
+</QuickRef>
+
+Buy a pair, charge them, and walk until you find where they fail. That walk is the range. Write the channel and the privacy code on the family sheet, plus a backup channel. Privacy codes are not encryption. They only stop you hearing other people. Other people can still hear you. Talk like you are on a porch.
+
+<Warning title="Stay off the channels that are not yours.">
+  Do not transmit on police, fire, ambulance, or ham frequencies unless you hold the license and you are in the service those frequencies are for. Listening to a weather broadcast is legal. Keying up a public-safety channel because it seemed quiet is how you delay someone else’s emergency. GMRS power and GMRS repeater channels require the license. FRS power on an FRS radio does not.
+</Warning>
+
+<Caution title="Radios die of the same hunger phones do.">
+  A pair with empty batteries is two bricks. Charge them when you charge the phones. Put a spare set of batteries, or the charging cord, in the same drawer. Agree that channel 1 on your model is the family channel, and say which model, because “channel 1” is not a universal frequency across every brand’s sticker.
+</Caution>
+
+Short transmissions. Say who you are, where you are, and what you need. Then let go of the button. Two families who talk over each other help nobody. Plain language. No personal data you would not shout across a yard — you are shouting, electrically.
+
+## The person who is not in the storm
+
+Local calls jam because everyone nearby is on the same towers. A contact in another state is often reachable when your neighbor is not, which is the whole reason they exist. Pick someone reliable, tell them they have the job, and make sure every person in the house can recite the number without the phone. Children get a card in a backpack. Adults get the number memorized and written down.
+
+The message to that person is the same shape every time: name, status, location, next move. They are a bulletin board, not a dispatcher. Ask them to keep a note of who has checked in, so the third family member does not start a second panic.
+
+If you cannot reach the contact, go to the meetup. Do not wait at home just because the phone might work in an hour, if home is unsafe. The plan should say which choice wins.
+
+## Where you meet
+
+Three places, written so a tired person can follow them.
+
+Near home: the mailbox, a specific tree, a neighbor’s porch you have actually asked about. This is for “the house is smoky and we got split up on the lawn.”
+
+Neighborhood: a school, a library, a house of worship, something that will still be there and that children already know. This is for “we cannot get back to the block.”
+
+Out of the area: a relative’s town, a friend’s house an hour away, chosen because the hazard you are planning for does not cover the whole map. Name the route, and name the backup route if the first bridge is the problem.
+
+Say how long a person waits before they go to the next point. “I’ll be at the mailbox for 30 minutes, then the school” is a plan. “We’ll find each other” is a hope.
+
+<Checklist title="Comms kit">
+
+- NOAA Weather Radio with working batteries, SAME set to your county, channel written down
+- A pair of FRS radios, or GMRS radios plus the license, charged, with the family channel agreed
+- Paper copies of the plan in the house and in the car or go-bag
+- Out-of-area contact told, and their number memorized by the adults
+- Phone battery pack and a car charger
+- A pencil with the plan sheet. Ink fails when you lend the only pen
+- ICE contact in the phone, matching the paper
+
+</Checklist>
+
+## The sheet you fill in
+
+Print this page, or print the PDF and use the last page. Write in pencil so a new school year does not mean a new plan, just an eraser. Review it when the clocks change. A plan from three addresses ago is a short story.
+
+<div class="plan">
+  <div class="plan-hd"><span>MB · Family comms plan</span><span>FG-06 · pen sheet</span></div>
+  <div class="plan-block">
+    <h3>Household</h3>
+    <div class="plan-row"><span class="plan-k">Name</span><span class="plan-line">&nbsp;</span></div>
+    <div class="plan-row"><span class="plan-k">Address</span><span class="plan-line">&nbsp;</span></div>
+    <div class="plan-row"><span class="plan-k">Filled in by</span><span class="plan-line">&nbsp;</span></div>
+    <div class="plan-row"><span class="plan-k">Review date</span><span class="plan-line">&nbsp;</span></div>
+  </div>
+  <div class="plan-block">
+    <h3>People and phones</h3>
+    <div class="plan-row"><span class="plan-k">Name / phone</span><span class="plan-line">&nbsp;</span></div>
+    <div class="plan-row"><span class="plan-k">Name / phone</span><span class="plan-line">&nbsp;</span></div>
+    <div class="plan-row"><span class="plan-k">Name / phone</span><span class="plan-line">&nbsp;</span></div>
+    <div class="plan-row"><span class="plan-k">Name / phone</span><span class="plan-line">&nbsp;</span></div>
+    <div class="plan-row"><span class="plan-k">Allergies / meds</span><span class="plan-line">&nbsp;</span></div>
+  </div>
+  <div class="plan-block">
+    <h3>Out-of-area contact</h3>
+    <p>Everyone texts this person: name, status, location, next move.</p>
+    <div class="plan-row"><span class="plan-k">Name</span><span class="plan-line">&nbsp;</span></div>
+    <div class="plan-row"><span class="plan-k">Phone</span><span class="plan-line">&nbsp;</span></div>
+    <div class="plan-row"><span class="plan-k">City</span><span class="plan-line">&nbsp;</span></div>
+  </div>
+  <div class="plan-block">
+    <h3>Meetup points</h3>
+    <div class="plan-row"><span class="plan-k">A · Near home</span><span class="plan-line">&nbsp;</span></div>
+    <div class="plan-row"><span class="plan-k">B · Neighborhood</span><span class="plan-line">&nbsp;</span></div>
+    <div class="plan-row"><span class="plan-k">C · Out of area</span><span class="plan-line">&nbsp;</span></div>
+    <div class="plan-row"><span class="plan-k">Wait, then move</span><span class="plan-line">&nbsp;</span></div>
+  </div>
+  <div class="plan-block">
+    <h3>Radio and shutoffs</h3>
+    <div class="plan-row"><span class="plan-k">NOAA channel</span><span class="plan-line">&nbsp;</span></div>
+    <div class="plan-row"><span class="plan-k">Family channel</span><span class="plan-line">&nbsp;</span></div>
+    <div class="plan-row"><span class="plan-k">Backup channel</span><span class="plan-line">&nbsp;</span></div>
+    <div class="plan-row"><span class="plan-k">Water shutoff</span><span class="plan-line">&nbsp;</span></div>
+    <div class="plan-row"><span class="plan-k">Gas / electric</span><span class="plan-line">&nbsp;</span></div>
+    <p class="plan-note">Text before you call. If home is unsafe, go to the meetup. FG-02 power · FG-04 warmth and the water valve · FG-05 first aid.</p>
+  </div>
+</div>

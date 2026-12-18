@@ -1,0 +1,163 @@
+---
+title: Power Outages and Backup Power
+subtitle: Generators, Cords, and What to Run First
+crumb: Backup Power
+guideId: FG-02
+wing: field-guides
+category: first-72-hours
+summary: Keep a generator outside and twenty feet from every opening, do the watt math before you plug in, and never backfeed the house with a homemade cord.
+copyrightProvenance: original
+sourceNote: Original Mental Bunker field guide and schematic. Generator placement and carbon monoxide cautions follow U.S. CDC and CPSC guidance on portable generators (outdoors only, at least 20 feet from doors, windows, and vents, never in a garage). Cord and load figures are planning math from volts times amps, with the cord’s printed rating in charge. Transfer-switch practice follows the ordinary electrical rule that a generator and the utility must be prevented from connecting at the same time. Portable-station sizing is arithmetic on the watt-hour label, with an allowance for inverter loss.
+revision: A
+updatedDate: 2026-12-18
+tools:
+  - Generator
+  - Heavy cord
+  - CO alarm
+timeEstimate: Plan ahead
+skill: Beginner
+people: Household
+specs:
+  - label: Setback
+    value: 20 ft minimum
+  - label: Usual cord
+    value: 12 AWG outdoor
+pdfFilename: fg-02-power-outages-and-backup-power.pdf
+---
+
+import Procedure from '../../components/Procedure.astro';
+import Step from '../../components/Step.astro';
+import Warning from '../../components/Warning.astro';
+import Caution from '../../components/Caution.astro';
+import Tip from '../../components/Tip.astro';
+import QuickRef from '../../components/QuickRef.astro';
+import Checklist from '../../components/Checklist.astro';
+import Schematic from '../../components/Schematic.astro';
+
+<p class="intro">A quiet house is mostly an inconvenience. A generator in the garage is how a power outage becomes a funeral. Put the machine outside, point the exhaust away, and spend the watts on the loads that actually matter tonight.</p>
+
+<Warning title="Carbon monoxide does not knock.">
+  Run a portable generator outdoors only, at least 20 feet from every door, window, and vent, with the exhaust pointed away from the house. Never in a garage, basement, crawlspace, porch, or shed, even with the door open. A cracked door still counts as indoors. Put a carbon monoxide alarm, with a battery backup, on every level where people sleep.
+</Warning>
+
+<Procedure id="PROC 01" title="Set the generator, then the loads">
+  <Step title="Place it before you start it.">Twenty feet from openings, dry ground, exhaust downwind of the house. Cool the machine before you add fuel.</Step>
+  <Step title="Confirm the alarm.">Test the carbon monoxide alarm. If you do not own one, this is the errand, ahead of a longer cord.</Step>
+  <Step title="Add the running watts.">Total everything that will be on at the same time. The generator’s running watts have to clear that sum.</Step>
+  <Step title="Respect the surge.">Motors want extra watts for a moment. Size for the biggest start, and don’t start two motors together.</Step>
+  <Step title="Feed the house the legal way.">A transfer switch or a listed interlock and an inlet, installed so the generator and the utility cannot meet. No male-to-male cord.</Step>
+</Procedure>
+
+<Schematic src="fg-02-generator-setback.svg" sheetId="FG-02-S1" title="Schematic · Fig. 1 · Setback and load budget" caption="Fig. 1 — Twenty feet from openings, exhaust pointed away, garage crossed out. The watt blocks are an example. Your nameplate wins." />
+
+## Where it sits
+
+Measure from the nearest opening, not from the middle of the yard because the middle looks responsible. Windows, dryer vents, soffit vents, and a pet door all count. Twenty feet is the minimum public-health figure, not a style choice. More distance is better when you have it. Point the muffler away from the house, and away from the neighbor’s windows too. You are a guest in their air.
+
+Keep the generator on dry ground. Do not run it in a puddle, and do not put a canopy over it in a way that traps exhaust. A little rain on an outdoor-rated machine is a smaller problem than a pocket of exhaust.
+
+Refuel only after it has cooled. Gas on a hot engine is how a helpful person becomes a burn patient. Store gasoline outside, in an approved can, away from the machine and from any flame. Propane cylinders stay upright and outdoors.
+
+<Caution title="The manual still outranks this sheet.">
+  If the generator’s own instructions want more than 20 feet, or a particular orientation, follow the manual. This page is the general rule for the day the booklet is in a drawer you cannot find.
+</Caution>
+
+## Cords and the watt math
+
+Watts are volts times amps. A common U.S. outlet is 120 volts. A 15-amp circuit times 120 volts is 1,800 watts, and that number is a ceiling. Loads that run for a long stretch should sit nearer 80 percent of the smallest rating in the chain: about 1,440 watts on a 15-amp cord. The chain is the generator outlet, the cord, and the plug on the appliance. The weakest one sets the limit. A thick cord does not promote a 15-amp plug to 20 amps.
+
+<QuickRef title="Cord gauge, short runs, 120 volts">
+
+<div class="table-scroll">
+<table class="data">
+  <caption>Planning figures. If the jacket prints a lower amp rating, believe the jacket. Stop if a cord or plug gets warm.</caption>
+  <thead>
+    <tr><th>Gauge</th><th>Fair continuous load</th><th>What it is for</th></tr>
+  </thead>
+  <tbody>
+    <tr><td>16 AWG</td><td>About 10 A · 1,200 W</td><td>Lamps and chargers. A short run only.</td></tr>
+    <tr><td>14 AWG</td><td>About 13 A · 1,500 W</td><td>One small appliance. Keep the run short.</td></tr>
+    <tr><td>12 AWG</td><td>About 15 A · 1,800 W</td><td>The usual outdoor generator cord.</td></tr>
+    <tr><td>10 AWG</td><td>Long 15 A runs, or a real 20 A outlet</td><td>Distance, or a heavier receptacle that is actually 20 A.</td></tr>
+  </tbody>
+</table>
+</div>
+
+</QuickRef>
+
+Use an outdoor-rated cord, fully uncoiled. A coiled cord under load is a heater that happens to be shaped like a cable. Longer runs waste voltage. Motors get hot and sulky when the voltage sags. If you need to cross the yard, go thicker before you go longer, and do not daisy-chain three light-duty cords into one optimistic snake.
+
+<Tip title="Read both nameplates.">
+  The appliance label lists running watts, and often a higher starting wattage. The generator label lists running watts and a surge number. You need both. A sticker that only says “7,000 watts” is usually advertising the surge.
+</Tip>
+
+Add running watts for whatever will be on together. Then check the start: the biggest motor’s starting watts, plus the running watts of the other things already on, has to fit under the generator’s surge rating. Start the fridge, let it settle, then start the next motor. Two surges at once are how a generator stalls and a compressor dies young.
+
+The bars on Fig. 1 are an illustration: 80 watts of medical gear, 150 watts of fridge while it runs, 40 watts of lights, 270 watts together. A real fridge often surges to several times its running watts for a second. Substitute your labels. If you do not know a number, look it up on the device before the outage, or leave that device off.
+
+## A transfer switch, not a suicide cord
+
+A male-to-male cord — a plug on both ends, jammed into the generator and into a wall outlet — is sometimes called a suicide cord, and the nickname is the most honest thing about it. It backfeeds the panel. It can energize the lines outside, which is a fine way to kill a lineworker who thought the street was dead. It can energize a neighbor’s house. It can start a fire in your panel. It is not a clever shortcut for people who are handy.
+
+The safe arrangement is a transfer switch, or a listed interlock on the breaker panel, plus an inlet box, installed so the generator breakers and the utility main cannot be on at the same time. That is electrician work. Do not invent a homemade interlock out of a bolt and a good feeling. Until that hardware exists, run extension cords from the generator to the few appliances you chose. Cords are clumsier than a whole-house feed. Clumsy and alive is the better pair.
+
+<Warning title="Do not backfeed.">
+  Never connect a generator to your wiring by plugging into a household outlet. Shut the main breaker only if you are using a proper transfer switch or interlock that was installed for this. Flipping the main and hoping is not that device.
+</Warning>
+
+## Portable stations and a little solar
+
+A lithium-iron-phosphate (LiFePO4) power station is a battery, an inverter, and a marketing department. The useful number is watt-hours on the side, trimmed for the fact that inversion is not free.
+
+<QuickRef title="Station sizing">
+
+- Usable watt-hours are about the labeled watt-hours times 0.85.
+- Hours of runtime are usable watt-hours divided by the load in watts.
+- A 1,000 Wh station is about 850 Wh you can spend. At 70 watts that is roughly 12 hours. At 1,500 watts it is well under an hour.
+- Solar in a day is about panel watts times full-sun hours times 0.75. Full sun is high, clear sun, not “it was light outside.”
+
+</QuickRef>
+
+A station will run a CPAP, a phone, a radio, and a lamp. It will not run a space heater, a well pump, and a microwave and still be a station in the morning. If the device can take a DC cable matched to the station, use that and skip the inverter. You keep more of the battery. The CPAP humidifier is often the greedy part. The machine’s power brick tells you the truth. The forum average does not.
+
+LiFePO4 handles repeated cycles better than the lead-acid bricks people used to call jump packs. It still cannot lend you watt-hours that were never in the case. Charge it before you need it. A station at 40 percent on a sunny forecast is a wish.
+
+Panels have to see the sun. A panel flat against a north eave in December is a decoration. Aim it, keep it out of the shade of one heroic tree, and expect clouds to cut the 0.75 factor further. Do the subtraction on paper once, on a normal Tuesday, and you will know whether solar is a refill or a morale object.
+
+## What gets the watts
+
+Order the loads by what fails when it stops, not by what is loudest about being unplugged.
+
+<Procedure id="PROC 02" title="Spend the watts in order">
+  <Step title="Medical gear first.">Oxygen, a pump, a CPAP, refrigerated medicine. Read the labels. Insulin should not be frozen, and the pharmacy label beats any number on this page.</Step>
+  <Step title="Then a way to hear and a way to see.">Phones, a weather radio, one lamp. Charging a phone draws little. Heating a room draws the generator.</Step>
+  <Step title="Then the fridge, if the outage will outlast it.">A closed fridge holds about four hours. A full freezer holds longer. Those clocks are FG-03. Don’t spend fuel to cool food that is still cold.</Step>
+  <Step title="Everything else waits.">A heater can eat a small generator alone. Decide that on purpose, from the watt label, with three feet of clearance and nobody treating it as a toy.</Step>
+</Procedure>
+
+<Tip title="Write the list while the lights work.">
+  Walk the house with a scrap of paper. Device, running watts, starting watts, whether it is medical. Tape the scrap inside the generator door. Future-you will not want to do arithmetic by flashlight.
+</Tip>
+
+<Checklist title="Before the next outage">
+
+- Carbon monoxide alarms with fresh batteries, on each sleeping level
+- Outdoor-rated 12 AWG cord, long enough and fully uncoiled in a test
+- Generator manual, and a note of the running watts and the surge
+- Fuel in an approved can, stored outside, with a plan to cool the machine before refueling
+- A transfer switch or listed interlock and inlet, if you intend to feed the panel
+- Nameplate watts for medical devices, the fridge, and anything with a motor
+- A charged power station, if you own one, and the DC cable for the CPAP if it has one
+
+</Checklist>
+
+## Ways to make a bad night worse
+
+- “Just for a minute” in the garage, because it is raining.
+- A suicide cord, because the inlet was expensive and the outage is now.
+- A 16 AWG lamp cord on a refrigerator, getting warmer and calling it fine.
+- Starting the well pump and the fridge in the same breath.
+- Skipping the carbon monoxide alarm because you will “only be outside.” Exhaust drifts. People sleep.
+- Spending the whole tank on a heater while the medicine fridge quietly becomes a cupboard.
+
+When the utility returns, shut the generator down, let it cool, and put the fuel away. The point of the machine is the outage. It does not need a personality the rest of the year.

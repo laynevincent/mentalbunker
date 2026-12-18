@@ -1,0 +1,16 @@
+---
+interface Props {
+  title: string;
+}
+const { title } = Astro.props;
+---
+
+<section class="quickref">
+  <div class="blk-h">
+    <span class="n">Quick Ref</span>
+    <h3>{title}</h3>
+  </div>
+  <div class="quickref-body">
+    <slot />
+  </div>
+</section>
