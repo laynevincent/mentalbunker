@@ -1,24 +1,24 @@
 {
   "fg-01-emergency-water-purification.pdf": {
-    "bytes": 66367,
+    "bytes": 66368,
     "pages": 5,
     "guideId": "FG-01",
     "title": "Emergency Water Purification"
   },
   "fg-02-power-outages-and-backup-power.pdf": {
-    "bytes": 61996,
+    "bytes": 62007,
     "pages": 5,
     "guideId": "FG-02",
     "title": "Power Outages and Backup Power"
   },
   "fg-03-zero-power-food-and-cooking.pdf": {
-    "bytes": 56048,
+    "bytes": 56050,
     "pages": 5,
     "guideId": "FG-03",
     "title": "Zero-Power Food and Cooking"
   },
   "fg-04-staying-warm-or-cool-without-the-grid.pdf": {
-    "bytes": 53383,
+    "bytes": 53382,
     "pages": 5,
     "guideId": "FG-04",
     "title": "Staying Warm or Cool Without the Grid"
@@ -30,15 +30,39 @@
     "title": "Everyday and Field First Aid"
   },
   "fg-06-off-grid-comms-and-family-plan.pdf": {
-    "bytes": 60659,
+    "bytes": 60663,
     "pages": 6,
     "guideId": "FG-06",
     "title": "Off-Grid Comms and a Family Plan"
   },
   "v-01-declaration-and-constitution.pdf": {
-    "bytes": 104552,
+    "bytes": 104556,
     "pages": 24,
     "guideId": "V-01",
     "title": "The Declaration of Independence & U.S. Constitution"
+  },
+  "v-02-usda-home-canning-guide.pdf": {
+    "bytes": 62342,
+    "pages": 7,
+    "guideId": "V-02",
+    "title": "USDA Complete Guide to Home Canning"
+  },
+  "v-03-us-army-survival-manual-fm-21-76.pdf": {
+    "bytes": 57043,
+    "pages": 6,
+    "guideId": "V-03",
+    "title": "U.S. Army Survival Manual (FM 21-76)"
+  },
+  "v-04-us-army-first-aid-fm-4-25-11.pdf": {
+    "bytes": 55180,
+    "pages": 6,
+    "guideId": "V-04",
+    "title": "U.S. Army First Aid (FM 4-25.11)"
+  },
+  "v-05-the-art-of-war-sun-tzu.pdf": {
+    "bytes": 101164,
+    "pages": 22,
+    "guideId": "V-05",
+    "title": "The Art of War"
   }
 }

@@ -35,6 +35,9 @@ jobs:
 
       - name: Build
         run: npm run build
+        env:
+          PUBLIC_PDF_BASE_URL: https://downloads.mentalbunker.com/pdfs
+          PUBLIC_ARCHIVE_URL: https://downloads.mentalbunker.com/archives/mental-bunker-whole-bunker-latest.zip
 
       - name: Decide whether to deploy
         id: deploy

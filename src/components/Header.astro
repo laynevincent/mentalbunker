@@ -1,5 +1,8 @@
 ---
 import { nav } from '../data/taxonomy';
+import { archiveManifest } from '../lib/archive';
+
+const archive = archiveManifest();
 
 const path = Astro.url.pathname.replace(/\/$/, '') || '/';
 function current(href: string): 'page' | undefined {
@@ -35,13 +38,13 @@ function current(href: string): 'page' | undefined {
       }
       <a class="archive-pill archive-mobile" href="/archive">
         <span class="dot" aria-hidden="true"></span>
-        <span class="t"><b>Offline whole-bunker archive</b><span>Planned · Web + PDF bundle</span></span>
+        <span class="t"><b>Download the whole bunker</b><span>{archive.pdfCount} PDFs · one ZIP</span></span>
       </a>
     </nav>
     <div class="top-spacer"></div>
     <a class="archive-pill" href="/archive">
       <span class="dot" aria-hidden="true"></span>
-      <span class="t"><b>Offline whole-bunker archive</b><span>Planned · Web + PDF bundle</span></span>
+      <span class="t"><b>Download the whole bunker</b><span>{archive.pdfCount} PDFs · one ZIP</span></span>
     </a>
   </div>
 </header>

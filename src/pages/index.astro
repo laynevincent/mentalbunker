@@ -1,6 +1,7 @@
 ---
 import Base from '../layouts/Base.astro';
 import WingCatalog from '../components/WingCatalog.astro';
+import BunkerCallout from '../components/BunkerCallout.astro';
 import Schematic from '../components/Schematic.astro';
 import PdfButton from '../components/PdfButton.astro';
 import { allGuides, guideHref } from '../lib/guides';
@@ -68,6 +69,8 @@ const indexRows = [
         </aside>
       </div>
     </section>
+
+    <BunkerCallout compact />
 
     <div class="wrap catalog">
       <WingCatalog wing="field-guides" />

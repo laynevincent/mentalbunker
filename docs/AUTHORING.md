@@ -148,7 +148,15 @@ On Debian or Ubuntu the libraries are:
 sudo apt-get install -y libpango-1.0-0 libpangoft2-1.0-0 libharfbuzz0b libcairo2 libgdk-pixbuf-2.0-0 libffi-dev shared-mime-info
 ```
 
-Check a render before you commit. `pdftoppm -png -r 120 public/pdfs/your-file.pdf /tmp/sheet` and look at every page: no clipped drawing, no heading stranded at the bottom, no callout sliced in half. US Letter, half-inch-class margins, running header, “Page X of Y”.
+Check a render before you commit. `pdftoppm -png -r 120 public/pdfs/your-file.pdf /tmp/sheet` and look at every page: no clipped drawing, no heading stranded at the bottom, no callout sliced in half. US Letter, half-inch-class margins, running header, “Page X of Y”. The running footer carries the guide id and the provenance label. The source note is repeated at the end of the PDF.
+
+After the PDFs change, rebuild the offline bundle and commit the summary (not the ZIP):
+
+```bash
+npm run build:archive
+```
+
+That writes `dist-archive/mental-bunker-whole-bunker-latest.zip` (gitignored), `dist-archive/manifest.json` (the R2 bucket manifest), and `src/data/archive-manifest.json` (counts, sizes, and SHA-256 for the site). The homepage banner and `/archive` read the committed summary. They do not fetch the ZIP to learn how big it is.
 
 [`.github/workflows/print-pdfs.yml`](../.github/workflows/print-pdfs.yml) rebuilds the PDFs on demand and uploads an artifact. It does not commit them.
 
