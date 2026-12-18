@@ -1,0 +1,101 @@
+<svg viewBox="0 0 720 540" xmlns="http://www.w3.org/2000/svg" font-family="IBM Plex Mono, monospace">
+  <title>Small off-grid array, charge controller, fused bus, battery, and inverter</title>
+  <defs>
+    <marker id="fg21-arrow" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse">
+      <path d="M0 0 L10 5 L0 10 z" fill="#1C2329"/>
+    </marker>
+    <marker id="fg21-steel" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse">
+      <path d="M0 0 L10 5 L0 10 z" fill="#245682"/>
+    </marker>
+  </defs>
+
+  <rect x="548" y="12" width="156" height="46" fill="#FFFFFF" stroke="#1C2329" stroke-width="1.5"/>
+  <path d="M548 34 H704 M636 34 V58" stroke="#1C2329" stroke-width="1"/>
+  <text x="558" y="28" font-size="11" fill="#1C2329">MB · SOLAR</text>
+  <text x="558" y="50" font-size="10" fill="#4B5560">SCALE NTS</text>
+  <text x="646" y="50" font-size="10" fill="#4B5560">REV A</text>
+  <text x="24" y="28" font-size="12" fill="#245682">FIG. 1 · 12 V OR 24 V BANK · EXAMPLE</text>
+
+  <rect x="20" y="68" width="78" height="52" fill="#FFFFFF" stroke="#1C2329" stroke-width="1.8"/>
+  <text x="59" y="90" text-anchor="middle" font-size="12" fill="#1C2329">PV</text>
+  <text x="59" y="106" text-anchor="middle" font-size="10" fill="#4B5560">STRING</text>
+  <path d="M98 94 H128" fill="none" stroke="#1C2329" stroke-width="1.8" marker-end="url(#fg21-arrow)"/>
+
+  <rect x="128" y="76" width="78" height="36" fill="#FFFFFF" stroke="#245682" stroke-width="1.6"/>
+  <text x="167" y="98" text-anchor="middle" font-size="10" fill="#245682">PV SWITCH</text>
+  <path d="M206 94 H236" fill="none" stroke="#1C2329" stroke-width="1.8" marker-end="url(#fg21-arrow)"/>
+
+  <rect x="236" y="68" width="100" height="52" fill="#E4ECF3" stroke="#245682" stroke-width="1.8"/>
+  <text x="286" y="90" text-anchor="middle" font-size="12" fill="#245682">MPPT</text>
+  <text x="286" y="106" text-anchor="middle" font-size="10" fill="#1C2329">PV IN · BATT OUT</text>
+
+  <path d="M336 82 H366" fill="none" stroke="#1C2329" stroke-width="2"/>
+  <rect x="366" y="72" width="22" height="18" fill="#FEF3E0" stroke="#D97706" stroke-width="1.4"/>
+  <text x="377" y="85" text-anchor="middle" font-size="10" fill="#D97706">F</text>
+  <path d="M388 82 H430" fill="none" stroke="#1C2329" stroke-width="2"/>
+  <text x="408" y="68" text-anchor="middle" font-size="10" fill="#1C2329">POSITIVE</text>
+
+  <path d="M336 108 H430" fill="none" stroke="#245682" stroke-width="2"/>
+  <text x="248" y="154" font-size="10" fill="#245682">NEGATIVE</text>
+
+  <rect x="430" y="68" width="14" height="78" fill="#1C2329"/>
+  <rect x="456" y="68" width="14" height="78" fill="#245682"/>
+  <text x="437" y="162" text-anchor="middle" font-size="10" fill="#1C2329">+ BUS</text>
+  <text x="463" y="162" text-anchor="middle" font-size="10" fill="#245682">− BUS</text>
+
+  <path d="M444 88 H478" fill="none" stroke="#1C2329" stroke-width="2"/>
+  <rect x="478" y="78" width="22" height="18" fill="#FEF3E0" stroke="#D97706" stroke-width="1.4"/>
+  <text x="489" y="91" text-anchor="middle" font-size="10" fill="#D97706">F</text>
+  <path d="M500 88 H528" fill="none" stroke="#1C2329" stroke-width="2"/>
+  <rect x="528" y="70" width="86" height="44" fill="#FFFFFF" stroke="#1C2329" stroke-width="1.8"/>
+  <text x="571" y="90" text-anchor="middle" font-size="12" fill="#1C2329">BATTERY</text>
+  <text x="571" y="104" text-anchor="middle" font-size="9" fill="#4B5560">FUSE AT THE POST</text>
+  <path d="M470 128 H571 V114" fill="none" stroke="#245682" stroke-width="2"/>
+
+  <path d="M437 146 V196" fill="none" stroke="#1C2329" stroke-width="2"/>
+  <rect x="426" y="196" width="22" height="18" fill="#FEF3E0" stroke="#D97706" stroke-width="1.4"/>
+  <text x="437" y="209" text-anchor="middle" font-size="10" fill="#D97706">F</text>
+  <path d="M437 214 V236" fill="none" stroke="#1C2329" stroke-width="2"/>
+  <rect x="360" y="236" width="200" height="40" fill="#FFFFFF" stroke="#1C2329" stroke-width="1.8"/>
+  <text x="460" y="252" text-anchor="middle" font-size="12" fill="#1C2329">PURE SINE INVERTER</text>
+  <text x="460" y="266" text-anchor="middle" font-size="10" fill="#4B5560">AC LOADS · SEE FG-02</text>
+  <path d="M470 138 H688 V272 H560" fill="none" stroke="#245682" stroke-width="1.6"/>
+  <text x="575" y="188" font-size="10" fill="#245682">− TO INVERTER</text>
+
+  <text x="24" y="188" font-size="11" fill="#D97706">FUSE EVERY POSITIVE</text>
+  <text x="24" y="204" font-size="11" fill="#D97706">AT THE BATTERY END.</text>
+  <text x="24" y="224" font-size="10" fill="#4B5560">THE FUSE PROTECTS THE WIRE.</text>
+  <text x="24" y="240" font-size="10" fill="#4B5560">PWM ONLY IF PANEL Vmp</text>
+  <text x="24" y="254" font-size="10" fill="#4B5560">SITS NEAR THE BANK.</text>
+  <text x="24" y="272" font-size="10" fill="#245682">GROUND THE FRAMES.</text>
+
+  <rect x="20" y="292" width="220" height="112" fill="#FFFFFF" stroke="#1C2329" stroke-width="1.3"/>
+  <text x="32" y="310" font-size="11" fill="#245682">PANELS</text>
+  <text x="32" y="330" font-size="10" fill="#1C2329">SERIES: + TO − · VOLTS ADD</text>
+  <text x="32" y="346" font-size="10" fill="#1C2329">MPPT LIKES THE HIGHER VOLTAGE</text>
+  <text x="32" y="366" font-size="10" fill="#1C2329">PARALLEL: AMPS ADD</text>
+  <text x="32" y="382" font-size="10" fill="#4B5560">COLD Voc MUST FIT THE CONTROLLER</text>
+  <text x="32" y="396" font-size="10" fill="#4B5560">FUSE EACH PARALLEL STRING</text>
+
+  <rect x="250" y="292" width="220" height="112" fill="#FFFFFF" stroke="#1C2329" stroke-width="1.3"/>
+  <text x="262" y="310" font-size="11" fill="#245682">BATTERIES · SAME AGE, SAME TYPE</text>
+  <text x="262" y="330" font-size="10" fill="#1C2329">SERIES: VOLTS ADD · Ah STAYS</text>
+  <text x="262" y="346" font-size="10" fill="#1C2329">PARALLEL: Ah ADDS · VOLTS STAY</text>
+  <text x="262" y="366" font-size="10" fill="#1C2329">EQUAL CABLE LENGTHS IN PARALLEL</text>
+  <text x="262" y="386" font-size="10" fill="#4B5560">12 V × 100 Ah = 1,200 Wh</text>
+  <text x="262" y="400" font-size="10" fill="#4B5560">TWO IN SERIES = 24 V × 100 Ah</text>
+
+  <rect x="480" y="292" width="220" height="112" fill="#FEF3E0" stroke="#D97706" stroke-width="1.6"/>
+  <text x="492" y="312" font-size="11" fill="#D97706">LiFePO4</text>
+  <text x="492" y="332" font-size="11" fill="#1C2329">NO CHARGE BELOW 32°F</text>
+  <text x="492" y="352" font-size="10" fill="#1C2329">NO EQUALIZE. EVER.</text>
+  <text x="492" y="372" font-size="10" fill="#4B5560">FLOODED: VENT. WATER AFTER.</text>
+  <text x="492" y="388" font-size="10" fill="#4B5560">AGM: DO NOT EQUALIZE.</text>
+
+  <rect x="20" y="416" width="680" height="108" fill="#FFFFFF" stroke="#1C2329" stroke-width="1.3"/>
+  <text x="32" y="436" font-size="11" fill="#245682">WATT-HOURS · PLANNING, NOT A NAMEPLATE</text>
+  <text x="32" y="458" font-size="12" fill="#1C2329">WATTS = VOLTS × AMPS · WATT-HOURS = WATTS × HOURS</text>
+  <text x="32" y="478" font-size="11" fill="#1C2329">BATTERY WH AFTER THE INVERTER ≈ APPLIANCE WH ÷ 0.85</text>
+  <text x="32" y="498" font-size="11" fill="#1C2329">USABLE: ABOUT HALF OF LEAD-ACID · ABOUT 80% OF LiFePO4</text>
+  <text x="32" y="514" font-size="10" fill="#4B5560">CONNECT BATTERY FIRST, PANELS SECOND. THE CONTROLLER SHEET WINS IF IT DISAGREES.</text>
+</svg>

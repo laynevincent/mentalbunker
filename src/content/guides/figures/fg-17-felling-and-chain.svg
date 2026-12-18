@@ -1,0 +1,98 @@
+<svg viewBox="0 0 720 520" xmlns="http://www.w3.org/2000/svg" font-family="IBM Plex Mono, monospace">
+  <title>Felling notch, escape paths, kickback zone, and cutter filing</title>
+  <defs>
+    <marker id="fg17-arrow" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse">
+      <path d="M0 0 L10 5 L0 10 z" fill="#1C2329"/>
+    </marker>
+    <marker id="fg17-steel" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse">
+      <path d="M0 0 L10 5 L0 10 z" fill="#245682"/>
+    </marker>
+    <marker id="fg17-amber" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse">
+      <path d="M0 0 L10 5 L0 10 z" fill="#D97706"/>
+    </marker>
+  </defs>
+
+  <rect x="548" y="14" width="156" height="46" fill="#FFFFFF" stroke="#1C2329" stroke-width="1.5"/>
+  <path d="M548 36 H704 M636 36 V60" stroke="#1C2329" stroke-width="1"/>
+  <text x="558" y="30" font-size="11" fill="#1C2329">MB · WOODCRAFT</text>
+  <text x="558" y="52" font-size="10" fill="#4B5560">SCALE NTS</text>
+  <text x="646" y="52" font-size="10" fill="#4B5560">REV A</text>
+
+  <text x="24" y="32" font-size="12" fill="#245682">FIG. 1 · NOTCH, ESCAPE, AND THE BAR</text>
+
+  <path d="M88 52 H208 V252 H88 V214 L132 214 L88 104 V52 Z" fill="#FFFFFF" stroke="#1C2329" stroke-width="2"/>
+  <path d="M208 196 H146" fill="none" stroke="#1C2329" stroke-width="2.4"/>
+  <rect x="132" y="196" width="14" height="18" fill="#FEF3E0" stroke="#D97706" stroke-width="1.6"/>
+  <path d="M88 252 H230" stroke="#1C2329" stroke-width="1.6"/>
+  <path d="M48 78 H78" fill="none" stroke="#1C2329" stroke-width="1.6" marker-end="url(#fg17-arrow)"/>
+  <text x="24" y="70" font-size="11" fill="#1C2329">FALL</text>
+
+  <text x="24" y="128" font-size="11" fill="#245682">OPEN-FACE</text>
+  <text x="24" y="144" font-size="11" fill="#245682">NOTCH ~70°</text>
+  <path d="M78 136 H88" stroke="#245682" stroke-width="1.2"/>
+
+  <text x="220" y="188" font-size="11" fill="#1C2329">BACK CUT</text>
+  <text x="220" y="204" font-size="11" fill="#D97706">1–2 IN ABOVE</text>
+  <text x="220" y="220" font-size="11" fill="#1C2329">HINGE ~10%</text>
+  <path d="M214 196 V214" stroke="#D97706" stroke-width="1.3"/>
+  <path d="M210 196 H218 M210 214 H218" stroke="#D97706" stroke-width="1.3"/>
+
+  <text x="148" y="242" text-anchor="middle" font-size="11" fill="#4B5560">DEPTH ~1/3</text>
+  <text x="148" y="272" text-anchor="middle" font-size="11" fill="#1C2329">STUMP DETAIL</text>
+
+  <circle cx="430" cy="148" r="28" fill="#FFFFFF" stroke="#1C2329" stroke-width="2"/>
+  <text x="430" y="152" text-anchor="middle" font-size="11" fill="#1C2329">TREE</text>
+  <path d="M430 116 V70" fill="none" stroke="#1C2329" stroke-width="1.8" marker-end="url(#fg17-arrow)"/>
+  <text x="444" y="86" font-size="11" fill="#1C2329">INTENDED FALL</text>
+
+  <circle cx="430" cy="214" r="8" fill="#D97706" stroke="#1C2329" stroke-width="1.2"/>
+  <text x="444" y="218" font-size="11" fill="#1C2329">YOU</text>
+
+  <path d="M430 228 V286" fill="none" stroke="#D97706" stroke-width="1.6" stroke-dasharray="5 4"/>
+  <path d="M418 274 L442 298 M442 274 L418 298" stroke="#D97706" stroke-width="1.8"/>
+  <text x="448" y="276" font-size="11" fill="#D97706">NOT STRAIGHT</text>
+  <text x="448" y="290" font-size="11" fill="#D97706">BACK</text>
+
+  <path d="M414 206 L330 292" fill="none" stroke="#245682" stroke-width="2.2" marker-end="url(#fg17-steel)"/>
+  <path d="M446 206 L530 292" fill="none" stroke="#245682" stroke-width="2.2" marker-end="url(#fg17-steel)"/>
+  <text x="318" y="286" font-size="11" fill="#245682">45° PATH</text>
+  <text x="492" y="270" font-size="11" fill="#245682">45° PATH</text>
+  <text x="430" y="318" text-anchor="middle" font-size="11" fill="#1C2329">CLEAR BOTH PATHS BEFORE THE FIRST CUT</text>
+
+  <path d="M24 338 H696" stroke="#1C2329" stroke-width="1.2"/>
+
+  <text x="24" y="360" font-size="12" fill="#245682">BAR NOSE · KICKBACK ZONE</text>
+
+  <circle cx="168" cy="412" r="22" fill="#FFFFFF" stroke="#1C2329" stroke-width="2"/>
+  <path d="M168 412 L168 390 A22 22 0 0 1 190 412 Z" fill="#D97706" stroke="#D97706" stroke-width="1"/>
+  <rect x="36" y="394" width="132" height="36" fill="#FFFFFF" stroke="#1C2329" stroke-width="2"/>
+  <path d="M52 388 H150" fill="none" stroke="#1C2329" stroke-width="1.4" marker-end="url(#fg17-arrow)"/>
+  <path d="M150 438 H52" fill="none" stroke="#1C2329" stroke-width="1.4" marker-end="url(#fg17-arrow)"/>
+  <text x="36" y="384" font-size="10" fill="#4B5560">CHAIN TO THE TIP</text>
+  <text x="36" y="456" font-size="10" fill="#4B5560">CHAIN RETURNS</text>
+  <path d="M188 392 C210 360, 150 348, 112 362" fill="none" stroke="#D97706" stroke-width="1.6" marker-end="url(#fg17-amber)"/>
+  <text x="196" y="386" font-size="11" fill="#D97706">KICKS UP</text>
+  <text x="196" y="402" font-size="11" fill="#D97706">AND BACK</text>
+  <text x="36" y="478" font-size="11" fill="#1C2329">UPPER QUARTER OF THE NOSE</text>
+  <text x="36" y="496" font-size="11" fill="#4B5560">KEEP THE TIP OUT OF THE CUT</text>
+
+  <rect x="360" y="352" width="336" height="72" fill="#FFFFFF" stroke="#1C2329" stroke-width="1.4"/>
+  <text x="372" y="370" font-size="11" fill="#245682">TOP VIEW · INSIDE TO OUTSIDE</text>
+  <path d="M380 400 H530" stroke="#1C2329" stroke-width="1.6" marker-end="url(#fg17-arrow)"/>
+  <text x="536" y="404" font-size="10" fill="#4B5560">CHAIN</text>
+  <path d="M430 388 V412" stroke="#4B5560" stroke-width="1.2" stroke-dasharray="3 2"/>
+  <path d="M430 412 L468 386" stroke="#245682" stroke-width="2.4" marker-end="url(#fg17-steel)"/>
+  <path d="M430 412 A16 16 0 0 1 444 400" fill="none" stroke="#D97706" stroke-width="1.4"/>
+  <text x="448" y="408" font-size="10" fill="#D97706">25°–30°</text>
+  <text x="684" y="370" text-anchor="end" font-size="10" fill="#4B5560">STAMP WINS</text>
+
+  <rect x="360" y="434" width="336" height="72" fill="#FFFFFF" stroke="#1C2329" stroke-width="1.4"/>
+  <text x="372" y="452" font-size="11" fill="#245682">SIDE VIEW · RAKER ~0.025 IN LOWER</text>
+  <rect x="400" y="478" width="28" height="18" fill="#FFFFFF" stroke="#1C2329" stroke-width="1.6"/>
+  <text x="414" y="474" text-anchor="middle" font-size="9" fill="#4B5560">RAKER</text>
+  <path d="M460 466 H540 V496 H500 V478 H460 Z" fill="#FFFFFF" stroke="#1C2329" stroke-width="1.6"/>
+  <text x="500" y="462" text-anchor="middle" font-size="9" fill="#4B5560">CUTTER</text>
+  <path d="M560 466 V484" stroke="#D97706" stroke-width="1.3"/>
+  <path d="M556 466 H564 M556 484 H564" stroke="#D97706" stroke-width="1.3"/>
+  <text x="570" y="478" font-size="10" fill="#D97706">0.025 IN</text>
+</svg>

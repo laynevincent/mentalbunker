@@ -1,12 +1,12 @@
 {
   "version": "2026-12-18",
   "buildDate": "2026-12-18",
-  "fieldGuideCount": 16,
+  "fieldGuideCount": 21,
   "vaultCount": 5,
-  "pdfCount": 21,
-  "totalPdfBytes": 1362376,
-  "zipBytes": 1280905,
-  "zipSha256": "758c8501e7a2596c888c61513af3122734c72f7be2b5c1e930915940ec1de22e",
+  "pdfCount": 26,
+  "totalPdfBytes": 1664617,
+  "zipBytes": 1566368,
+  "zipSha256": "a2ef150905731673d947d57e926e571491a2d1cc019640ee3b3d317f37e30f56",
   "files": [
     {
       "guideId": "FG-01",
@@ -151,6 +151,51 @@
       "bytes": 61629,
       "pages": 5,
       "sha256": "eb48cfba98b3762419d3d27948ee5555049f85d676701c05ae14d0bed66d15d6"
+    },
+    {
+      "guideId": "FG-17",
+      "wing": "field-guides",
+      "title": "Chainsaws, Axes & Hand-Tool Woodcraft",
+      "filename": "fg-17-chainsaws-axes-and-hand-tool-woodcraft.pdf",
+      "bytes": 57653,
+      "pages": 5,
+      "sha256": "0df4d6ad84261f8500a63cea96c3e90c4f290d555b89dfa918f50b8cdd77e7ae"
+    },
+    {
+      "guideId": "FG-18",
+      "wing": "field-guides",
+      "title": "Essential Knots, Lashings & Rigging",
+      "filename": "fg-18-essential-knots-lashings-and-rigging.pdf",
+      "bytes": 58568,
+      "pages": 5,
+      "sha256": "585db6d5358f5c0feb97f17dacb4dbb637de3cebb816fea39c18c22514251d60"
+    },
+    {
+      "guideId": "FG-19",
+      "wing": "field-guides",
+      "title": "Basic Home Plumbing & Electrical Repairs",
+      "filename": "fg-19-basic-home-plumbing-and-electrical-repairs.pdf",
+      "bytes": 61783,
+      "pages": 6,
+      "sha256": "1b8a9378f546636a97f06d5ba40e34c634ed839dc286555aef1209a7554acf12"
+    },
+    {
+      "guideId": "FG-20",
+      "wing": "field-guides",
+      "title": "Sewing, Gear Repair & Mechanical Sewing Machines",
+      "filename": "fg-20-sewing-gear-repair-and-mechanical-sewing-machines.pdf",
+      "bytes": 56733,
+      "pages": 5,
+      "sha256": "f990bd0fbc941d9ec8452e8fd65874969f49d02426bac300339720709508e428"
+    },
+    {
+      "guideId": "FG-21",
+      "wing": "field-guides",
+      "title": "DIY Solar & Off-Grid Battery Banks",
+      "filename": "fg-21-diy-solar-and-off-grid-battery-banks.pdf",
+      "bytes": 67504,
+      "pages": 6,
+      "sha256": "3284860c77db721fc3b54ff0bf79adddd0bd80fdf1f0750edbefc894b4f9aba6"
     },
     {
       "guideId": "V-01",

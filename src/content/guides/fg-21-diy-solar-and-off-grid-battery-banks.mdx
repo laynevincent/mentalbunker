@@ -1,0 +1,173 @@
+---
+title: "DIY Solar & Off-Grid Battery Banks"
+subtitle: "Watt-Hours, a Fuse at the Post, and No Frozen Lithium"
+crumb: Solar Banks
+printLabel: "FG-21  ·  Solar"
+guideId: FG-21
+wing: field-guides
+category: power-comms
+summary: "Size a small off-grid bank in watt-hours, choose LiFePO4 or lead-acid on purpose, and wire panels and batteries series or parallel without guessing. Fuse every positive lead at the battery, and do not charge lithium iron phosphate below 32°F."
+copyrightProvenance: original
+sourceNote: >
+  Original Mental Bunker field guide and schematic. Watt-hours are volts times amp-hours, and the inverter allowance is ordinary conversion loss. Charge-voltage bands are room-temperature planning ranges from the usual spreads on each chemistry; the card on your battery overrides this page. The 32°F charging limit is a lithium-iron-phosphate cell limit. Wire-drop figures use standard copper resistance for a 3 percent drop on 12 volts. Fuse-at-the-source placement is ordinary DC practice: every positive conductor is protected at the battery. Generator placement, cords, and the ban on backfeeding are FG-02. This sheet is not a branded inverter manual and not a permit.
+revision: A
+updatedDate: 2026-12-18
+tools:
+  - Meter
+  - Fuses
+  - Controller
+timeEstimate: Plan first
+skill: Intermediate
+people: Household
+specs:
+  - label: LiFePO4 charge
+    value: Above 32°F
+  - label: Fuse
+    value: At the battery
+pdfFilename: fg-21-diy-solar-and-off-grid-battery-banks.pdf
+---
+
+import Procedure from '../../components/Procedure.astro';
+import Step from '../../components/Step.astro';
+import Warning from '../../components/Warning.astro';
+import Caution from '../../components/Caution.astro';
+import Tip from '../../components/Tip.astro';
+import QuickRef from '../../components/QuickRef.astro';
+import Checklist from '../../components/Checklist.astro';
+import Schematic from '../../components/Schematic.astro';
+
+<p class="intro">A battery does not care what you meant to run. It cares about watt-hours, and a wrench across the posts does not care that you were almost done. Do the budget on paper, fuse the wire that leaves the positive post, and pick a chemistry you are willing to water, ventilate, or keep above freezing. Where a generator sits, and why you never backfeed the house, is <a href="/guides/fg-02-power-outages-and-backup-power">FG-02</a>. This page is the panels and the bank.</p>
+
+<Warning title="A battery will weld a wrench, and cold lithium will not forgive a charge.">
+  The positive post and a path back to the negative is a dead short with enough current to melt metal. Fuse every positive conductor within a few inches of the battery, with a DC-rated fuse sized to that wire. One wrench at a time. No jewelry. Flooded lead-acid vents hydrogen while it charges. Vent it, and keep sparks off the caps. Lithium iron phosphate must not be charged at or below 32°F. The damage is plating inside the cell, and it is quiet. If the battery’s own switch blocks a cold charge, do not bypass it.
+</Warning>
+
+<Schematic src="fg-21-solar-bank.svg" sheetId="FG-21-S1" title="Schematic · Fig. 1 · Array, controller, bus, battery" caption="Fig. 1 — A small 12- or 24-volt example. Panels through a disconnect into an MPPT, then a fuse, then the positive bus. Every positive lead that leaves the battery is fused at the battery end. The inverter is pure sine. Series panels add voltage for the MPPT. Parallel panels add current. Cold open-circuit voltage has to fit the controller. LiFePO4 gets no charge below 32°F and no equalize. Connect the battery before the panels unless the controller says otherwise." />
+
+## The budget, which is just arithmetic
+
+Watts are volts times amps. Watt-hours are watts times hours. A 10-watt lamp for 4 hours is 40 watt-hours. Add the day. An inverter is not free: divide the appliance total by about 0.85 to see what the battery has to give up. A DC load that can run straight from the bank skips that tax. Use it when the device allows.
+
+A worked day, marked as an example and not as your house:
+
+- Lamp, 10 W for 4 hours: 40 Wh
+- Phones, a radio, a router: 30 Wh
+- Laptop, 45 W for 2 hours: 90 Wh
+- A small efficient fridge: call it 700 Wh until you measure it. The guess is the dangerous number.
+- Appliances together: about 860 Wh. From the battery, through an inverter: about 860 ÷ 0.85, near 1,010 Wh.
+
+A 12-volt, 100-amp-hour battery holds 1,200 Wh on the label. Lead-acid, planned at half, gives you about 600 Wh you should spend. That fridge day does not fit. Lithium iron phosphate, planned at about 80 percent, gives you about 960 Wh from that same 1,200. One modest day, and nothing left for a cloudy tomorrow. Two of those batteries, series or parallel, hold 2,400 Wh. Series makes 24 volts at 100 amp-hours. Parallel makes 12 volts at 200 amp-hours. The energy is the same. The current is not, and the wire cares.
+
+Panels refill what the sky allows. Full-sun hours are high, clear sun, not “it was daytime.” A 400-watt array times 3 winter hours times about 0.75 for heat, dust, and the controller is about 900 Wh. That does not refill a 1,010 Wh day. The same array in a 5-hour summer month is about 1,500 Wh. Size the gray month you actually live in.
+
+<Procedure id="PROC 01" title="Size the bank before you buy the box">
+  <Step title="List the loads in watts and hours.">Nameplate or a plug-in meter. A fridge’s running watts are not its daily watt-hours. It cycles.</Step>
+  <Step title="Add the inverter tax.">Divide AC watt-hours by about 0.85. Leave DC loads alone if they never see the inverter.</Step>
+  <Step title="Pick a depth of discharge on purpose.">About half for flooded or AGM. About 80 percent for LiFePO4. The card can be kinder or stricter.</Step>
+  <Step title="Give yourself a dull day.">One day of battery with no sun is a minimum for a shed. Two is how a long cloud stops being a crisis.</Step>
+  <Step title="Size the array for that month.">Panel watts times full-sun hours times about 0.75. If it cannot refill the day, it is a helper, not a supply.</Step>
+</Procedure>
+
+## Three chemistries, three personalities
+
+**Flooded lead-acid** is the old workhorse. You can see the electrolyte, you add distilled water after a charge, and you ventilate because charging makes hydrogen. It wants an occasional equalize if the maker says so, and it hates living half-discharged. Plan to use about half the label.
+
+**AGM** is lead-acid that does not want to be watered and does not want a flooded equalize. Overcharge dries it out. Same planning depth, about half. It still is not a living-room pet while it charges hard. Give it air.
+
+**LiFePO4** takes a deeper cycle, holds voltage flatter, and weighs less. It wants its own charge profile. Equalize will hurt it. A float it did not ask for will hurt it. And it must not be charged at or below 32°F, even if the sun is doing its best. Discharging in the cold is more forgiving and still costs you capacity. Keep the bank where it can stay warm, or give it a heater the maker approves, and let the battery’s low-temperature cutoff do its job.
+
+<QuickRef title="12-volt charge bands, room temperature">
+
+<div class="table-scroll">
+<table class="data">
+  <caption>Planning ranges. Double them for 24 volts. The battery card and the controller profile have to match each other.</caption>
+  <thead>
+    <tr><th>Bank</th><th>Absorb</th><th>Float</th><th>Use about</th></tr>
+  </thead>
+  <tbody>
+    <tr><td>Flooded</td><td>14.4–14.8 V</td><td>13.2–13.6 V</td><td>Half. Equalize only if it asks, and vent.</td></tr>
+    <tr><td>AGM</td><td>14.4–14.7 V</td><td>13.5–13.8 V</td><td>Half. Do not equalize it like flooded.</td></tr>
+    <tr><td>LiFePO4</td><td>14.2–14.6 V</td><td>Often none</td><td>80 percent. No equalize. No charge at or below 32°F.</td></tr>
+  </tbody>
+</table>
+</div>
+
+</QuickRef>
+
+Do not mix chemistries. Do not mix old and new in one string. Do not put a 12-volt inverter on a 24-volt bank and call it close enough.
+
+## Series, parallel, PWM, MPPT
+
+**Panels in series:** positive of one to negative of the next. Voltage adds, current stays. An MPPT controller can take that higher voltage and turn it into battery current. Check the controller’s maximum photovoltaic voltage against the string’s open-circuit voltage on a cold morning. Cold panels make more voltage, and that number is what kills controllers. Leave a margin.
+
+**Panels in parallel:** all positives together, all negatives together. Current adds, voltage stays. A PWM controller is the cheap, honest tool when the panel is a “12-volt” module whose working voltage sits a little above a 12-volt battery. PWM simply connects the panel to the battery and drags the panel down to battery voltage. It throws away the extra. On a series string, PWM is the wrong tool and may be an over-voltage tool. Fuse each parallel string. Two strings are often tame. Three or more can feed a shorted string past the series-fuse rating printed on the panel.
+
+**Batteries in series** add voltage and keep the amp-hour rating. **Batteries in parallel** add amp-hours and keep the voltage. Parallel cables should be the same length so the batteries share. A 24-volt bank moves the same watts with half the current of 12 volts, which is why the wire gets happier as the voltage goes up. Every device on that bank — controller, inverter, fuses, meter — has to be the voltage you actually built.
+
+<Caution title="Polarity is a meter question, not a color question.">
+  Red is often positive and black is often negative, until a solar cable is black and black-with-a-stripe. Check with a meter before the last connection. Reverse polarity kills controllers, and the fuse does not save you from a backwards battery lead. Label both ends.
+</Caution>
+
+## The inverter, and the wire that feeds it
+
+Buy a **pure sine** inverter for anything with a motor, a charger, a CPAP, or a radio you want to hear. A **modified sine** inverter is cheaper and makes a lot of those devices buzz, run hot, or refuse to charge. It is a reasonable feed for a plain heater. It is a disappointment everywhere else. Size it the way [FG-02](/guides/fg-02-power-outages-and-backup-power) sizes a generator: continuous watts above the running load, surge above the biggest start, and do not start two motors together. A big inverter idling all night can eat more than the lamp you were proud of saving. Turn it off.
+
+A 600-watt inverter on 12 volts is already about 50 amps before you count inefficiency and surge. That is not a lamp cord. A kilowatt at 12 volts is a serious cable and a serious fuse. Higher battery voltage is how that current comes back down.
+
+The fuse protects the **wire**, not your feelings about the load. Put it on the positive, as close to the battery post as the hardware allows, on every conductor that leaves. A fuse downstream of ten feet of unprotected cable protects the far end and leaves the near end free to burn. Use DC-rated fuses and breakers. AC hardware does not always quench a DC arc. Wire ampacity is the fire limit. Voltage drop is why a 12-volt run wants thicker copper than the ampacity table suggests. Three percent of 12 volts is only about a third of a volt.
+
+<QuickRef title="Copper for about a 3 percent drop on 12 volts">
+
+<div class="table-scroll">
+<table class="data">
+  <caption>One-way length. Ampacity can force a thicker wire. A short run is not permission to fuse 14 AWG at 80 amps.</caption>
+  <thead>
+    <tr><th>One-way</th><th>10 A</th><th>20 A</th><th>40 A</th></tr>
+  </thead>
+  <tbody>
+    <tr><td>5 ft</td><td>14 AWG</td><td>12 AWG</td><td>8 AWG</td></tr>
+    <tr><td>10 ft</td><td>12 AWG</td><td>8 AWG</td><td>6 AWG</td></tr>
+    <tr><td>20 ft</td><td>8 AWG</td><td>6 AWG</td><td>2 AWG</td></tr>
+  </tbody>
+</table>
+</div>
+
+</QuickRef>
+
+On 24 volts the same watts is half the current, and 3 percent is a larger voltage, so the run can be longer. Do the arithmetic for the bank you built. Both limits apply: the wire has to survive the amps, and the load has to survive the drop.
+
+<Procedure id="PROC 02" title="Land the wires in an order">
+  <Step title="Fuse the positive first.">Battery positive, a short lead, a DC fuse sized to the wire, then the switch, then the bus. The fuse is closer to the post than the things it protects.</Step>
+  <Step title="Build the negative as a bus, not a daisy chain of hopes.">Equal lengths if batteries are in parallel. Frames of the panels and the inverter case get an equipment ground. That ground is not a substitute for the fuse.</Step>
+  <Step title="Meter the polarity.">Plus to plus. Then connect the battery to the controller before you connect the panels, unless the controller’s own sheet prints the other order.</Step>
+  <Step title="Set the charge profile to the chemistry and the voltage.">A flooded profile on a lithium bank is a mistake with a screen. Confirm absorb, float, and that equalize is off for AGM and for LiFePO4.</Step>
+  <Step title="Prove a small load before a big one.">A lamp. Then the inverter with one known load. Then the thing with a motor, alone, so you learn the surge on purpose.</Step>
+</Procedure>
+
+<Tip title="Write the watt-hour list where the breaker lives.">
+  Future-you will not remember whether the fridge was 400 Wh or 900. Tape the budget inside the cabinet. When you add a load, add the line. The bank did not get larger because the project did.
+</Tip>
+
+<Checklist title="Before the bank goes live">
+
+- A written watt-hour day, including the inverter, and a dull-day margin
+- Chemistry picked, and the controller profile matched to it and to 12 or 24 volts
+- LiFePO4 kept warm enough to charge, with the cold cutoff left intact
+- DC fuse on every positive lead, at the battery end, sized to the wire
+- Copper fat enough for the amps and for the length, from the table or a stricter calc
+- A meter check of polarity before the last lug goes down
+- Ventilation if the bank is flooded, and no sparks at the caps
+- Pure sine if a motor, a charger, or a CPAP is on the list
+- FG-02’s generator rules still in force if a generator is the other half of the plan
+
+</Checklist>
+
+## Ways a small system becomes a short circuit
+
+- An unfused positive lead, “just until the fuse block arrives.”
+- 14 AWG on a 12-volt inverter because the run was short and the chart was boring.
+- Series panels into a PWM controller that was never rated for that open-circuit voltage.
+- A lithium bank charged in a freezing shed because the panels were finally making power.
+- Equalize left on because it was the controller’s default and the battery was not flooded.
+- Old and new batteries in one parallel pair, so one of them does all the work until it doesn’t.
+- A modified-sine bargain in front of the CPAP, discovered at midnight.
