@@ -1,0 +1,77 @@
+<svg viewBox="0 0 720 440" xmlns="http://www.w3.org/2000/svg" font-family="IBM Plex Mono, monospace">
+  <title>Root cellar temperature and humidity zones</title>
+  <defs>
+    <marker id="fg09-arrow" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse">
+      <path d="M0 0 L10 5 L0 10 z" fill="#245682"/>
+    </marker>
+    <pattern id="fg09-moist" width="6" height="6" patternUnits="userSpaceOnUse" patternTransform="rotate(45)">
+      <line x1="0" y1="0" x2="0" y2="6" stroke="#245682" stroke-width="1" opacity="0.4"/>
+    </pattern>
+    <pattern id="fg09-dry" width="8" height="8" patternUnits="userSpaceOnUse">
+      <circle cx="2" cy="2" r="0.8" fill="#D97706"/>
+    </pattern>
+  </defs>
+
+  <rect x="548" y="14" width="156" height="46" fill="#FFFFFF" stroke="#1C2329" stroke-width="1.5"/>
+  <path d="M548 36 H704 M636 36 V60" stroke="#1C2329" stroke-width="1"/>
+  <text x="558" y="30" font-size="11" fill="#1C2329">MB · CELLAR ZONES</text>
+  <text x="558" y="52" font-size="10" fill="#4B5560">SCALE NTS</text>
+  <text x="646" y="52" font-size="10" fill="#4B5560">REV A</text>
+
+  <text x="24" y="32" font-size="12" fill="#245682">FIG. 1 · SECTION</text>
+
+  <path d="M48 78 H300" fill="none" stroke="#245682" stroke-width="1.5" marker-end="url(#fg09-arrow)"/>
+  <text x="48" y="70" font-size="11" fill="#245682">WARMER AIR RISES</text>
+
+  <rect x="36" y="88" width="400" height="300" fill="#FFFFFF" stroke="#1C2329" stroke-width="2"/>
+  <path d="M36 188 H436 M36 288 H436" stroke="#1C2329" stroke-width="1.4"/>
+  <path d="M236 88 V388" stroke="#1C2329" stroke-width="1.4"/>
+  <rect x="40" y="192" width="192" height="92" fill="url(#fg09-dry)"/>
+  <rect x="240" y="192" width="192" height="92" fill="url(#fg09-moist)"/>
+
+  <text x="136" y="112" text-anchor="middle" font-size="13" fill="#1C2329">COOL AND DRY</text>
+  <text x="136" y="132" text-anchor="middle" font-size="12" fill="#245682">50–60°F · 60–70% RH</text>
+  <text x="136" y="156" text-anchor="middle" font-size="12" fill="#1C2329">WINTER SQUASH</text>
+  <text x="136" y="174" text-anchor="middle" font-size="11" fill="#4B5560">PUMPKINS · HIGH SHELF</text>
+
+  <text x="336" y="112" text-anchor="middle" font-size="13" fill="#1C2329">COOL AND MOIST</text>
+  <text x="336" y="132" text-anchor="middle" font-size="12" fill="#245682">55–60°F · 80–90% RH</text>
+  <text x="336" y="156" text-anchor="middle" font-size="12" fill="#1C2329">SWEET POTATOES</text>
+  <text x="336" y="174" text-anchor="middle" font-size="11" fill="#D97706">DO NOT CHILL UNDER 50°F</text>
+
+  <text x="136" y="214" text-anchor="middle" font-size="13" fill="#1C2329">COLD AND DRY</text>
+  <text x="136" y="234" text-anchor="middle" font-size="12" fill="#245682">32–40°F · 60–70% RH</text>
+  <text x="136" y="256" text-anchor="middle" font-size="12" fill="#1C2329">ONIONS · GARLIC</text>
+  <text x="136" y="274" text-anchor="middle" font-size="11" fill="#4B5560">HANG · AIR BETWEEN</text>
+
+  <text x="336" y="214" text-anchor="middle" font-size="13" fill="#1C2329">COLD AND MOIST</text>
+  <text x="336" y="234" text-anchor="middle" font-size="12" fill="#245682">32–40°F · 85–95% RH</text>
+  <text x="336" y="256" text-anchor="middle" font-size="12" fill="#1C2329">ROOTS · CABBAGE</text>
+  <text x="336" y="274" text-anchor="middle" font-size="11" fill="#4B5560">POTATOES 38–40°F IDEAL</text>
+
+  <rect x="56" y="304" width="160" height="68" fill="#FFFFFF" stroke="#D97706" stroke-width="2"/>
+  <text x="136" y="330" text-anchor="middle" font-size="12" fill="#1C2329">APPLES</text>
+  <text x="136" y="348" text-anchor="middle" font-size="11" fill="#D97706">LIDDED BIN</text>
+  <text x="136" y="364" text-anchor="middle" font-size="10" fill="#4B5560">ETHYLENE</text>
+
+  <rect x="250" y="304" width="166" height="68" fill="#FFFFFF" stroke="#1C2329" stroke-width="1.6"/>
+  <text x="333" y="330" text-anchor="middle" font-size="12" fill="#1C2329">POTATO BIN</text>
+  <text x="333" y="348" text-anchor="middle" font-size="11" fill="#245682">DARK · MOIST</text>
+  <text x="333" y="364" text-anchor="middle" font-size="10" fill="#4B5560">NOT WITH APPLES</text>
+
+  <rect x="460" y="88" width="236" height="300" fill="#FFFFFF" stroke="#1C2329" stroke-width="1.5"/>
+  <text x="478" y="114" font-size="12" fill="#245682">KEEP OUT OF THIS ROOM</text>
+  <path d="M478 124 H676" stroke="#1C2329" stroke-width="1"/>
+  <text x="478" y="150" font-size="12" fill="#1C2329">CANNING</text>
+  <text x="478" y="168" font-size="11" fill="#4B5560">TIMES LIVE ON V-02</text>
+  <text x="478" y="198" font-size="12" fill="#1C2329">COLD SMOKE</text>
+  <text x="478" y="216" font-size="11" fill="#4B5560">DOES NOT COOK</text>
+  <text x="478" y="246" font-size="12" fill="#1C2329">GARLIC IN OIL</text>
+  <text x="478" y="264" font-size="11" fill="#4B5560">NOT ON THE COUNTER</text>
+  <text x="478" y="294" font-size="12" fill="#1C2329">A FREEZE</text>
+  <text x="478" y="312" font-size="11" fill="#4B5560">RUINS THE BIN</text>
+  <text x="478" y="342" font-size="12" fill="#1C2329">ONE ROTTEN FRUIT</text>
+  <text x="478" y="360" font-size="11" fill="#4B5560">CHECK EACH WEEK</text>
+
+  <text x="36" y="412" font-size="12" fill="#1C2329">DO NOT LET STORED FOOD FREEZE · SWEET POTATOES STAY WARMER THAN THE POTATO BIN</text>
+</svg>

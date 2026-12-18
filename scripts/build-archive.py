@@ -76,9 +76,9 @@ def load_pdfs() -> list[dict]:
     files.sort(key=lambda item: item["guideId"])
     field_guides = [item for item in files if item["wing"] == "field-guides"]
     vault = [item for item in files if item["wing"] == "vault"]
-    if len(field_guides) != 6 or len(vault) != 5:
+    if len(field_guides) < 11 or len(vault) != 5:
         raise SystemExit(
-            f"Expected 6 field guides and 5 vault PDFs, found {len(field_guides)} and {len(vault)}."
+            f"Expected at least 11 field guides and 5 vault PDFs, found {len(field_guides)} and {len(vault)}."
         )
     return files
 
@@ -146,6 +146,8 @@ def public_record(item: dict) -> dict:
 
 def main() -> int:
     files = load_pdfs()
+    field_count = sum(1 for item in files if item["wing"] == "field-guides")
+    vault_count = sum(1 for item in files if item["wing"] == "vault")
     build_stamp = datetime.now(timezone.utc).replace(microsecond=0)
     build_date = build_stamp.date().isoformat()
     readme_bytes = readme(files, build_date).encode("utf-8")
@@ -178,8 +180,8 @@ def main() -> int:
         "version": build_date,
         "buildDate": build_stamp.isoformat(),
         "pdfCount": len(files),
-        "fieldGuideCount": 6,
-        "vaultCount": 5,
+        "fieldGuideCount": field_count,
+        "vaultCount": vault_count,
         "totalCount": len(zip_files),
         "totalBytes": total_bytes,
         "note": (
@@ -215,8 +217,8 @@ def main() -> int:
             "sha256": zip_hash,
         },
         "pdfCount": len(files),
-        "fieldGuideCount": 6,
-        "vaultCount": 5,
+        "fieldGuideCount": field_count,
+        "vaultCount": vault_count,
         "totalPdfBytes": pdf_bytes,
         "files": [
             {
@@ -236,8 +238,8 @@ def main() -> int:
     summary = {
         "version": build_date,
         "buildDate": build_date,
-        "fieldGuideCount": 6,
-        "vaultCount": 5,
+        "fieldGuideCount": field_count,
+        "vaultCount": vault_count,
         "pdfCount": len(files),
         "totalPdfBytes": pdf_bytes,
         "zipBytes": len(zip_bytes),

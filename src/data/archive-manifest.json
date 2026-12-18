@@ -1,12 +1,12 @@
 {
   "version": "2026-12-18",
   "buildDate": "2026-12-18",
-  "fieldGuideCount": 6,
+  "fieldGuideCount": 11,
   "vaultCount": 5,
-  "pdfCount": 11,
-  "totalPdfBytes": 738354,
-  "zipBytes": 708130,
-  "zipSha256": "7dbd32c6557524dae276c761b4b8999fa5a63f91e4a9a42f75ac067adb24b9d7",
+  "pdfCount": 16,
+  "totalPdfBytes": 1061976,
+  "zipBytes": 998352,
+  "zipSha256": "799814c7d069823ba96cc40bb95610c408934e247f9ad47c633f1d8dcfe0b156",
   "files": [
     {
       "guideId": "FG-01",
@@ -61,6 +61,51 @@
       "bytes": 60663,
       "pages": 6,
       "sha256": "2bfa30738ae8dafceee86be520c255a3bdb4cf1771795e4c7c3fd899003d9a94"
+    },
+    {
+      "guideId": "FG-07",
+      "wing": "field-guides",
+      "title": "Rainwater Harvesting, Storage & Well Backup",
+      "filename": "fg-07-rainwater-harvesting-and-well-backup.pdf",
+      "bytes": 68183,
+      "pages": 6,
+      "sha256": "798f2ec48fcbdf77aa0b08ef33751a022b3470e3c3879d8d71674cd2d4fc9aca"
+    },
+    {
+      "guideId": "FG-08",
+      "wing": "field-guides",
+      "title": "High-Yield Backyard Gardening & Seed Saving",
+      "filename": "fg-08-high-yield-backyard-gardening-and-seed-saving.pdf",
+      "bytes": 68317,
+      "pages": 5,
+      "sha256": "1d35fbe8f833c923846f43f2c6fd05a917421cc8116536e9a6da4af5f3b5651e"
+    },
+    {
+      "guideId": "FG-09",
+      "wing": "field-guides",
+      "title": "Food Preservation Without a Freezer",
+      "filename": "fg-09-food-preservation-without-a-freezer.pdf",
+      "bytes": 67558,
+      "pages": 5,
+      "sha256": "463f551612938ce7ccda87a89209e297e409a9b3cf22b5021b68bffe9ecf6723"
+    },
+    {
+      "guideId": "FG-10",
+      "wing": "field-guides",
+      "title": "Hunting, Fishing, Trapping & Field Dressing Basics",
+      "filename": "fg-10-hunting-fishing-trapping-and-field-dressing.pdf",
+      "bytes": 59904,
+      "pages": 5,
+      "sha256": "a3acc7c6a64431677e371d7dc62d8d4aa392b503ae68e85a011790f39b3b30ea"
+    },
+    {
+      "guideId": "FG-11",
+      "wing": "field-guides",
+      "title": "Backyard Chickens, Rabbits & Small Livestock",
+      "filename": "fg-11-backyard-chickens-rabbits-and-small-livestock.pdf",
+      "bytes": 59660,
+      "pages": 5,
+      "sha256": "3836b2cf1587508e92c14ca0abaa2d6442ac08ed6076b130be957cc4c909f916"
     },
     {
       "guideId": "V-01",
