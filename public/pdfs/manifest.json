@@ -35,6 +35,36 @@
     "guideId": "FG-06",
     "title": "Off-Grid Comms and a Family Plan"
   },
+  "fg-07-rainwater-harvesting-and-well-backup.pdf": {
+    "bytes": 68183,
+    "pages": 6,
+    "guideId": "FG-07",
+    "title": "Rainwater Harvesting, Storage & Well Backup"
+  },
+  "fg-08-high-yield-backyard-gardening-and-seed-saving.pdf": {
+    "bytes": 68317,
+    "pages": 5,
+    "guideId": "FG-08",
+    "title": "High-Yield Backyard Gardening & Seed Saving"
+  },
+  "fg-09-food-preservation-without-a-freezer.pdf": {
+    "bytes": 67558,
+    "pages": 5,
+    "guideId": "FG-09",
+    "title": "Food Preservation Without a Freezer"
+  },
+  "fg-10-hunting-fishing-trapping-and-field-dressing.pdf": {
+    "bytes": 59904,
+    "pages": 5,
+    "guideId": "FG-10",
+    "title": "Hunting, Fishing, Trapping & Field Dressing Basics"
+  },
+  "fg-11-backyard-chickens-rabbits-and-small-livestock.pdf": {
+    "bytes": 59660,
+    "pages": 5,
+    "guideId": "FG-11",
+    "title": "Backyard Chickens, Rabbits & Small Livestock"
+  },
   "v-01-declaration-and-constitution.pdf": {
     "bytes": 104556,
     "pages": 24,

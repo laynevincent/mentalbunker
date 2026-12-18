@@ -81,6 +81,11 @@ Sheets on the shelf so far:
 
 - **FG-01** — Emergency Water Purification (original). Boiling and bleach doses follow CDC emergency guidance. Filed under Food, Water & Wildcraft.
 - **FG-02 through FG-06** — the First 72 Hours starter pack: backup power, no-grid cooking, staying warm or cool, field first aid, and a family communications plan with a fill-in sheet.
+- **FG-07** — Rainwater Harvesting, Storage & Well Backup (original). Catchment yield, first-flush, and the health limits of roof water follow the Texas Water Development Board and CDC guidance. Filed under Food, Water & Wildcraft.
+- **FG-08** — High-Yield Backyard Gardening & Seed Saving (original). Seed-saving steps follow land-grant extension practice. Filed under Food, Water & Wildcraft.
+- **FG-09** — Food Preservation Without a Freezer (original). Fermentation salt and temperatures follow the USDA canning guide; canning procedures stay on V-02. Filed under Food, Water & Wildcraft.
+- **FG-10** — Hunting, Fishing, Trapping & Field Dressing Basics (original). Legal-first field care and cooling. Filed under Food, Water & Wildcraft.
+- **FG-11** — Backyard Chickens, Rabbits & Small Livestock (original). Predator mesh and flock basics follow extension guidance. Filed under Food, Water & Wildcraft.
 - **V-01** — The Declaration of Independence and the U.S. Constitution, from National Archives transcriptions (U.S. government works, public domain), with a short original introduction.
 - **V-02** — USDA Complete Guide to Home Canning, 2015 revision, core reference (U.S. government work).
 - **V-03** — U.S. Army Survival Manual, FM 21-76 (1992), core field edition (U.S. government work).
