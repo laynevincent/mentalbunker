@@ -8,7 +8,8 @@
     "dev": "astro dev --host 0.0.0.0",
     "build": "astro build && pagefind --site dist",
     "preview": "astro preview --host 0.0.0.0 --port 4321",
-    "pdfs": "python3 scripts/build-pdfs.py"
+    "pdfs": "python3 scripts/build-pdfs.py",
+    "build:archive": "python3 scripts/build-archive.py"
   },
   "engines": {
     "node": ">=22"

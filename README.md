@@ -49,13 +49,16 @@ You can still attach the repo in the Pages dashboard. If you do, either let GitH
 
 Python is **not** required in the Pages build. The print-ready PDFs are committed in `public/pdfs/` and copied into `dist/` with the rest of `public/`.
 
-Optional environment variable, set in the Pages project when downloads move to R2:
+Optional environment variables, read at **build** time. Leave them unset for local preview: PDF buttons stay on `/pdfs`, and the whole-bunker button still points at the live ZIP.
 
 ```bash
-PUBLIC_PDF_BASE_URL=https://downloads.mentalbunker.com
+PUBLIC_PDF_BASE_URL=https://downloads.mentalbunker.com/pdfs
+PUBLIC_ARCHIVE_URL=https://downloads.mentalbunker.com/archives/mental-bunker-whole-bunker-latest.zip
 ```
 
-Leave it unset (or set `/pdfs`) and every “Download Print-Ready PDF” button points at the file on the same origin. The value is joined to the guide’s `pdfFilename` at **build** time, with no trailing slash required. Changing it means rebuilding the site. See `.env.example`.
+`.github/workflows/deploy.yml` sets both for the production build. `PUBLIC_PDF_BASE_URL` is joined to each guide’s `pdfFilename`, with no trailing slash required. `PUBLIC_ARCHIVE_URL` defaults in code to the URL above when it is unset. Changing either means rebuilding the site. See `.env.example`.
+
+The offline bundle itself is built with `npm run build:archive` (after `npm run pdfs`) and is not committed. The small summary at `src/data/archive-manifest.json` is committed so the homepage and `/archive` can show counts, sizes, and SHA-256 checksums without a runtime fetch. Upload `dist-archive/mental-bunker-whole-bunker-latest.zip` to the `archives/` key and `dist-archive/manifest.json` to the bucket root when you refresh R2.
 
 ## Theme
 
@@ -78,6 +81,10 @@ Sheets on the shelf so far:
 - **FG-01** — Emergency Water Purification (original). Boiling and bleach doses follow CDC emergency guidance. Filed under Food, Water & Wildcraft.
 - **FG-02 through FG-06** — the First 72 Hours starter pack: backup power, no-grid cooking, staying warm or cool, field first aid, and a family communications plan with a fill-in sheet.
 - **V-01** — The Declaration of Independence and the U.S. Constitution, from National Archives transcriptions (U.S. government works, public domain), with a short original introduction.
+- **V-02** — USDA Complete Guide to Home Canning, 2015 revision, core reference (U.S. government work).
+- **V-03** — U.S. Army Survival Manual, FM 21-76 (1992), core field edition (U.S. government work).
+- **V-04** — U.S. Army First Aid, FM 4-25.11 (2002), core field edition (U.S. government work).
+- **V-05** — Sun Tzŭ, *The Art of War*, the 1910 Lionel Giles translation (U.S. public domain, pre-1931).
 
 Shop manuals will be original generic sheets. Branded owner’s manuals are not hosted. See [About & copyright](src/pages/about.astro).
 
@@ -99,7 +106,13 @@ WeasyPrint needs Pango and Cairo. On Debian or Ubuntu:
 sudo apt-get install -y libpango-1.0-0 libpangoft2-1.0-0 libharfbuzz0b libcairo2 libgdk-pixbuf-2.0-0 libffi-dev shared-mime-info
 ```
 
-Commit the regenerated PDFs and the manifest so Cloudflare Pages can serve them. Re-run the script whenever a guide’s body or revision changes.
+Commit the regenerated PDFs and the manifest so a local preview can serve them. Re-run the script whenever a guide’s body or revision changes, then:
+
+```bash
+npm run build:archive
+```
+
+Commit `src/data/archive-manifest.json` with the PDFs. The ZIP under `dist-archive/` stays out of git. Production PDF links point at R2; the Pages build does not upload the bucket.
 
 ### GitHub Actions
 
@@ -116,6 +129,8 @@ docs/AUTHORING.md       how to add a guide
 src/styles/theme.css    design tokens
 src/pages/              routes, including Pagefind search
 public/pdfs/            committed print-ready PDFs
+src/data/archive-manifest.json   counts, sizes, SHA-256 for the site
 scripts/build-pdfs.py   WeasyPrint pipeline
+scripts/build-archive.py  offline ZIP and manifests
 scripts/print.css       paper stylesheet
 ```

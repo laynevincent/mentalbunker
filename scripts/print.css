@@ -512,6 +512,8 @@ table.data caption {
   border-top: var(--border);
   font-size: 8.5pt;
   color: var(--muted);
+  break-inside: avoid;
+  page-break-inside: avoid;
 }
 .source .k {
   font-family: var(--font-mono);

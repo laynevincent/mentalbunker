@@ -1,0 +1,111 @@
+{
+  "version": "2026-12-18",
+  "buildDate": "2026-12-18",
+  "fieldGuideCount": 6,
+  "vaultCount": 5,
+  "pdfCount": 11,
+  "totalPdfBytes": 738354,
+  "zipBytes": 708130,
+  "zipSha256": "7dbd32c6557524dae276c761b4b8999fa5a63f91e4a9a42f75ac067adb24b9d7",
+  "files": [
+    {
+      "guideId": "FG-01",
+      "wing": "field-guides",
+      "title": "Emergency Water Purification",
+      "filename": "fg-01-emergency-water-purification.pdf",
+      "bytes": 66368,
+      "pages": 5,
+      "sha256": "b2031a5a0d0532d94315152e5d4da8d420b95be576d8eae430c35ba1f82d07c3"
+    },
+    {
+      "guideId": "FG-02",
+      "wing": "field-guides",
+      "title": "Power Outages and Backup Power",
+      "filename": "fg-02-power-outages-and-backup-power.pdf",
+      "bytes": 62007,
+      "pages": 5,
+      "sha256": "d521547d259882d792fea7f35acde4daab7f04a0758cb0ce74bd722ad78a7bf5"
+    },
+    {
+      "guideId": "FG-03",
+      "wing": "field-guides",
+      "title": "Zero-Power Food and Cooking",
+      "filename": "fg-03-zero-power-food-and-cooking.pdf",
+      "bytes": 56050,
+      "pages": 5,
+      "sha256": "678e785299fb89e83e8b7d6d8f7f72efed5caff7d821117fe56ceeec6319f62d"
+    },
+    {
+      "guideId": "FG-04",
+      "wing": "field-guides",
+      "title": "Staying Warm or Cool Without the Grid",
+      "filename": "fg-04-staying-warm-or-cool-without-the-grid.pdf",
+      "bytes": 53382,
+      "pages": 5,
+      "sha256": "17a566f4e893f7a5f41d3c59e3e3fec7f1aa1b43375e9c1c3f105c8782c0038a"
+    },
+    {
+      "guideId": "FG-05",
+      "wing": "field-guides",
+      "title": "Everyday and Field First Aid",
+      "filename": "fg-05-everyday-and-field-first-aid.pdf",
+      "bytes": 59599,
+      "pages": 5,
+      "sha256": "fb7e9a72d1944a8954c3e47cc43b90b6ee97b4bef0bb252d341839465c199a9c"
+    },
+    {
+      "guideId": "FG-06",
+      "wing": "field-guides",
+      "title": "Off-Grid Comms and a Family Plan",
+      "filename": "fg-06-off-grid-comms-and-family-plan.pdf",
+      "bytes": 60663,
+      "pages": 6,
+      "sha256": "2bfa30738ae8dafceee86be520c255a3bdb4cf1771795e4c7c3fd899003d9a94"
+    },
+    {
+      "guideId": "V-01",
+      "wing": "vault",
+      "title": "The Declaration of Independence & U.S. Constitution",
+      "filename": "v-01-declaration-and-constitution.pdf",
+      "bytes": 104556,
+      "pages": 24,
+      "sha256": "b916e61056df2db3f7ce99b991b52b1c13823fd73bfb6d78cb28c6328e49bfd0"
+    },
+    {
+      "guideId": "V-02",
+      "wing": "vault",
+      "title": "USDA Complete Guide to Home Canning",
+      "filename": "v-02-usda-home-canning-guide.pdf",
+      "bytes": 62342,
+      "pages": 7,
+      "sha256": "7636dfb58ef879da2b96aa769e320a33eb10bfff5e5de1d4db74b5bb43e69141"
+    },
+    {
+      "guideId": "V-03",
+      "wing": "vault",
+      "title": "U.S. Army Survival Manual (FM 21-76)",
+      "filename": "v-03-us-army-survival-manual-fm-21-76.pdf",
+      "bytes": 57043,
+      "pages": 6,
+      "sha256": "bac622ecc749d345d3b557718ddb528a779af333c00a7f24d8878bb90cdaf23b"
+    },
+    {
+      "guideId": "V-04",
+      "wing": "vault",
+      "title": "U.S. Army First Aid (FM 4-25.11)",
+      "filename": "v-04-us-army-first-aid-fm-4-25-11.pdf",
+      "bytes": 55180,
+      "pages": 6,
+      "sha256": "ebd906302cff2062c2058291e229752310f0c531de3797ebe74eee2f09cebe26"
+    },
+    {
+      "guideId": "V-05",
+      "wing": "vault",
+      "title": "The Art of War",
+      "filename": "v-05-the-art-of-war-sun-tzu.pdf",
+      "bytes": 101164,
+      "pages": 22,
+      "sha256": "29ec46a6eac249affb37d3af3aa438220cc68e819a4e66dd49045d8d13924a86"
+    }
+  ]
+}

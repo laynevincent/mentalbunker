@@ -1,8 +1,10 @@
 /// <reference types="astro/client" />
 
 interface ImportMetaEnv {
-  /** Base URL for print-ready PDFs. Defaults to `/pdfs`. Set to an R2 host later, e.g. `https://downloads.mentalbunker.com`. */
+  /** Base URL for print-ready PDFs, no trailing slash. Defaults to `/pdfs`. Production sets the R2 host. */
   readonly PUBLIC_PDF_BASE_URL?: string;
+  /** Whole-bunker ZIP. Defaults to the live downloads host when unset. */
+  readonly PUBLIC_ARCHIVE_URL?: string;
 }
 
 interface ImportMeta {

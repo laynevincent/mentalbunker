@@ -1,0 +1,53 @@
+---
+import { archiveManifest, archiveUrl } from '../lib/archive';
+import { formatBytes } from '../lib/pdf';
+
+interface Props {
+  /** Banner on the homepage. The archive page uses the fuller layout. */
+  compact?: boolean;
+}
+
+const { compact = false } = Astro.props;
+const archive = archiveManifest();
+const href = archiveUrl();
+const zipSize = archive.zipBytes > 0 ? formatBytes(archive.zipBytes) : 'ZIP';
+const countLabel = `${archive.fieldGuideCount} field guides and ${archive.vaultCount} Vault editions`;
+---
+
+<section class:list={['bunker-callout', { compact }]} data-pagefind-ignore>
+  <div class="wrap bunker-grid">
+    <div>
+      <div class="spec-strip">
+        <span class="hl">Whole bunker</span>
+        <span>{archive.pdfCount} PDFs</span>
+        <span>Built {archive.buildDate}</span>
+        <span>Offline ZIP</span>
+      </div>
+      <h2>Download the Whole Bunker</h2>
+      <p>
+        One ZIP: {countLabel}, a plain-language index, and SHA-256 checksums. US Letter, the same files as the buttons on each sheet. Useful when the power is out. Small enough to keep on a phone for a normal Tuesday.
+      </p>
+      {
+        !compact && (
+          <p class="bunker-note">
+            Field guides are original writing. Vault editions are U.S. government works or a pre-1931 public-domain translation. Nothing in the bundle is a copyrighted modern manual.
+          </p>
+        )
+      }
+    </div>
+    <div class="bunker-action">
+      <a class="pdf-btn" href={href}>
+        <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" aria-hidden="true">
+          <path d="M12 3v12m0 0-4.5-4.5M12 15l4.5-4.5M4 21h16"></path>
+        </svg>
+        <span>Download Whole Bunker (ZIP)</span>
+        <span class="sz">({archive.pdfCount} PDFs · {zipSize})</span>
+      </a>
+      <p class="pdf-meta">
+        {archive.zipSha256 ? `SHA-256 ${archive.zipSha256.slice(0, 12)}…` : 'Checksum after the archive build'}
+        {compact ? '' : ' · full checksum on this page'}
+      </p>
+      {compact && <a class="bunker-more" href="/archive">File list, sizes, and checksums →</a>}
+    </div>
+  </div>
+</section>
