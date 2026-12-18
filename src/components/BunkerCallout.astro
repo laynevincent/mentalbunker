@@ -1,4 +1,5 @@
 ---
+import { allCollections, collectionHref, collectionZipHref } from '../lib/collections';
 import { archiveManifest, archiveUrl } from '../lib/archive';
 import { formatBytes } from '../lib/pdf';
 
@@ -12,42 +13,77 @@ const archive = archiveManifest();
 const href = archiveUrl();
 const zipSize = archive.zipBytes > 0 ? formatBytes(archive.zipBytes) : 'ZIP';
 const countLabel = `${archive.fieldGuideCount} field guides and ${archive.vaultCount} Vault editions`;
+const packs = allCollections();
 ---
 
 <section class:list={['bunker-callout', { compact }]} data-pagefind-ignore>
-  <div class="wrap bunker-grid">
-    <div>
-      <div class="spec-strip">
-        <span class="hl">Whole bunker</span>
-        <span>{archive.pdfCount} PDFs</span>
-        <span>Built {archive.buildDate}</span>
-        <span>Offline ZIP</span>
+  <div class="wrap tier-stack">
+    <div class="bunker-grid">
+      <div>
+        <div class="spec-strip">
+          <span class="hl">Core bunker</span>
+          <span>{archive.pdfCount} PDFs</span>
+          <span>Built {archive.buildDate}</span>
+          <span>Offline ZIP</span>
+        </div>
+        <h2>Download the Whole Bunker</h2>
+        <p>
+          The lean ZIP: {countLabel} (V-01 through V-05), a plain-language index, and SHA-256 checksums. US Letter, the same files as the buttons on each sheet. Useful when the power is out. Small enough to keep on a phone for a normal Tuesday.
+        </p>
+        {
+          !compact && (
+            <p class="bunker-note">
+              Field guides are original writing. The core Vault editions are U.S. government works or a pre-1931 public-domain translation. Large multi-volume collections ship as their own packs, below, so this ZIP stays fast.
+            </p>
+          )
+        }
       </div>
-      <h2>Download the Whole Bunker</h2>
-      <p>
-        One ZIP: {countLabel}, a plain-language index, and SHA-256 checksums. US Letter, the same files as the buttons on each sheet. Useful when the power is out. Small enough to keep on a phone for a normal Tuesday.
-      </p>
-      {
-        !compact && (
-          <p class="bunker-note">
-            Field guides are original writing. Vault editions are U.S. government works or a pre-1931 public-domain translation. Nothing in the bundle is a copyrighted modern manual.
-          </p>
-        )
-      }
+      <div class="bunker-action">
+        <a class="pdf-btn" href={href}>
+          <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" aria-hidden="true">
+            <path d="M12 3v12m0 0-4.5-4.5M12 15l4.5-4.5M4 21h16"></path>
+          </svg>
+          <span>Download Whole Bunker (ZIP)</span>
+          <span class="sz">({archive.pdfCount} PDFs · {zipSize})</span>
+        </a>
+        <p class="pdf-meta">
+          {archive.zipSha256 ? `SHA-256 ${archive.zipSha256.slice(0, 12)}…` : 'Checksum after the archive build'}
+          {compact ? '' : ' · full checksum on this page'}
+        </p>
+        {compact && <a class="bunker-more" href="/archive">File list, sizes, and checksums →</a>}
+      </div>
     </div>
-    <div class="bunker-action">
-      <a class="pdf-btn" href={href}>
-        <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" aria-hidden="true">
-          <path d="M12 3v12m0 0-4.5-4.5M12 15l4.5-4.5M4 21h16"></path>
-        </svg>
-        <span>Download Whole Bunker (ZIP)</span>
-        <span class="sz">({archive.pdfCount} PDFs · {zipSize})</span>
-      </a>
-      <p class="pdf-meta">
-        {archive.zipSha256 ? `SHA-256 ${archive.zipSha256.slice(0, 12)}…` : 'Checksum after the archive build'}
-        {compact ? '' : ' · full checksum on this page'}
-      </p>
-      {compact && <a class="bunker-more" href="/archive">File list, sizes, and checksums →</a>}
-    </div>
+
+    {
+      packs.map((pack) => (
+        <div class="bunker-grid tier-pack">
+          <div>
+            <div class="spec-strip">
+              <span class="hl">Collection pack</span>
+              <span>{pack.guideId}</span>
+              <span>{pack.workCount} works</span>
+            </div>
+            <h2>{pack.guideId} — {pack.title}</h2>
+            <p>
+              {compact
+                ? 'A separate pack, so the core ZIP stays lean. Complete ZIP, four omnibus volumes, and a PDF for every work.'
+                : 'Vault collections are too large for the core ZIP. This pack is the complete works: one ZIP of every individual PDF, four omnibus volumes, and a web page for each work.'}
+            </p>
+          </div>
+          <div class="bunker-action">
+            <a class="pdf-btn pdf-btn-steel" href={collectionZipHref(pack)}>
+              <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" aria-hidden="true">
+                <path d="M12 3v12m0 0-4.5-4.5M12 15l4.5-4.5M4 21h16"></path>
+              </svg>
+              <span>Download {pack.guideId} (ZIP)</span>
+              {pack.manifest.zip.bytes > 0 && <span class="sz">({formatBytes(pack.manifest.zip.bytes)})</span>}
+            </a>
+            <a class="bunker-more" href={collectionHref(pack)}>
+              Omnibus volumes and per-play PDFs →
+            </a>
+          </div>
+        </div>
+      ))
+    }
   </div>
 </section>

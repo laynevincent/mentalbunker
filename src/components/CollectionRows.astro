@@ -1,0 +1,29 @@
+---
+import { collectionHref, collectionsFor } from '../lib/collections';
+
+interface Props {
+  wing?: string;
+  category?: string;
+}
+
+const items = collectionsFor(Astro.props.wing, Astro.props.category);
+---
+
+{
+  items.length > 0 && (
+    <div class="sheet-list">
+      {items.map((item) => (
+        <a class="sheet-row" href={collectionHref(item)}>
+          <span class="gid">{item.guideId}</span>
+          <span>
+            <strong>{item.title}</strong>
+            <em>{item.summary}</em>
+          </span>
+          <span class="gmeta">
+            <span class="badge">Collection · {item.workCount} works</span>
+          </span>
+        </a>
+      ))}
+    </div>
+  )
+}

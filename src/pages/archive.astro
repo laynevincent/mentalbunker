@@ -1,12 +1,14 @@
 ---
 import Base from '../layouts/Base.astro';
 import BunkerCallout from '../components/BunkerCallout.astro';
+import { allCollections, collectionHref, omnibusHref } from '../lib/collections';
 import { archiveManifest, archiveUrl } from '../lib/archive';
 import { formatBytes, pdfHref } from '../lib/pdf';
 import { wings } from '../data/taxonomy';
 
 const archive = archiveManifest();
 const href = archiveUrl();
+const packs = allCollections();
 const groups = [
   { wing: 'field-guides' as const, label: 'Field guides' },
   { wing: 'vault' as const, label: 'The Vault' },
@@ -15,25 +17,55 @@ const groups = [
 
 <Base
   title="Download the Whole Bunker"
-  description="One offline ZIP of every Mental Bunker field guide and Vault PDF, plus individual downloads and SHA-256 checksums."
+  description="Two offline tiers: a lean core ZIP of the field guides and Vault manuals, plus Vault collection packs starting with the complete Shakespeare."
   footerNote="100% copyright-clean"
 >
   <BunkerCallout />
   <div class="wrap archive-page" data-pagefind-body>
     <h1 class="visually-hidden">Download the Whole Bunker</h1>
     <p class="archive-lead">
-      The button above is the bundle at <span class="mono">{href.replace('https://', '')}</span>.
+      Two tiers. The core bunker stays small. Multi-volume collections are their own packs.
+      The core file is <span class="mono">{href.replace('https://', '')}</span>.
       {archive.zipBytes > 0 && (
         <>
           {' '}
           It is {formatBytes(archive.zipBytes)} and holds {archive.pdfCount} PDFs
-          ({archive.fieldGuideCount} field guides, {archive.vaultCount} Vault works), a README, and a manifest.
+          ({archive.fieldGuideCount} field guides, {archive.vaultCount} core Vault editions), a README, and a manifest.
         </>
       )}
     </p>
 
+    {
+      packs.map((pack) => (
+        <section class="archive-block">
+          <h2>Vault collection packs · {pack.guideId}</h2>
+          <p>
+            {pack.title}. {pack.workCount} works. The ZIP holds a README, a manifest, and one PDF per work.
+            The four omnibus volumes are separate downloads, so you are not storing the same text twice.
+            Per-play files are linked from <a href={collectionHref(pack)}>the collection page</a>.
+          </p>
+          {pack.manifest.zip.sha256 && (
+            <p class="pdf-meta">ZIP SHA-256 {pack.manifest.zip.sha256}</p>
+          )}
+          <div class="omnibus-row">
+            {pack.manifest.omnibus.map((volume) => (
+              <a class="omnibus-card" href={omnibusHref(pack, volume.filename)}>
+                <span class="k">Omnibus</span>
+                <strong>{volume.title}</strong>
+                <em>
+                  {volume.works} works
+                  {volume.pages > 0 ? ` · ${volume.pages} pp` : ''}
+                  {volume.bytes > 0 ? ` · ${formatBytes(volume.bytes)}` : ''}
+                </em>
+              </a>
+            ))}
+          </div>
+        </section>
+      ))
+    }
+
     <section class="archive-block">
-      <h2>What is in the ZIP</h2>
+      <h2>What is in the core ZIP</h2>
       <ul>
         <li><span class="mono">README.txt</span> — what you downloaded, the build date, and the copyright note.</li>
         <li><span class="mono">field-guides/</span> — FG-01 through FG-06, the original sheets.</li>
@@ -43,8 +75,8 @@ const groups = [
     </section>
 
     <section class="archive-block">
-      <h2>Individual PDFs</h2>
-      <p>Same files, one at a time. Checksums match the copies inside the ZIP.</p>
+      <h2>Core bunker, one PDF at a time</h2>
+      <p>Same files as the core ZIP. Collection PDFs are listed on each collection page, not in this table.</p>
       {
         groups.map((group) => {
           const rows = archive.files.filter((file) => file.wing === group.wing);

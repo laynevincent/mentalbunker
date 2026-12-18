@@ -1,0 +1,50 @@
+{
+  "id": "v-06",
+  "slug": "v-06-complete-works-of-shakespeare",
+  "guideId": "V-06",
+  "title": "The Complete Works of William Shakespeare",
+  "wing": "vault",
+  "category": "literature-classics",
+  "dataDir": "shakespeare",
+  "summary": "Thirty-seven plays, the 154 Sonnets, and the narrative poems, from a pre-1931 public-domain complete works.",
+  "why": [
+    "A dead phone is a long evening. Shakespeare is the thickest public-domain book in English that is still worth staying up for: thirty-seven plays, a hundred and fifty-four sonnets, and the poems that taught people how to talk about love, power, and bad decisions. The plots are still being recycled. The sentences are still the ones people reach for when they want to sound like they mean it. That is useful when the power is out, because a play does not need a battery and a night is shorter with a scene to finish. It is also enjoyable to read on a normal Tuesday, which is the better test. A book you only open in a crisis is a book you have not learned.",
+    "This shelf is the canonical set, counted plainly. Fourteen comedies, ten histories, and thirteen tragedies: the thirty-six plays of the 1623 First Folio, with Pericles added, which is the usual thirty-seventh. Then the poetry: the Sonnets as one work, plus Venus and Adonis, The Rape of Lucrece, A Lover’s Complaint, The Passionate Pilgrim, and The Phoenix and the Turtle. Forty-three works. The Two Noble Kinsmen, a Shakespeare–Fletcher collaboration outside that set, is not here. The text is Project Gutenberg eBook #100, a U.S. public-domain complete works, with the Gutenberg header, footer, license, and trademark stripped. No modern footnotes. No modern introduction. The note you just read is ours. The plays are his."
+  ],
+  "canonNote": "Work count: 14 comedies + 10 histories + 13 tragedies (First Folio tragedies, Cymbeline included, plus Pericles) + 6 poetry works = 43. The Sonnets are one work of 154 poems. Sonnet 99 is fifteen lines and Sonnet 126 is twelve in this text; the other 152 sonnets are fourteen.",
+  "sourceNote": "The text is the U.S. public-domain Complete Works of William Shakespeare as transcribed in Project Gutenberg eBook #100 (released 1994). Everything Project Gutenberg added around that text — the header, the footer, the license, and the trademark — has been removed. Shakespeare’s writings have been public domain for centuries; a pre-1931 printing of them is public domain in the United States. Wording, spelling, and punctuation follow that transcription. No modern copyrighted commentary is included. Shelf notes, page design, and this footer are original Mental Bunker writing.",
+  "provenance": "us-public-domain-pre-1931",
+  "updated": "2026-12-18",
+  "files": {
+    "prefix": "shakespeare",
+    "zip": "shakespeare-complete.zip",
+    "omnibus": {
+      "comedies": "shakespeare-comedies.pdf",
+      "histories": "shakespeare-histories.pdf",
+      "tragedies": "shakespeare-tragedies.pdf",
+      "poetry": "shakespeare-poetry.pdf"
+    }
+  },
+  "shelves": [
+    {
+      "id": "comedies",
+      "title": "Comedies",
+      "blurb": "Fourteen plays, in the First Folio’s order. The Tempest opens the book. The Winter’s Tale closes this shelf."
+    },
+    {
+      "id": "histories",
+      "title": "Histories",
+      "blurb": "Ten plays, from King John through Henry VIII, in the Folio’s historical order."
+    },
+    {
+      "id": "tragedies",
+      "title": "Tragedies",
+      "blurb": "Twelve First Folio tragedies, Cymbeline included, plus Pericles. Thirteen plays."
+    },
+    {
+      "id": "poetry",
+      "title": "Poetry & Sonnets",
+      "blurb": "The 154 Sonnets as one work, then Venus and Adonis, Lucrece, A Lover’s Complaint, The Passionate Pilgrim, and The Phoenix and the Turtle."
+    }
+  ]
+}

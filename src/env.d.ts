@@ -5,6 +5,8 @@ interface ImportMetaEnv {
   readonly PUBLIC_PDF_BASE_URL?: string;
   /** Whole-bunker ZIP. Defaults to the live downloads host when unset. */
   readonly PUBLIC_ARCHIVE_URL?: string;
+  /** Vault collection files (PDFs and ZIPs). Defaults to the live downloads host. */
+  readonly PUBLIC_COLLECTIONS_BASE_URL?: string;
 }
 
 interface ImportMeta {

@@ -1,5 +1,6 @@
 ---
 import Base from '../layouts/Base.astro';
+import CollectionRows from '../components/CollectionRows.astro';
 import GuideList from '../components/GuideList.astro';
 import { categories, wings, type WingId } from '../data/taxonomy';
 import { allGuides, guidesIn } from '../lib/guides';
@@ -34,6 +35,7 @@ const wingIds = Object.keys(wings) as WingId[];
                     {category.code} · {category.title}
                   </a>
                 </h3>
+                <CollectionRows wing={wing} category={category.slug} />
                 <GuideList guides={guidesIn(guides, wing, category.slug)} />
               </section>
             ))}

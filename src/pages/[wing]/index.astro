@@ -1,8 +1,9 @@
 ---
 import Base from '../../layouts/Base.astro';
 import WingCatalog from '../../components/WingCatalog.astro';
+import CollectionRows from '../../components/CollectionRows.astro';
 import GuideList from '../../components/GuideList.astro';
-import { wings, type WingId } from '../../data/taxonomy';
+import { pagefindWing, wings, type WingId } from '../../data/taxonomy';
 import { allGuides, guidesIn } from '../../lib/guides';
 
 export function getStaticPaths() {
@@ -22,6 +23,7 @@ const guides = guidesIn(await allGuides(), wing);
 
 <Base title={meta.title} description={meta.lede}>
   <div class="wrap page-intro" data-pagefind-body>
+    <span class="visually-hidden" data-pagefind-filter={`wing:${pagefindWing[wing]}`}></span>
     <div class="spec-strip">
       <span class="hl">{meta.label}</span>
       <span>{meta.kicker}</span>
@@ -36,6 +38,7 @@ const guides = guidesIn(await allGuides(), wing);
       <span style="font-family:var(--font-display);text-transform:uppercase">Filed so far</span>
       <span class="rule"></span>
     </h2>
+    <CollectionRows wing={wing} />
     <GuideList guides={guides} />
   </div>
 </Base>

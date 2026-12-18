@@ -1,5 +1,6 @@
 ---
 import Base from '../layouts/Base.astro';
+import CollectionRows from '../components/CollectionRows.astro';
 import WingCatalog from '../components/WingCatalog.astro';
 import BunkerCallout from '../components/BunkerCallout.astro';
 import Schematic from '../components/Schematic.astro';
@@ -75,6 +76,7 @@ const indexRows = [
     <div class="wrap catalog">
       <WingCatalog wing="field-guides" />
       <WingCatalog wing="vault" />
+      <CollectionRows wing="vault" />
     </div>
   </div>
 
