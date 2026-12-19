@@ -1,0 +1,33 @@
+---
+import Base from '../../../layouts/Base.astro';
+import WorkReader from '../../../components/WorkReader.astro';
+import { collectionBySlug, readWork, type IndexWork } from '../../../lib/collections';
+
+export function getStaticPaths() {
+  const collection = collectionBySlug('v-07-us-foundational-documents');
+  if (!collection) return [];
+  return collection.works.map((work) => ({
+    params: { work: work.slug },
+    props: { work: work },
+  }));
+}
+
+interface Props {
+  work: IndexWork;
+}
+
+const collection = collectionBySlug('v-07-us-foundational-documents');
+if (!collection) {
+  throw new Error('V-07 collection is not registered');
+}
+const { work: listed } = Astro.props;
+const work = readWork(collection, listed.slug);
+---
+
+<Base
+  title={work.title}
+  description={`${work.title}, from U.S. Foundational Documents. Public domain.`}
+  footerNote={`${collection.guideId} · ${work.title}`}
+>
+  <WorkReader collection={collection} work={work} />
+</Base>

@@ -1,5 +1,6 @@
 ---
 import Drama from './Drama.astro';
+import Why from './Why.astro';
 import {
   collectionHref,
   manifestWork,
@@ -13,7 +14,7 @@ import {
   type WorkDocument,
 } from '../lib/collections';
 import { formatBytes } from '../lib/pdf';
-import { provenanceLabel } from '../data/taxonomy';
+import { provenanceLabel, type Provenance } from '../data/taxonomy';
 
 interface Props {
   collection: CollectionRecord;
@@ -26,6 +27,9 @@ const { prev, next } = workNeighbors(collection, work.slug);
 const subtitle = prettyFullTitle(work.fullTitle, work.title);
 const pdfHref = workPdfHref(collection, work.slug);
 const indexWork = collection.works.find((item) => item.slug === work.slug);
+const provenanceKey = (work.provenance || collection.provenance) as Provenance;
+const provenance = provenanceLabel[provenanceKey] ?? provenanceKey;
+const sourceNote = work.sourceNote || collection.sourceNote;
 
 const jumps: { href: string; label: string; strong?: boolean; title?: string }[] = [];
 if (work.kind === 'play') {
@@ -60,22 +64,28 @@ if (work.kind === 'play') {
       <span class="visually-hidden" data-pagefind-meta={`guide:${collection.guideId}`}></span>
       <span class="visually-hidden" data-pagefind-meta={`title:${work.title}`}></span>
       <span class="visually-hidden" data-pagefind-filter="wing:The Vault"></span>
+      {
+        (work.searchAliases ?? []).map((alias) => (
+          <span class="visually-hidden">{alias}</span>
+        ))
+      }
       <header class="sheet-hd">
         <div>
           <div class="crumbs">
             <a href="/vault">The Vault</a>
             {' / '}
-            <a href={collectionHref(collection)}>{collection.guideId} Complete Works</a>
+            <a href={collectionHref(collection)}>{collection.guideId} {collection.title}</a>
             {' / '}
             <b>{work.title}</b>
           </div>
           <div class="tags">
             <span class="tag fg">{collection.guideId}</span>
-            <span class="tag">{provenanceLabel['us-public-domain-pre-1931']}</span>
+            <span class="tag">{provenance}</span>
             <span class="tag">{indexWork ? workStat(indexWork) : work.kind}</span>
           </div>
           <h1>{work.title}</h1>
           {subtitle && <p class="subtitle">{subtitle}</p>}
+          {work.byline && <p class="subtitle">{work.byline}</p>}
         </div>
         <div class="dl">
           <a class="pdf-btn" href={pdfHref}>
@@ -92,6 +102,13 @@ if (work.kind === 'play') {
       </header>
 
       <div class="sheet-body">
+        {
+          work.why && work.why.length > 0 && (
+            <Why>
+              {work.why.map((paragraph) => <p>{paragraph}</p>)}
+            </Why>
+          )
+        }
         <nav class="work-nav" aria-label="Works">
           {
             prev ? (
@@ -117,7 +134,7 @@ if (work.kind === 'play') {
 
         {
           jumps.length > 0 && (
-            <nav class="jumpbar" aria-label={work.kind === 'sonnets' ? 'Sonnet ranges' : 'Acts and scenes'}>
+            <nav class="jumpbar" aria-label={work.kind === 'sonnets' ? 'Sonnet ranges' : 'Sections'}>
               {jumps.map((jump) => (
                 <a class:list={{ act: jump.strong }} href={jump.href} title={jump.title}>
                   {jump.label}
@@ -154,8 +171,8 @@ if (work.kind === 'play') {
       </div>
 
       <footer class="sheet-source">
-        <div class="k">{provenanceLabel['us-public-domain-pre-1931']} · {collection.guideId}</div>
-        <p>{collection.sourceNote}</p>
+        <div class="k">{provenance} · {collection.guideId}</div>
+        <p>{sourceNote}</p>
       </footer>
     </article>
   </div>

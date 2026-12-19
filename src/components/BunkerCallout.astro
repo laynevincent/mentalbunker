@@ -66,8 +66,8 @@ const packs = allCollections();
             <h2>{pack.guideId} — {pack.title}</h2>
             <p>
               {compact
-                ? 'A separate pack, so the core ZIP stays lean. Complete ZIP, four omnibus volumes, and a PDF for every work.'
-                : 'Vault collections are too large for the core ZIP. This pack is the complete works: one ZIP of every individual PDF, four omnibus volumes, and a web page for each work.'}
+                ? `A separate pack, so the core ZIP stays lean. Complete ZIP, ${pack.manifest.omnibus.length} omnibus ${pack.manifest.omnibus.length === 1 ? 'volume' : 'volumes'}, and a PDF for every work.`
+                : `Vault collections are too large for the core ZIP. This pack is the complete set: one ZIP of every individual PDF, ${pack.manifest.omnibus.length} omnibus ${pack.manifest.omnibus.length === 1 ? 'volume' : 'volumes'}, and a web page for each work.`}
             </p>
           </div>
           <div class="bunker-action">
@@ -79,7 +79,7 @@ const packs = allCollections();
               {pack.manifest.zip.bytes > 0 && <span class="sz">({formatBytes(pack.manifest.zip.bytes)})</span>}
             </a>
             <a class="bunker-more" href={collectionHref(pack)}>
-              Omnibus volumes and per-play PDFs →
+              Omnibus volumes and per-work PDFs →
             </a>
           </div>
         </div>

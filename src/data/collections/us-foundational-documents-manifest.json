@@ -1,0 +1,908 @@
+{
+  "collectionId": "v-07",
+  "slug": "v-07-us-foundational-documents",
+  "title": "U.S. Foundational Documents",
+  "generated": "2026-12-19",
+  "workCount": 96,
+  "zip": {
+    "filename": "us-foundational-documents-complete.zip",
+    "bytes": 3067458,
+    "sha256": "6d0bf39116dee5b16679ff4aedc394942c12ff6cc8500512735f8934d37dbecc",
+    "contents": "README.txt, manifest.json, and pdfs/ \u2014 one US Letter PDF for every work. The three omnibus volumes are separate downloads, not inside this ZIP."
+  },
+  "omnibus": [
+    {
+      "id": "charters",
+      "title": "Core Charters & Addresses",
+      "filename": "us-foundational-charters.pdf",
+      "bytes": 209120,
+      "pages": 63,
+      "sha256": "fa7b65569186df4a9c2bd2bfe165829228a7f757183f1c9f1b694e420aba43c7",
+      "works": 8
+    },
+    {
+      "id": "federalist",
+      "title": "The Federalist Papers",
+      "filename": "us-foundational-federalist.pdf",
+      "bytes": 1317682,
+      "pages": 356,
+      "sha256": "678e321ed665815c7bc1b7d1bee1174bf4c5cccd26cc37d32885f6cd8a883af0",
+      "works": 85
+    },
+    {
+      "id": "anti-federalist",
+      "title": "Anti-Federalist Counterpoints",
+      "filename": "us-foundational-anti-federalist.pdf",
+      "bytes": 79921,
+      "pages": 18,
+      "sha256": "dd5b2a767c45c6619230959ebbf888e0b85deefa31b687b9b2ff508b6fc69aff",
+      "works": 3
+    }
+  ],
+  "works": [
+    {
+      "slug": "declaration-of-independence",
+      "title": "Declaration of Independence",
+      "shelf": "charters",
+      "filename": "declaration-of-independence.pdf",
+      "bytes": 29642,
+      "pages": 5,
+      "sha256": "9a89dcdc95c9f541a784ba5dfa7672e2357144486dcb63e98df1823c9746939b"
+    },
+    {
+      "slug": "constitution-of-the-united-states",
+      "title": "Constitution of the United States",
+      "shelf": "charters",
+      "filename": "constitution-of-the-united-states.pdf",
+      "bytes": 81229,
+      "pages": 22,
+      "sha256": "6b8ca6b458c12df12fe0827a234ae91d45b8fe793a48702b8090df308e131fa8"
+    },
+    {
+      "slug": "articles-of-confederation",
+      "title": "Articles of Confederation",
+      "shelf": "charters",
+      "filename": "articles-of-confederation.pdf",
+      "bytes": 36709,
+      "pages": 7,
+      "sha256": "22e934b1d600c418c4ef2d6b649178b849785d853da3836b4f53a3364cb5bf25"
+    },
+    {
+      "slug": "mayflower-compact",
+      "title": "Mayflower Compact",
+      "shelf": "charters",
+      "filename": "mayflower-compact.pdf",
+      "bytes": 22807,
+      "pages": 3,
+      "sha256": "8de646447c6506d0ffe6aa569833d66c6b7385410a8b91ca09f4a5cfac517431"
+    },
+    {
+      "slug": "magna-carta",
+      "title": "Magna Carta",
+      "shelf": "charters",
+      "filename": "magna-carta.pdf",
+      "bytes": 48559,
+      "pages": 11,
+      "sha256": "6dcdd0750144202bc9517b41e3095dba114f7c9a94f27e2602737f4dcb86a581"
+    },
+    {
+      "slug": "federalist-01",
+      "title": "Federalist No. 1",
+      "shelf": "federalist",
+      "filename": "federalist-01.pdf",
+      "bytes": 26891,
+      "pages": 3,
+      "sha256": "352eb558cb1786cd4eed00f725fba1c7a6903a90c16de5504de4533d1aa242b9"
+    },
+    {
+      "slug": "federalist-02",
+      "title": "Federalist No. 2",
+      "shelf": "federalist",
+      "filename": "federalist-02.pdf",
+      "bytes": 28571,
+      "pages": 4,
+      "sha256": "4dd7eb6f0cf3f4c6bc4996093a3059719a62d76f0214117ee474a79b5f0a9379"
+    },
+    {
+      "slug": "federalist-03",
+      "title": "Federalist No. 3",
+      "shelf": "federalist",
+      "filename": "federalist-03.pdf",
+      "bytes": 27750,
+      "pages": 3,
+      "sha256": "3d3791a57764afb016c4af4476a0d6239c6fc3237793ada854672375d4eb8a89"
+    },
+    {
+      "slug": "federalist-04",
+      "title": "Federalist No. 4",
+      "shelf": "federalist",
+      "filename": "federalist-04.pdf",
+      "bytes": 29042,
+      "pages": 4,
+      "sha256": "81f48cf34f6088bb035d37239f53890bb2c1cfd1336f2a2e9b45a791dd4a6014"
+    },
+    {
+      "slug": "federalist-05",
+      "title": "Federalist No. 5",
+      "shelf": "federalist",
+      "filename": "federalist-05.pdf",
+      "bytes": 27516,
+      "pages": 3,
+      "sha256": "3da63ace51c1af4501fdc92efa6c37ae7ce13b7f6718485fdf608f36a4ac926d"
+    },
+    {
+      "slug": "federalist-06",
+      "title": "Federalist No. 6",
+      "shelf": "federalist",
+      "filename": "federalist-06.pdf",
+      "bytes": 33373,
+      "pages": 5,
+      "sha256": "6805b2221eef871bba26ce3a523b6e2990fbf811813a352824da0ae7ee3de0b7"
+    },
+    {
+      "slug": "federalist-07",
+      "title": "Federalist No. 7",
+      "shelf": "federalist",
+      "filename": "federalist-07.pdf",
+      "bytes": 32885,
+      "pages": 4,
+      "sha256": "df8726d13765a3c0493419455d97b79470663742963906070715e09443cb538f"
+    },
+    {
+      "slug": "federalist-08",
+      "title": "Federalist No. 8",
+      "shelf": "federalist",
+      "filename": "federalist-08.pdf",
+      "bytes": 30625,
+      "pages": 4,
+      "sha256": "7dfeb05c0b718c8f208cb66d3ab18fd71cdb1460b1f5fa545f3be2da629169da"
+    },
+    {
+      "slug": "federalist-09",
+      "title": "Federalist No. 9",
+      "shelf": "federalist",
+      "filename": "federalist-09.pdf",
+      "bytes": 30743,
+      "pages": 4,
+      "sha256": "4a60fc0e88bc76da3c63c84200914147e398ea3cd83da46bc8ac85d015c91b5e"
+    },
+    {
+      "slug": "federalist-10",
+      "title": "Federalist No. 10",
+      "shelf": "federalist",
+      "filename": "federalist-10.pdf",
+      "bytes": 35799,
+      "pages": 5,
+      "sha256": "9b8b4808db973ba52a640315ee9e1f0a7e879a2cb896899b685fe1e9145a0396"
+    },
+    {
+      "slug": "federalist-11",
+      "title": "Federalist No. 11",
+      "shelf": "federalist",
+      "filename": "federalist-11.pdf",
+      "bytes": 33508,
+      "pages": 5,
+      "sha256": "884b020f20edba2b4106bd75faf15d9aa02701482314477efb8fdd33509beeb5"
+    },
+    {
+      "slug": "federalist-12",
+      "title": "Federalist No. 12",
+      "shelf": "federalist",
+      "filename": "federalist-12.pdf",
+      "bytes": 30480,
+      "pages": 4,
+      "sha256": "381fee573481d34db8d8a2dd51fc6ac866ff8bdb167195b4101e676f36986619"
+    },
+    {
+      "slug": "federalist-13",
+      "title": "Federalist No. 13",
+      "shelf": "federalist",
+      "filename": "federalist-13.pdf",
+      "bytes": 23862,
+      "pages": 2,
+      "sha256": "e94705dda5068300646e53b4036203f24e1b6471f83227a02af50631b8984c92"
+    },
+    {
+      "slug": "federalist-14",
+      "title": "Federalist No. 14",
+      "shelf": "federalist",
+      "filename": "federalist-14.pdf",
+      "bytes": 31199,
+      "pages": 4,
+      "sha256": "b8f29346343825f980840afe5bdd774eeec067b36ad01a8f7bce6c173f0e2173"
+    },
+    {
+      "slug": "federalist-15",
+      "title": "Federalist No. 15",
+      "shelf": "federalist",
+      "filename": "federalist-15.pdf",
+      "bytes": 36163,
+      "pages": 5,
+      "sha256": "14ce04dcf3cc431053e33245b2c622eed51b58744057f7c9c260eb3b7e4a0531"
+    },
+    {
+      "slug": "federalist-16",
+      "title": "Federalist No. 16",
+      "shelf": "federalist",
+      "filename": "federalist-16.pdf",
+      "bytes": 31254,
+      "pages": 4,
+      "sha256": "d28e9a7e26db76f1f54e3fd46e792966586ba1f09f503c053041e0d33062a286"
+    },
+    {
+      "slug": "federalist-17",
+      "title": "Federalist No. 17",
+      "shelf": "federalist",
+      "filename": "federalist-17.pdf",
+      "bytes": 28074,
+      "pages": 3,
+      "sha256": "5ace32ec1d65231df698dfe24e9236a1b99eb97fed5db13818946604592710ab"
+    },
+    {
+      "slug": "federalist-18",
+      "title": "Federalist No. 18",
+      "shelf": "federalist",
+      "filename": "federalist-18.pdf",
+      "bytes": 32162,
+      "pages": 4,
+      "sha256": "894d3787e2de71c2f0176634e9b88214845108d72c84f3e22f00b4a78fae04da"
+    },
+    {
+      "slug": "federalist-19",
+      "title": "Federalist No. 19",
+      "shelf": "federalist",
+      "filename": "federalist-19.pdf",
+      "bytes": 32283,
+      "pages": 4,
+      "sha256": "883b811f39212adfff7ab1a1501ef7815a858af1cced1ef1010c5cc581b88d99"
+    },
+    {
+      "slug": "federalist-20",
+      "title": "Federalist No. 20",
+      "shelf": "federalist",
+      "filename": "federalist-20.pdf",
+      "bytes": 29709,
+      "pages": 4,
+      "sha256": "e99bc8b104eab192174fbece86673277f09c63a3078976c75a0d7eb46ac40ea5"
+    },
+    {
+      "slug": "federalist-21",
+      "title": "Federalist No. 21",
+      "shelf": "federalist",
+      "filename": "federalist-21.pdf",
+      "bytes": 29591,
+      "pages": 4,
+      "sha256": "9ed018c64c754ef693c581627029a3aa0874bd4358779e52a7c8b2707f1f7128"
+    },
+    {
+      "slug": "federalist-22",
+      "title": "Federalist No. 22",
+      "shelf": "federalist",
+      "filename": "federalist-22.pdf",
+      "bytes": 39968,
+      "pages": 6,
+      "sha256": "19063469a457ef16337b6340985ec18685ab7c7bb0ab2ac8b199a5daff2cb017"
+    },
+    {
+      "slug": "federalist-23",
+      "title": "Federalist No. 23",
+      "shelf": "federalist",
+      "filename": "federalist-23.pdf",
+      "bytes": 29869,
+      "pages": 4,
+      "sha256": "83059feeb0f00e225041bde1a807e33f41dfd450fbf25decdb873c122d9ed45b"
+    },
+    {
+      "slug": "federalist-24",
+      "title": "Federalist No. 24",
+      "shelf": "federalist",
+      "filename": "federalist-24.pdf",
+      "bytes": 30568,
+      "pages": 4,
+      "sha256": "4459238c9192f702bde6ef2bbe51567a2f66893fe4fa811940231151433b4581"
+    },
+    {
+      "slug": "federalist-25",
+      "title": "Federalist No. 25",
+      "shelf": "federalist",
+      "filename": "federalist-25.pdf",
+      "bytes": 31195,
+      "pages": 4,
+      "sha256": "518fa785a510a030a05a48bf2a416250593afc8acab8763c81caa38b1e51fdd8"
+    },
+    {
+      "slug": "federalist-26",
+      "title": "Federalist No. 26",
+      "shelf": "federalist",
+      "filename": "federalist-26.pdf",
+      "bytes": 32801,
+      "pages": 4,
+      "sha256": "379de96019851d8c5bcdbce508312b48f4daa74a4a5eea246f7ef34b2a9d33ce"
+    },
+    {
+      "slug": "federalist-27",
+      "title": "Federalist No. 27",
+      "shelf": "federalist",
+      "filename": "federalist-27.pdf",
+      "bytes": 28020,
+      "pages": 3,
+      "sha256": "334ae1f1ee504c2f174f9e1e9a950284d5b450f2ed02d6c5eefe7f61f98a573d"
+    },
+    {
+      "slug": "federalist-28",
+      "title": "Federalist No. 28",
+      "shelf": "federalist",
+      "filename": "federalist-28.pdf",
+      "bytes": 28843,
+      "pages": 3,
+      "sha256": "c950fa03ee158861d89200da8505471107cd4b787d6242e6838bd08ce51dc1ee"
+    },
+    {
+      "slug": "federalist-29",
+      "title": "Federalist No. 29",
+      "shelf": "federalist",
+      "filename": "federalist-29.pdf",
+      "bytes": 30619,
+      "pages": 4,
+      "sha256": "5d7511315a31922e54398543ca88373cdbd1354311cf7e18bb3f47f5506be259"
+    },
+    {
+      "slug": "federalist-30",
+      "title": "Federalist No. 30",
+      "shelf": "federalist",
+      "filename": "federalist-30.pdf",
+      "bytes": 30064,
+      "pages": 4,
+      "sha256": "8c4d83fd2728619dddad48e835e017005c9745d05e9d12d7cda2860bdae0ea41"
+    },
+    {
+      "slug": "federalist-31",
+      "title": "Federalist No. 31",
+      "shelf": "federalist",
+      "filename": "federalist-31.pdf",
+      "bytes": 28950,
+      "pages": 3,
+      "sha256": "250c715742cce870b57c6fa68fa67a6ddf78020bbafb8862e56260e63c114d9e"
+    },
+    {
+      "slug": "federalist-32",
+      "title": "Federalist No. 32",
+      "shelf": "federalist",
+      "filename": "federalist-32.pdf",
+      "bytes": 27827,
+      "pages": 3,
+      "sha256": "b87bc05e936a63c585d2fa034d667841f1a0242e53ac4da7759089f6d884643a"
+    },
+    {
+      "slug": "federalist-33",
+      "title": "Federalist No. 33",
+      "shelf": "federalist",
+      "filename": "federalist-33.pdf",
+      "bytes": 28596,
+      "pages": 3,
+      "sha256": "2d51243ea13d6321f411584df9c9ad73c98f9612d03d67fed05a623bc92edc63"
+    },
+    {
+      "slug": "federalist-34",
+      "title": "Federalist No. 34",
+      "shelf": "federalist",
+      "filename": "federalist-34.pdf",
+      "bytes": 32167,
+      "pages": 4,
+      "sha256": "70d433676ffd43d49a5c8ad057705d9fbab40cbe4ff13aa9c47b31575cf5d345"
+    },
+    {
+      "slug": "federalist-35",
+      "title": "Federalist No. 35",
+      "shelf": "federalist",
+      "filename": "federalist-35.pdf",
+      "bytes": 32189,
+      "pages": 4,
+      "sha256": "7b4cf125aa06e1942f30621a63c8e5086ee97d02209a0249bf9069eee97ff3ef"
+    },
+    {
+      "slug": "federalist-36",
+      "title": "Federalist No. 36",
+      "shelf": "federalist",
+      "filename": "federalist-36.pdf",
+      "bytes": 36451,
+      "pages": 5,
+      "sha256": "1e4a2160b5edc79349054a7219777b68a269cd3dee293a4147d8c6cdfb52e3a4"
+    },
+    {
+      "slug": "federalist-37",
+      "title": "Federalist No. 37",
+      "shelf": "federalist",
+      "filename": "federalist-37.pdf",
+      "bytes": 34781,
+      "pages": 5,
+      "sha256": "1a7899963c9961667e1f5408abe30e586a503d25de8ef289ebc1c017d4507850"
+    },
+    {
+      "slug": "federalist-38",
+      "title": "Federalist No. 38",
+      "shelf": "federalist",
+      "filename": "federalist-38.pdf",
+      "bytes": 38016,
+      "pages": 5,
+      "sha256": "951f47490e99da5ed73df73859858d13a6bc7ccf60ab2538b3d97db2500875ad"
+    },
+    {
+      "slug": "federalist-39",
+      "title": "Federalist No. 39",
+      "shelf": "federalist",
+      "filename": "federalist-39.pdf",
+      "bytes": 32680,
+      "pages": 5,
+      "sha256": "08c884181757bd632aaf4107f4ef4ab099baace66add22742386b03f17f54603"
+    },
+    {
+      "slug": "federalist-40",
+      "title": "Federalist No. 40",
+      "shelf": "federalist",
+      "filename": "federalist-40.pdf",
+      "bytes": 36291,
+      "pages": 5,
+      "sha256": "797d52f9bd810c117c78f6dc831b7881c227d46162a81e032db4d8e7224e1d2a"
+    },
+    {
+      "slug": "federalist-41",
+      "title": "Federalist No. 41",
+      "shelf": "federalist",
+      "filename": "federalist-41.pdf",
+      "bytes": 39083,
+      "pages": 6,
+      "sha256": "962fffc8cb53045409285c07673066e421f605d70e15aafff9805bf69bfbee21"
+    },
+    {
+      "slug": "federalist-42",
+      "title": "Federalist No. 42",
+      "shelf": "federalist",
+      "filename": "federalist-42.pdf",
+      "bytes": 34519,
+      "pages": 5,
+      "sha256": "2426bc2f7300eeabc71bcbf781b7c8446115c3319a7a388529df8725aa366ebe"
+    },
+    {
+      "slug": "federalist-43",
+      "title": "Federalist No. 43",
+      "shelf": "federalist",
+      "filename": "federalist-43.pdf",
+      "bytes": 39890,
+      "pages": 6,
+      "sha256": "220759ac9d1bde8628f0ad2bff500fca2f2dfaf5990bedfe2474ef8ee6dc8c18"
+    },
+    {
+      "slug": "federalist-44",
+      "title": "Federalist No. 44",
+      "shelf": "federalist",
+      "filename": "federalist-44.pdf",
+      "bytes": 34089,
+      "pages": 5,
+      "sha256": "7f4db3037913beb198e346e154d5fc44094b02ecf656773c0d06a759f2cccea3"
+    },
+    {
+      "slug": "federalist-45",
+      "title": "Federalist No. 45",
+      "shelf": "federalist",
+      "filename": "federalist-45.pdf",
+      "bytes": 30640,
+      "pages": 4,
+      "sha256": "a94aee30ea1c498b41428a04f77f5d24ac91d36bacd48766ef7ae253665210e8"
+    },
+    {
+      "slug": "federalist-46",
+      "title": "Federalist No. 46",
+      "shelf": "federalist",
+      "filename": "federalist-46.pdf",
+      "bytes": 33436,
+      "pages": 5,
+      "sha256": "50f66d9b957535e6ff5645427569146caef3d5898786991cbb9649c4462cb974"
+    },
+    {
+      "slug": "federalist-47",
+      "title": "Federalist No. 47",
+      "shelf": "federalist",
+      "filename": "federalist-47.pdf",
+      "bytes": 34238,
+      "pages": 5,
+      "sha256": "bb8fa4aa4c901070c2bc9edc5ec1e82daad6e2744ad6c0fe7d49255f1323b9e9"
+    },
+    {
+      "slug": "federalist-48",
+      "title": "Federalist No. 48",
+      "shelf": "federalist",
+      "filename": "federalist-48.pdf",
+      "bytes": 30514,
+      "pages": 4,
+      "sha256": "fc0ae5f965c3a627e3c6413d4ad1eb5f62a343a37004f4333ae848e026c9a6c6"
+    },
+    {
+      "slug": "federalist-49",
+      "title": "Federalist No. 49",
+      "shelf": "federalist",
+      "filename": "federalist-49.pdf",
+      "bytes": 28709,
+      "pages": 3,
+      "sha256": "6beba44c3f6dc98acbfd7784680d393b3b1e0fbe6ba5760f0b96f12df8e53e7b"
+    },
+    {
+      "slug": "federalist-50",
+      "title": "Federalist No. 50",
+      "shelf": "federalist",
+      "filename": "federalist-50.pdf",
+      "bytes": 24697,
+      "pages": 3,
+      "sha256": "2a0631c81f09a0405c747a305be6d02fecc3a15f747e62f730d70f6710f4b128"
+    },
+    {
+      "slug": "federalist-51",
+      "title": "Federalist No. 51",
+      "shelf": "federalist",
+      "filename": "federalist-51.pdf",
+      "bytes": 30219,
+      "pages": 4,
+      "sha256": "79477bea56009b71f37969bb1400254caded7d157aec2ffb98fe292bf1256df2"
+    },
+    {
+      "slug": "federalist-52",
+      "title": "Federalist No. 52",
+      "shelf": "federalist",
+      "filename": "federalist-52.pdf",
+      "bytes": 27596,
+      "pages": 3,
+      "sha256": "f36540b904958f56e15a907ec7302eae61733b7f9a438939347089e2ef7e6101"
+    },
+    {
+      "slug": "federalist-53",
+      "title": "Federalist No. 53",
+      "shelf": "federalist",
+      "filename": "federalist-53.pdf",
+      "bytes": 31319,
+      "pages": 4,
+      "sha256": "1851bf113d619dea00710d75958f1b4f60ebf568379ec98204fe47dd1cac556b"
+    },
+    {
+      "slug": "federalist-54",
+      "title": "Federalist No. 54",
+      "shelf": "federalist",
+      "filename": "federalist-54.pdf",
+      "bytes": 29033,
+      "pages": 4,
+      "sha256": "eba8ec68fa63284a0b6a9cb494b30971225be2641238f212e452421446cc7755"
+    },
+    {
+      "slug": "federalist-55",
+      "title": "Federalist No. 55",
+      "shelf": "federalist",
+      "filename": "federalist-55.pdf",
+      "bytes": 29641,
+      "pages": 4,
+      "sha256": "c152a738f5a8868212abeea84140df214d440294ffe3eacc27055999f7698880"
+    },
+    {
+      "slug": "federalist-56",
+      "title": "Federalist No. 56",
+      "shelf": "federalist",
+      "filename": "federalist-56.pdf",
+      "bytes": 28400,
+      "pages": 3,
+      "sha256": "ad4eadfbe3320e73f45d5f2ce7fa6ae2cd473407c8780eb900197d151397561c"
+    },
+    {
+      "slug": "federalist-57",
+      "title": "Federalist No. 57",
+      "shelf": "federalist",
+      "filename": "federalist-57.pdf",
+      "bytes": 31697,
+      "pages": 4,
+      "sha256": "d9bb7e9266da61b9f85dd2ac249275ea680f618ab339f2585631fb7d07d6a1f2"
+    },
+    {
+      "slug": "federalist-58",
+      "title": "Federalist No. 58",
+      "shelf": "federalist",
+      "filename": "federalist-58.pdf",
+      "bytes": 31577,
+      "pages": 4,
+      "sha256": "72edc409aa6fecd743a9fbfade90c063b4a05f606a05dec2428662f4d1e4f8cf"
+    },
+    {
+      "slug": "federalist-59",
+      "title": "Federalist No. 59",
+      "shelf": "federalist",
+      "filename": "federalist-59.pdf",
+      "bytes": 29954,
+      "pages": 4,
+      "sha256": "a29c956a85bba4384b14e77529266ba6c046e76fafe108766c4df913af33b6bd"
+    },
+    {
+      "slug": "federalist-60",
+      "title": "Federalist No. 60",
+      "shelf": "federalist",
+      "filename": "federalist-60.pdf",
+      "bytes": 32443,
+      "pages": 4,
+      "sha256": "fa461f3a1bac9da7ef76729ddf958dcb15bb3c0ae18635bc6709beba2886a94a"
+    },
+    {
+      "slug": "federalist-61",
+      "title": "Federalist No. 61",
+      "shelf": "federalist",
+      "filename": "federalist-61.pdf",
+      "bytes": 27959,
+      "pages": 3,
+      "sha256": "ebf9e58c7bb671ce3b8ecc2a4008dc88742df5d487739840d5dae93a4fa1be8a"
+    },
+    {
+      "slug": "federalist-62",
+      "title": "Federalist No. 62",
+      "shelf": "federalist",
+      "filename": "federalist-62.pdf",
+      "bytes": 30411,
+      "pages": 4,
+      "sha256": "0b627f0e7deba98a353ebc7f2bb637f500625364176a561d4e1eb3699aad719a"
+    },
+    {
+      "slug": "federalist-63",
+      "title": "Federalist No. 63",
+      "shelf": "federalist",
+      "filename": "federalist-63.pdf",
+      "bytes": 34824,
+      "pages": 5,
+      "sha256": "6cbb4c7de3a023f074511610c824d38f324558dd404b2bbef7c28a6d6ba85403"
+    },
+    {
+      "slug": "federalist-64",
+      "title": "Federalist No. 64",
+      "shelf": "federalist",
+      "filename": "federalist-64.pdf",
+      "bytes": 30519,
+      "pages": 4,
+      "sha256": "4989f699cd79dcc08bdd11696c4e9db8925180846981ae255952c1af10b3b877"
+    },
+    {
+      "slug": "federalist-65",
+      "title": "Federalist No. 65",
+      "shelf": "federalist",
+      "filename": "federalist-65.pdf",
+      "bytes": 29679,
+      "pages": 4,
+      "sha256": "9ce0df21f078aee7876476b9df88da9b6540e3742fc0340e3c749bd89c1081fa"
+    },
+    {
+      "slug": "federalist-66",
+      "title": "Federalist No. 66",
+      "shelf": "federalist",
+      "filename": "federalist-66.pdf",
+      "bytes": 31781,
+      "pages": 4,
+      "sha256": "63632371700939ae9571f44f376f76c1af26829c6d6a1f0fbb7fadbae674ba05"
+    },
+    {
+      "slug": "federalist-67",
+      "title": "Federalist No. 67",
+      "shelf": "federalist",
+      "filename": "federalist-67.pdf",
+      "bytes": 27403,
+      "pages": 3,
+      "sha256": "ec983d2f410661cd87cda25ea2b8072d944d51327cf3445c94a137c0eb2bdc20"
+    },
+    {
+      "slug": "federalist-68",
+      "title": "Federalist No. 68",
+      "shelf": "federalist",
+      "filename": "federalist-68.pdf",
+      "bytes": 26775,
+      "pages": 3,
+      "sha256": "8a6afc9392b745d8ccc0f22bccab972ea326f13baaa31b51a1f6784a7acef348"
+    },
+    {
+      "slug": "federalist-69",
+      "title": "Federalist No. 69",
+      "shelf": "federalist",
+      "filename": "federalist-69.pdf",
+      "bytes": 34538,
+      "pages": 5,
+      "sha256": "58b0eab55b9ffbd4e7789a079a993c004f7b7306eb7716c2ab9c96ea68b97cd2"
+    },
+    {
+      "slug": "federalist-70",
+      "title": "Federalist No. 70",
+      "shelf": "federalist",
+      "filename": "federalist-70.pdf",
+      "bytes": 37388,
+      "pages": 6,
+      "sha256": "9dddf82d91be19148b9c41d7c01acf407e8dbec2e877b5872f929391c00f1692"
+    },
+    {
+      "slug": "federalist-71",
+      "title": "Federalist No. 71",
+      "shelf": "federalist",
+      "filename": "federalist-71.pdf",
+      "bytes": 27286,
+      "pages": 3,
+      "sha256": "43a5377435cf1511c610b5dfb822c2aaf8d5a3f4aae7fd4038b225c4171d44ce"
+    },
+    {
+      "slug": "federalist-72",
+      "title": "Federalist No. 72",
+      "shelf": "federalist",
+      "filename": "federalist-72.pdf",
+      "bytes": 31152,
+      "pages": 4,
+      "sha256": "2d734456dff09bbaf9b78bc6b75cf431433de499f6041964b60718e45aea9633"
+    },
+    {
+      "slug": "federalist-73",
+      "title": "Federalist No. 73",
+      "shelf": "federalist",
+      "filename": "federalist-73.pdf",
+      "bytes": 31624,
+      "pages": 4,
+      "sha256": "e280fda349a4e2cf267e159c4868a77519e0e49db1c6a6b40ee972de5eb14132"
+    },
+    {
+      "slug": "federalist-74",
+      "title": "Federalist No. 74",
+      "shelf": "federalist",
+      "filename": "federalist-74.pdf",
+      "bytes": 24131,
+      "pages": 2,
+      "sha256": "ee592ca36f986405e00a8da16a8191f22cc98e6f111dc76b8b70140e6a15ae6e"
+    },
+    {
+      "slug": "federalist-75",
+      "title": "Federalist No. 75",
+      "shelf": "federalist",
+      "filename": "federalist-75.pdf",
+      "bytes": 29522,
+      "pages": 4,
+      "sha256": "e7dc90be37b96505fa53e5d1ade4f4abbaa740d88aefccc77ed9ada1aa13ffde"
+    },
+    {
+      "slug": "federalist-76",
+      "title": "Federalist No. 76",
+      "shelf": "federalist",
+      "filename": "federalist-76.pdf",
+      "bytes": 28899,
+      "pages": 4,
+      "sha256": "bc2db7e9fea8d786998a995e5fc260b7a2be7aff2f7c49855ce0ee63e331ee21"
+    },
+    {
+      "slug": "federalist-77",
+      "title": "Federalist No. 77",
+      "shelf": "federalist",
+      "filename": "federalist-77.pdf",
+      "bytes": 30327,
+      "pages": 4,
+      "sha256": "62b26ae5224d3e7d5f36aee5e6827251069a7ee12bcf165702aa1517295a5b82"
+    },
+    {
+      "slug": "federalist-78",
+      "title": "Federalist No. 78",
+      "shelf": "federalist",
+      "filename": "federalist-78.pdf",
+      "bytes": 34996,
+      "pages": 5,
+      "sha256": "c2d44fbba046d3b9350fe522b55bdc5c06633ee6538d51e9c3a9b0b190afe7fc"
+    },
+    {
+      "slug": "federalist-79",
+      "title": "Federalist No. 79",
+      "shelf": "federalist",
+      "filename": "federalist-79.pdf",
+      "bytes": 23608,
+      "pages": 2,
+      "sha256": "13048dac05dbe1a5071d15d2d5e804af3ab8a73d971d82a45f906c368d137839"
+    },
+    {
+      "slug": "federalist-80",
+      "title": "Federalist No. 80",
+      "shelf": "federalist",
+      "filename": "federalist-80.pdf",
+      "bytes": 32399,
+      "pages": 5,
+      "sha256": "cfbd7cfdfac9f8efc9e0965ffe12968a411634bc02b6f8a457326bf1e7c4a24e"
+    },
+    {
+      "slug": "federalist-81",
+      "title": "Federalist No. 81",
+      "shelf": "federalist",
+      "filename": "federalist-81.pdf",
+      "bytes": 40287,
+      "pages": 6,
+      "sha256": "55a294bc83a0341751bc9d14766bf6550f699fcd5a1187bbf64e1bf561c924ad"
+    },
+    {
+      "slug": "federalist-82",
+      "title": "Federalist No. 82",
+      "shelf": "federalist",
+      "filename": "federalist-82.pdf",
+      "bytes": 26516,
+      "pages": 3,
+      "sha256": "4c791ff4c52ab2b85578d91b6d87c739d1d50304c076423fa06e415630f9a896"
+    },
+    {
+      "slug": "federalist-83",
+      "title": "Federalist No. 83",
+      "shelf": "federalist",
+      "filename": "federalist-83.pdf",
+      "bytes": 49967,
+      "pages": 9,
+      "sha256": "5abaf2b62b57309aa5c4525fad678e7ea9026bfdec538c59edd2243071084eca"
+    },
+    {
+      "slug": "federalist-84",
+      "title": "Federalist No. 84",
+      "shelf": "federalist",
+      "filename": "federalist-84.pdf",
+      "bytes": 43286,
+      "pages": 7,
+      "sha256": "e6b41560b251220be8bc402459cba87436e487283aa0cbe9009ce76117aa4412"
+    },
+    {
+      "slug": "federalist-85",
+      "title": "Federalist No. 85",
+      "shelf": "federalist",
+      "filename": "federalist-85.pdf",
+      "bytes": 33979,
+      "pages": 5,
+      "sha256": "61b68f47b409f0a95a4c61f91b4c2af8686b924445d3880b3dd1b5c3597e88e3"
+    },
+    {
+      "slug": "brutus-no-1",
+      "title": "Brutus No. 1",
+      "shelf": "anti-federalist",
+      "filename": "brutus-no-1.pdf",
+      "bytes": 41843,
+      "pages": 7,
+      "sha256": "9f3f6cb78ca1385e2e377f743e9fef43993870dfad56385af0e6ac5bd806031a"
+    },
+    {
+      "slug": "cato-no-3",
+      "title": "Cato No. 3",
+      "shelf": "anti-federalist",
+      "filename": "cato-no-3.pdf",
+      "bytes": 27847,
+      "pages": 3,
+      "sha256": "50fabb1fbc70e95482236d345471d02a012624c378bce53da8154e270be19ee2"
+    },
+    {
+      "slug": "federal-farmer-letter-i",
+      "title": "Federal Farmer Letter I",
+      "shelf": "anti-federalist",
+      "filename": "federal-farmer-letter-i.pdf",
+      "bytes": 37324,
+      "pages": 6,
+      "sha256": "eb89aa29dde8269a7586ddb9232269c158e34198c45b0428f65e5bc7a23b5e23"
+    },
+    {
+      "slug": "washingtons-farewell-address",
+      "title": "Washington\u2019s Farewell Address",
+      "shelf": "addresses",
+      "filename": "washingtons-farewell-address.pdf",
+      "bytes": 54468,
+      "pages": 10,
+      "sha256": "618d34f871bf3babaa81c5c494fb232cd3d09fbc034388ba5a2e36a4be85a560"
+    },
+    {
+      "slug": "emancipation-proclamation",
+      "title": "Emancipation Proclamation",
+      "shelf": "addresses",
+      "filename": "emancipation-proclamation.pdf",
+      "bytes": 21803,
+      "pages": 2,
+      "sha256": "06afbb4e193c457d1850cb336fc197d040395d06dc705217e16164266e070303"
+    },
+    {
+      "slug": "gettysburg-address",
+      "title": "Gettysburg Address",
+      "shelf": "addresses",
+      "filename": "gettysburg-address.pdf",
+      "bytes": 18233,
+      "pages": 1,
+      "sha256": "01814906a4e56808e2db49cf8f6f8752c81798cb5dd386ca17d6fba7da51fe09"
+    }
+  ]
+}

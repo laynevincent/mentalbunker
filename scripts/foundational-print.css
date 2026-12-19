@@ -1,0 +1,213 @@
+/* US Letter print edition for V-07. Tokens match src/styles/theme.css. */
+
+@font-face {
+  font-family: "Archivo";
+  font-style: normal;
+  font-weight: 800;
+  src: url("../src/fonts/archivo-800.ttf") format("truetype");
+}
+@font-face {
+  font-family: "Barlow Condensed";
+  font-style: normal;
+  font-weight: 700;
+  src: url("../src/fonts/barlow-condensed-700.ttf") format("truetype");
+}
+@font-face {
+  font-family: "IBM Plex Sans";
+  font-style: normal;
+  font-weight: 400;
+  src: url("../src/fonts/ibm-plex-sans-400.ttf") format("truetype");
+}
+@font-face {
+  font-family: "IBM Plex Sans";
+  font-style: italic;
+  font-weight: 400;
+  src: url("../src/fonts/ibm-plex-sans-400-italic.ttf") format("truetype");
+}
+@font-face {
+  font-family: "IBM Plex Sans";
+  font-style: normal;
+  font-weight: 600;
+  src: url("../src/fonts/ibm-plex-sans-600.ttf") format("truetype");
+}
+@font-face {
+  font-family: "IBM Plex Mono";
+  font-style: normal;
+  font-weight: 500;
+  src: url("../src/fonts/ibm-plex-mono-500.ttf") format("truetype");
+}
+
+@page {
+  size: letter;
+  margin: 0.72in 0.66in 0.62in 0.66in;
+  @top-left {
+    content: element(runhead);
+  }
+  @top-right {
+    content: "MENTAL BUNKER";
+    font-family: "IBM Plex Mono", monospace;
+    font-size: 8pt;
+    letter-spacing: 0.12em;
+    color: #4b5560;
+  }
+  @bottom-left {
+    content: "U.S. PUBLIC DOMAIN";
+    font-family: "IBM Plex Mono", monospace;
+    font-size: 8pt;
+    letter-spacing: 0.06em;
+    color: #4b5560;
+  }
+  @bottom-right {
+    content: "Page " counter(page) " of " counter(pages);
+    font-family: "IBM Plex Mono", monospace;
+    font-size: 8.5pt;
+    letter-spacing: 0.04em;
+    color: #4b5560;
+  }
+}
+
+* { box-sizing: border-box; }
+
+html, body {
+  margin: 0;
+  padding: 0;
+  color: #1c2329;
+  font-family: "IBM Plex Sans", sans-serif;
+  font-size: 10.5pt;
+  line-height: 1.42;
+  hyphens: manual;
+}
+
+.run-head {
+  position: running(runhead);
+  font-family: "IBM Plex Mono", monospace;
+  font-size: 8pt;
+  letter-spacing: 0.06em;
+  text-transform: uppercase;
+  color: #1c2329;
+  border-bottom: 2.5pt solid #d97706;
+  padding-bottom: 2pt;
+}
+
+h1, h2, h3 {
+  font-family: "Archivo", sans-serif;
+  font-weight: 800;
+  line-height: 1.05;
+  color: #1c2329;
+  break-after: avoid;
+  page-break-after: avoid;
+}
+h1 { font-size: 20pt; text-transform: uppercase; letter-spacing: -0.015em; margin: 0; bookmark-level: 1; }
+h2 { font-size: 13pt; text-transform: uppercase; margin: 12pt 0 6pt; bookmark-level: 2; }
+h3 {
+  font-family: "Barlow Condensed", sans-serif;
+  font-weight: 700;
+  font-size: 12pt;
+  letter-spacing: 0.04em;
+  text-transform: uppercase;
+  color: #245682;
+  margin: 10pt 0 3pt;
+  bookmark-level: 3;
+}
+
+.kicker, .toc-kicker {
+  font-family: "IBM Plex Mono", monospace;
+  font-size: 8pt;
+  letter-spacing: 0.08em;
+  text-transform: uppercase;
+  color: #4b5560;
+  margin: 0 0 4pt;
+}
+.sub {
+  font-family: "Barlow Condensed", sans-serif;
+  font-weight: 700;
+  font-size: 12pt;
+  letter-spacing: 0.03em;
+  color: #245682;
+  margin: 4pt 0 0;
+}
+.by { margin: 8pt 0 0; color: #4b5560; }
+.title-block { margin: 0 0 12pt; }
+
+.why {
+  border: 1.25pt solid #1c2329;
+  padding: 8pt 10pt;
+  margin: 0 0 12pt;
+  break-inside: avoid;
+}
+.why h2 { font-size: 10pt; color: #245682; margin: 0 0 4pt; }
+.why p { margin: 0 0 6pt; }
+.why p:last-child { margin: 0; }
+
+.prose { margin: 0 0 8pt; orphans: 3; widows: 3; }
+.note, .meta {
+  font-size: 9pt;
+  color: #4b5560;
+  margin: 0 0 6pt;
+}
+.note { border-left: 2pt solid #245682; padding-left: 6pt; }
+.meta {
+  font-family: "IBM Plex Mono", monospace;
+  font-size: 8pt;
+  letter-spacing: 0.04em;
+  text-transform: uppercase;
+  color: #245682;
+}
+
+.signers {
+  margin: 8pt 0 10pt;
+}
+.sign-group { break-inside: avoid; margin: 0 0 7pt; }
+.sign-group h4 {
+  font-family: "Barlow Condensed", sans-serif;
+  font-size: 10.5pt;
+  letter-spacing: 0.05em;
+  text-transform: uppercase;
+  color: #245682;
+  margin: 0 0 2pt;
+}
+.sign-group p { margin: 0; }
+
+.section { break-before: auto; }
+.section.break { break-before: page; }
+
+.work, .work.first { break-before: page; }
+.toc { break-after: page; break-before: page; margin: 0; }
+.toc ol { list-style: none; margin: 8pt 0 0; padding: 0; }
+.toc li { margin: 0; border-bottom: 0.4pt solid #c9ccc4; }
+.toc a {
+  color: #1c2329;
+  text-decoration: none;
+  display: block;
+  padding: 3pt 0;
+}
+.toc a::after {
+  content: leader(".") target-counter(attr(href), page);
+  color: #4b5560;
+  font-family: "IBM Plex Mono", monospace;
+  font-size: 9pt;
+}
+
+.divider {
+  break-before: page;
+  break-after: page;
+  page: divider;
+  padding-top: 2.2in;
+}
+@page divider {
+  @top-left { content: none; }
+  @bottom-left { content: none; }
+  @bottom-right { content: none; }
+}
+.divider .kicker { color: #245682; }
+.divider h1 { font-size: 26pt; }
+.divider p { font-size: 12pt; color: #4b5560; max-width: 36em; }
+
+.colophon {
+  margin-top: 16pt;
+  border-top: 1.5pt solid #1c2329;
+  padding-top: 8pt;
+  font-size: 9pt;
+  color: #4b5560;
+}
+.colophon h2 { font-size: 10pt; color: #245682; }

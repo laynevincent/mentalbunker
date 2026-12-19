@@ -173,7 +173,7 @@ Before a sheet is done, all of these are true:
 
 ## Vault collections
 
-A Vault collection is a multi-volume public-domain work that is too large for one MDX sheet. V-06, the Complete Works of William Shakespeare, is the pattern. Field guides and the single-volume Vault editions (V-01 through V-05) stay MDX. A collection does not.
+A Vault collection is a multi-volume public-domain work that is too large for one MDX sheet. V-06, the Complete Works of William Shakespeare, is the pattern. V-07, U.S. Foundational Documents, uses the same files, routes, and R2 layout. Field guides and the single-volume Vault editions (V-01 through V-05) stay MDX. A collection does not.
 
 ### Files
 
@@ -199,9 +199,10 @@ PDFs and the ZIP go to `dist-collections/` (gitignored), then to R2 under `PUBLI
 ```bash
 pip install -r scripts/requirements.txt
 npm run build:shakespeare
+npm run build:foundational
 ```
 
-That writes individual US Letter PDFs, four omnibus volumes, `shakespeare-complete.zip`, and refreshes the committed manifest. The ZIP holds the individual PDFs, a README, and a manifest. Omnibus volumes stay separate downloads so the archive is one copy of each work. Check a few pages with `pdftoppm` before you trust a manifest: running header, no clipped line, provenance footer.
+`build:shakespeare` writes individual US Letter PDFs, four omnibus volumes, `shakespeare-complete.zip`, and refreshes the committed manifest. `build:foundational` does the same for V-07: 96 individual PDFs, three omnibus volumes, and `us-foundational-documents-complete.zip`. The ZIP holds the individual PDFs, a README, and a manifest. Omnibus volumes stay separate downloads so the archive is one copy of each work. Check a few pages with `pdftoppm` before you trust a manifest: running header, no clipped line, provenance footer.
 
 ### Search
 

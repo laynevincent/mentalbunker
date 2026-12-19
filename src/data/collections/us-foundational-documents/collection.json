@@ -1,0 +1,52 @@
+{
+  "id": "v-07",
+  "slug": "v-07-us-foundational-documents",
+  "guideId": "V-07",
+  "title": "U.S. Foundational Documents",
+  "wing": "vault",
+  "category": "historic-documents",
+  "dataDir": "us-foundational-documents",
+  "summary": "Charters, the Federalist Papers, three Anti-Federalist counterpoints, and the short speeches a country keeps in the important drawer.",
+  "why": [
+    "These are the papers a country keeps in the drawer marked important. A breakup letter with twenty-seven complaints. A first constitution that could not collect a tax. A second constitution that could, plus a Bill of Rights and seventeen later repairs. Eighty-five newspaper essays arguing for the new frame, and three essays arguing against it, because a shelf that only keeps the winning side is a pamphlet. Then Washington saying goodbye, Lincoln drawing a line, a two-minute speech at a cemetery, a compact signed on a ship, and a 1215 charter that English barons used to remind a king he was not the weather.",
+    "Useful when the power is out, because none of this needs a login. Enjoyable on a normal Tuesday, because the sentences are still doing work. The notes on each page are ours. The documents are the documents: spelling left alone, clauses later amended still printed, grievances not trimmed for modern comfort. V-01 already carries the Declaration and the Constitution as one Vault sheet. This collection is the longer shelf around them, with a page and a PDF for each piece."
+  ],
+  "canonNote": "Work count: 8 charters and addresses + 85 Federalist essays + 3 Anti-Federalist counterpoints = 96. The Constitution page includes the Preamble, Articles I–VII, the Bill of Rights, and Amendments XI–XXVII with ratification dates. The Federalist is complete, Nos. 1 through 85. The Anti-Federalist shelf is three papers only: Brutus No. 1, Cato No. 3, and Federal Farmer Letter I. Nearby essays from those series are not on this shelf.",
+  "sourceNote": "Declaration, Constitution, Bill of Rights, Amendments XI–XXVII, Articles of Confederation, and the Emancipation Proclamation follow National Archives transcriptions, which are United States government works. The Federalist Papers follow Project Gutenberg eBook #1404, a U.S. public-domain text, with the Gutenberg header, footer, license, and trademark removed. Articles-era companions from the Avalon Project at Yale Law School supply the Mayflower Compact, Washington’s Farewell Address, and the Avalon English translation of Magna Carta (1215). Brutus No. 1 and Federal Farmer Letter I follow the Constitution Society transcriptions of the 1787–88 essays. Cato No. 3 follows the Documentary History transcription of the New-York Journal text, with the modern editorial insertion removed. The Gettysburg Address is the Bliss copy, the last copy in Lincoln’s hand and the one he signed and dated. No modern copyrighted commentary is included. Shelf notes, page design, and this footer are original Mental Bunker writing.",
+  "provenance": "us-gov-public-domain",
+  "updated": "2026-12-19",
+  "hubSubtitle": "Four shelves · Web + print-ready PDF",
+  "zipLabel": "Download Foundational Documents (ZIP)",
+  "zipNote": "96 individual PDFs, a README, and a manifest. The three omnibus volumes are separate files, so the ZIP stays one copy of each work.",
+  "files": {
+    "prefix": "us-foundational-documents",
+    "zip": "us-foundational-documents-complete.zip",
+    "omnibus": {
+      "charters": "us-foundational-charters.pdf",
+      "federalist": "us-foundational-federalist.pdf",
+      "anti-federalist": "us-foundational-anti-federalist.pdf"
+    }
+  },
+  "shelves": [
+    {
+      "id": "charters",
+      "title": "Charters",
+      "blurb": "Mayflower Compact, Declaration, Articles of Confederation, Constitution with the Bill of Rights and later amendments, and Magna Carta."
+    },
+    {
+      "id": "federalist",
+      "title": "The Federalist Papers",
+      "blurb": "All 85 essays, in order. Hamilton, Madison, and Jay, writing as Publius."
+    },
+    {
+      "id": "anti-federalist",
+      "title": "Anti-Federalist Counterpoints",
+      "blurb": "Brutus No. 1, Cato No. 3, and Federal Farmer Letter I. The other side of the ratification argument."
+    },
+    {
+      "id": "addresses",
+      "title": "Addresses",
+      "blurb": "Washington’s Farewell Address, the Emancipation Proclamation, and the Gettysburg Address in the Bliss copy."
+    }
+  ]
+}
