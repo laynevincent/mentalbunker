@@ -1,0 +1,91 @@
+<svg viewBox="0 0 720 560" xmlns="http://www.w3.org/2000/svg" font-family="IBM Plex Mono, monospace">
+  <title>Topographic contour features, Big Dipper pointers to Polaris, and magnetic declination</title>
+  <defs>
+    <marker id="fg44-arrow" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse">
+      <path d="M0 0 L10 5 L0 10 z" fill="#1C2329"/>
+    </marker>
+    <marker id="fg44-amber" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse">
+      <path d="M0 0 L10 5 L0 10 z" fill="#D97706"/>
+    </marker>
+  </defs>
+
+  <rect x="548" y="12" width="156" height="46" fill="#FFFFFF" stroke="#1C2329" stroke-width="1.5"/>
+  <path d="M548 34 H704 M636 34 V58" fill="none" stroke="#1C2329" stroke-width="1"/>
+  <text x="558" y="28" font-size="11" fill="#1C2329">MB · NAV</text>
+  <text x="558" y="50" font-size="10" fill="#4B5560">SCALE NTS</text>
+  <text x="646" y="50" font-size="10" fill="#4B5560">REV A</text>
+  <text x="16" y="28" font-size="12" fill="#245682">FIG. 1 · CONTOURS, POLARIS, DECLINATION</text>
+
+  <rect x="16" y="64" width="348" height="300" fill="#FFFFFF" stroke="#1C2329" stroke-width="1.4"/>
+  <rect x="16" y="64" width="348" height="22" fill="#245682"/>
+  <text x="28" y="79" font-size="11" fill="#FFFFFF">CONTOURS · PLAN VIEW AND SECTION</text>
+
+  <ellipse cx="84" cy="168" rx="46" ry="38" fill="none" stroke="#245682" stroke-width="1.2"/>
+  <ellipse cx="84" cy="168" rx="32" ry="25" fill="none" stroke="#245682" stroke-width="1.2"/>
+  <ellipse cx="84" cy="168" rx="16" ry="12" fill="none" stroke="#1C2329" stroke-width="1.6"/>
+  <text x="84" y="172" text-anchor="middle" font-size="8" fill="#1C2329">HILL</text>
+
+  <ellipse cx="196" cy="168" rx="46" ry="36" fill="none" stroke="#245682" stroke-width="1.2"/>
+  <ellipse cx="196" cy="168" rx="30" ry="22" fill="none" stroke="#245682" stroke-width="1.2"/>
+  <ellipse cx="196" cy="168" rx="14" ry="10" fill="none" stroke="#1C2329" stroke-width="1.6"/>
+  <text x="196" y="172" text-anchor="middle" font-size="8" fill="#1C2329">HILL</text>
+
+  <path d="M124 150 C140 158, 140 178, 124 186" fill="none" stroke="#D97706" stroke-width="1.6"/>
+  <path d="M156 150 C140 158, 140 178, 156 186" fill="none" stroke="#D97706" stroke-width="1.6"/>
+  <text x="140" y="122" text-anchor="middle" font-size="8" fill="#D97706">SADDLE</text>
+
+  <path d="M268 128 L292 168 L268 208" fill="none" stroke="#245682" stroke-width="1.4"/>
+  <path d="M284 136 L304 168 L284 200" fill="none" stroke="#245682" stroke-width="1.4"/>
+  <path d="M300 144 L316 168 L300 192" fill="none" stroke="#1C2329" stroke-width="1.6"/>
+  <text x="318" y="172" font-size="8" fill="#245682">DRAW</text>
+  <text x="268" y="222" font-size="8" fill="#4B5560">V POINTS UPHILL</text>
+
+  <path d="M36 268 L70 268 L96 236 L128 236 L156 268 L200 268 L228 248 L268 248 L300 268 L348 268" fill="none" stroke="#1C2329" stroke-width="1.6"/>
+  <path d="M36 268 H348" fill="none" stroke="#4B5560" stroke-width="1"/>
+  <text x="36" y="286" font-size="8" fill="#4B5560">SECTION: CLOSE LINES = STEEP. INDEX CONTOURS ARE DARK.</text>
+  <text x="36" y="304" font-size="9" fill="#1C2329">A RIDGE IS HIGH GROUND. A DRAW CARRIES WATER.</text>
+  <text x="36" y="322" font-size="9" fill="#1C2329">A SADDLE IS THE LOW PASS BETWEEN TWO HILLS.</text>
+  <text x="36" y="344" font-size="9" fill="#4B5560">READ THE CONTOUR INTERVAL IN THE MAP COLLAR.</text>
+
+  <rect x="376" y="64" width="328" height="300" fill="#FFFFFF" stroke="#1C2329" stroke-width="1.4"/>
+  <rect x="376" y="64" width="328" height="22" fill="#245682"/>
+  <text x="388" y="79" font-size="11" fill="#FFFFFF">NIGHT SKY · POINTERS TO POLARIS</text>
+
+  <circle cx="420" cy="250" r="3.5" fill="#1C2329"/>
+  <circle cx="448" cy="230" r="3.5" fill="#1C2329"/>
+  <circle cx="480" cy="214" r="3.5" fill="#1C2329"/>
+  <circle cx="512" cy="206" r="3.5" fill="#1C2329"/>
+  <circle cx="538" cy="176" r="3.5" fill="#1C2329"/>
+  <circle cx="562" cy="148" r="3.5" fill="#1C2329"/>
+  <circle cx="538" cy="128" r="3.5" fill="#1C2329"/>
+  <path d="M420 250 L448 230 L480 214 L512 206 L538 176 L562 148 L538 128 L512 206" fill="none" stroke="#245682" stroke-width="1.4"/>
+  <path d="M538 128 L562 148" fill="none" stroke="#D97706" stroke-width="2"/>
+  <path d="M562 148 L628 108" fill="none" stroke="#D97706" stroke-width="1.4" stroke-dasharray="4 3" marker-end="url(#fg44-amber)"/>
+  <circle cx="640" cy="100" r="5" fill="#D97706"/>
+  <text x="600" y="96" font-size="9" fill="#D97706">POLARIS</text>
+  <text x="400" y="268" font-size="8" fill="#4B5560">BIG DIPPER BOWL</text>
+  <text x="548" y="168" font-size="8" fill="#D97706">POINTERS</text>
+  <text x="400" y="300" font-size="9" fill="#1C2329">CASSIOPEIA, A W, SITS OPPOSITE.</text>
+  <text x="400" y="316" font-size="9" fill="#1C2329">POLARIS IS TRUE NORTH, NEARLY.</text>
+  <text x="400" y="336" font-size="9" fill="#245682">SOUTHERN CROSS: EXTEND THE LONG</text>
+  <text x="400" y="352" font-size="9" fill="#245682">AXIS ABOUT 4.5 TIMES. THAT IS SOUTH.</text>
+
+  <rect x="16" y="376" width="688" height="168" fill="#FFFFFF" stroke="#1C2329" stroke-width="1.4"/>
+  <rect x="16" y="376" width="688" height="22" fill="#245682"/>
+  <text x="28" y="391" font-size="11" fill="#FFFFFF">DECLINATION · TRUE NORTH IS NOT THE NEEDLE</text>
+
+  <circle cx="120" cy="468" r="48" fill="#FFFFFF" stroke="#1C2329" stroke-width="1.6"/>
+  <path d="M120 428 V508 M80 468 H160" fill="none" stroke="#4B5560" stroke-width="1"/>
+  <path d="M120 468 L120 428" fill="none" stroke="#1C2329" stroke-width="2" marker-end="url(#fg44-arrow)"/>
+  <path d="M120 468 L148 432" fill="none" stroke="#D97706" stroke-width="2" marker-end="url(#fg44-amber)"/>
+  <text x="108" y="422" font-size="8" fill="#1C2329">TRUE</text>
+  <text x="150" y="428" font-size="8" fill="#D97706">MAG</text>
+  <text x="56" y="530" font-size="8" fill="#4B5560">EAST DECLINATION</text>
+
+  <text x="200" y="424" font-size="10" fill="#1C2329">MAP BEARING TO COMPASS: EAST IS LEAST (SUBTRACT). WEST IS BEST (ADD).</text>
+  <text x="200" y="444" font-size="10" fill="#1C2329">COMPASS BACK TO THE MAP: REVERSE THAT. WRITE THE YEAR. DECLINATION DRIFTS.</text>
+  <text x="200" y="464" font-size="10" fill="#245682">EXAMPLE: MAP 90°, 10° EAST → WALK 80° ON THE COMPASS.</text>
+  <text x="200" y="484" font-size="10" fill="#1C2329">RESECTION: TWO KNOWN PEAKS, TWO BACK-BEARINGS, CROSS THEM ON THE MAP.</text>
+  <text x="200" y="504" font-size="10" fill="#1C2329">PACE COUNT: CALIBRATE 100 M FLAT. UPHILL TAKES MORE PACES.</text>
+  <text x="200" y="524" font-size="10" fill="#4B5560">SHADOW STICK: FIRST TIP IS WEST. SECOND TIP, 15–20 MIN LATER, IS EAST.</text>
+</svg>

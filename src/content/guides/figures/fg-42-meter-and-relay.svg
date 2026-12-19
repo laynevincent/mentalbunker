@@ -1,0 +1,110 @@
+<svg viewBox="0 0 720 560" xmlns="http://www.w3.org/2000/svg" font-family="IBM Plex Mono, monospace">
+  <title>Digital multimeter dial and jacks, plus a 12-volt relay pinout and continuity checks</title>
+  <defs>
+    <marker id="fg42-arrow" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse">
+      <path d="M0 0 L10 5 L0 10 z" fill="#1C2329"/>
+    </marker>
+    <marker id="fg42-steel" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse">
+      <path d="M0 0 L10 5 L0 10 z" fill="#245682"/>
+    </marker>
+    <marker id="fg42-amber" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse">
+      <path d="M0 0 L10 5 L0 10 z" fill="#D97706"/>
+    </marker>
+  </defs>
+
+  <rect x="548" y="12" width="156" height="46" fill="#FFFFFF" stroke="#1C2329" stroke-width="1.5"/>
+  <path d="M548 34 H704 M636 34 V58" fill="none" stroke="#1C2329" stroke-width="1"/>
+  <text x="558" y="28" font-size="11" fill="#1C2329">MB · METER</text>
+  <text x="558" y="50" font-size="10" fill="#4B5560">SCALE NTS</text>
+  <text x="646" y="50" font-size="10" fill="#4B5560">REV A</text>
+  <text x="16" y="28" font-size="12" fill="#245682">FIG. 1 · DIAL, JACKS, AND A 12 V RELAY</text>
+
+  <rect x="16" y="64" width="348" height="300" fill="#FFFFFF" stroke="#1C2329" stroke-width="1.4"/>
+  <rect x="16" y="64" width="348" height="22" fill="#245682"/>
+  <text x="28" y="79" font-size="11" fill="#FFFFFF">METER · DIAL FIRST, THEN THE JACKS</text>
+
+  <rect x="36" y="100" width="148" height="196" fill="#F2F3EF" stroke="#1C2329" stroke-width="1.6"/>
+  <rect x="52" y="112" width="116" height="36" fill="#1C2329"/>
+  <text x="110" y="136" text-anchor="middle" font-size="14" fill="#FFFFFF">12.62</text>
+  <circle cx="110" cy="196" r="36" fill="#FFFFFF" stroke="#1C2329" stroke-width="1.6"/>
+  <circle cx="110" cy="196" r="8" fill="#245682"/>
+  <path d="M110 196 L132 174" fill="none" stroke="#D97706" stroke-width="2.2"/>
+  <text x="110" y="168" text-anchor="middle" font-size="8" fill="#245682">V DC</text>
+  <text x="148" y="200" font-size="8" fill="#1C2329">Ω</text>
+  <text x="110" y="230" text-anchor="middle" font-size="8" fill="#1C2329">A DC</text>
+  <text x="64" y="200" font-size="8" fill="#1C2329">V AC</text>
+  <circle cx="62" cy="268" r="10" fill="#1C2329"/>
+  <text x="62" y="292" text-anchor="middle" font-size="8" fill="#1C2329">COM</text>
+  <circle cx="110" cy="268" r="10" fill="#245682"/>
+  <text x="110" y="292" text-anchor="middle" font-size="8" fill="#245682">VΩ</text>
+  <circle cx="158" cy="268" r="10" fill="#D97706"/>
+  <text x="158" y="292" text-anchor="middle" font-size="8" fill="#D97706">10A</text>
+
+  <text x="200" y="118" font-size="10" fill="#245682">RED LEAD HOME</text>
+  <text x="200" y="136" font-size="9" fill="#1C2329">V, Ω, BEEP: VΩ JACK</text>
+  <text x="200" y="152" font-size="9" fill="#1C2329">BLACK ALWAYS IN COM</text>
+  <text x="200" y="176" font-size="10" fill="#D97706">10A JACK IS CURRENT</text>
+  <text x="200" y="192" font-size="9" fill="#1C2329">ONLY. RED LEFT THERE</text>
+  <text x="200" y="208" font-size="9" fill="#1C2329">WHILE YOU PROBE VOLTS</text>
+  <text x="200" y="224" font-size="9" fill="#1C2329">IS A SHORT. FUSE DIES.</text>
+  <text x="200" y="248" font-size="9" fill="#4B5560">OHMS AND BEEP NEED</text>
+  <text x="200" y="264" font-size="9" fill="#4B5560">THE CIRCUIT DEAD.</text>
+  <text x="200" y="288" font-size="9" fill="#1C2329">V = I × R</text>
+  <text x="200" y="304" font-size="9" fill="#1C2329">P = V × I</text>
+  <text x="200" y="328" font-size="9" fill="#D97706">HOUSE 120 V IS FG-19.</text>
+  <text x="200" y="344" font-size="9" fill="#4B5560">THIS PAGE IS 12 / 24 V.</text>
+
+  <rect x="376" y="64" width="328" height="300" fill="#FFFFFF" stroke="#1C2329" stroke-width="1.4"/>
+  <rect x="376" y="64" width="328" height="22" fill="#245682"/>
+  <text x="388" y="79" font-size="11" fill="#FFFFFF">ISO MINI RELAY · 4-PIN AND 5-PIN</text>
+
+  <rect x="456" y="108" width="168" height="120" fill="#F2F3EF" stroke="#1C2329" stroke-width="1.6"/>
+  <text x="540" y="128" text-anchor="middle" font-size="10" fill="#245682">COIL 85 — 86</text>
+  <rect x="500" y="140" width="80" height="28" fill="#E4ECF3" stroke="#245682" stroke-width="1.4"/>
+  <text x="540" y="158" text-anchor="middle" font-size="9" fill="#245682">COIL</text>
+  <circle cx="472" cy="204" r="8" fill="#FFFFFF" stroke="#1C2329" stroke-width="1.4"/>
+  <text x="472" y="222" text-anchor="middle" font-size="8" fill="#1C2329">30</text>
+  <circle cx="504" cy="204" r="8" fill="#FFFFFF" stroke="#1C2329" stroke-width="1.4"/>
+  <text x="504" y="222" text-anchor="middle" font-size="8" fill="#1C2329">85</text>
+  <circle cx="536" cy="204" r="8" fill="#FFFFFF" stroke="#245682" stroke-width="1.4"/>
+  <text x="536" y="222" text-anchor="middle" font-size="8" fill="#245682">87</text>
+  <circle cx="568" cy="204" r="8" fill="#FEF3E0" stroke="#D97706" stroke-width="1.4"/>
+  <text x="568" y="222" text-anchor="middle" font-size="8" fill="#D97706">87a</text>
+  <circle cx="600" cy="204" r="8" fill="#FFFFFF" stroke="#1C2329" stroke-width="1.4"/>
+  <text x="600" y="222" text-anchor="middle" font-size="8" fill="#1C2329">86</text>
+
+  <text x="392" y="248" font-size="9" fill="#1C2329">30 COMMON · 87 NORMALLY OPEN</text>
+  <text x="392" y="264" font-size="9" fill="#1C2329">87a NORMALLY CLOSED (5-PIN ONLY)</text>
+  <text x="392" y="280" font-size="9" fill="#1C2329">85 AND 86 ARE THE COIL. POLARITY</text>
+  <text x="392" y="296" font-size="9" fill="#1C2329">MATTERS IF A DIODE IS INSIDE.</text>
+  <text x="392" y="320" font-size="9" fill="#245682">COIL: TENS OF OHMS, OFTEN ~70–90</text>
+  <text x="392" y="336" font-size="9" fill="#1C2329">30 TO 87: OPEN UNTIL THE COIL CLICKS</text>
+  <text x="392" y="352" font-size="9" fill="#D97706">A CLICK IS NOT PROOF THE CONTACTS CLOSED.</text>
+
+  <rect x="16" y="376" width="688" height="168" fill="#FFFFFF" stroke="#1C2329" stroke-width="1.4"/>
+  <rect x="16" y="376" width="688" height="22" fill="#245682"/>
+  <text x="28" y="391" font-size="11" fill="#FFFFFF">12 V DROP · MEASURE WHILE THE LOAD IS ON</text>
+
+  <rect x="36" y="414" width="88" height="40" fill="#E4ECF3" stroke="#245682" stroke-width="1.4"/>
+  <text x="80" y="438" text-anchor="middle" font-size="10" fill="#245682">BATTERY</text>
+  <path d="M124 434 H156" fill="none" stroke="#1C2329" stroke-width="1.6" marker-end="url(#fg42-arrow)"/>
+  <rect x="156" y="414" width="88" height="40" fill="#FFFFFF" stroke="#1C2329" stroke-width="1.4"/>
+  <text x="200" y="438" text-anchor="middle" font-size="10" fill="#1C2329">FUSE</text>
+  <path d="M244 434 H276" fill="none" stroke="#1C2329" stroke-width="1.6" marker-end="url(#fg42-arrow)"/>
+  <rect x="276" y="414" width="88" height="40" fill="#FFFFFF" stroke="#1C2329" stroke-width="1.4"/>
+  <text x="320" y="438" text-anchor="middle" font-size="10" fill="#1C2329">SWITCH</text>
+  <path d="M364 434 H396" fill="none" stroke="#1C2329" stroke-width="1.6" marker-end="url(#fg42-arrow)"/>
+  <rect x="396" y="414" width="88" height="40" fill="#FFFFFF" stroke="#1C2329" stroke-width="1.4"/>
+  <text x="440" y="438" text-anchor="middle" font-size="10" fill="#1C2329">LOAD</text>
+  <path d="M484 434 H516" fill="none" stroke="#1C2329" stroke-width="1.6" marker-end="url(#fg42-arrow)"/>
+  <rect x="516" y="414" width="88" height="40" fill="#FEF3E0" stroke="#D97706" stroke-width="1.4"/>
+  <text x="560" y="438" text-anchor="middle" font-size="10" fill="#D97706">GROUND</text>
+  <path d="M604 434 H636" fill="none" stroke="#1C2329" stroke-width="1.6" marker-end="url(#fg42-arrow)"/>
+  <rect x="636" y="414" width="52" height="40" fill="#E4ECF3" stroke="#245682" stroke-width="1.4"/>
+  <text x="662" y="438" text-anchor="middle" font-size="9" fill="#245682">BATT−</text>
+
+  <text x="36" y="476" font-size="10" fill="#1C2329">A GOOD JOINT DROPS MILLIVOLTS UNDER LOAD. A TIRED GROUND DROPS VOLTS AND THE LAMP GOES DIM.</text>
+  <text x="36" y="494" font-size="10" fill="#1C2329">FUSE: VOLTS ON BOTH SIDES WHEN THE CIRCUIT IS ON, OR A BEEP WITH THE FUSE OUT AND THE POWER OFF.</text>
+  <text x="36" y="512" font-size="10" fill="#D97706">REPLACE A FUSE WITH THE SAME AMPS. A HIGHER NUMBER IS HOW A SMALL FAULT MELTS A HARNESS.</text>
+  <text x="36" y="530" font-size="10" fill="#4B5560">SOLDER WITH ROSIN-CORE. SLIDE HEAT-SHRINK ON BEFORE THE IRON. ACID FLUX EATS COPPER LATER.</text>
+</svg>

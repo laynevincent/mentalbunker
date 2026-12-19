@@ -1,0 +1,88 @@
+<svg viewBox="0 0 720 560" xmlns="http://www.w3.org/2000/svg" font-family="IBM Plex Mono, monospace">
+  <title>Two-to-one and three-to-one Z-drag pulley rigging, and a hardwood box-cribbing stack</title>
+  <defs>
+    <marker id="fg45-arrow" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse">
+      <path d="M0 0 L10 5 L0 10 z" fill="#1C2329"/>
+    </marker>
+    <marker id="fg45-amber" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse">
+      <path d="M0 0 L10 5 L0 10 z" fill="#D97706"/>
+    </marker>
+  </defs>
+
+  <rect x="548" y="12" width="156" height="46" fill="#FFFFFF" stroke="#1C2329" stroke-width="1.5"/>
+  <path d="M548 34 H704 M636 34 V58" fill="none" stroke="#1C2329" stroke-width="1"/>
+  <text x="558" y="28" font-size="11" fill="#1C2329">MB · RIG</text>
+  <text x="558" y="50" font-size="10" fill="#4B5560">SCALE NTS</text>
+  <text x="646" y="50" font-size="10" fill="#4B5560">REV A</text>
+  <text x="16" y="28" font-size="12" fill="#245682">FIG. 1 · PULLEYS AND BOX CRIBBING</text>
+
+  <rect x="16" y="64" width="220" height="300" fill="#FFFFFF" stroke="#1C2329" stroke-width="1.4"/>
+  <rect x="16" y="64" width="220" height="22" fill="#245682"/>
+  <text x="28" y="79" font-size="11" fill="#FFFFFF">2:1 · MOVING PULLEY</text>
+
+  <rect x="86" y="100" width="80" height="16" fill="#E4ECF3" stroke="#245682" stroke-width="1.4"/>
+  <text x="126" y="112" text-anchor="middle" font-size="8" fill="#245682">ANCHOR</text>
+  <path d="M108 116 V200 A18 18 0 0 0 144 200 V128" fill="none" stroke="#245682" stroke-width="1.8"/>
+  <circle cx="126" cy="200" r="18" fill="#FFFFFF" stroke="#1C2329" stroke-width="1.8"/>
+  <circle cx="126" cy="200" r="5" fill="#245682"/>
+  <path d="M144 128 H188 V188" fill="none" stroke="#D97706" stroke-width="1.8" marker-end="url(#fg45-amber)"/>
+  <path d="M126 218 V236" fill="none" stroke="#1C2329" stroke-width="1.6"/>
+  <rect x="96" y="236" width="60" height="28" fill="#FEF3E0" stroke="#D97706" stroke-width="1.4"/>
+  <text x="126" y="254" text-anchor="middle" font-size="9" fill="#D97706">LOAD</text>
+  <text x="28" y="288" font-size="9" fill="#1C2329">TWO PARTS HOLD THE LOAD.</text>
+  <text x="28" y="304" font-size="9" fill="#1C2329">HAUL 2 FT TO LIFT 1 FT.</text>
+  <text x="28" y="320" font-size="9" fill="#1C2329">IDEAL FORCE IS HALF.</text>
+  <text x="28" y="340" font-size="9" fill="#4B5560">FRICTION TAKES A CUT.</text>
+  <text x="28" y="356" font-size="9" fill="#D97706">A FIXED PULLEY IS 1:1.</text>
+
+  <rect x="248" y="64" width="220" height="300" fill="#FFFFFF" stroke="#1C2329" stroke-width="1.4"/>
+  <rect x="248" y="64" width="220" height="22" fill="#245682"/>
+  <text x="260" y="79" font-size="11" fill="#FFFFFF">3:1 · Z-DRAG</text>
+
+  <rect x="318" y="100" width="80" height="16" fill="#E4ECF3" stroke="#245682" stroke-width="1.4"/>
+  <text x="358" y="112" text-anchor="middle" font-size="8" fill="#245682">ANCHOR</text>
+  <path d="M358 116 V132" fill="none" stroke="#1C2329" stroke-width="1.6"/>
+  <circle cx="358" cy="148" r="16" fill="#FFFFFF" stroke="#1C2329" stroke-width="1.8"/>
+  <circle cx="358" cy="148" r="4" fill="#1C2329"/>
+  <circle cx="318" cy="214" r="16" fill="#FFFFFF" stroke="#245682" stroke-width="1.8"/>
+  <circle cx="318" cy="214" r="4" fill="#245682"/>
+  <path d="M358 248 V164 A16 16 0 0 0 342 148" fill="none" stroke="#245682" stroke-width="1.8"/>
+  <path d="M374 148 V198 A16 16 0 0 1 334 214" fill="none" stroke="#245682" stroke-width="1.8"/>
+  <path d="M302 214 V248" fill="none" stroke="#245682" stroke-width="1.8"/>
+  <path d="M302 198 V132 H408 V188" fill="none" stroke="#D97706" stroke-width="1.8" marker-end="url(#fg45-amber)"/>
+  <rect x="318" y="248" width="80" height="28" fill="#FEF3E0" stroke="#D97706" stroke-width="1.4"/>
+  <text x="358" y="266" text-anchor="middle" font-size="9" fill="#D97706">LOAD</text>
+  <text x="260" y="300" font-size="9" fill="#1C2329">THREE PARTS AT THE LOAD.</text>
+  <text x="260" y="316" font-size="9" fill="#1C2329">HAUL 3 FT TO MOVE 1 FT.</text>
+  <text x="260" y="336" font-size="9" fill="#4B5560">COUNT THE LINES THAT</text>
+  <text x="260" y="352" font-size="9" fill="#4B5560">SUPPORT THE LOAD.</text>
+
+  <rect x="480" y="64" width="224" height="300" fill="#FFFFFF" stroke="#1C2329" stroke-width="1.4"/>
+  <rect x="480" y="64" width="224" height="22" fill="#245682"/>
+  <text x="492" y="79" font-size="11" fill="#FFFFFF">BOX CRIB · HARDWOOD</text>
+
+  <rect x="520" y="250" width="144" height="16" fill="#E4ECF3" stroke="#1C2329" stroke-width="1.2"/>
+  <rect x="520" y="230" width="16" height="20" fill="#FEF3E0" stroke="#1C2329" stroke-width="1.2"/>
+  <rect x="648" y="230" width="16" height="20" fill="#FEF3E0" stroke="#1C2329" stroke-width="1.2"/>
+  <rect x="520" y="214" width="144" height="16" fill="#E4ECF3" stroke="#1C2329" stroke-width="1.2"/>
+  <rect x="520" y="194" width="16" height="20" fill="#FEF3E0" stroke="#1C2329" stroke-width="1.2"/>
+  <rect x="648" y="194" width="16" height="20" fill="#FEF3E0" stroke="#1C2329" stroke-width="1.2"/>
+  <rect x="520" y="178" width="144" height="16" fill="#E4ECF3" stroke="#1C2329" stroke-width="1.2"/>
+  <rect x="548" y="150" width="88" height="20" fill="#FFFFFF" stroke="#245682" stroke-width="1.4"/>
+  <text x="592" y="164" text-anchor="middle" font-size="8" fill="#245682">LOAD</text>
+  <text x="492" y="292" font-size="9" fill="#1C2329">CROSS EACH LAYER.</text>
+  <text x="492" y="308" font-size="9" fill="#1C2329">SOLID WOOD. FULL BEARING.</text>
+  <text x="492" y="328" font-size="9" fill="#D97706">NEVER HOLLOW CINDER BLOCK.</text>
+  <text x="492" y="348" font-size="9" fill="#4B5560">HEIGHT ≤ ABOUT 3× BASE.</text>
+
+  <rect x="16" y="376" width="688" height="168" fill="#FFFFFF" stroke="#1C2329" stroke-width="1.4"/>
+  <rect x="16" y="376" width="688" height="22" fill="#245682"/>
+  <text x="28" y="391" font-size="11" fill="#FFFFFF">CRUSH ZONE · THE LOAD DOES NOT CARE ABOUT YOUR PLAN</text>
+
+  <text x="32" y="424" font-size="10" fill="#1C2329">4:1 BLOCK AND TACKLE: TWO DOUBLE SHEAVES. COUNT SUPPORTING LINES. REAL PULL IS HIGHER THAN THE IDEAL.</text>
+  <text x="32" y="444" font-size="10" fill="#1C2329">COME-ALONG AND CHAIN HOIST: RATED HARDWARE. NO CHEATER PIPE. NO SIDE LOAD. STAND OUT OF THE LINE.</text>
+  <text x="32" y="464" font-size="10" fill="#D97706">CRIB AS YOU LIFT. NEVER PUT A HAND OR A CHEST UNDER A LOAD THAT IS ONLY ON A JACK.</text>
+  <text x="32" y="484" font-size="10" fill="#1C2329">CENTER OF GRAVITY: LIFT NEAR IT. A LOAD THAT TIPS FINDS THE LOW SIDE, AND THAT SIDE MAY BE YOU.</text>
+  <text x="32" y="504" font-size="10" fill="#1C2329">PIPE ROLLERS AND A RAMP ARE SIMPLE MACHINES TOO. A WEDGE SPLITS. A SCREW JACK LIFTS SLOWLY AND HOLDS.</text>
+  <text x="32" y="524" font-size="10" fill="#4B5560">KNOTS, WORKING LOAD, AND WHY BREAKING STRENGTH IS NOT A RATING LIVE ON FG-18.</text>
+</svg>

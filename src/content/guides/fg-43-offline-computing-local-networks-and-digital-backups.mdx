@@ -1,0 +1,154 @@
+---
+title: "Offline Computing, Local Networks & Digital Backups"
+subtitle: Three Copies, a Local Wiki, and a Trash Can That Is Actually a Cage
+crumb: Offline Computing
+printLabel: "FG-43  ·  Offline Computing"
+guideId: FG-43
+wing: field-guides
+category: power-comms
+summary: Keep digital knowledge readable when the ISP is gone. Follow the 3-2-1 backup rule, refresh flash media, run a low-wattage Kiwix box on a local network, line a Faraday can properly, and store files in formats a future machine can still open.
+copyrightProvenance: original
+sourceNote: >
+  Original Mental Bunker field guide and schematic. The 3-2-1 backup habit — three copies, two kinds of media, one copy offsite — is the widely published CISA and US-CERT household rule, rewritten here. Unpowered NAND flash and consumer SSDs can lose charge over years; periodic refresh is ordinary digital-preservation practice. M-DISC and other write-once archival optical media are named as a class of long-life discs that still require a working drive. Kiwix is the open-source offline reader for ZIM archives of Wikipedia and similar collections. NOAA Space Weather Prediction Center public notes distinguish geomagnetic storms, which couple into long conductors and the power grid, from the popular picture of a pulse that fries every pocket device. A Faraday enclosure needs a continuous conductor, a lid that seats, and insulation so contents do not touch the wall. PDF, plain text, and HTML are named because they remain widely readable. This sheet is not a cybersecurity audit and not a guarantee against every electromagnetic event.
+revision: A
+updatedDate: 2026-12-19
+tools:
+  - Spare drive
+  - Local server
+  - Paper copies
+timeEstimate: A weekend
+skill: Beginner
+people: Household
+specs:
+  - label: Backup
+    value: 3-2-1
+  - label: Reader
+    value: Kiwix ZIM
+pdfFilename: fg-43-offline-computing-local-networks-and-digital-backups.pdf
+---
+
+import Procedure from '../../components/Procedure.astro';
+import Step from '../../components/Step.astro';
+import Warning from '../../components/Warning.astro';
+import Caution from '../../components/Caution.astro';
+import Tip from '../../components/Tip.astro';
+import QuickRef from '../../components/QuickRef.astro';
+import Checklist from '../../components/Checklist.astro';
+import Schematic from '../../components/Schematic.astro';
+
+<p class="intro">The useful internet is a library that happens to live far away. When the library’s road is closed, the books you already copied still open. Radios and a family plan live on <a href="/guides/fg-06-off-grid-comms-and-family-plan">FG-06</a> and <a href="/guides/fg-22-ham-radio-gmrs-and-off-grid-messaging">FG-22</a>. A 12-volt bank that can run a small computer lives on <a href="/guides/fg-21-diy-solar-and-off-grid-battery-banks">FG-21</a>. This page is the copies, the local box, and the formats that still make sense in twenty years.</p>
+
+<Warning title="A backup you have never restored is a hope with a cable.">
+  Copy the files. Then open one, on a different machine if you can. A drive that mounts and shows folders can still hold a silent error. Flash media left in a drawer for a decade is not an archive. A laptop with a swollen battery is a fire, not a server. Charge and store lithium packs the way FG-21 already described: not below freezing for a charge, not in a hot car as a lifestyle.
+</Warning>
+
+<Schematic src="fg-43-knowledge-box-and-faraday.svg" sheetId="FG-43-S1" title="Schematic · Fig. 1 · Knowledge box and Faraday lid" caption="Fig. 1 — A low-wattage computer on a fused 12-volt feed serves Kiwix ZIMs and a local copy of the Whole Bunker ZIP over Wi-Fi or a LAN with no ISP. Three copies, two media, one offsite. A Faraday can needs a continuous metal lid and an insulating liner so the radio does not touch the wall. A cable through the wall is a leak. A geomagnetic storm couples into the grid and long lines, not into every pocket radio." />
+
+## 3-2-1, which is a habit and not a product
+
+Keep **three** copies of anything you cannot retype from memory: the working copy, a local backup, and a third copy that does not live in the same building.
+
+Keep those copies on **two** kinds of media. Two folders on the same dying laptop are one accident. An internal drive plus an external SSD is two media. An external SSD plus paper, or plus optical, is better still.
+
+Keep **one** copy offsite. A relative’s house, a bank box, a shed that is not the same flood. Offsite can be a rotation: this month’s drive goes to the other place, last month’s drive comes home and gets refreshed.
+
+Write the date on the drive. A backup with no date is a mystery novel.
+
+<Procedure id="PROC 01" title="Make a backup you can actually restore">
+  <Step title="List what would hurt to lose.">Photos, documents, maps, medical notes, the Whole Bunker ZIP, ZIM files, license keys written down.</Step>
+  <Step title="Copy to a second device.">External SSD or hard drive. Eject it properly. Open a file from the copy.</Step>
+  <Step title="Copy to a second kind of media.">A second drive of a different type, optical, or a printed binder of the sheets that matter.</Step>
+  <Step title="Send one copy away.">Offsite. Note who has it and when it was last refreshed.</Step>
+  <Step title="Put a reminder on the calendar.">Flash and SSDs want a power-up and a fresh copy every year or two, not a eulogy in ten.</Step>
+</Procedure>
+
+## Bit rot, flash, and the drive that needs a reader
+
+Hard disks fail mechanically and magnetically. SSDs and USB sticks fail differently: the cells that hold charge slowly forget, especially unpowered, especially cheap sticks that lived on a keychain in the sun. “Solid state” is not “forever.” Plug them in, read them, copy them forward.
+
+Archival optical media, including discs sold as M-DISC, are a write-once option with a long claimed life. They still need a drive that can read them, a computer that can talk to that drive, and a file format the computer understands. A disc in a drawer with no reader is a coaster with ambitions.
+
+Refresh means copy to new media before the old media becomes a rumor. Checksums help: a small file that lists a hash for each archive tells you whether the copy still matches. If the hash changed and you did not edit the file, the copy is sick.
+
+<QuickRef title="What each medium is good at">
+
+<div class="table-scroll">
+<table class="data">
+  <caption>No single medium is the whole plan. Paper is slow and stubborn, which is a virtue.</caption>
+  <thead>
+    <tr><th>Medium</th><th>Good at</th><th>Weakness</th></tr>
+  </thead>
+  <tbody>
+    <tr><td>Internal SSD or HDD</td><td>The working copy</td><td>Dies with the machine</td></tr>
+    <tr><td>External SSD / HDD</td><td>Local backup, fast restore</td><td>Same fire, flood, or theft as the house</td></tr>
+    <tr><td>USB flash</td><td>A pocket copy of small sets</td><td>Easy to lose. Unpowered fade</td></tr>
+    <tr><td>Archival optical</td><td>A still copy, once written</td><td>Needs a drive and a reader computer</td></tr>
+    <tr><td>Paper PDF or printout</td><td>The sheets you cannot lose</td><td>Slow to search. Fire and water</td></tr>
+  </tbody>
+</table>
+</div>
+
+</QuickRef>
+
+## A local knowledge box, measured in watts
+
+A Raspberry Pi, a used laptop, or a small mini PC can serve pages with no ISP. Load **Kiwix**, the offline reader, and the ZIM files you actually need: a Wikipedia subset, a medical collection, a survival or repair collection. Add a local copy of Mental Bunker’s Whole Bunker ZIP, unzipped so the PDFs open without a hunt. Add your own maps and manuals.
+
+Power it from the bank on FG-21, fused at the battery, on a voltage the computer accepts. A Pi sips. A gaming laptop does not. Measure with the meter from FG-42 if you want the real number. Put the box where it stays dry and cooler than a windowsill in August.
+
+Serve it on a **local** network. A travel router, the laptop’s own hotspot, or the Pi’s Wi-Fi can hand out addresses with the WAN cable unplugged. Phones join that name and open the Kiwix page. No cell tower required. Write the network name and the local address on a card taped to the lid. A password still belongs on it; neighbors do not need your medical ZIMs.
+
+Share files the dull way: a folder on the local network, or a USB stick walked across the room. The dull way works when the clever way needs an account on a server in another state.
+
+<Caution title="A hotspot is not the internet.">
+  Phones will complain that the Wi-Fi has “no internet.” That is the phone noticing the library road is closed. The local pages still open if you type the address. Turn off mobile data if you are trying to stay on the local box and save a battery.
+</Caution>
+
+## Surge, Faraday cans, and the two different storms
+
+A **surge** is a spike on a wire. A grounded surge strip with a real joule rating helps household electronics on ordinary storms. Unplug what you can when lightning is close. A strip with a glowing lamp and no ground is a decoration.
+
+A **Faraday enclosure** is a continuous conductor around the thing you want to isolate. A steel trash can can work if the lid seats metal-to-metal all the way around, the contents sit on cardboard or plastic so they do not touch the wall, and no cable, antenna, or USB lead pierces the shell. Gaps leak. A painted rim that does not conduct is a gap. Test with a cheap AM radio inside: if the station dies when the lid goes on, the can is doing something. If the station still plays, the lid is a hat, not a seal.
+
+A microwave oven is a poor cage for this job: the door mesh and the seams leak at wavelengths you care about, and the oven was built to keep one frequency in, not every pulse out. Loose foil wrap is a costume.
+
+**EMP** in the popular sense is a fast pulse that couples into conductors. **CME** and geomagnetic storms are slower events that drive currents in long lines and in the power grid. Pocket electronics are not the first victim of a solar storm. The grid is. Unplug long antennas and mains leads when you have warning. Keep a battery radio that does not need the wall. FG-06 already wanted a weather radio that runs on cells.
+
+Do not spend the grocery money on a cinematic Faraday room while the backups are a single laptop. Copies first. Cans second.
+
+## Formats a future machine can still open
+
+Software dies. Companies die. A file that needs one vanished program is a locked box.
+
+Prefer **plain text** for notes, **PDF** for sheets meant to print, **HTML** for pages, and open image formats such as JPEG or PNG for pictures. Keep a copy of the PDFs from this site. Export documents out of proprietary notebooks when you can. A spreadsheet saved only as a cloud link is not a file you own.
+
+Name files so a stranger could sort them: `2026-12-19-well-depth.txt` beats `final-final2`. Put a README in the root of the backup that says what the folders are and which machine last opened them.
+
+Print the pages you would need if every screen went dark: water, first aid, the family plan, the shutoffs. Paper does not need a driver.
+
+<Tip title="Keep one computer that is allowed to be old.">
+  An old laptop that still reads USB and PDF is a reader. Do not “upgrade” it into a brick. Image its disk, keep the charger, and let it be boring.
+</Tip>
+
+<Checklist title="The offline shelf">
+
+- Working copies, a local backup drive, and an offsite copy, dated
+- A second kind of media, and a yearly refresh on the calendar
+- Kiwix and the ZIM files you chose, plus the Whole Bunker PDFs
+- A low-wattage computer, charger, and a fused 12-volt feed if that is the plan
+- A travel router or a known hotspot recipe, with the local address on a card
+- Paper printouts of the sheets that matter when screens do not
+- A steel can, a cardboard liner, and a lid that actually seats, if you keep a spare radio
+
+</Checklist>
+
+## Ways a digital library disappears while looking safe
+
+- One laptop, called “backed up” because the files are in two folders.
+- USB sticks in a junk drawer since the last eclipse.
+- ZIMs downloaded and never opened, on a machine with no charger.
+- A Faraday can with a USB cable poked through a hole “for convenience.”
+- Notes trapped in an app that wants a login the ISP used to provide.
+- No paper copy of the shutoff list, because the phone always had it.
+
+Three copies, a box that serves pages on a quiet LAN, and files a plain reader can open: that is how knowledge stays local. The ISP can take a week off. The shelf does not have to.
