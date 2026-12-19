@@ -1,12 +1,12 @@
 {
   "version": "2026-12-19",
   "buildDate": "2026-12-19",
-  "fieldGuideCount": 71,
+  "fieldGuideCount": 76,
   "vaultCount": 5,
-  "pdfCount": 76,
-  "totalPdfBytes": 4831839,
-  "zipBytes": 4495211,
-  "zipSha256": "98cdd1deed724c3f08fd8117af6e204fa01c1679f3d6cee0c940df2f14a01c66",
+  "pdfCount": 81,
+  "totalPdfBytes": 5172893,
+  "zipBytes": 4808535,
+  "zipSha256": "dfe1f09bc5c192565180952ed1ae9c36eeca032709eacaeaa784c842a14de617",
   "files": [
     {
       "guideId": "FG-01",
@@ -646,6 +646,51 @@
       "bytes": 67630,
       "pages": 6,
       "sha256": "8229cc69f0e90055f774fa7dcb88b617c2e7a787054887fa8459a9af902a4447"
+    },
+    {
+      "guideId": "FG-72",
+      "wing": "field-guides",
+      "title": "Low-Tech Mushroom Cultivation & Backyard Aquaculture",
+      "filename": "fg-72-low-tech-mushroom-cultivation-and-backyard-aquaculture.pdf",
+      "bytes": 72785,
+      "pages": 6,
+      "sha256": "7693030ef2fedaa15474c9e5c9a88268b1ab1d1160547dd07158551c239ac6b8"
+    },
+    {
+      "guideId": "FG-73",
+      "wing": "field-guides",
+      "title": "Firecraft, Rocket Stoves, Solar Ovens & Brick Bread Ovens",
+      "filename": "fg-73-firecraft-rocket-stoves-solar-ovens-and-brick-ovens.pdf",
+      "bytes": 63587,
+      "pages": 5,
+      "sha256": "dd2e528a32bb611ab3879a6d58bb5ccff8d877a33a4e6df964b1ba7b8fb547f1"
+    },
+    {
+      "guideId": "FG-74",
+      "wing": "field-guides",
+      "title": "Evidence-Based Home Remedies & Medicinal Plants",
+      "filename": "fg-74-evidence-based-home-remedies-and-medicinal-plants.pdf",
+      "bytes": 76950,
+      "pages": 5,
+      "sha256": "324782c2e346ccd4d8f5b20abf5009b276bc30b1df8f5ba496b2e67a2a714a46"
+    },
+    {
+      "guideId": "FG-75",
+      "wing": "field-guides",
+      "title": "Snakebites, Stings, Ticks & Venomous Wildlife First Aid",
+      "filename": "fg-75-snakebites-stings-ticks-and-venomous-wildlife-first-aid.pdf",
+      "bytes": 62179,
+      "pages": 5,
+      "sha256": "fa02cf41c0601bfdbd215024f2b73ec459e851b150b81f865cb452cdee1c7c2c"
+    },
+    {
+      "guideId": "FG-76",
+      "wing": "field-guides",
+      "title": "Mental Resilience, Stress First Aid & Group Morale",
+      "filename": "fg-76-mental-resilience-stress-first-aid-and-group-morale.pdf",
+      "bytes": 65553,
+      "pages": 5,
+      "sha256": "7d8df8aec3944b833d7f35741dd825e23ec253f1282b1e5107e73131a766d573"
     },
     {
       "guideId": "V-01",
