@@ -1,0 +1,88 @@
+<svg viewBox="0 0 720 560" xmlns="http://www.w3.org/2000/svg" font-family="IBM Plex Mono, monospace">
+  <title>Ridge-over storm tarp held with furring strips into rafters, and basic wall-framing opening anatomy</title>
+  <defs>
+    <marker id="fg40-arrow" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse">
+      <path d="M0 0 L10 5 L0 10 z" fill="#1C2329"/>
+    </marker>
+    <marker id="fg40-steel" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse">
+      <path d="M0 0 L10 5 L0 10 z" fill="#245682"/>
+    </marker>
+    <marker id="fg40-amber" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse">
+      <path d="M0 0 L10 5 L0 10 z" fill="#D97706"/>
+    </marker>
+  </defs>
+
+  <rect x="548" y="12" width="156" height="46" fill="#FFFFFF" stroke="#1C2329" stroke-width="1.5"/>
+  <path d="M548 34 H704 M636 34 V58" stroke="#1C2329" stroke-width="1"/>
+  <text x="558" y="28" font-size="11" fill="#1C2329">MB · ROOF</text>
+  <text x="558" y="50" font-size="10" fill="#4B5560">SCALE NTS</text>
+  <text x="646" y="50" font-size="10" fill="#4B5560">REV A</text>
+  <text x="16" y="28" font-size="12" fill="#245682">FIG. 1 · RIDGE TARP AND WALL OPENING</text>
+
+  <rect x="16" y="64" width="688" height="230" fill="#FFFFFF" stroke="#1C2329" stroke-width="1.4"/>
+  <rect x="16" y="64" width="688" height="22" fill="#245682"/>
+  <text x="28" y="79" font-size="11" fill="#FFFFFF">STORM TARP · OVER THE RIDGE, FURRING INTO RAFTERS</text>
+
+  <path d="M80 250 L250 120 L420 250" fill="#F2F3EF" stroke="#1C2329" stroke-width="1.6"/>
+  <path d="M96 242 L250 128 L404 242" fill="none" stroke="#245682" stroke-width="6"/>
+  <path d="M250 120 V250" stroke="#1C2329" stroke-width="1.2" stroke-dasharray="4 3"/>
+  <text x="250" y="112" text-anchor="middle" font-size="10" fill="#245682">RIDGE</text>
+  <text x="168" y="200" font-size="9" fill="#245682">TARP</text>
+  <text x="300" y="200" font-size="9" fill="#245682">TARP</text>
+
+  <rect x="118" y="214" width="70" height="10" fill="#FEF3E0" stroke="#D97706" stroke-width="1.2"/>
+  <rect x="312" y="214" width="70" height="10" fill="#FEF3E0" stroke="#D97706" stroke-width="1.2"/>
+  <text x="153" y="240" text-anchor="middle" font-size="8" fill="#D97706">FURRING</text>
+  <text x="347" y="240" text-anchor="middle" font-size="8" fill="#D97706">FURRING</text>
+
+  <text x="448" y="112" font-size="10" fill="#1C2329">LAP THE TARP OVER THE RIDGE.</text>
+  <text x="448" y="130" font-size="10" fill="#1C2329">WATER SHEDS DOWN BOTH FACES.</text>
+  <text x="448" y="154" font-size="10" fill="#1C2329">1x3 OR 1x4 FURRING STRIPS.</text>
+  <text x="448" y="172" font-size="10" fill="#1C2329">NAILS OR SCREWS INTO RAFTERS,</text>
+  <text x="448" y="190" font-size="10" fill="#1C2329">NOT JUST INTO SOFT SHEATHING.</text>
+  <text x="448" y="214" font-size="10" fill="#D97706">NO LOOSE BRICKS.</text>
+  <text x="448" y="232" font-size="10" fill="#D97706">NO NAILS THROUGH BARE PLASTIC.</text>
+  <text x="448" y="256" font-size="10" fill="#4B5560">SEAMS LAP DOWNHILL. WIND GETS UNDER A FLAT EDGE.</text>
+  <text x="448" y="274" font-size="10" fill="#4B5560">A ROOF IS A FALL. HARNESS, DRY DECK, OR WAIT.</text>
+
+  <rect x="16" y="306" width="688" height="238" fill="#FFFFFF" stroke="#1C2329" stroke-width="1.4"/>
+  <rect x="16" y="306" width="688" height="22" fill="#245682"/>
+  <text x="28" y="321" font-size="11" fill="#FFFFFF">WALL OPENING · KING, JACK, HEADER, CRIPPLES · STUDS 16 IN OC</text>
+
+  <rect x="48" y="348" width="280" height="176" fill="#FFFFFF" stroke="#1C2329" stroke-width="1.4"/>
+  <rect x="48" y="348" width="280" height="12" fill="#E4ECF3" stroke="#245682" stroke-width="1.2"/>
+  <text x="188" y="357" text-anchor="middle" font-size="8" fill="#245682">TOP PLATE</text>
+  <rect x="48" y="512" width="280" height="12" fill="#E4ECF3" stroke="#245682" stroke-width="1.2"/>
+
+  <rect x="64" y="360" width="10" height="152" fill="#FFFFFF" stroke="#1C2329" stroke-width="1.2"/>
+  <rect x="90" y="360" width="10" height="152" fill="#FFFFFF" stroke="#1C2329" stroke-width="1.2"/>
+  <rect x="276" y="360" width="10" height="152" fill="#FFFFFF" stroke="#1C2329" stroke-width="1.2"/>
+  <rect x="302" y="360" width="10" height="152" fill="#FFFFFF" stroke="#1C2329" stroke-width="1.2"/>
+
+  <rect x="116" y="360" width="12" height="152" fill="#E4ECF3" stroke="#245682" stroke-width="1.4"/>
+  <rect x="248" y="360" width="12" height="152" fill="#E4ECF3" stroke="#245682" stroke-width="1.4"/>
+  <rect x="128" y="360" width="12" height="88" fill="#FEF3E0" stroke="#D97706" stroke-width="1.4"/>
+  <rect x="236" y="360" width="12" height="88" fill="#FEF3E0" stroke="#D97706" stroke-width="1.4"/>
+  <rect x="128" y="448" width="120" height="16" fill="#245682"/>
+  <rect x="140" y="464" width="96" height="48" fill="#F2F3EF" stroke="#1C2329" stroke-width="1.2"/>
+  <rect x="176" y="360" width="10" height="88" fill="#FFFFFF" stroke="#1C2329" stroke-width="1"/>
+  <rect x="200" y="360" width="10" height="88" fill="#FFFFFF" stroke="#1C2329" stroke-width="1"/>
+
+  <text x="70" y="430" font-size="8" fill="#1C2329">STUD</text>
+  <text x="108" y="400" font-size="8" fill="#245682">KING</text>
+  <text x="142" y="400" font-size="8" fill="#D97706">JACK</text>
+  <text x="168" y="442" font-size="8" fill="#FFFFFF">HEADER</text>
+  <text x="168" y="492" text-anchor="middle" font-size="8" fill="#1C2329">OPENING</text>
+  <text x="188" y="392" text-anchor="middle" font-size="8" fill="#4B5560">CRIPPLE</text>
+
+  <text x="348" y="360" font-size="10" fill="#1C2329">KING STUD: FULL HEIGHT, PLATE TO PLATE.</text>
+  <text x="348" y="378" font-size="10" fill="#1C2329">JACK / TRIMMER: HOLDS THE HEADER UP.</text>
+  <text x="348" y="396" font-size="10" fill="#1C2329">HEADER: THE BEAM ACROSS THE HOLE.</text>
+  <text x="348" y="414" font-size="10" fill="#1C2329">CRIPPLES: SHORT STUDS ABOVE OR BELOW.</text>
+  <text x="348" y="432" font-size="10" fill="#1C2329">LAYOUT: 16 INCHES ON CENTER, TYPICAL.</text>
+  <text x="348" y="456" font-size="10" fill="#1C2329">COLLAR TIES: UPPER THIRD OF THE RAFTERS.</text>
+  <text x="348" y="474" font-size="10" fill="#1C2329">LEDGER: FLASH IT. WATER LIVES BEHIND A BARE BOARD.</text>
+  <text x="348" y="498" font-size="10" fill="#D97706">DO NOT CUT A HEADER OUT TO “MAKE ROOM.”</text>
+  <text x="348" y="516" font-size="10" fill="#4B5560">CONCRETE 1:2:3. MORTAR 1:3. WATER SPARINGLY.</text>
+  <text x="348" y="534" font-size="10" fill="#4B5560">SHORE A SAG WITH POSTS AND PLATES, NOT A HERO JACK.</text>
+</svg>

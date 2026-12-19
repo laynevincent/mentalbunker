@@ -1,0 +1,102 @@
+<svg viewBox="0 0 720 560" xmlns="http://www.w3.org/2000/svg" font-family="IBM Plex Mono, monospace">
+  <title>Rear derailleur limit screws and barrel adjuster, plus emergency spoke truing so a bent rim clears the brake</title>
+  <defs>
+    <marker id="fg38-arrow" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse">
+      <path d="M0 0 L10 5 L0 10 z" fill="#1C2329"/>
+    </marker>
+    <marker id="fg38-steel" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse">
+      <path d="M0 0 L10 5 L0 10 z" fill="#245682"/>
+    </marker>
+    <marker id="fg38-amber" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse">
+      <path d="M0 0 L10 5 L0 10 z" fill="#D97706"/>
+    </marker>
+  </defs>
+
+  <rect x="548" y="12" width="156" height="46" fill="#FFFFFF" stroke="#1C2329" stroke-width="1.5"/>
+  <path d="M548 34 H704 M636 34 V58" stroke="#1C2329" stroke-width="1"/>
+  <text x="558" y="28" font-size="11" fill="#1C2329">MB · BICYCLE</text>
+  <text x="558" y="50" font-size="10" fill="#4B5560">SCALE NTS</text>
+  <text x="646" y="50" font-size="10" fill="#4B5560">REV A</text>
+  <text x="16" y="28" font-size="12" fill="#245682">FIG. 1 · DERAILLEUR LIMITS AND SPOKES</text>
+
+  <rect x="16" y="64" width="420" height="300" fill="#FFFFFF" stroke="#1C2329" stroke-width="1.4"/>
+  <rect x="16" y="64" width="420" height="22" fill="#245682"/>
+  <text x="28" y="79" font-size="11" fill="#FFFFFF">REAR DERAILLEUR · H, L, THEN THE BARREL</text>
+
+  <rect x="36" y="102" width="70" height="88" fill="#E4ECF3" stroke="#245682" stroke-width="1.4"/>
+  <text x="71" y="128" text-anchor="middle" font-size="9" fill="#245682">SMALL</text>
+  <text x="71" y="142" text-anchor="middle" font-size="9" fill="#245682">COG</text>
+  <text x="71" y="164" text-anchor="middle" font-size="11" fill="#1C2329">H</text>
+  <text x="71" y="180" text-anchor="middle" font-size="8" fill="#4B5560">HIGH</text>
+
+  <rect x="118" y="102" width="70" height="88" fill="#FFFFFF" stroke="#1C2329" stroke-width="1.4"/>
+  <text x="153" y="136" text-anchor="middle" font-size="9" fill="#1C2329">MID</text>
+  <text x="153" y="164" text-anchor="middle" font-size="11" fill="#245682">INDEX</text>
+
+  <rect x="200" y="102" width="70" height="88" fill="#FEF3E0" stroke="#D97706" stroke-width="1.4"/>
+  <text x="235" y="128" text-anchor="middle" font-size="9" fill="#D97706">LARGE</text>
+  <text x="235" y="142" text-anchor="middle" font-size="9" fill="#D97706">COG</text>
+  <text x="235" y="164" text-anchor="middle" font-size="11" fill="#1C2329">L</text>
+  <text x="235" y="180" text-anchor="middle" font-size="8" fill="#4B5560">LOW</text>
+
+  <rect x="286" y="102" width="132" height="88" fill="#FFFFFF" stroke="#1C2329" stroke-width="1.4"/>
+  <text x="352" y="128" text-anchor="middle" font-size="10" fill="#1C2329">BARREL</text>
+  <text x="352" y="146" text-anchor="middle" font-size="9" fill="#245682">QUARTER TURNS</text>
+  <text x="352" y="164" text-anchor="middle" font-size="9" fill="#4B5560">OUT = MORE TENSION</text>
+  <text x="352" y="180" text-anchor="middle" font-size="9" fill="#4B5560">IN = LESS TENSION</text>
+
+  <path d="M48 214 H400" stroke="#1C2329" stroke-width="1.2"/>
+  <text x="36" y="236" font-size="10" fill="#1C2329">1 CABLE SLACK. SET H SO THE PULLEY SITS UNDER THE SMALL COG.</text>
+  <text x="36" y="254" font-size="10" fill="#1C2329">2 SET L SO THE CHAIN CANNOT DROP INTO THE SPOKES.</text>
+  <text x="36" y="272" font-size="10" fill="#1C2329">3 RECONNECT CABLE. SHIFT. TRIM WITH THE BARREL.</text>
+  <text x="36" y="290" font-size="10" fill="#1C2329">4 B-SCREW: UPPER PULLEY CLOSE TO THE LARGE COG, NOT GRINDING.</text>
+  <text x="36" y="314" font-size="10" fill="#D97706">A CHAIN IN THE SPOKES IS A CRASH AND A WRECKED WHEEL.</text>
+  <text x="36" y="332" font-size="10" fill="#4B5560">LIMIT SCREWS ARE STOPS. THE BARREL IS FINE TUNE. DO NOT SWAP THE JOBS.</text>
+  <text x="36" y="350" font-size="10" fill="#4B5560">A BENT HANGER IMITATES BAD INDEXING. LOOK FROM BEHIND.</text>
+
+  <rect x="448" y="64" width="256" height="300" fill="#FFFFFF" stroke="#1C2329" stroke-width="1.4"/>
+  <rect x="448" y="64" width="256" height="22" fill="#245682"/>
+  <text x="460" y="79" font-size="11" fill="#FFFFFF">RIM · TRUE ENOUGH TO CLEAR</text>
+
+  <circle cx="576" cy="188" r="62" fill="#FFFFFF" stroke="#1C2329" stroke-width="2"/>
+  <circle cx="576" cy="188" r="10" fill="#E4ECF3" stroke="#245682" stroke-width="1.4"/>
+  <path d="M576 126 V178 M576 198 V250 M514 188 H566 M586 188 H638" stroke="#1C2329" stroke-width="1"/>
+  <path d="M532 144 L568 180 M620 144 L584 180 M532 232 L568 196 M620 232 L584 196" stroke="#4B5560" stroke-width="1"/>
+  <path d="M548 128 A62 62 0 0 1 604 128" fill="none" stroke="#D97706" stroke-width="4"/>
+  <text x="576" y="118" text-anchor="middle" font-size="9" fill="#D97706">WOBBLE</text>
+  <text x="576" y="192" text-anchor="middle" font-size="8" fill="#245682">HUB</text>
+
+  <text x="460" y="268" font-size="10" fill="#1C2329">SPIN. MARK THE RUB.</text>
+  <text x="460" y="284" font-size="10" fill="#1C2329">TIGHTEN THE SPOKE ON THE</text>
+  <text x="460" y="300" font-size="10" fill="#1C2329">SIDE THE RIM LEANS AWAY FROM.</text>
+  <text x="460" y="320" font-size="10" fill="#1C2329">QUARTER TURNS. RECHECK.</text>
+  <text x="460" y="340" font-size="10" fill="#D97706">GOAL: CLEAR THE BRAKE.</text>
+  <text x="460" y="356" font-size="10" fill="#4B5560">A SHOP FINISHES THE TRUE.</text>
+
+  <rect x="16" y="376" width="688" height="168" fill="#FFFFFF" stroke="#1C2329" stroke-width="1.4"/>
+  <rect x="16" y="376" width="688" height="22" fill="#245682"/>
+  <text x="28" y="391" font-size="11" fill="#FFFFFF">FLAT, CHAIN, AND BRAKES · THE ROADSIDE ORDER</text>
+
+  <rect x="32" y="412" width="150" height="56" fill="#FFFFFF" stroke="#1C2329" stroke-width="1.4"/>
+  <text x="107" y="434" text-anchor="middle" font-size="11" fill="#1C2329">FIND THE THORN</text>
+  <text x="107" y="450" text-anchor="middle" font-size="9" fill="#4B5560">IN THE TIRE FIRST</text>
+  <path d="M182 440 H210" fill="none" stroke="#1C2329" stroke-width="1.6" marker-end="url(#fg38-arrow)"/>
+
+  <rect x="210" y="412" width="150" height="56" fill="#E4ECF3" stroke="#245682" stroke-width="1.4"/>
+  <text x="285" y="434" text-anchor="middle" font-size="11" fill="#245682">PATCH OR TUBE</text>
+  <text x="285" y="450" text-anchor="middle" font-size="9" fill="#1C2329">GLUE, WAIT, PRESS</text>
+  <path d="M360 440 H388" fill="none" stroke="#1C2329" stroke-width="1.6" marker-end="url(#fg38-arrow)"/>
+
+  <rect x="388" y="412" width="150" height="56" fill="#FFFFFF" stroke="#1C2329" stroke-width="1.4"/>
+  <text x="463" y="434" text-anchor="middle" font-size="11" fill="#1C2329">CHAIN WEAR</text>
+  <text x="463" y="450" text-anchor="middle" font-size="9" fill="#4B5560">0.5 TO 0.75%</text>
+  <path d="M538 440 H566" fill="none" stroke="#1C2329" stroke-width="1.6" marker-end="url(#fg38-arrow)"/>
+
+  <rect x="566" y="412" width="118" height="56" fill="#FEF3E0" stroke="#D97706" stroke-width="1.4"/>
+  <text x="625" y="434" text-anchor="middle" font-size="11" fill="#D97706">BRAKES</text>
+  <text x="625" y="450" text-anchor="middle" font-size="9" fill="#1C2329">BOTH WHEELS</text>
+
+  <text x="32" y="492" font-size="10" fill="#1C2329">A NEW TUBE ON THE SAME THORN IS A SECOND FLAT, TEN MINUTES LATER.</text>
+  <text x="32" y="510" font-size="10" fill="#1C2329">WIPE THE CHAIN. LUBE THE ROLLERS. WIPE AGAIN. A WET CHAIN IS A GRINDING PASTE.</text>
+  <text x="32" y="528" font-size="10" fill="#D97706">RIM PADS TOE IN A HAIR. DISC PADS STAY OFF THE ROTOR UNTIL YOU PULL THE LEVER.</text>
+</svg>

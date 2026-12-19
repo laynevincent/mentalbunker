@@ -1,0 +1,157 @@
+---
+title: "Basic Automotive Maintenance & Roadside Repair"
+subtitle: Voltage at the Posts, a Belt You Can See, and a Jack That Is Not a Stand
+crumb: Automotive
+printLabel: "FG-37  ·  Automotive"
+guideId: FG-37
+wing: field-guides
+category: craft-trades
+summary: Check a 12-volt charging system with a meter, read a serpentine belt and its tensioner, keep coolant in the engine, change a flat on stands, and treat a generic OBD-II code as a clue instead of a verdict.
+copyrightProvenance: original
+sourceNote: >
+  Original Mental Bunker shop manual and schematic. Resting lead-acid voltage near 12.6 V for a charged battery, and a running charging voltage commonly in the 13.8 to 14.4 V band, are ordinary 12-volt automotive practice; the vehicle’s own specification wins, and smart-charging systems can leave that band on purpose. The rule never to open a hot radiator cap follows burn-injury guidance from public cooling-system practice. Blade-fuse colors and the rule never to fit a higher amp rating are standard ATO/ATC fuse practice. Jack-stand use, wheel chocks, and never working under a car supported only by a scissor jack follow ordinary roadside and shop safety. Generic OBD-II P0xxx meanings are SAE J2012 families, rewritten here without a branded scan-tool manual. Jump-start order and a tread plug live on FG-28. This sheet is not a substitute for the vehicle’s service information, and it does not cover high-voltage hybrid or EV drive batteries.
+revision: A
+updatedDate: 2026-12-19
+tools:
+  - Multimeter
+  - Jack stands
+  - Fuse puller
+timeEstimate: A Saturday
+skill: Beginner
+people: "1"
+specs:
+  - label: Resting
+    value: 12.6 V
+  - label: Running
+    value: 13.8–14.4 V
+pdfFilename: fg-37-basic-automotive-maintenance-and-roadside-repair.pdf
+---
+
+import Procedure from '../../components/Procedure.astro';
+import Step from '../../components/Step.astro';
+import Warning from '../../components/Warning.astro';
+import Caution from '../../components/Caution.astro';
+import Tip from '../../components/Tip.astro';
+import QuickRef from '../../components/QuickRef.astro';
+import Checklist from '../../components/Checklist.astro';
+import Schematic from '../../components/Schematic.astro';
+
+<p class="intro">A car is a battery, a belt, a cooling loop, four contact patches, and a computer that talks in five-character codes. Most roadside misery is one of those five telling the truth. Read it with a meter, a flashlight, and the patience not to open a hot radiator. Jump cables and a tread plug already live on <a href="/guides/fg-28-grid-down-vehicle-and-fuel-survival">FG-28</a>. This page is the maintenance and the lift.</p>
+
+<Warning title="A hot cap, a scissor jack, and a bumper used as a hitch.">
+  Never open a radiator or coolant-reservoir cap on a hot engine. The system is pressurized. Steam and coolant come out as a burn. A scissor jack is a lift, not a stand. Chock the wheels, jack only at the marked point, and put the car on rated jack stands before any part of you goes under it. Tow or recover from a rated recovery point, not from a bumper cover, a control arm, or a pretty loop that was never meant to take a snatch. Stand clear of a loaded strap. A hybrid or EV drive battery is not a 12-volt chore. Leave the orange cables alone.
+</Warning>
+
+<Schematic src="fg-37-voltage-jack-and-belt.svg" sheetId="FG-37-S1" title="Schematic · Fig. 1 · Voltage, jack, and belt" caption="Fig. 1 — A rested 12-volt battery sits near 12.6 V. Running, the alternator should lift the posts into about 13.8 to 14.4 V. Still near 12 V means belt, alternator, or cable. Over 15 V is a regulator fault. On a flat: chock, crack the lugs, jack at the marked point, stands before anyone goes under. Follow the serpentine sticker under the hood. Never open a hot radiator cap." />
+
+## The charging system, in two numbers
+
+Turn the headlights on for a minute, then off, and let the car sit. Surface charge lies. A healthy flooded 12-volt battery, rested, reads near 12.6 volts at the posts. About 12.4 is getting tired. About 12.2 is half a conversation. Below 12.0 the battery is asking for a charge, not a pep talk. Clean the posts if they wear a green beard. A dirty clamp is a resistor you did not order.
+
+Start the engine. At the same posts you should see roughly 13.8 to 14.4 volts. That is the alternator, driven by the belt, putting back what the starter spent and feeding the car. Still sitting near 12 volts with the engine running means the alternator is not charging: a shredded belt, a seized tensioner, a loose or corroded cable, a failed alternator, or a blown fuse in the charge path. Climbing past about 15 volts means the regulator is overcharging, which cooks a battery and can cook electronics. Some late cars use smart charging and will dip or wander on purpose. If the manual is still in the glove box, the manual wins.
+
+<Procedure id="PROC 01" title="Read the posts before you buy parts">
+  <Step title="Rest the battery.">Lights on, then off. Wait. Meter on DC volts, red on positive, black on negative.</Step>
+  <Step title="Write the resting number.">Near 12.6 is charged. A low number with clean posts is a battery or a drain.</Step>
+  <Step title="Start the engine and read again.">The 13.8 to 14.4 band is the ordinary healthy charge. No rise means the charging system is not working.</Step>
+  <Step title="Look at the belt and the cables.">A charging fault is often mechanical. The expensive part is not always the guilty part.</Step>
+  <Step title="Stop if the number is wild.">Over 15 volts, smoke, or a boiling battery is a shut-it-off problem, not a longer drive.</Step>
+</Procedure>
+
+<QuickRef title="Voltage that fits in a cold hand">
+
+<div class="table-scroll">
+<table class="data">
+  <caption>Ordinary 12-volt flooded practice. AGM and the vehicle spec can sit a tenth or two different. The meter still beats the dash lamp.</caption>
+  <thead>
+    <tr><th>When</th><th>About</th><th>Meaning</th></tr>
+  </thead>
+  <tbody>
+    <tr><td>Rested, charged</td><td>12.6 V</td><td>A battery that can still start a conversation</td></tr>
+    <tr><td>Rested, weak</td><td>12.2 V or less</td><td>Charge it, then test again</td></tr>
+    <tr><td>Engine running</td><td>13.8–14.4 V</td><td>Alternator doing its job</td></tr>
+    <tr><td>Running, still ~12 V</td><td>No charge</td><td>Belt, tensioner, cable, fuse, or alternator</td></tr>
+    <tr><td>Running, over 15 V</td><td>Too high</td><td>Regulator. Stop before the battery boils</td></tr>
+  </tbody>
+</table>
+</div>
+
+</QuickRef>
+
+## The belt that turns the alternator
+
+Most modern engines drive the alternator, water pump, and accessories with one serpentine belt. Look at the ribs. Cracks across the ribs, missing chunks, glazing that shines like a shoe, or frayed edges mean the belt is done. Twist a short span if the layout lets you. Deep cracks on the rib side are the ones that matter.
+
+The tensioner is the spring-loaded pulley that keeps that belt honest. A pulley that wobbles, a tensioner arm that chugs at idle, or a belt that walks off the pulley is a tensioner or an alignment problem. A belt that squeals when wet is often worn or loose. A belt that squeals all the time is not a personality. Replace the belt and inspect the tensioner together when either one is tired. They age as a pair.
+
+The routing diagram is usually a sticker under the hood. Photograph it before you take the belt off. A belt installed one pulley wrong will shred itself and may stop the water pump, which is how a short drive becomes an overheat.
+
+## Coolant, and the cap you do not open
+
+Check coolant in the overflow bottle when the engine is cold. The level should sit between the marks. Top up with the coolant type the cap or the manual names, mixed as that product asks. Straight water is a winter crack and a summer boil waiting for a calendar. A puddle under the car, a sweet smell, or a bottle that needs filling every week is a leak, not a thirst.
+
+If the temperature gauge climbs, turn the heater on high. That spends engine heat into the cabin and buys minutes. Pull over. Shut the engine off if the needle keeps rising or steam appears. Wait. A long wait. Then, and only then, if the system is cold enough to touch, check the bottle. Opening a hot cap is how people collect burns they remember.
+
+<Caution title="Oil and brake fluid are different bottles.">
+  Engine oil is checked on level ground, engine off, after a few minutes so the oil can drain back. Wipe the stick, seat it, read it. Between the marks is the job. Low oil is not cured by hoping. Brake fluid lives in a small reservoir on the master cylinder, usually under a yellow or black cap. The level drops as pads wear, and a sudden drop is a leak. Use the DOT rating on the cap. Never pour motor oil, power-steering fluid, or water into a brake reservoir. Dark fluid is old fluid. A spongy pedal is not a personality.
+</Caution>
+
+## Fuses you can read, relays you can swap
+
+A blade fuse is a plastic body with a metal strip you can see. If the strip is broken, the fuse is open. Colors are a common map: brown 7.5, red 10, blue 15, yellow 20, green 30, and so on. The number on the fuse is the rating. Replace like with like. A higher amp fuse is how a small fault becomes a melted harness. A fuse that blows again is telling you the circuit is still shorted or overloaded. Find that. Do not feed it fuses.
+
+A relay is a small switch the computer or a dash switch can throw. Many look alike and are not alike. If a circuit is dead and the fuse is good, a relay of the same part number from a non-critical twin circuit — often the horn — can be swapped as a test. Label what you moved. A relay that clicks and still does nothing may be feeding a dead motor, not asking for a new relay.
+
+## A flat, done so the car cannot sit on you
+
+Get off the travel lane if the car will still roll. Hazards on. Parking brake. Transmission in Park, or in gear on a manual. Chock the wheel that will stay on the ground, on the opposite corner from the flat.
+
+Crack the lug nuts while the tire is still down. Then jack only at the pinch weld or the marked pad. Lift until the tire clears. If you must go under for any reason, set jack stands on a solid point and lower the car onto them. A scissor jack can slip, sink in dirt, or fold. People have been killed under cars that “were only up for a minute.”
+
+Fit the spare. Run the lugs in a star so the wheel sits square. Lower until the tire takes weight, then finish the star. Torque to the vehicle figure when you have a wrench that knows numbers. A doughnut spare is a get-home tire. Mind its speed and distance limits. The full-size tire still needs a real repair. A tread plug, if that is the puncture you have, is on FG-28.
+
+## Pads you can see without being a brake shop
+
+On many wheels you can look through the spokes at the caliper. The pad is the friction block against the rotor. New pads are thick. A pad worn toward about an eighth of an inch, or down to the wear indicator, is due. Metal on metal squeals, then grinds, then scores the rotor, which is how a pad job becomes a pad-and-rotor job. Look at both sides of the car. An inner pad can be gone while the outer still looks polite.
+
+Do not drive on grinding brakes because the shop is closed until Monday if the pedal is going long or the car pulls hard. Brakes are the part that makes the rest of the car a vehicle.
+
+## Codes that start with P0
+
+The OBD-II socket is a 16-pin trapezoid under the dash, usually on the driver’s side. A cheap reader can pull generic powertrain codes. Those start with P0. P0300 is a random misfire. P0171 is a lean bank. P0420 is catalyst efficiency, which is often an oxygen-sensor or exhaust-leak story wearing a catalyst costume. P0128 is a coolant thermostat that is not warming the engine as the computer expects. P0442 is a small evaporative leak, which is often a loose fuel cap wearing a more expensive name.
+
+Write the code. Write the freeze-frame if the tool shows it. Do not clear the code as the first act. A cleared code is a clue you threw away. Manufacturer codes that start with P1 are not in the generic book. A flashing check-engine lamp is a “stop and look now” lamp, often a misfire that can cook a catalyst. A steady lamp is a “diagnose soon” lamp. Neither lamp is a suggestion to ignore a car that is shaking itself apart.
+
+## A strap, a rated point, and a clear path
+
+If a vehicle must be pulled, use a recovery strap or a kinetic rope rated for the job, on recovery points the maker provided or on a hitch rated for recovery. Not on a trailer ball used as a hook unless that hitch is rated for it. Not on a bumper cover. Not on a suspension arm because it looked sturdy.
+
+People stand out of the line of the strap. A strap that lets go is a flying bar. Take up slack slowly. No spectators in the V. If the stuck vehicle is in a travel lane, lights, triangles, and a call beat a heroic yank.
+
+<Tip title="The door placard is the tire pressure.">
+  Inflate to the sticker on the driver’s door jamb, not the maximum molded on the tire sidewall. That sidewall number is a ceiling, not a target. FG-28 already said this about plugs. It is still true after a spare comes off.
+</Tip>
+
+<Checklist title="The kit that lives with the spare">
+
+- A meter that can read DC volts
+- Jumper cables or a charged jump pack, from FG-28
+- Spare, jack, lug wrench, and two jack stands if the car ever leaves pavement
+- Wheel chocks, or a pair of stout wooden wedges
+- A fuse assortment that matches the box, and a fuse puller
+- Coolant of the specified type, and a funnel
+- A cheap OBD-II reader, and a notebook
+- Gloves, a light, and a rain layer that is not your only coat
+
+</Checklist>
+
+## Ways a Saturday repair becomes a longer story
+
+- Opening the radiator because the gauge looked angry.
+- Crawling under a car that is sitting on a scissor jack.
+- Fitting a 30-amp fuse because the 15 kept blowing.
+- Guessing the serpentine path from memory.
+- Clearing the code so the lamp would stop nagging.
+- Towing from the bumper because the strap reached.
+
+A car that starts, charges, cools, stops, and rolls is not a mystery. It is a handful of numbers and a refusal to put your body under a jack. Keep those, and the roadside stays a chore instead of a headline.

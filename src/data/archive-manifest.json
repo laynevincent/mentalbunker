@@ -1,12 +1,12 @@
 {
   "version": "2026-12-19",
   "buildDate": "2026-12-19",
-  "fieldGuideCount": 36,
+  "fieldGuideCount": 41,
   "vaultCount": 5,
-  "pdfCount": 41,
-  "totalPdfBytes": 2564695,
-  "zipBytes": 2412429,
-  "zipSha256": "bf8f4921c55792ad5c3cb49f37083fb45b22001e131a3ee6ae7ac39999d24242",
+  "pdfCount": 46,
+  "totalPdfBytes": 2875760,
+  "zipBytes": 2702780,
+  "zipSha256": "aad986e5b35dea00df3038244b36d5a956b96089a0f2213b7b627378c59d4bc1",
   "files": [
     {
       "guideId": "FG-01",
@@ -331,6 +331,51 @@
       "bytes": 59199,
       "pages": 6,
       "sha256": "f91d9b622c26065d95dd11859b27d4d9da3c67477039e30df5de4308fce3fce2"
+    },
+    {
+      "guideId": "FG-37",
+      "wing": "field-guides",
+      "title": "Basic Automotive Maintenance & Roadside Repair",
+      "filename": "fg-37-basic-automotive-maintenance-and-roadside-repair.pdf",
+      "bytes": 66577,
+      "pages": 6,
+      "sha256": "d4d74fca46f20c0689d0e345641c3e009e65ec8d1f99c6d95306a6efa6db6bc5"
+    },
+    {
+      "guideId": "FG-38",
+      "wing": "field-guides",
+      "title": "Bicycles & Human-Powered Transport Maintenance",
+      "filename": "fg-38-bicycles-and-human-powered-transport-maintenance.pdf",
+      "bytes": 64807,
+      "pages": 5,
+      "sha256": "1ca23ec0ae650f599a89d8c958ee5de8f9e90c22ef5daa136c1b0ce3b44c5e39"
+    },
+    {
+      "guideId": "FG-39",
+      "wing": "field-guides",
+      "title": "Stick Welding, Brazing & Structural Metal Repair",
+      "filename": "fg-39-stick-welding-brazing-and-structural-metal-repair.pdf",
+      "bytes": 62024,
+      "pages": 6,
+      "sha256": "e45d8863fdd8d646f27826ad015a2ddf5b8ecfce8eef344580eef21e582c7f0a"
+    },
+    {
+      "guideId": "FG-40",
+      "wing": "field-guides",
+      "title": "Roofing, Framing & Emergency Structural Repairs",
+      "filename": "fg-40-roofing-framing-and-emergency-structural-repairs.pdf",
+      "bytes": 59153,
+      "pages": 6,
+      "sha256": "83ff66fb6f45c27f0c0a4539aee9e3e4d09e2e9eba3e6898b818a5a50199435a"
+    },
+    {
+      "guideId": "FG-41",
+      "wing": "field-guides",
+      "title": "Leatherwork, Canvas, Tarps & Boot Repair",
+      "filename": "fg-41-leatherwork-canvas-tarps-and-boot-repair.pdf",
+      "bytes": 58504,
+      "pages": 5,
+      "sha256": "1179abc5ed3439018ccc73cdf655b4bb09dd4a5b2537dc8ec3a3c363664ef192"
     },
     {
       "guideId": "V-01",
