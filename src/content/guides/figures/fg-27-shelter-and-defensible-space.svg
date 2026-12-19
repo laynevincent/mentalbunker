@@ -1,0 +1,83 @@
+<svg viewBox="0 0 720 540" xmlns="http://www.w3.org/2000/svg" font-family="IBM Plex Mono, monospace">
+  <title>Shelter-in-place versus evacuation, a suburban safe room, and defensible space around a house</title>
+
+  <rect x="548" y="12" width="156" height="46" fill="#FFFFFF" stroke="#1C2329" stroke-width="1.5"/>
+  <path d="M548 34 H704 M636 34 V58" stroke="#1C2329" stroke-width="1"/>
+  <text x="558" y="28" font-size="11" fill="#1C2329">MB · WEATHER</text>
+  <text x="558" y="50" font-size="10" fill="#4B5560">SCALE NTS</text>
+  <text x="646" y="50" font-size="10" fill="#4B5560">REV A</text>
+  <text x="16" y="28" font-size="12" fill="#245682">FIG. 1 · STAY, LEAVE, AND THE YARD</text>
+
+  <rect x="16" y="64" width="340" height="228" fill="#FFFFFF" stroke="#1C2329" stroke-width="1.4"/>
+  <rect x="16" y="64" width="340" height="22" fill="#245682"/>
+  <text x="28" y="79" font-size="11" fill="#FFFFFF">DECISION · OFFICIAL WORD WINS</text>
+
+  <rect x="28" y="96" width="150" height="36" fill="#E4ECF3" stroke="#245682" stroke-width="1.5"/>
+  <text x="103" y="112" text-anchor="middle" font-size="10" fill="#245682">TORNADO WARNING</text>
+  <text x="103" y="126" text-anchor="middle" font-size="9" fill="#1C2329">SHELTER NOW</text>
+
+  <rect x="194" y="96" width="150" height="36" fill="#FEF3E0" stroke="#D97706" stroke-width="1.5"/>
+  <text x="269" y="112" text-anchor="middle" font-size="10" fill="#D97706">HURRICANE / FIRE</text>
+  <text x="269" y="126" text-anchor="middle" font-size="9" fill="#1C2329">LEAVE IF TOLD</text>
+
+  <rect x="28" y="142" width="150" height="36" fill="#FEF3E0" stroke="#D97706" stroke-width="1.5"/>
+  <text x="103" y="158" text-anchor="middle" font-size="10" fill="#D97706">FLASH FLOOD</text>
+  <text x="103" y="172" text-anchor="middle" font-size="9" fill="#1C2329">HIGHER GROUND</text>
+
+  <rect x="194" y="142" width="150" height="36" fill="#E4ECF3" stroke="#245682" stroke-width="1.5"/>
+  <text x="269" y="158" text-anchor="middle" font-size="10" fill="#245682">ICE STORM</text>
+  <text x="269" y="172" text-anchor="middle" font-size="9" fill="#1C2329">STAY OFF ROADS</text>
+
+  <text x="28" y="198" font-size="10" fill="#1C2329">WATCH = PREPARE. WARNING = ACT.</text>
+  <text x="28" y="214" font-size="10" fill="#4B5560">A PHONE ALERT IS NOT A SUGGESTION.</text>
+  <text x="28" y="230" font-size="10" fill="#4B5560">IF THE ROAD IS THE HAZARD, DO NOT DRIVE IT.</text>
+  <text x="28" y="250" font-size="10" fill="#D97706">TURN AROUND, DON'T DROWN.</text>
+  <text x="28" y="270" font-size="10" fill="#4B5560">SIX INCHES CAN KNOCK YOU DOWN.</text>
+
+  <rect x="368" y="64" width="336" height="228" fill="#FFFFFF" stroke="#1C2329" stroke-width="1.4"/>
+  <rect x="368" y="64" width="336" height="22" fill="#245682"/>
+  <text x="380" y="79" font-size="11" fill="#FFFFFF">SAFE ROOM · INTERIOR, LOWEST FLOOR</text>
+
+  <rect x="388" y="98" width="296" height="150" fill="#FFFFFF" stroke="#1C2329" stroke-width="1.6"/>
+  <rect x="388" y="98" width="74" height="70" fill="#F2F3EF" stroke="#1C2329" stroke-width="1.2"/>
+  <text x="425" y="136" text-anchor="middle" font-size="9" fill="#4B5560">BED 1</text>
+  <rect x="462" y="98" width="74" height="70" fill="#F2F3EF" stroke="#1C2329" stroke-width="1.2"/>
+  <text x="499" y="136" text-anchor="middle" font-size="9" fill="#4B5560">BED 2</text>
+  <rect x="536" y="98" width="74" height="70" fill="#F2F3EF" stroke="#1C2329" stroke-width="1.2"/>
+  <text x="573" y="136" text-anchor="middle" font-size="9" fill="#4B5560">BATH</text>
+  <rect x="610" y="98" width="74" height="70" fill="#F2F3EF" stroke="#1C2329" stroke-width="1.2"/>
+  <text x="647" y="136" text-anchor="middle" font-size="9" fill="#4B5560">KITCHEN</text>
+  <rect x="388" y="168" width="90" height="80" fill="#F2F3EF" stroke="#1C2329" stroke-width="1.2"/>
+  <text x="433" y="212" text-anchor="middle" font-size="9" fill="#4B5560">LIVING</text>
+  <rect x="478" y="168" width="116" height="80" fill="#E4ECF3" stroke="#245682" stroke-width="2"/>
+  <text x="536" y="200" text-anchor="middle" font-size="11" fill="#245682">SAFE ROOM</text>
+  <text x="536" y="216" text-anchor="middle" font-size="9" fill="#1C2329">NO WINDOWS</text>
+  <text x="536" y="230" text-anchor="middle" font-size="9" fill="#1C2329">HALL / CLOSET</text>
+  <rect x="594" y="168" width="90" height="80" fill="#F2F3EF" stroke="#1C2329" stroke-width="1.2"/>
+  <text x="639" y="212" text-anchor="middle" font-size="9" fill="#4B5560">DINING</text>
+  <text x="380" y="268" font-size="9" fill="#4B5560">FLOOD: GO UP, NOT DOWN. TORNADO: LOW AND CENTER.</text>
+
+  <rect x="16" y="304" width="688" height="216" fill="#FFFFFF" stroke="#1C2329" stroke-width="1.4"/>
+  <rect x="16" y="304" width="688" height="22" fill="#245682"/>
+  <text x="28" y="319" font-size="11" fill="#FFFFFF">DEFENSIBLE SPACE · EMBER ZONE FIRST</text>
+
+  <rect x="36" y="340" width="292" height="164" fill="#F2F3EF" stroke="#1C2329" stroke-width="1.2"/>
+  <rect x="48" y="352" width="268" height="140" fill="none" stroke="#4B5560" stroke-width="1.2" stroke-dasharray="5 3"/>
+  <rect x="78" y="372" width="208" height="100" fill="none" stroke="#245682" stroke-width="1.4" stroke-dasharray="5 3"/>
+  <rect x="118" y="392" width="128" height="64" fill="none" stroke="#D97706" stroke-width="1.6" stroke-dasharray="4 3"/>
+  <rect x="150" y="408" width="64" height="32" fill="#FFFFFF" stroke="#1C2329" stroke-width="1.6"/>
+  <path d="M144 408 L182 388 L220 408" fill="#FFFFFF" stroke="#1C2329" stroke-width="1.6"/>
+  <rect x="174" y="422" width="16" height="18" fill="#E4ECF3" stroke="#245682" stroke-width="1.1"/>
+  <text x="182" y="418" text-anchor="middle" font-size="8" fill="#1C2329">HOUSE</text>
+  <text x="182" y="500" text-anchor="middle" font-size="8" fill="#1C2329">0-5 EMBER · 5-30 LEAN · 30-100 THIN</text>
+
+  <rect x="344" y="340" width="344" height="164" fill="#FFFFFF" stroke="#1C2329" stroke-width="1.2"/>
+  <text x="356" y="360" font-size="11" fill="#245682">WHAT THE EMBERS LOOK FOR</text>
+  <text x="356" y="380" font-size="10" fill="#1C2329">1/8 IN MESH ON VENTS AND CRAWLSPACE</text>
+  <text x="356" y="396" font-size="10" fill="#1C2329">GUTTERS CLEAR. ROOF CLEAR OF NEEDLES.</text>
+  <text x="356" y="412" font-size="10" fill="#1C2329">FIREWOOD AND PROPANE OFF THE WALL.</text>
+  <text x="356" y="428" font-size="10" fill="#1C2329">WINDOWS: SHUTTERS, OR PLYWOOD CUT</text>
+  <text x="356" y="444" font-size="10" fill="#1C2329">ON A TUESDAY AND LABELED.</text>
+  <text x="356" y="464" font-size="10" fill="#D97706">A WET LAWN IS NOT A FIRE PLAN.</text>
+  <text x="356" y="484" font-size="10" fill="#4B5560">LEAVE EARLY WHEN YOU ARE TOLD TO LEAVE.</text>
+</svg>

@@ -1,12 +1,12 @@
 {
-  "version": "2026-12-18",
-  "buildDate": "2026-12-18",
-  "fieldGuideCount": 26,
+  "version": "2026-12-19",
+  "buildDate": "2026-12-19",
+  "fieldGuideCount": 31,
   "vaultCount": 5,
-  "pdfCount": 31,
-  "totalPdfBytes": 1960186,
-  "zipBytes": 1846304,
-  "zipSha256": "59c47f368187f874c4fe59216aab71994edfe7ea3ba750827d02f2293e873902",
+  "pdfCount": 36,
+  "totalPdfBytes": 2260043,
+  "zipBytes": 2124526,
+  "zipSha256": "c305fdd09ba3bbfdea7ec9e0451ed539120a8c27a5cdf8a426b6b8ef013567a5",
   "files": [
     {
       "guideId": "FG-01",
@@ -241,6 +241,51 @@
       "bytes": 55188,
       "pages": 5,
       "sha256": "94f4f46a9c28403e1d587fde8d5bf96520de4276390707d79e11ac77004d39c0"
+    },
+    {
+      "guideId": "FG-27",
+      "wing": "field-guides",
+      "title": "Severe Weather and Evacuation Prep",
+      "filename": "fg-27-severe-weather-and-evacuation-prep.pdf",
+      "bytes": 63036,
+      "pages": 5,
+      "sha256": "c0dd2884885354124e7f7ffc9eb44293930588928be5f5da3bedae08c9347ee9"
+    },
+    {
+      "guideId": "FG-28",
+      "wing": "field-guides",
+      "title": "Grid-Down Vehicle and Fuel Survival",
+      "filename": "fg-28-grid-down-vehicle-and-fuel-survival.pdf",
+      "bytes": 65130,
+      "pages": 5,
+      "sha256": "71d09e6ffc9c580585b1d5676ad426a101cf12f103e061803f2f849c5cc8bdd8"
+    },
+    {
+      "guideId": "FG-29",
+      "wing": "field-guides",
+      "title": "Home Fire Safety, Extinguishers, and Wood-Stove Basics",
+      "filename": "fg-29-home-fire-safety-extinguishers-and-wood-stoves.pdf",
+      "bytes": 55357,
+      "pages": 5,
+      "sha256": "ac14559942192e310e358226e7e5ffcdcb95a55b4d281dcf97702fa6514abf56"
+    },
+    {
+      "guideId": "FG-30",
+      "wing": "field-guides",
+      "title": "Baking, Milling, and Cooking From Dry Staples",
+      "filename": "fg-30-baking-milling-and-cooking-from-dry-staples.pdf",
+      "bytes": 57161,
+      "pages": 5,
+      "sha256": "289883bc4b2780eaa939f59c95c819c9457b81a1736b26da8e5da5b03278f4b2"
+    },
+    {
+      "guideId": "FG-31",
+      "wing": "field-guides",
+      "title": "Practical Foraging and Poisonous Look-Alikes",
+      "filename": "fg-31-practical-foraging-and-poisonous-look-alikes.pdf",
+      "bytes": 59173,
+      "pages": 5,
+      "sha256": "495115ab9dc3b4026d480a68ac02cb4325e5dda98d6d1e20dd6377a457fdad1f"
     },
     {
       "guideId": "V-01",

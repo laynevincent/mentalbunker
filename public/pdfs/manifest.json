@@ -184,5 +184,35 @@
     "pages": 5,
     "guideId": "FG-26",
     "title": "Neighborhood Mutual Aid, Barter, and Local Organization"
+  },
+  "fg-27-severe-weather-and-evacuation-prep.pdf": {
+    "bytes": 63036,
+    "pages": 5,
+    "guideId": "FG-27",
+    "title": "Severe Weather and Evacuation Prep"
+  },
+  "fg-28-grid-down-vehicle-and-fuel-survival.pdf": {
+    "bytes": 65130,
+    "pages": 5,
+    "guideId": "FG-28",
+    "title": "Grid-Down Vehicle and Fuel Survival"
+  },
+  "fg-29-home-fire-safety-extinguishers-and-wood-stoves.pdf": {
+    "bytes": 55357,
+    "pages": 5,
+    "guideId": "FG-29",
+    "title": "Home Fire Safety, Extinguishers, and Wood-Stove Basics"
+  },
+  "fg-30-baking-milling-and-cooking-from-dry-staples.pdf": {
+    "bytes": 57161,
+    "pages": 5,
+    "guideId": "FG-30",
+    "title": "Baking, Milling, and Cooking From Dry Staples"
+  },
+  "fg-31-practical-foraging-and-poisonous-look-alikes.pdf": {
+    "bytes": 59173,
+    "pages": 5,
+    "guideId": "FG-31",
+    "title": "Practical Foraging and Poisonous Look-Alikes"
   }
 }
