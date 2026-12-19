@@ -1,0 +1,102 @@
+<svg viewBox="0 0 720 580" xmlns="http://www.w3.org/2000/svg" font-family="IBM Plex Mono, monospace">
+  <title>Door-frame strike plate reinforced with three-inch screws into the wall stud, plus a layered home perimeter awareness diagram</title>
+  <defs>
+    <marker id="fg64-arrow" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse">
+      <path d="M0 0 L10 5 L0 10 z" fill="#1C2329"/>
+    </marker>
+    <marker id="fg64-steel" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse">
+      <path d="M0 0 L10 5 L0 10 z" fill="#245682"/>
+    </marker>
+    <marker id="fg64-amber" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse">
+      <path d="M0 0 L10 5 L0 10 z" fill="#D97706"/>
+    </marker>
+  </defs>
+
+  <rect x="548" y="12" width="156" height="46" fill="#FFFFFF" stroke="#1C2329" stroke-width="1.5"/>
+  <path d="M548 34 H704 M636 34 V58" fill="none" stroke="#1C2329" stroke-width="1"/>
+  <text x="558" y="28" font-size="11" fill="#1C2329">MB · DOOR</text>
+  <text x="558" y="50" font-size="10" fill="#4B5560">SCALE NTS</text>
+  <text x="646" y="50" font-size="10" fill="#4B5560">REV A</text>
+  <text x="16" y="28" font-size="12" fill="#245682">FIG. 1 · STRIKE PLATE INTO THE STUD, AND THE ONION PERIMETER</text>
+
+  <rect x="16" y="64" width="688" height="248" fill="#FFFFFF" stroke="#1C2329" stroke-width="1.4"/>
+  <rect x="16" y="64" width="688" height="22" fill="#245682"/>
+  <text x="28" y="79" font-size="11" fill="#FFFFFF">STRIKE PLATE · 3 INCH SCREWS INTO THE STUD · FACTORY 3/4 INCH SCREWS ARE THE WEAK LINK</text>
+
+  <text x="70" y="104" text-anchor="middle" font-size="8" fill="#245682">DOOR</text>
+  <text x="118" y="104" text-anchor="middle" font-size="8" fill="#1C2329">JAMB</text>
+  <text x="156" y="104" text-anchor="middle" font-size="8" fill="#D97706">PLATE</text>
+  <text x="206" y="104" text-anchor="middle" font-size="8" fill="#4B5560">TRIM</text>
+  <text x="286" y="104" text-anchor="middle" font-size="8" fill="#245682">WALL STUD</text>
+
+  <rect x="48" y="112" width="44" height="156" fill="#E4ECF3" stroke="#245682" stroke-width="1.4"/>
+  <rect x="92" y="112" width="40" height="156" fill="#FFFFFF" stroke="#1C2329" stroke-width="1.4"/>
+  <rect x="132" y="148" width="28" height="84" fill="#FEF3E0" stroke="#D97706" stroke-width="1.6"/>
+  <rect x="160" y="112" width="56" height="156" fill="#FFFFFF" stroke="#1C2329" stroke-width="1.2"/>
+  <rect x="216" y="112" width="88" height="156" fill="#E4ECF3" stroke="#245682" stroke-width="1.8"/>
+
+  <path d="M146 164 H300" fill="none" stroke="#D97706" stroke-width="2.4"/>
+  <path d="M146 190 H300" fill="none" stroke="#D97706" stroke-width="2.4"/>
+  <path d="M146 216 H300" fill="none" stroke="#D97706" stroke-width="2.4"/>
+  <circle cx="146" cy="164" r="3.5" fill="#D97706"/>
+  <circle cx="146" cy="190" r="3.5" fill="#D97706"/>
+  <circle cx="146" cy="216" r="3.5" fill="#D97706"/>
+  <text x="312" y="168" font-size="9" fill="#D97706">3 INCH</text>
+  <text x="312" y="194" font-size="9" fill="#D97706">INTO STUD</text>
+  <text x="312" y="220" font-size="9" fill="#D97706">NOT JAMB</text>
+
+  <rect x="400" y="108" width="284" height="176" fill="#FFFFFF" stroke="#1C2329" stroke-width="1.2"/>
+  <text x="416" y="130" font-size="10" fill="#245682">HARDEN THE OPENING</text>
+  <text x="416" y="152" font-size="9" fill="#1C2329">GRADE 1 DEADBOLT.</text>
+  <text x="416" y="170" font-size="9" fill="#1C2329">SOLID-CORE EXTERIOR DOOR.</text>
+  <text x="416" y="188" font-size="9" fill="#1C2329">HINGE SCREWS ALSO 3 INCH.</text>
+  <text x="416" y="206" font-size="9" fill="#1C2329">SLIDER: DOWEL OR PIN IN TRACK.</text>
+  <text x="416" y="224" font-size="9" fill="#1C2329">WINDOW LOCKS. SECURITY FILM.</text>
+  <text x="416" y="250" font-size="9" fill="#D97706">A STRONG LOCK IN A WEAK JAMB</text>
+  <text x="416" y="266" font-size="9" fill="#D97706">IS A LOCK THAT FAILS SIDEWAYS.</text>
+
+  <rect x="16" y="324" width="688" height="240" fill="#FFFFFF" stroke="#1C2329" stroke-width="1.4"/>
+  <rect x="16" y="324" width="688" height="22" fill="#245682"/>
+  <text x="28" y="339" font-size="11" fill="#FFFFFF">LAYERED DEFENSE · CURB TO ROOM · LIGHT, SIGHTLINES, HARDWARE, HABIT, NEIGHBORS</text>
+
+  <rect x="40" y="364" width="120" height="168" fill="#FFFFFF" stroke="#1C2329" stroke-width="1.3"/>
+  <text x="100" y="386" text-anchor="middle" font-size="9" fill="#245682">1 · CURB</text>
+  <text x="52" y="410" font-size="8" fill="#1C2329">TRIM SHRUBS</text>
+  <text x="52" y="426" font-size="8" fill="#1C2329">UNDER WINDOWS.</text>
+  <text x="52" y="446" font-size="8" fill="#1C2329">GRAVEL PATH</text>
+  <text x="52" y="462" font-size="8" fill="#1C2329">THAT CRUNCHES.</text>
+  <text x="52" y="482" font-size="8" fill="#1C2329">SOLAR MOTION</text>
+  <text x="52" y="498" font-size="8" fill="#1C2329">FLOODLIGHT.</text>
+
+  <path d="M168 448 H188" fill="none" stroke="#245682" stroke-width="1.6" marker-end="url(#fg64-steel)"/>
+
+  <rect x="196" y="364" width="120" height="168" fill="#E4ECF3" stroke="#245682" stroke-width="1.3"/>
+  <text x="256" y="386" text-anchor="middle" font-size="9" fill="#245682">2 · OPENINGS</text>
+  <text x="208" y="410" font-size="8" fill="#1C2329">DEADBOLT.</text>
+  <text x="208" y="426" font-size="8" fill="#1C2329">3 INCH SCREWS.</text>
+  <text x="208" y="446" font-size="8" fill="#1C2329">SOLID-CORE DOOR.</text>
+  <text x="208" y="466" font-size="8" fill="#1C2329">SLIDER PIN.</text>
+  <text x="208" y="486" font-size="8" fill="#1C2329">WINDOW LOCKS.</text>
+
+  <path d="M324 448 H344" fill="none" stroke="#245682" stroke-width="1.6" marker-end="url(#fg64-steel)"/>
+
+  <rect x="352" y="364" width="120" height="168" fill="#FFFFFF" stroke="#1C2329" stroke-width="1.3"/>
+  <text x="412" y="386" text-anchor="middle" font-size="9" fill="#245682">3 · HABIT</text>
+  <text x="364" y="410" font-size="8" fill="#1C2329">LOCK WHEN HOME.</text>
+  <text x="364" y="426" font-size="8" fill="#1C2329">CURTAINS AT NIGHT.</text>
+  <text x="364" y="446" font-size="8" fill="#1C2329">OUTAGE: DO NOT</text>
+  <text x="364" y="462" font-size="8" fill="#1C2329">ADVERTISE THE</text>
+  <text x="364" y="478" font-size="8" fill="#1C2329">ONLY LIT HOUSE</text>
+  <text x="364" y="494" font-size="8" fill="#1C2329">OR LOUD GENERATOR.</text>
+
+  <path d="M480 448 H500" fill="none" stroke="#245682" stroke-width="1.6" marker-end="url(#fg64-steel)"/>
+
+  <rect x="508" y="364" width="176" height="168" fill="#FEF3E0" stroke="#D97706" stroke-width="1.5"/>
+  <text x="596" y="386" text-anchor="middle" font-size="9" fill="#D97706">4 · NEIGHBORS</text>
+  <text x="524" y="414" font-size="8" fill="#1C2329">KNOW WHO LIVES</text>
+  <text x="524" y="430" font-size="8" fill="#1C2329">ON THE BLOCK.</text>
+  <text x="524" y="450" font-size="8" fill="#1C2329">A CHECK-IN BEATS</text>
+  <text x="524" y="466" font-size="8" fill="#1C2329">A GADGET.</text>
+  <text x="524" y="490" font-size="8" fill="#D97706">GRAPHITE OR PTFE</text>
+  <text x="524" y="506" font-size="8" fill="#D97706">IN THE LOCK. NO OIL.</text>
+</svg>

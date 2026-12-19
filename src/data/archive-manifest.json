@@ -1,12 +1,12 @@
 {
   "version": "2026-12-19",
   "buildDate": "2026-12-19",
-  "fieldGuideCount": 61,
+  "fieldGuideCount": 66,
   "vaultCount": 5,
-  "pdfCount": 66,
-  "totalPdfBytes": 4165007,
-  "zipBytes": 3888122,
-  "zipSha256": "e98e0883b4e7852b1fc6110a7177e8e56d25918067602c0955e812dbe8c98664",
+  "pdfCount": 71,
+  "totalPdfBytes": 4480188,
+  "zipBytes": 4180476,
+  "zipSha256": "4a9e98c92584f1cf942ac0890586336b5ea9419794cc7897f955f4e0fe221c87",
   "files": [
     {
       "guideId": "FG-01",
@@ -556,6 +556,51 @@
       "bytes": 70829,
       "pages": 5,
       "sha256": "8d970c8213f986cb08ab4a4233cf75e8cd4b8812fd068b32015dcf7129683b2d"
+    },
+    {
+      "guideId": "FG-62",
+      "wing": "field-guides",
+      "title": "Printing, Paper, Ink & Archiving Knowledge",
+      "filename": "fg-62-printing-paper-ink-and-archiving-knowledge.pdf",
+      "bytes": 65196,
+      "pages": 5,
+      "sha256": "c6a46bc06f82f6daac42c4264632da1a90ca5346a564635f312ebcdb243336a8"
+    },
+    {
+      "guideId": "FG-63",
+      "wing": "field-guides",
+      "title": "Teaching Kids Without School",
+      "filename": "fg-63-teaching-kids-without-school.pdf",
+      "bytes": 61560,
+      "pages": 5,
+      "sha256": "c7c48512d6c6afd40b17bb97c1530586afd1cd83cac8253a72a34b12c6813c1b"
+    },
+    {
+      "guideId": "FG-64",
+      "wing": "field-guides",
+      "title": "Home Security, Locks & Perimeter Awareness",
+      "filename": "fg-64-home-security-locks-and-perimeter-awareness.pdf",
+      "bytes": 59443,
+      "pages": 5,
+      "sha256": "57e6939c6479fc4fc1e04424f28102c3e694ba9ff5c789162bdb77fc9978baa1"
+    },
+    {
+      "guideId": "FG-65",
+      "wing": "field-guides",
+      "title": "Long-Term Food Storage & Pantry Rotation",
+      "filename": "fg-65-long-term-food-storage-and-pantry-rotation.pdf",
+      "bytes": 65249,
+      "pages": 5,
+      "sha256": "8bfd28d9c8befad9b66e200664b0f0d54fa7bba318045a6861493bea63710481"
+    },
+    {
+      "guideId": "FG-66",
+      "wing": "field-guides",
+      "title": "Salvaging, Scavenging & Rebuilding From Scrap",
+      "filename": "fg-66-salvaging-scavenging-and-rebuilding-from-scrap.pdf",
+      "bytes": 63733,
+      "pages": 5,
+      "sha256": "4cf470da53259a1428a4c36e1aacccdde7a66fbdf8164ed78c5a518d6bb0ac58"
     },
     {
       "guideId": "V-01",
