@@ -1,0 +1,115 @@
+<svg viewBox="0 0 720 640" xmlns="http://www.w3.org/2000/svg" font-family="IBM Plex Mono, monospace">
+  <title>Cope-and-drag green-sand mold cross-section and backyard refractory furnace</title>
+  <defs>
+    <marker id="fg79-arrow" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse">
+      <path d="M0 0 L10 5 L0 10 z" fill="#1C2329"/>
+    </marker>
+    <marker id="fg79-steel" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse">
+      <path d="M0 0 L10 5 L0 10 z" fill="#245682"/>
+    </marker>
+    <marker id="fg79-amber" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse">
+      <path d="M0 0 L10 5 L0 10 z" fill="#D97706"/>
+    </marker>
+  </defs>
+
+  <rect x="548" y="12" width="156" height="46" fill="#FFFFFF" stroke="#1C2329" stroke-width="1.5"/>
+  <path d="M548 34 H704 M636 34 V58" fill="none" stroke="#1C2329" stroke-width="1"/>
+  <text x="558" y="28" font-size="11" fill="#1C2329">MB · FOUNDRY</text>
+  <text x="558" y="50" font-size="10" fill="#4B5560">SCALE NTS</text>
+  <text x="646" y="50" font-size="10" fill="#4B5560">REV A</text>
+  <text x="16" y="28" font-size="12" fill="#245682">FIG. 1 · COPE-AND-DRAG MOLD AND REFRACTORY FURNACE</text>
+
+  <rect x="16" y="64" width="688" height="292" fill="#FFFFFF" stroke="#1C2329" stroke-width="1.4"/>
+  <rect x="16" y="64" width="688" height="22" fill="#245682"/>
+  <text x="28" y="79" font-size="11" fill="#FFFFFF">GREEN-SAND MOLD · BASIN · SPRUE · RUNNER · GATE · CAVITY · RISER · WEIGHT THE COPE</text>
+
+  <rect x="48" y="108" width="280" height="56" fill="#E4ECF3" stroke="#245682" stroke-width="1.4"/>
+  <text x="188" y="128" text-anchor="middle" font-size="9" fill="#245682">COPE · TOP FLASK</text>
+  <rect x="48" y="164" width="280" height="120" fill="#FEF3E0" stroke="#D97706" stroke-width="1.4"/>
+  <text x="188" y="276" text-anchor="middle" font-size="9" fill="#D97706">DRAG · BOTTOM FLASK</text>
+  <path d="M48 164 H328" fill="none" stroke="#1C2329" stroke-width="1.6"/>
+  <text x="56" y="160" font-size="8" fill="#1C2329">PARTING LINE</text>
+
+  <path d="M88 108 H128 L120 164 H96 Z" fill="#FFFFFF" stroke="#1C2329" stroke-width="1.2"/>
+  <text x="108" y="100" text-anchor="middle" font-size="8" fill="#1C2329">BASIN</text>
+  <rect x="100" y="164" width="16" height="56" fill="#FFFFFF" stroke="#245682" stroke-width="1.2"/>
+  <text x="124" y="196" font-size="8" fill="#245682">SPRUE</text>
+  <rect x="116" y="212" width="72" height="12" fill="#FFFFFF" stroke="#245682" stroke-width="1.2"/>
+  <text x="140" y="240" font-size="8" fill="#245682">RUNNER</text>
+  <rect x="188" y="208" width="20" height="20" fill="#FFFFFF" stroke="#D97706" stroke-width="1.2"/>
+  <text x="176" y="200" font-size="8" fill="#D97706">GATE</text>
+  <rect x="208" y="188" width="64" height="48" fill="#FFFFFF" stroke="#1C2329" stroke-width="1.4"/>
+  <text x="240" y="216" text-anchor="middle" font-size="8" fill="#1C2329">CAVITY</text>
+  <rect x="248" y="108" width="16" height="80" fill="#FFFFFF" stroke="#D97706" stroke-width="1.2"/>
+  <text x="272" y="140" font-size="8" fill="#D97706">RISER</text>
+  <path d="M108 120 V200" fill="none" stroke="#D97706" stroke-width="1.4" marker-end="url(#fg79-amber)"/>
+  <path d="M116 218 H188" fill="none" stroke="#D97706" stroke-width="1.4" marker-end="url(#fg79-amber)"/>
+
+  <rect x="348" y="108" width="164" height="200" fill="#FFFFFF" stroke="#1C2329" stroke-width="1.2"/>
+  <text x="360" y="128" font-size="10" fill="#245682">MOLD RULES</text>
+  <text x="360" y="150" font-size="8" fill="#1C2329">BENTONITE GREEN SAND</text>
+  <text x="360" y="166" font-size="8" fill="#1C2329">TEMPERED DAMP, NOT WET</text>
+  <text x="360" y="182" font-size="8" fill="#1C2329">PATTERN DRAFT ~ 2°</text>
+  <text x="360" y="198" font-size="8" fill="#1C2329">RAM DRAG, THEN COPE</text>
+  <text x="360" y="214" font-size="8" fill="#1C2329">CUT GATE THINNER</text>
+  <text x="360" y="230" font-size="8" fill="#1C2329">RISER FEEDS SHRINK</text>
+  <text x="360" y="246" font-size="8" fill="#1C2329">VENT THE COPE</text>
+  <text x="360" y="270" font-size="8" fill="#D97706">KEEP THE SPRUE FULL.</text>
+  <text x="360" y="286" font-size="8" fill="#D97706">A GULP SUCKS AIR IN.</text>
+
+  <rect x="528" y="108" width="156" height="200" fill="#E4ECF3" stroke="#245682" stroke-width="1.3"/>
+  <text x="540" y="128" font-size="10" fill="#245682">SAFETY</text>
+  <text x="540" y="150" font-size="8" fill="#1C2329">DRY FLOOR</text>
+  <text x="540" y="166" font-size="8" fill="#1C2329">DRY TOOLS</text>
+  <text x="540" y="182" font-size="8" fill="#1C2329">DRY CHARGE</text>
+  <text x="540" y="198" font-size="8" fill="#1C2329">FACE SHIELD</text>
+  <text x="540" y="214" font-size="8" fill="#1C2329">LEATHER, SPATS</text>
+  <text x="540" y="230" font-size="8" fill="#1C2329">STEEL-TOE BOOTS</text>
+  <text x="540" y="254" font-size="8" fill="#D97706">WATER FLASHES</text>
+  <text x="540" y="268" font-size="8" fill="#D97706">~ 1,600× STEAM</text>
+  <text x="540" y="292" font-size="8" fill="#4B5560">NO CONCRETE POUR</text>
+
+  <text x="48" y="332" font-size="9" fill="#D97706">MELT ~ 1,220°F. SMALL CASTINGS OFTEN POUR NEAR 1,300°F. PREHEAT INGOT MOLDS AND SKIMMERS.</text>
+  <text x="48" y="348" font-size="9" fill="#4B5560">CASTING ALLOY — PISTONS, HEADS, CASES — BEATS BEVERAGE CANS FOR FLOW, STRENGTH, AND LESS DROSS.</text>
+
+  <rect x="16" y="368" width="688" height="256" fill="#FFFFFF" stroke="#1C2329" stroke-width="1.4"/>
+  <rect x="16" y="368" width="688" height="22" fill="#245682"/>
+  <text x="28" y="383" font-size="11" fill="#FFFFFF">BACKYARD FURNACE · STEEL DRUM · REFRACTORY LINING · CRUCIBLE · CHARCOAL BLOWER OR PROPANE</text>
+
+  <rect x="64" y="420" width="160" height="148" fill="#E4ECF3" stroke="#245682" stroke-width="1.6"/>
+  <rect x="80" y="436" width="128" height="116" fill="#FEF3E0" stroke="#D97706" stroke-width="1.4"/>
+  <text x="144" y="456" text-anchor="middle" font-size="8" fill="#D97706">KAOWOOL /</text>
+  <text x="144" y="468" text-anchor="middle" font-size="8" fill="#D97706">REFRACTORY</text>
+  <rect x="112" y="484" width="64" height="52" fill="#FFFFFF" stroke="#1C2329" stroke-width="1.4"/>
+  <text x="144" y="514" text-anchor="middle" font-size="8" fill="#1C2329">CRUCIBLE</text>
+  <rect x="48" y="408" width="192" height="16" fill="#FFFFFF" stroke="#1C2329" stroke-width="1.3"/>
+  <text x="144" y="420" text-anchor="middle" font-size="8" fill="#1C2329">LID + FLUE</text>
+  <rect x="48" y="500" width="16" height="16" fill="#FFFFFF" stroke="#245682" stroke-width="1.2"/>
+  <text x="48" y="536" font-size="8" fill="#245682">TUYERE</text>
+  <path d="M40 508 H64" fill="none" stroke="#245682" stroke-width="1.4" marker-end="url(#fg79-steel)"/>
+  <text x="64" y="584" font-size="8" fill="#4B5560">STEEL DRUM BODY</text>
+
+  <rect x="248" y="412" width="220" height="188" fill="#FFFFFF" stroke="#1C2329" stroke-width="1.2"/>
+  <text x="260" y="432" font-size="10" fill="#245682">FURNACE NOTES</text>
+  <text x="260" y="454" font-size="8" fill="#1C2329">LINING IS THE FURNACE.</text>
+  <text x="260" y="470" font-size="8" fill="#1C2329">BARE STEEL EATS ITSELF.</text>
+  <text x="260" y="490" font-size="8" fill="#1C2329">CHARCOAL + BLOWER, OR</text>
+  <text x="260" y="504" font-size="8" fill="#1C2329">PROPANE VENTURI BURNER.</text>
+  <text x="260" y="524" font-size="8" fill="#1C2329">GRAPHITE OR SiC CRUCIBLE.</text>
+  <text x="260" y="540" font-size="8" fill="#1C2329">TONGS THAT FIT THE POT.</text>
+  <text x="260" y="560" font-size="8" fill="#D97706">SET HOT CRUCIBLE ON</text>
+  <text x="260" y="574" font-size="8" fill="#D97706">DRY SAND OR FIREBRICK.</text>
+  <text x="260" y="590" font-size="8" fill="#4B5560">NEVER ON WET GROUND.</text>
+
+  <rect x="488" y="412" width="196" height="188" fill="#E4ECF3" stroke="#245682" stroke-width="1.3"/>
+  <text x="500" y="432" font-size="10" fill="#245682">CHARGE</text>
+  <text x="500" y="454" font-size="8" fill="#1C2329">PISTONS, HEADS,</text>
+  <text x="500" y="468" font-size="8" fill="#1C2329">TRANSMISSION CASES</text>
+  <text x="500" y="488" font-size="8" fill="#D97706">CANS: COATINGS,</text>
+  <text x="500" y="502" font-size="8" fill="#D97706">DROSS, WEAK METAL</text>
+  <text x="500" y="522" font-size="8" fill="#1C2329">NO GALVANIZED</text>
+  <text x="500" y="536" font-size="8" fill="#1C2329">NO SEALED PARTS</text>
+  <text x="500" y="556" font-size="8" fill="#1C2329">NO UNKNOWN MAG</text>
+  <text x="500" y="576" font-size="8" fill="#4B5560">FG-25 · FG-39 · FG-66</text>
+  <text x="500" y="590" font-size="8" fill="#4B5560">TWO PEOPLE ON A POUR</text>
+</svg>

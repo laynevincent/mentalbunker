@@ -1,0 +1,121 @@
+<svg viewBox="0 0 720 640" xmlns="http://www.w3.org/2000/svg" font-family="IBM Plex Mono, monospace">
+  <title>H-brace corner with compression rail and #9 diagonal, plus anti-sag gate bracing and inverted J-bolt</title>
+  <defs>
+    <marker id="fg80-arrow" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse">
+      <path d="M0 0 L10 5 L0 10 z" fill="#1C2329"/>
+    </marker>
+    <marker id="fg80-steel" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse">
+      <path d="M0 0 L10 5 L0 10 z" fill="#245682"/>
+    </marker>
+    <marker id="fg80-amber" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse">
+      <path d="M0 0 L10 5 L0 10 z" fill="#D97706"/>
+    </marker>
+  </defs>
+
+  <rect x="548" y="12" width="156" height="46" fill="#FFFFFF" stroke="#1C2329" stroke-width="1.5"/>
+  <path d="M548 34 H704 M636 34 V58" fill="none" stroke="#1C2329" stroke-width="1"/>
+  <text x="558" y="28" font-size="11" fill="#1C2329">MB · FENCE</text>
+  <text x="558" y="50" font-size="10" fill="#4B5560">SCALE NTS</text>
+  <text x="646" y="50" font-size="10" fill="#4B5560">REV A</text>
+  <text x="16" y="28" font-size="12" fill="#245682">FIG. 1 · H-BRACE CORNER AND ANTI-SAG GATE</text>
+
+  <rect x="16" y="64" width="688" height="292" fill="#FFFFFF" stroke="#1C2329" stroke-width="1.4"/>
+  <rect x="16" y="64" width="688" height="22" fill="#245682"/>
+  <text x="28" y="79" font-size="11" fill="#FFFFFF">H-BRACE · RAIL IN COMPRESSION · #9 FROM BRACE TOP TO CORNER BOTTOM · NEVER THE REVERSE</text>
+
+  <path d="M40 300 H340" fill="none" stroke="#4B5560" stroke-width="1.2"/>
+  <text x="40" y="316" font-size="8" fill="#4B5560">GRADE</text>
+
+  <rect x="248" y="108" width="22" height="192" fill="#FEF3E0" stroke="#D97706" stroke-width="1.5"/>
+  <text x="259" y="100" text-anchor="middle" font-size="8" fill="#D97706">CORNER</text>
+  <rect x="248" y="300" width="22" height="28" fill="#FEF3E0" stroke="#D97706" stroke-width="1.2"/>
+  <text x="278" y="318" font-size="8" fill="#D97706">3–4 FT DEEP</text>
+
+  <rect x="72" y="108" width="22" height="192" fill="#E4ECF3" stroke="#245682" stroke-width="1.5"/>
+  <text x="83" y="100" text-anchor="middle" font-size="8" fill="#245682">BRACE</text>
+  <rect x="72" y="300" width="22" height="28" fill="#E4ECF3" stroke="#245682" stroke-width="1.2"/>
+
+  <rect x="94" y="120" width="154" height="16" fill="#FFFFFF" stroke="#1C2329" stroke-width="1.4"/>
+  <text x="171" y="132" text-anchor="middle" font-size="8" fill="#1C2329">COMPRESSION RAIL</text>
+
+  <path d="M94 128 L248 268" fill="none" stroke="#D97706" stroke-width="2"/>
+  <text x="128" y="188" font-size="8" fill="#D97706">#9 TWITCH WIRE</text>
+  <text x="128" y="200" font-size="8" fill="#D97706">TENSION</text>
+  <path d="M248 128 H292" fill="none" stroke="#245682" stroke-width="1.4" marker-end="url(#fg80-steel)"/>
+  <text x="296" y="132" font-size="8" fill="#245682">WIRE PULL</text>
+  <path d="M83 300 V328" fill="none" stroke="#245682" stroke-width="1.2"/>
+  <path d="M83 328 H259" fill="none" stroke="#245682" stroke-width="1.2"/>
+  <path d="M259 328 V300" fill="none" stroke="#245682" stroke-width="1.2"/>
+  <text x="140" y="342" font-size="8" fill="#245682">ABOUT 8 FT APART</text>
+
+  <rect x="360" y="108" width="160" height="216" fill="#FFFFFF" stroke="#1C2329" stroke-width="1.2"/>
+  <text x="372" y="128" font-size="10" fill="#245682">WHY THIS WAY</text>
+  <text x="372" y="150" font-size="8" fill="#1C2329">CORNER TAKES THE PULL.</text>
+  <text x="372" y="166" font-size="8" fill="#1C2329">RAIL PUSHES THE BRACE.</text>
+  <text x="372" y="182" font-size="8" fill="#1C2329">DIAGONAL HOLDS IN</text>
+  <text x="372" y="196" font-size="8" fill="#1C2329">TENSION ONLY.</text>
+  <text x="372" y="220" font-size="8" fill="#D97706">REVERSE DIAGONAL</text>
+  <text x="372" y="234" font-size="8" fill="#D97706">ASKS WIRE TO PUSH.</text>
+  <text x="372" y="248" font-size="8" fill="#D97706">WIRE CANNOT PUSH.</text>
+  <text x="372" y="272" font-size="8" fill="#1C2329">LONG PULL: DOUBLE H.</text>
+  <text x="372" y="288" font-size="8" fill="#1C2329">SAME DIRECTION.</text>
+  <text x="372" y="308" font-size="8" fill="#4B5560">T-POSTS ARE LINE POSTS.</text>
+
+  <rect x="536" y="108" width="148" height="216" fill="#E4ECF3" stroke="#245682" stroke-width="1.3"/>
+  <text x="548" y="128" font-size="10" fill="#245682">STRETCH</text>
+  <text x="548" y="150" font-size="8" fill="#1C2329">BRACE FIRST</text>
+  <text x="548" y="166" font-size="8" fill="#1C2329">2×4 CLAMP BOARD</text>
+  <text x="548" y="182" font-size="8" fill="#1C2329">COME-ALONG</text>
+  <text x="548" y="198" font-size="8" fill="#1C2329">STAND ASIDE</text>
+  <text x="548" y="222" font-size="8" fill="#1C2329">STAPLE DIAGONAL</text>
+  <text x="548" y="236" font-size="8" fill="#1C2329">DO NOT PINCH</text>
+  <text x="548" y="260" font-size="8" fill="#D97706">WESTERN UNION</text>
+  <text x="548" y="274" font-size="8" fill="#D97706">OR FIGURE-EIGHT</text>
+  <text x="548" y="298" font-size="8" fill="#4B5560">FG-45 CRUSH ZONE</text>
+
+  <text x="40" y="344" font-size="9" fill="#D97706">CALL BEFORE YOU DIG. A COME-ALONG STORES ENERGY. EYE PROTECTION. NOBODY IN THE SNAP-BACK LINE.</text>
+
+  <rect x="16" y="368" width="688" height="256" fill="#FFFFFF" stroke="#1C2329" stroke-width="1.4"/>
+  <rect x="16" y="368" width="688" height="22" fill="#245682"/>
+  <text x="28" y="383" font-size="11" fill="#FFFFFF">HEAVY GATE · INVERTED TOP J-BOLT · COMPRESSION BRACE FROM BOTTOM HINGE TO TOP LATCH</text>
+
+  <rect x="56" y="412" width="18" height="168" fill="#FEF3E0" stroke="#D97706" stroke-width="1.4"/>
+  <text x="65" y="404" text-anchor="middle" font-size="8" fill="#D97706">HINGE POST</text>
+  <rect x="74" y="428" width="168" height="12" fill="#E4ECF3" stroke="#245682" stroke-width="1.2"/>
+  <rect x="74" y="548" width="168" height="12" fill="#E4ECF3" stroke="#245682" stroke-width="1.2"/>
+  <rect x="74" y="428" width="12" height="132" fill="#E4ECF3" stroke="#245682" stroke-width="1.2"/>
+  <rect x="230" y="428" width="12" height="132" fill="#E4ECF3" stroke="#245682" stroke-width="1.2"/>
+  <path d="M86 548 L230 440" fill="none" stroke="#D97706" stroke-width="2.2"/>
+  <text x="120" y="500" font-size="8" fill="#D97706">COMPRESSION</text>
+  <text x="120" y="512" font-size="8" fill="#D97706">BRACE</text>
+  <path d="M56 428 H74" fill="none" stroke="#1C2329" stroke-width="2"/>
+  <path d="M56 548 H74" fill="none" stroke="#1C2329" stroke-width="2"/>
+  <path d="M48 420 H64 V436" fill="none" stroke="#245682" stroke-width="1.6"/>
+  <text x="40" y="416" font-size="8" fill="#245682">INVERTED J</text>
+  <text x="248" y="436" font-size="8" fill="#1C2329">TOP LATCH</text>
+  <text x="248" y="556" font-size="8" fill="#1C2329">BOTTOM</text>
+  <text x="248" y="568" font-size="8" fill="#1C2329">HINGE SIDE</text>
+  <text x="86" y="584" font-size="8" fill="#4B5560">GATE CANNOT LIFT OFF. LATCH SIDE CANNOT DROP.</text>
+
+  <rect x="360" y="412" width="160" height="188" fill="#FFFFFF" stroke="#1C2329" stroke-width="1.2"/>
+  <text x="372" y="432" font-size="10" fill="#245682">ELECTRIC FENCE</text>
+  <text x="372" y="454" font-size="8" fill="#1C2329">JOULES MATCH LENGTH</text>
+  <text x="372" y="468" font-size="8" fill="#1C2329">AND VEGETATION</text>
+  <text x="372" y="488" font-size="8" fill="#D97706">THREE GROUND RODS</text>
+  <text x="372" y="502" font-size="8" fill="#D97706">ABOUT 10 FT APART</text>
+  <text x="372" y="522" font-size="8" fill="#1C2329">MOST WEAK FENCES</text>
+  <text x="372" y="536" font-size="8" fill="#1C2329">ARE BAD GROUNDING</text>
+  <text x="372" y="556" font-size="8" fill="#1C2329">INSULATORS ON POSTS</text>
+  <text x="372" y="576" font-size="8" fill="#4B5560">NOT A ROAD BARRIER</text>
+
+  <rect x="536" y="412" width="148" height="188" fill="#E4ECF3" stroke="#245682" stroke-width="1.3"/>
+  <text x="548" y="432" font-size="10" fill="#245682">POSTS</text>
+  <text x="548" y="454" font-size="8" fill="#1C2329">TAMP EARTH OR</text>
+  <text x="548" y="468" font-size="8" fill="#1C2329">GRAVEL IN LIFTS</text>
+  <text x="548" y="488" font-size="8" fill="#1C2329">CONCRETE COLLAR</text>
+  <text x="548" y="502" font-size="8" fill="#1C2329">CAN TRAP WATER</text>
+  <text x="548" y="522" font-size="8" fill="#1C2329">STRING-LINE THE RUN</text>
+  <text x="548" y="546" font-size="8" fill="#D97706">CORNERS ARE WOOD</text>
+  <text x="548" y="560" font-size="8" fill="#D97706">OR PIPE, NOT T-POST</text>
+  <text x="548" y="580" font-size="8" fill="#4B5560">FG-11 · FG-18 · FG-45</text>
+</svg>

@@ -1,0 +1,108 @@
+<svg viewBox="0 0 720 640" xmlns="http://www.w3.org/2000/svg" font-family="IBM Plex Mono, monospace">
+  <title>Drawbored mortise-and-tenon with 1/16 inch offset and half-lap, dovetail, and scarf joints</title>
+  <defs>
+    <marker id="fg78-arrow" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse">
+      <path d="M0 0 L10 5 L0 10 z" fill="#1C2329"/>
+    </marker>
+    <marker id="fg78-steel" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse">
+      <path d="M0 0 L10 5 L0 10 z" fill="#245682"/>
+    </marker>
+    <marker id="fg78-amber" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse">
+      <path d="M0 0 L10 5 L0 10 z" fill="#D97706"/>
+    </marker>
+  </defs>
+
+  <rect x="548" y="12" width="156" height="46" fill="#FFFFFF" stroke="#1C2329" stroke-width="1.5"/>
+  <path d="M548 34 H704 M636 34 V58" fill="none" stroke="#1C2329" stroke-width="1"/>
+  <text x="558" y="28" font-size="11" fill="#1C2329">MB · JOINERY</text>
+  <text x="558" y="50" font-size="10" fill="#4B5560">SCALE NTS</text>
+  <text x="646" y="50" font-size="10" fill="#4B5560">REV A</text>
+  <text x="16" y="28" font-size="12" fill="#245682">FIG. 1 · DRAWBORE 1/16 IN PULL AND THE JOINT FAMILY</text>
+
+  <rect x="16" y="64" width="688" height="292" fill="#FFFFFF" stroke="#1C2329" stroke-width="1.4"/>
+  <rect x="16" y="64" width="688" height="22" fill="#245682"/>
+  <text x="28" y="79" font-size="11" fill="#FFFFFF">DRAWBORED MORTISE-AND-TENON · TENON HOLE 1/16 IN TOWARD THE SHOULDER · PEG PULLS TIGHT</text>
+
+  <rect x="40" y="112" width="72" height="200" fill="#FEF3E0" stroke="#D97706" stroke-width="1.5"/>
+  <text x="76" y="132" text-anchor="middle" font-size="8" fill="#D97706">POST</text>
+  <rect x="56" y="168" width="40" height="88" fill="#FFFFFF" stroke="#1C2329" stroke-width="1.3"/>
+  <text x="76" y="188" text-anchor="middle" font-size="7" fill="#1C2329">MORTISE</text>
+  <circle cx="76" cy="220" r="9" fill="#E4ECF3" stroke="#245682" stroke-width="1.3"/>
+  <text x="40" y="328" font-size="8" fill="#4B5560">MORTISE HOLE</text>
+
+  <rect x="112" y="196" width="160" height="48" fill="#E4ECF3" stroke="#245682" stroke-width="1.5"/>
+  <text x="200" y="224" text-anchor="middle" font-size="8" fill="#245682">RAIL</text>
+  <rect x="76" y="204" width="52" height="32" fill="#FFFFFF" stroke="#1C2329" stroke-width="1.2"/>
+  <circle cx="92" cy="220" r="8" fill="#FEF3E0" stroke="#D97706" stroke-width="1.4"/>
+  <text x="128" y="176" font-size="8" fill="#D97706">1/16 IN TOWARD SHOULDER</text>
+  <path d="M92 188 V208" fill="none" stroke="#D97706" stroke-width="1.2" marker-end="url(#fg78-amber)"/>
+  <text x="128" y="260" font-size="8" fill="#1C2329">SHOULDER</text>
+  <path d="M112 196 V244" fill="none" stroke="#1C2329" stroke-width="1.8"/>
+  <text x="76" y="252" text-anchor="middle" font-size="7" fill="#1C2329">TENON</text>
+
+  <rect x="68" y="140" width="16" height="36" fill="#FFFFFF" stroke="#245682" stroke-width="1.3"/>
+  <path d="M76 140 V176" fill="none" stroke="#245682" stroke-width="1.4"/>
+  <text x="128" y="148" font-size="8" fill="#245682">TAPERED OAK PEG</text>
+  <path d="M120 152 H88" fill="none" stroke="#245682" stroke-width="1.3" marker-end="url(#fg78-steel)"/>
+  <path d="M76 176 V208" fill="none" stroke="#245682" stroke-width="1.4" marker-end="url(#fg78-steel)"/>
+
+  <rect x="292" y="108" width="196" height="216" fill="#FFFFFF" stroke="#1C2329" stroke-width="1.2"/>
+  <text x="304" y="128" font-size="10" fill="#245682">DRAWBORE ORDER</text>
+  <text x="304" y="150" font-size="8" fill="#1C2329">1. BORE MORTISE HOLE</text>
+  <text x="304" y="166" font-size="8" fill="#1C2329">2. FIT TENON DRY</text>
+  <text x="304" y="182" font-size="8" fill="#1C2329">3. MARK THROUGH MORTISE</text>
+  <text x="304" y="198" font-size="8" fill="#1C2329">4. OFFSET TENON HOLE</text>
+  <text x="304" y="214" font-size="8" fill="#D97706">   1/16 IN TO SHOULDER</text>
+  <text x="304" y="230" font-size="8" fill="#1C2329">5. DRIVE TAPERED PEG</text>
+  <text x="304" y="254" font-size="8" fill="#D97706">PEG BENDS. SHOULDER</text>
+  <text x="304" y="268" font-size="8" fill="#D97706">IS PULLED HOME.</text>
+  <text x="304" y="292" font-size="8" fill="#4B5560">TOO MUCH OFFSET SPLITS</text>
+  <text x="304" y="306" font-size="8" fill="#4B5560">THE CHEEK. TEST FIRST.</text>
+
+  <rect x="504" y="108" width="180" height="216" fill="#E4ECF3" stroke="#245682" stroke-width="1.3"/>
+  <text x="516" y="128" font-size="10" fill="#245682">LAYOUT</text>
+  <text x="516" y="150" font-size="8" fill="#1C2329">3-4-5 RIGHT TRIANGLE</text>
+  <text x="516" y="166" font-size="8" fill="#1C2329">EQUAL DIAGONALS</text>
+  <text x="516" y="182" font-size="8" fill="#1C2329">STORY POLE LENGTHS</text>
+  <text x="516" y="198" font-size="8" fill="#1C2329">PLUMB BOB</text>
+  <text x="516" y="214" font-size="8" fill="#1C2329">WINDING STICKS</text>
+  <text x="516" y="238" font-size="8" fill="#D97706">TANGENTIAL SHRINK</text>
+  <text x="516" y="252" font-size="8" fill="#D97706">BEATS RADIAL.</text>
+  <text x="516" y="276" font-size="8" fill="#1C2329">NEVER GLUE A WIDE</text>
+  <text x="516" y="290" font-size="8" fill="#1C2329">BOARD ACROSS GRAIN.</text>
+  <text x="516" y="310" font-size="8" fill="#4B5560">KNIFE LINE, NOT PENCIL.</text>
+
+  <text x="48" y="344" font-size="9" fill="#D97706">OFFSET TOWARD THE SHOULDER. THE OTHER DIRECTION PUSHES THE JOINT OPEN. TENON ABOUT 1/3 THE TIMBER.</text>
+
+  <rect x="16" y="368" width="688" height="256" fill="#FFFFFF" stroke="#1C2329" stroke-width="1.4"/>
+  <rect x="16" y="368" width="688" height="22" fill="#245682"/>
+  <text x="28" y="383" font-size="11" fill="#FFFFFF">HALF-LAP · CROSS-LAP · DOVETAIL · SCARF · JOINTS THAT HOLD WITHOUT A BIN OF SCREWS</text>
+
+  <rect x="48" y="412" width="140" height="88" fill="#FEF3E0" stroke="#D97706" stroke-width="1.3"/>
+  <rect x="48" y="412" width="140" height="44" fill="#E4ECF3" stroke="#245682" stroke-width="1.2"/>
+  <text x="118" y="438" text-anchor="middle" font-size="8" fill="#245682">HALF-LAP</text>
+  <text x="118" y="478" text-anchor="middle" font-size="8" fill="#D97706">HALF THICKNESS</text>
+  <text x="118" y="516" text-anchor="middle" font-size="8" fill="#4B5560">FLUSH FACES</text>
+
+  <rect x="208" y="412" width="140" height="88" fill="#FFFFFF" stroke="#1C2329" stroke-width="1.3"/>
+  <rect x="248" y="412" width="60" height="88" fill="#E4ECF3" stroke="#245682" stroke-width="1.2"/>
+  <rect x="208" y="436" width="140" height="40" fill="#FEF3E0" stroke="#D97706" stroke-width="1.2"/>
+  <text x="278" y="460" text-anchor="middle" font-size="8" fill="#1C2329">CROSS-LAP</text>
+  <text x="278" y="516" text-anchor="middle" font-size="8" fill="#4B5560">CROSSING MEMBERS</text>
+
+  <path d="M360 500 V428 H392 L400 412 H436 L444 428 H476 V500 Z" fill="#FEF3E0" stroke="#D97706" stroke-width="1.3"/>
+  <path d="M392 500 V444 L400 428 H436 L444 444 V500" fill="#FFFFFF" stroke="#1C2329" stroke-width="1.2"/>
+  <text x="418" y="516" text-anchor="middle" font-size="8" fill="#4B5560">DOVETAIL LOCK</text>
+  <text x="418" y="424" text-anchor="middle" font-size="7" fill="#D97706">TAIL</text>
+
+  <rect x="492" y="428" width="192" height="56" fill="#E4ECF3" stroke="#245682" stroke-width="1.3"/>
+  <path d="M492 456 H588 L620 428 H684 V484 H620 L588 456" fill="#FEF3E0" stroke="#D97706" stroke-width="1.3"/>
+  <circle cx="560" cy="456" r="5" fill="#FFFFFF" stroke="#1C2329"/>
+  <circle cx="648" cy="456" r="5" fill="#FFFFFF" stroke="#1C2329"/>
+  <text x="588" y="516" text-anchor="middle" font-size="8" fill="#4B5560">SCARF LENGTHENS A BEAM</text>
+
+  <text x="48" y="548" font-size="9" fill="#1C2329">RIP TEETH: FILED STRAIGHT, LIKE CHISELS. CROSSCUT TEETH: FILED AT AN ANGLE, LIKE KNIVES. PLANE A THIN SHAVING.</text>
+  <text x="48" y="566" font-size="9" fill="#D97706">CHOP A MORTISE TO THE KNIFE LINE AFTER THE WASTE IS BORED. KEEP RELISH BEYOND THE POCKET.</text>
+  <text x="48" y="584" font-size="9" fill="#4B5560">FG-17 IS THE EDGE. FG-40 IS THE FRAMED OPENING. FG-50 IS THE PIER. THIS SHEET IS THE JOINT.</text>
+  <text x="48" y="602" font-size="9" fill="#245682">GREEN OAK STILL MOVES. A DRAWBORED PEG IS PART OF THAT HONESTY. SHORE A LOADED TIMBER BEFORE YOU CUT IT.</text>
+</svg>
