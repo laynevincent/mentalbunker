@@ -1,0 +1,109 @@
+<svg viewBox="0 0 720 640" xmlns="http://www.w3.org/2000/svg" font-family="IBM Plex Mono, monospace">
+  <title>Five-gallon oyster bucket, plug-spawn shiitake log, and IBC chop-and-flip aquaponics with a bell siphon</title>
+  <defs>
+    <marker id="fg72-arrow" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse">
+      <path d="M0 0 L10 5 L0 10 z" fill="#1C2329"/>
+    </marker>
+    <marker id="fg72-steel" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse">
+      <path d="M0 0 L10 5 L0 10 z" fill="#245682"/>
+    </marker>
+    <marker id="fg72-amber" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse">
+      <path d="M0 0 L10 5 L0 10 z" fill="#D97706"/>
+    </marker>
+  </defs>
+
+  <rect x="548" y="12" width="156" height="46" fill="#FFFFFF" stroke="#1C2329" stroke-width="1.5"/>
+  <path d="M548 34 H704 M636 34 V58" fill="none" stroke="#1C2329" stroke-width="1"/>
+  <text x="558" y="28" font-size="11" fill="#1C2329">MB · FUNGI</text>
+  <text x="558" y="50" font-size="10" fill="#4B5560">SCALE NTS</text>
+  <text x="646" y="50" font-size="10" fill="#4B5560">REV A</text>
+  <text x="16" y="28" font-size="12" fill="#245682">FIG. 1 · OYSTER BUCKET, SHIITAKE LOG, AND IBC AQUAPONICS</text>
+
+  <rect x="16" y="64" width="688" height="268" fill="#FFFFFF" stroke="#1C2329" stroke-width="1.4"/>
+  <rect x="16" y="64" width="688" height="22" fill="#245682"/>
+  <text x="28" y="79" font-size="11" fill="#FFFFFF">MUSHROOMS · PASTEURIZE THE SUBSTRATE · INOCULATE · SHADE · NEVER EAT A WILD LOOK-ALIKE</text>
+
+  <rect x="40" y="108" width="92" height="148" rx="6" fill="#E4ECF3" stroke="#245682" stroke-width="1.6"/>
+  <ellipse cx="86" cy="108" rx="46" ry="10" fill="#FFFFFF" stroke="#245682" stroke-width="1.4"/>
+  <circle cx="58" cy="140" r="4" fill="#FFFFFF" stroke="#1C2329"/>
+  <circle cx="86" cy="140" r="4" fill="#FFFFFF" stroke="#1C2329"/>
+  <circle cx="114" cy="140" r="4" fill="#FFFFFF" stroke="#1C2329"/>
+  <circle cx="58" cy="168" r="4" fill="#FFFFFF" stroke="#1C2329"/>
+  <circle cx="86" cy="168" r="4" fill="#FFFFFF" stroke="#1C2329"/>
+  <circle cx="114" cy="168" r="4" fill="#FFFFFF" stroke="#1C2329"/>
+  <circle cx="58" cy="196" r="4" fill="#FFFFFF" stroke="#1C2329"/>
+  <circle cx="86" cy="196" r="4" fill="#FFFFFF" stroke="#1C2329"/>
+  <circle cx="114" cy="196" r="4" fill="#FFFFFF" stroke="#1C2329"/>
+  <circle cx="58" cy="224" r="4" fill="#FFFFFF" stroke="#1C2329"/>
+  <circle cx="86" cy="224" r="4" fill="#FFFFFF" stroke="#1C2329"/>
+  <circle cx="114" cy="224" r="4" fill="#FFFFFF" stroke="#1C2329"/>
+  <path d="M70 148 C62 132 78 128 86 142 C94 128 110 132 102 148" fill="#FEF3E0" stroke="#D97706" stroke-width="1.2"/>
+  <path d="M70 176 C62 160 78 156 86 170 C94 156 110 160 102 176" fill="#FEF3E0" stroke="#D97706" stroke-width="1.2"/>
+  <text x="86" y="276" text-anchor="middle" font-size="9" fill="#245682">5-GAL OYSTER</text>
+  <text x="86" y="290" text-anchor="middle" font-size="8" fill="#4B5560">1/2 IN HOLES</text>
+  <text x="86" y="304" text-anchor="middle" font-size="8" fill="#4B5560">STRAW OR ASPEN</text>
+  <text x="86" y="318" text-anchor="middle" font-size="8" fill="#D97706">SHADE · HUMID</text>
+
+  <rect x="156" y="108" width="196" height="148" fill="#FFFFFF" stroke="#1C2329" stroke-width="1.2"/>
+  <text x="168" y="128" font-size="10" fill="#245682">PASTEURIZE, THEN SPAWN</text>
+  <text x="168" y="148" font-size="8" fill="#1C2329">HOT WATER 160–180°F</text>
+  <text x="168" y="162" font-size="8" fill="#1C2329">ABOUT 60–90 MINUTES</text>
+  <text x="168" y="180" font-size="8" fill="#1C2329">OR COLD HYDRATED LIME</text>
+  <text x="168" y="194" font-size="8" fill="#1C2329">SOAK, THEN DRAIN</text>
+  <text x="168" y="214" font-size="8" fill="#D97706">LAYER SPAWN WITH STRAW</text>
+  <text x="168" y="228" font-size="8" fill="#1C2329">INCUBATE DARK 2–3 WK</text>
+  <text x="168" y="242" font-size="8" fill="#1C2329">FRUIT AT THE HOLES</text>
+
+  <rect x="372" y="108" width="312" height="148" fill="#FEF3E0" stroke="#D97706" stroke-width="1.3"/>
+  <text x="384" y="128" font-size="10" fill="#D97706">SHIITAKE PLUG-SPAWN LOG</text>
+  <rect x="392" y="148" width="168" height="36" rx="16" fill="#FFFFFF" stroke="#1C2329" stroke-width="1.4"/>
+  <circle cx="416" cy="166" r="4" fill="#245682"/>
+  <circle cx="444" cy="166" r="4" fill="#245682"/>
+  <circle cx="472" cy="166" r="4" fill="#245682"/>
+  <circle cx="500" cy="166" r="4" fill="#245682"/>
+  <circle cx="528" cy="166" r="4" fill="#245682"/>
+  <text x="476" y="204" text-anchor="middle" font-size="8" fill="#1C2329">FRESH OAK · DRILL · PLUG · WAX</text>
+  <text x="384" y="222" font-size="8" fill="#1C2329">INCUBATE 6–12 MONTHS IN SHADE</text>
+  <text x="384" y="236" font-size="8" fill="#1C2329">SHOCK 12–24 HR IN COLD WATER</text>
+  <text x="384" y="250" font-size="8" fill="#D97706">THEN REST, THEN THE NEXT FLUSH</text>
+
+  <text x="36" y="348" font-size="9" fill="#D97706">GREEN TRICHODERMA MOLD: DISCARD THE BUCKET. A WILD MUSHROOM OFF YOUR SUBSTRATE IS NOT DINNER.</text>
+  <text x="36" y="364" font-size="9" fill="#4B5560">FG-31 STILL RULES FORAGING. THIS PAGE GROWS KNOWN SPAWN ON A KNOWN SUBSTRATE.</text>
+
+  <rect x="16" y="384" width="688" height="240" fill="#FFFFFF" stroke="#1C2329" stroke-width="1.4"/>
+  <rect x="16" y="384" width="688" height="22" fill="#245682"/>
+  <text x="28" y="399" font-size="11" fill="#FFFFFF">IBC CHOP-AND-FLIP · BELL SIPHON · AMMONIA → NITRITE → NITRATE · 12V AIR BACKUP</text>
+
+  <rect x="40" y="428" width="150" height="88" fill="#E4ECF3" stroke="#245682" stroke-width="1.5"/>
+  <text x="115" y="448" text-anchor="middle" font-size="9" fill="#245682">FISH TANK</text>
+  <text x="115" y="466" text-anchor="middle" font-size="8" fill="#1C2329">IBC BOTTOM HALF</text>
+  <text x="115" y="482" text-anchor="middle" font-size="8" fill="#1C2329">CATFISH · BLUEGILL</text>
+  <text x="115" y="496" text-anchor="middle" font-size="8" fill="#4B5560">TILAPIA IF WARM</text>
+
+  <path d="M190 472 H228" fill="none" stroke="#245682" stroke-width="1.5" marker-end="url(#fg72-steel)"/>
+  <text x="209" y="464" text-anchor="middle" font-size="8" fill="#245682">PUMP</text>
+
+  <rect x="236" y="420" width="168" height="104" fill="#FEF3E0" stroke="#D97706" stroke-width="1.5"/>
+  <text x="320" y="440" text-anchor="middle" font-size="9" fill="#D97706">GROW BED</text>
+  <rect x="252" y="452" width="136" height="28" fill="#FFFFFF" stroke="#1C2329"/>
+  <text x="320" y="470" text-anchor="middle" font-size="8" fill="#1C2329">CLAY PEBBLES / GRAVEL</text>
+  <rect x="304" y="484" width="16" height="28" fill="#FFFFFF" stroke="#245682" stroke-width="1.3"/>
+  <path d="M296 484 H328 V512 H296 Z" fill="none" stroke="#245682" stroke-width="1.2"/>
+  <text x="248" y="548" text-anchor="middle" font-size="8" fill="#245682">BELL SIPHON</text>
+  <text x="248" y="562" text-anchor="middle" font-size="8" fill="#4B5560">FLOOD, THEN DRAIN</text>
+
+  <path d="M320 524 V580 H115 V516" fill="none" stroke="#245682" stroke-width="1.5" marker-end="url(#fg72-steel)"/>
+  <text x="218" y="596" text-anchor="middle" font-size="8" fill="#245682">RETURN TO FISH</text>
+
+  <rect x="424" y="420" width="260" height="188" fill="#FFFFFF" stroke="#1C2329" stroke-width="1.2"/>
+  <text x="436" y="442" font-size="10" fill="#245682">NITROGEN CYCLE</text>
+  <text x="436" y="462" font-size="8" fill="#1C2329">FISH WASTE → AMMONIA</text>
+  <text x="436" y="478" font-size="8" fill="#1C2329">NITROSOMONAS → NITRITE</text>
+  <text x="436" y="494" font-size="8" fill="#1C2329">NITROBACTER → NITRATE</text>
+  <text x="436" y="510" font-size="8" fill="#245682">PLANTS TAKE UP NITRATE</text>
+  <text x="436" y="532" font-size="8" fill="#D97706">AMMONIA OR NITRITE &gt; 0:</text>
+  <text x="436" y="546" font-size="8" fill="#D97706">STOP FEEDING. TEST DAILY.</text>
+  <text x="436" y="566" font-size="8" fill="#1C2329">DISSOLVED OXYGEN FIRST.</text>
+  <text x="436" y="580" font-size="8" fill="#1C2329">12V AIR PUMP ON BATTERY</text>
+  <text x="436" y="596" font-size="8" fill="#D97706">A 4-HOUR OUTAGE CAN KILL.</text>
+</svg>

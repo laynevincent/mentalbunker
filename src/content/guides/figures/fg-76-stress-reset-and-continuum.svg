@@ -1,0 +1,111 @@
+<svg viewBox="0 0 720 656" xmlns="http://www.w3.org/2000/svg" font-family="IBM Plex Mono, monospace">
+  <title>Sixty-second acute stress reset with box breathing and task triage, plus a green to red stress continuum</title>
+  <defs>
+    <marker id="fg76-arrow" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse">
+      <path d="M0 0 L10 5 L0 10 z" fill="#1C2329"/>
+    </marker>
+    <marker id="fg76-steel" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse">
+      <path d="M0 0 L10 5 L0 10 z" fill="#245682"/>
+    </marker>
+    <marker id="fg76-amber" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse">
+      <path d="M0 0 L10 5 L0 10 z" fill="#D97706"/>
+    </marker>
+  </defs>
+
+  <rect x="548" y="12" width="156" height="46" fill="#FFFFFF" stroke="#1C2329" stroke-width="1.5"/>
+  <path d="M548 34 H704 M636 34 V58" fill="none" stroke="#1C2329" stroke-width="1"/>
+  <text x="558" y="28" font-size="11" fill="#1C2329">MB · NERVE</text>
+  <text x="558" y="50" font-size="10" fill="#4B5560">SCALE NTS</text>
+  <text x="646" y="50" font-size="10" fill="#4B5560">REV A</text>
+  <text x="16" y="28" font-size="12" fill="#245682">FIG. 1 · 60-SECOND STRESS RESET AND STRESS CONTINUUM</text>
+
+  <rect x="16" y="64" width="688" height="268" fill="#FFFFFF" stroke="#1C2329" stroke-width="1.4"/>
+  <rect x="16" y="64" width="688" height="22" fill="#245682"/>
+  <text x="28" y="79" font-size="11" fill="#FFFFFF">ACUTE STRESS · DOWN-SHIFT ADRENALINE IN ABOUT 60 SECONDS · THEN ONE SMALL TASK</text>
+
+  <rect x="40" y="104" width="200" height="200" fill="#E4ECF3" stroke="#245682" stroke-width="1.3"/>
+  <text x="140" y="126" text-anchor="middle" font-size="10" fill="#245682">BOX BREATHING</text>
+  <rect x="80" y="144" width="120" height="120" fill="#FFFFFF" stroke="#245682" stroke-width="1.5"/>
+  <text x="140" y="168" text-anchor="middle" font-size="8" fill="#245682">IN 4</text>
+  <text x="176" y="208" text-anchor="middle" font-size="8" fill="#245682">HOLD 4</text>
+  <text x="140" y="248" text-anchor="middle" font-size="8" fill="#245682">OUT 4</text>
+  <text x="104" y="208" text-anchor="middle" font-size="8" fill="#245682">HOLD 4</text>
+  <path d="M140 176 V196" fill="none" stroke="#245682" stroke-width="1.2" marker-end="url(#fg76-steel)"/>
+  <text x="140" y="284" text-anchor="middle" font-size="8" fill="#4B5560">4-4-4-4 · REPEAT</text>
+  <text x="140" y="298" text-anchor="middle" font-size="8" fill="#4B5560">ABOUT ONE MINUTE</text>
+
+  <rect x="260" y="104" width="200" height="200" fill="#FEF3E0" stroke="#D97706" stroke-width="1.3"/>
+  <text x="360" y="126" text-anchor="middle" font-size="10" fill="#D97706">PHYSIOLOGICAL SIGH</text>
+  <text x="276" y="152" font-size="8" fill="#1C2329">TWO INHALES THROUGH</text>
+  <text x="276" y="166" font-size="8" fill="#1C2329">THE NOSE, SECOND SHORT</text>
+  <text x="276" y="186" font-size="8" fill="#1C2329">THEN A LONG SLOW EXHALE</text>
+  <text x="276" y="200" font-size="8" fill="#1C2329">THROUGH THE MOUTH</text>
+  <text x="276" y="224" font-size="8" fill="#D97706">REPEAT 2–3 TIMES</text>
+  <text x="276" y="248" font-size="8" fill="#1C2329">GROUND: 5 SEE, 4 FEEL,</text>
+  <text x="276" y="262" font-size="8" fill="#1C2329">3 HEAR, 2 SMELL, 1 TASTE</text>
+  <text x="276" y="286" font-size="8" fill="#4B5560">NAME THE ROOM.</text>
+  <text x="276" y="300" font-size="8" fill="#4B5560">FEET ON THE FLOOR.</text>
+
+  <rect x="480" y="104" width="204" height="200" fill="#FFFFFF" stroke="#1C2329" stroke-width="1.3"/>
+  <text x="582" y="126" text-anchor="middle" font-size="10" fill="#1C2329">THEN ONE TASK</text>
+  <text x="496" y="152" font-size="8" fill="#1C2329">PARALYSIS BREAKS ON A</text>
+  <text x="496" y="166" font-size="8" fill="#1C2329">SMALL CONCRETE JOB:</text>
+  <text x="496" y="186" font-size="8" fill="#245682">FILL THE WATER JUG</text>
+  <text x="496" y="202" font-size="8" fill="#245682">LIGHT THE LAMP</text>
+  <text x="496" y="218" font-size="8" fill="#245682">TEXT THE MEETUP</text>
+  <text x="496" y="234" font-size="8" fill="#245682">FEED THE DOG</text>
+  <text x="496" y="258" font-size="8" fill="#1C2329">NOT THE WHOLE WEEK.</text>
+  <text x="496" y="274" font-size="8" fill="#1C2329">THE NEXT TEN MINUTES.</text>
+  <text x="496" y="294" font-size="8" fill="#D97706">FG-06 IS THE FAMILY PLAN.</text>
+
+  <text x="40" y="324" font-size="9" fill="#4B5560">A PANIC SPIKE IS ADRENALINE. BREATH FIRST. SPEECH SECOND. THE BIG PLAN AFTER THE HANDS ARE STEADY.</text>
+
+  <rect x="16" y="344" width="688" height="296" fill="#FFFFFF" stroke="#1C2329" stroke-width="1.4"/>
+  <rect x="16" y="344" width="688" height="22" fill="#245682"/>
+  <text x="28" y="359" font-size="11" fill="#FFFFFF">STRESS CONTINUUM · GREEN → YELLOW → ORANGE → RED · MATCH THE HELP TO THE COLOR</text>
+
+  <rect x="32" y="380" width="156" height="168" fill="#E4ECF3" stroke="#245682" stroke-width="1.3"/>
+  <text x="110" y="402" text-anchor="middle" font-size="10" fill="#245682">GREEN</text>
+  <text x="110" y="422" text-anchor="middle" font-size="8" fill="#1C2329">STEADY</text>
+  <text x="48" y="446" font-size="8" fill="#1C2329">SLEEPS, EATS, JOKES</text>
+  <text x="48" y="462" font-size="8" fill="#1C2329">DOES THE NEXT CHORE</text>
+  <text x="48" y="478" font-size="8" fill="#1C2329">CHECKS ON OTHERS</text>
+  <text x="48" y="502" font-size="8" fill="#245682">KEEP ROUTINE.</text>
+  <text x="48" y="518" font-size="8" fill="#245682">PROTECT SLEEP.</text>
+  <text x="48" y="534" font-size="8" fill="#4B5560">THIS IS THE GOAL.</text>
+
+  <rect x="200" y="380" width="156" height="168" fill="#FFFFFF" stroke="#1C2329" stroke-width="1.3"/>
+  <text x="278" y="402" text-anchor="middle" font-size="10" fill="#1C2329">YELLOW</text>
+  <text x="278" y="422" text-anchor="middle" font-size="8" fill="#1C2329">STRAINED</text>
+  <text x="216" y="446" font-size="8" fill="#1C2329">SHORT TEMPER</text>
+  <text x="216" y="462" font-size="8" fill="#1C2329">POOR SLEEP</text>
+  <text x="216" y="478" font-size="8" fill="#1C2329">WORRY LOOPS</text>
+  <text x="216" y="502" font-size="8" fill="#1C2329">REST, FOOD, A WALK,</text>
+  <text x="216" y="518" font-size="8" fill="#1C2329">A SMALLER JOB LIST</text>
+  <text x="216" y="534" font-size="8" fill="#4B5560">CATCH IT EARLY.</text>
+
+  <rect x="368" y="380" width="156" height="168" fill="#FEF3E0" stroke="#D97706" stroke-width="1.3"/>
+  <text x="446" y="402" text-anchor="middle" font-size="10" fill="#D97706">ORANGE</text>
+  <text x="446" y="422" text-anchor="middle" font-size="8" fill="#D97706">INJURED</text>
+  <text x="384" y="446" font-size="8" fill="#1C2329">CANNOT FOCUS</text>
+  <text x="384" y="462" font-size="8" fill="#1C2329">NUMB OR PANICKY</text>
+  <text x="384" y="478" font-size="8" fill="#1C2329">WITHDRAWS, SNAPS</text>
+  <text x="384" y="502" font-size="8" fill="#D97706">COVER, CALM,</text>
+  <text x="384" y="518" font-size="8" fill="#D97706">CONNECT. STAY WITH</text>
+  <text x="384" y="534" font-size="8" fill="#D97706">THEM. LIGHTEN LOAD.</text>
+
+  <rect x="536" y="380" width="148" height="168" fill="#FFFFFF" stroke="#D97706" stroke-width="1.6"/>
+  <text x="610" y="402" text-anchor="middle" font-size="10" fill="#D97706">RED</text>
+  <text x="610" y="422" text-anchor="middle" font-size="8" fill="#D97706">CRISIS</text>
+  <text x="552" y="446" font-size="8" fill="#1C2329">DANGER TO SELF</text>
+  <text x="552" y="462" font-size="8" fill="#1C2329">OR OTHERS</text>
+  <text x="552" y="478" font-size="8" fill="#1C2329">CANNOT CARE FOR</text>
+  <text x="552" y="494" font-size="8" fill="#1C2329">BASIC NEEDS</text>
+  <text x="552" y="518" font-size="8" fill="#D97706">DEDICATED HELP.</text>
+  <text x="552" y="534" font-size="8" fill="#D97706">988 OR 911.</text>
+
+  <text x="32" y="568" font-size="9" fill="#1C2329">STRESS FIRST AID: CHECK · COORDINATE · COVER · CALM · CONNECT · COMPETENCE · CONFIDENCE.</text>
+  <text x="32" y="584" font-size="9" fill="#1C2329">FG-26 IS THE NEIGHBOR SHEET. FG-63 IS THE KIDS’ DAY.</text>
+  <text x="32" y="600" font-size="9" fill="#D97706">BURNOUT, GRIEF, OR A PERSON STUCK OFF GREEN NEEDS MORE THAN A PEPTALK. STAY. GET HELP.</text>
+  <text x="32" y="616" font-size="9" fill="#4B5560">HUMOR IS ALLOWED. CRUELTY IS NOT. A HOUSE THAT STILL EATS DINNER IS ALREADY WORKING.</text>
+</svg>

@@ -454,5 +454,35 @@
     "pages": 6,
     "guideId": "FG-71",
     "title": "Water Testing, Driven Wells, Hand Pumps & Spring Boxes"
+  },
+  "fg-72-low-tech-mushroom-cultivation-and-backyard-aquaculture.pdf": {
+    "bytes": 72785,
+    "pages": 6,
+    "guideId": "FG-72",
+    "title": "Low-Tech Mushroom Cultivation & Backyard Aquaculture"
+  },
+  "fg-73-firecraft-rocket-stoves-solar-ovens-and-brick-ovens.pdf": {
+    "bytes": 63587,
+    "pages": 5,
+    "guideId": "FG-73",
+    "title": "Firecraft, Rocket Stoves, Solar Ovens & Brick Bread Ovens"
+  },
+  "fg-74-evidence-based-home-remedies-and-medicinal-plants.pdf": {
+    "bytes": 76950,
+    "pages": 5,
+    "guideId": "FG-74",
+    "title": "Evidence-Based Home Remedies & Medicinal Plants"
+  },
+  "fg-75-snakebites-stings-ticks-and-venomous-wildlife-first-aid.pdf": {
+    "bytes": 62179,
+    "pages": 5,
+    "guideId": "FG-75",
+    "title": "Snakebites, Stings, Ticks & Venomous Wildlife First Aid"
+  },
+  "fg-76-mental-resilience-stress-first-aid-and-group-morale.pdf": {
+    "bytes": 65553,
+    "pages": 5,
+    "guideId": "FG-76",
+    "title": "Mental Resilience, Stress First Aid & Group Morale"
   }
 }
