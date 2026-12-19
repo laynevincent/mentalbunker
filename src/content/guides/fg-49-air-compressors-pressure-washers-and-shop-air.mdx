@@ -1,0 +1,130 @@
+---
+title: "Air Compressors, Pressure Washers & Shop Air"
+subtitle: Drain the Tank, Match CFM to the Tool, and Never Point a Zero-Degree Jet at Skin
+crumb: Shop Air
+printLabel: "FG-49  ·  Shop Air"
+guideId: FG-49
+wing: field-guides
+category: craft-trades
+summary: Drain compressor condensate after every use, keep the safety valve honest, size tools by CFM as well as PSI, and run a pressure washer without cooking the pump or injecting water under skin.
+copyrightProvenance: original
+sourceNote: >
+  Original Mental Bunker shop manual and schematic. Draining receiver condensate, never plugging a safety relief valve, and treating a rusted pressure vessel as a rupture hazard follow ordinary compressed-air safety practice, including public OSHA-style machine-guarding sense, rewritten here. Oil-lubricated versus oil-free pumps, check valves, pressure switches, and unloader valves are generic compressor architecture. CFM as delivered volume and PSI as pressure, with tools rated at a stated pressure, are standard pneumatic sizing. Pressure-washer axial-cam versus triplex plunger pumps, unloader valves, thermal relief valves, and the ban on running a pump dry follow generic washer-pump practice. Nozzle color and angle — red 0°, yellow 15°, green 25°, white 40°, black low-pressure soap — are the widely used quick-connect convention. High-pressure injection injury as a surgical emergency follows public medical and occupational warnings. Winterizing with pump saver or propylene-glycol RV antifreeze is ordinary cold-storage practice. This sheet is not a pressure-vessel inspection certificate and not a medical protocol.
+revision: A
+updatedDate: 2026-12-19
+tools:
+  - Drain valve
+  - Regulator
+  - Nozzle set
+timeEstimate: An afternoon
+skill: Beginner
+people: "1"
+specs:
+  - label: Drain
+    value: Every use
+  - label: 0° tip
+    value: No skin
+pdfFilename: fg-49-air-compressors-pressure-washers-and-shop-air.pdf
+---
+
+import Procedure from '../../components/Procedure.astro';
+import Step from '../../components/Step.astro';
+import Warning from '../../components/Warning.astro';
+import Caution from '../../components/Caution.astro';
+import Tip from '../../components/Tip.astro';
+import QuickRef from '../../components/QuickRef.astro';
+import Checklist from '../../components/Checklist.astro';
+import Schematic from '../../components/Schematic.astro';
+
+<p class="intro">Shop air is a tank of stored work. A pressure washer is a pump that turns a garden hose into a cutting jet. Both machines fail in the same dull ways: water left where it can rust or freeze, a valve that was asked to do a job it was not built for, and a person who treated pressure as a personality. Water pumps for cisterns live on <a href="/guides/fg-33-water-pumps-cistern-plumbing-and-gravity-systems">FG-33</a>. This page is compressed air and the washer in the corner.</p>
+
+<Warning title="A rusty tank, a plugged relief valve, and a 0° tip.">
+  Drain the compressor tank after every use. Condensate rusts steel from the inside, and a thinned receiver can rupture. Never plug, cap, or paint over a safety relief valve. Never use compressed air to blow dust off skin or clothing at close range. A pressure-washer 0° red tip can inject water under skin through a wound that looks like a pinprick. That is a surgical emergency, even if the hand still moves. Keep the jet off people, pets, electrical gear, and your own boots. Wear eye protection. A washer is not a toy for cleaning a driveway in sandals.
+</Warning>
+
+<Schematic src="fg-49-compressor-and-nozzles.svg" sheetId="FG-49-S1" title="Schematic · Fig. 1 · Compressor path and washer nozzles" caption="Fig. 1 — Air leaves the pump, passes a check valve, and stores in the tank. The pressure switch starts and stops the motor. The unloader dumps head pressure so the motor can restart. The safety valve is the last mechanical fuse. Drain condensate after every use. Washer nozzles: red 0°, yellow 15°, green 25°, white 40°, black soap. The 0° jet can inject water under skin." />
+
+## Oil-lubed, oil-free, and the water you cannot see
+
+An oil-lubricated pump has a crankcase. Check the oil, change it on the interval, and do not run it dry of oil any more than you would run an engine dry. These pumps tend to last if they are not drowned in dust. An oil-free pump uses rings or coatings that need no crankcase oil. It is lighter and often louder, and it usually has a shorter life. Choose oil-free when oil mist in the air would spoil paint or breathing air. Neither pump likes a clogged intake filter.
+
+Air leaving a pump is hot and wet. As it cools in the tank, water falls out. That water is why the drain exists. Open the drain after the tank has sat a few minutes, or at the end of the job, and let the spit finish. Tip a portable tank if the drain is not at the true bottom. A tank that never drains grows a rust scale you cannot see until a fitting weeps or worse.
+
+## Check valve, switch, unloader, and the valve you never gag
+
+Fig. 1 is the ordinary path. The pump pushes air through a **check valve** into the tank. The check valve keeps tank pressure from spinning the pump backward when the motor stops. A failed check valve often shows as air hissing back through the pump or the unloader, and a motor that struggles to restart.
+
+The **pressure switch** starts the motor at cut-in and stops it at cut-out. Typical small-shop bands sit somewhere near 90 to 125 psi, but the switch and the tank plate win. The **unloader** dumps the pressure trapped in the pump head and discharge line when the switch opens, so the motor starts against a light load next time. A compressor that hums, trips, or will not restart against a full tank often has an unloader that is not unloading.
+
+The **safety relief valve** opens if the switch fails to stop the pump. Pull the ring only as a test, with the tank at a modest pressure, and never as a substitute for a working switch. A leaking relief valve is replaced, not wired shut.
+
+Size the machine by **CFM**, not by tank gallons and not by peak PSI on the carton. PSI is pressure. CFM is how much air the pump actually delivers, usually stated at 90 psi. A tank stores air. It does not create CFM. An impact wrench, a sander, or a blast cabinet will starve on a pancake compressor that can still show 120 psi with the trigger released. Read the tool. Add the CFM if two tools run together. Give the compressor a margin.
+
+At the hose, a **water trap** and a **regulator** are the difference between a tool and a rust complaint. Set the regulator to the tool, not to the tank maximum. Drain the trap. Oil a tool only if that tool wants oil, and then with air-tool oil, not motor oil from a dirty can.
+
+<Procedure id="PROC 01" title="Put the compressor away so the tank stays a tank">
+  <Step title="Shut it down and bleed the hose.">Trigger a blow gun or open a valve until the hose is slack. Coil without kinks.</Step>
+  <Step title="Drain the tank fully.">Open the drain. Wait for air and water to finish. Close it so the next start is not a leak you built.</Step>
+  <Step title="Look at oil, filter, and belt.">Oil-lubed: oil on the mark. Intake filter not packed. Belt guarded and not glazed.</Step>
+  <Step title="Listen on the next start.">A long hiss after shutdown is a leak or a check valve. A motor that stalls on restart is often the unloader.</Step>
+</Procedure>
+
+## Pressure washers: axial, triplex, and the trigger you do not abandon
+
+An **axial-cam** pump is the common consumer washer: compact, cheaper, often not meant to be rebuilt for decades. A **triplex plunger** pump uses three pistons and is the longer-lived shop machine if it is fed clean water and not run dry. Either pump wants a garden hose that can actually supply it. A starved inlet is cavitation, heat, and a short life.
+
+Never run the pump dry. Never leave the engine or motor running with the trigger closed for minutes on end. When the trigger closes, the **unloader** bypasses water back to the inlet. That bypass water heats. A **thermal relief valve** dumps hot water if the loop cooks, which is the pump asking you to pull the trigger or shut down. A washer that cycles, surges, or will not build pressure often has an unloader that is stuck, a clogged nozzle, air in the inlet, or a worn packings problem.
+
+Nozzles are color and angle. Red 0° is a pencil. It cuts, and it injures. Yellow 15° strips. Green 25° is the general wash. White 40° rinses. Black is a low-pressure soap tip. Start wide. Move closer only when the surface asks. Keep the jet moving. A pause on wood or paint is a carved signature.
+
+Winterize before the freeze. Flush the pump, then draw pump saver or propylene-glycol RV antifreeze through the inlet until it comes out the wand. Water left in a pump is a cracked casting in January. Gasoline washers still make carbon monoxide. Run them outdoors.
+
+<QuickRef title="Nozzles and never-do">
+
+<div class="table-scroll">
+<table class="data">
+  <caption>Common quick-connect colors. Confirm the stamp on the tip. Angle is the safety.</caption>
+  <thead>
+    <tr><th>Tip</th><th>Angle</th><th>Job</th></tr>
+  </thead>
+  <tbody>
+    <tr><td>Red</td><td>0°</td><td>Spot cut. Never skin, never glass you like</td></tr>
+    <tr><td>Yellow</td><td>15°</td><td>Strip paint or heavy soil</td></tr>
+    <tr><td>Green</td><td>25°</td><td>General wash</td></tr>
+    <tr><td>White</td><td>40°</td><td>Rinse</td></tr>
+    <tr><td>Black</td><td>Soap</td><td>Low-pressure chemical</td></tr>
+  </tbody>
+</table>
+</div>
+
+</QuickRef>
+
+<Caution title="A pinhole in a hose is a needle.">
+  High-pressure water and high-pressure oil both inject. Do not run a hand along a hose to find a leak. Use cardboard or wood. If skin is broken by a jet, go to emergency care and say it was a high-pressure injection. A small hole is not a small injury.
+</Caution>
+
+<Tip title="Write the cut-in and cut-out on a tag at the switch.">
+  When the compressor starts acting proud, those two numbers tell you whether the switch moved or the pump got tired. Guessing from memory is how a 90 psi tool meets a 140 psi experiment.
+</Tip>
+
+<Checklist title="Shop-air and washer kit">
+
+- A compressor whose CFM actually covers the hungriest tool
+- A drain you open, and a tank you do not ignore when it weeps rust
+- Water trap, regulator, and hose rated for the pressure
+- Washer inlet hose that can feed the pump, plus a spare nozzle set
+- Pump saver or RV antifreeze before a freeze
+- Eye protection, closed shoes, and the red tip left in the drawer until the job truly needs it
+
+</Checklist>
+
+## Ways shop air becomes a hospital trip
+
+- A tank that was never drained, sitting in a damp shed.
+- A relief valve wired shut because it “wept a little.”
+- A pancake compressor asked to run a sandblaster.
+- A washer left running with the trigger locked closed.
+- A 0° tip used to clean boots, with the boots still on.
+- A pump stored wet through a freeze.
+
+Drain the tank, match CFM to the tool, keep the relief valve honest, and treat a washer jet as a cutting tool. The driveway will still be dirty tomorrow. Your skin will not grow a spare.

@@ -1,0 +1,85 @@
+<svg viewBox="0 0 720 580" xmlns="http://www.w3.org/2000/svg" font-family="IBM Plex Mono, monospace">
+  <title>Outboard cooling telltale, impeller, and lower-unit service points, plus a fiberglass scarf-patch cross-section</title>
+  <defs>
+    <marker id="fg51-arrow" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse">
+      <path d="M0 0 L10 5 L0 10 z" fill="#1C2329"/>
+    </marker>
+    <marker id="fg51-steel" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse">
+      <path d="M0 0 L10 5 L0 10 z" fill="#245682"/>
+    </marker>
+    <marker id="fg51-amber" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse">
+      <path d="M0 0 L10 5 L0 10 z" fill="#D97706"/>
+    </marker>
+  </defs>
+
+  <rect x="548" y="12" width="156" height="46" fill="#FFFFFF" stroke="#1C2329" stroke-width="1.5"/>
+  <path d="M548 34 H704 M636 34 V58" fill="none" stroke="#1C2329" stroke-width="1"/>
+  <text x="558" y="28" font-size="11" fill="#1C2329">MB · BOAT</text>
+  <text x="558" y="50" font-size="10" fill="#4B5560">SCALE NTS</text>
+  <text x="646" y="50" font-size="10" fill="#4B5560">REV A</text>
+  <text x="16" y="28" font-size="12" fill="#245682">FIG. 1 · OUTBOARD SERVICE AND A SCARF PATCH</text>
+
+  <rect x="16" y="64" width="688" height="268" fill="#FFFFFF" stroke="#1C2329" stroke-width="1.4"/>
+  <rect x="16" y="64" width="688" height="22" fill="#245682"/>
+  <text x="28" y="79" font-size="11" fill="#FFFFFF">OUTBOARD · TELLTALE, IMPELLER, LOWER UNIT, PROP</text>
+
+  <rect x="48" y="104" width="112" height="52" fill="#E4ECF3" stroke="#245682" stroke-width="1.5"/>
+  <text x="104" y="126" text-anchor="middle" font-size="10" fill="#245682">POWERHEAD</text>
+  <text x="104" y="142" text-anchor="middle" font-size="8" fill="#1C2329">COOLING JACKET</text>
+
+  <path d="M160 130 H188" fill="none" stroke="#245682" stroke-width="1.6" marker-end="url(#fg51-steel)"/>
+  <circle cx="202" cy="130" r="8" fill="#FFFFFF" stroke="#D97706" stroke-width="1.6"/>
+  <path d="M210 130 H236" fill="none" stroke="#D97706" stroke-width="1.6" marker-end="url(#fg51-amber)"/>
+  <text x="242" y="126" font-size="10" fill="#D97706">TELLTALE</text>
+  <text x="242" y="142" font-size="8" fill="#1C2329">PEE STREAM</text>
+
+  <rect x="74" y="156" width="60" height="58" fill="#FFFFFF" stroke="#1C2329" stroke-width="1.6"/>
+  <text x="104" y="182" text-anchor="middle" font-size="8" fill="#1C2329">MID</text>
+  <text x="104" y="194" text-anchor="middle" font-size="8" fill="#1C2329">SECTION</text>
+
+  <rect x="58" y="214" width="92" height="52" fill="#FFFFFF" stroke="#1C2329" stroke-width="1.6"/>
+  <text x="104" y="232" text-anchor="middle" font-size="8" fill="#1C2329">LOWER UNIT</text>
+  <rect x="66" y="238" width="76" height="22" fill="#FEF3E0" stroke="#D97706" stroke-width="1.3"/>
+  <text x="104" y="253" text-anchor="middle" font-size="8" fill="#D97706">IMPELLER</text>
+
+  <path d="M150 240 H188" fill="none" stroke="#1C2329" stroke-width="1.6"/>
+  <ellipse cx="236" cy="240" rx="46" ry="18" fill="#FFFFFF" stroke="#1C2329" stroke-width="1.6"/>
+  <text x="236" y="244" text-anchor="middle" font-size="9" fill="#1C2329">PROP</text>
+  <circle cx="188" cy="240" r="6" fill="#D97706"/>
+  <text x="188" y="274" text-anchor="middle" font-size="8" fill="#D97706">SHEAR / NUT</text>
+
+  <text x="48" y="300" font-size="8" fill="#4B5560">INTAKE ON THE FOOT. IMPELLER IN THE LOWER UNIT.</text>
+  <text x="48" y="316" font-size="8" fill="#4B5560">NO TELLTALE: SHUT DOWN. DO NOT “SEE IF IT CLEARS.”</text>
+
+  <rect x="360" y="104" width="320" height="208" fill="#FFFFFF" stroke="#1C2329" stroke-width="1.2"/>
+  <text x="376" y="128" font-size="11" fill="#245682">SERVICE POINTS</text>
+  <text x="376" y="152" font-size="10" fill="#1C2329">1  TELLTALE MUST STREAM AT IDLE.</text>
+  <text x="376" y="172" font-size="10" fill="#D97706">    NO STREAM: SHUT DOWN NOW.</text>
+  <text x="376" y="192" font-size="10" fill="#1C2329">2  IMPELLER VANES CRACK AND SET.</text>
+  <text x="376" y="212" font-size="10" fill="#1C2329">3  LOWER-UNIT OIL: FILL FROM BELOW.</text>
+  <text x="376" y="232" font-size="10" fill="#1C2329">4  MILKY OIL MEANS WATER GOT IN.</text>
+  <text x="376" y="252" font-size="10" fill="#1C2329">5  SPARE SHEAR PIN AND PROP NUT.</text>
+  <text x="376" y="272" font-size="10" fill="#1C2329">6  FLUSH WITH MUFFS AFTER SALT.</text>
+  <text x="376" y="292" font-size="10" fill="#4B5560">ETHANOL FUEL GUMS OLD LINES.</text>
+
+  <rect x="16" y="344" width="688" height="220" fill="#FFFFFF" stroke="#1C2329" stroke-width="1.4"/>
+  <rect x="16" y="344" width="688" height="22" fill="#245682"/>
+  <text x="28" y="359" font-size="11" fill="#FFFFFF">FIBERGLASS SCARF PATCH · GRIND A TAPER, THEN CLOTH AND RESIN</text>
+
+  <path d="M40 400 H168 L248 488 H40 Z" fill="#E4ECF3" stroke="#1C2329" stroke-width="1.5"/>
+  <path d="M168 400 L248 488" fill="none" stroke="#D97706" stroke-width="2.2"/>
+  <text x="78" y="448" font-size="10" fill="#1C2329">SOUND GLASS</text>
+  <text x="188" y="430" font-size="9" fill="#D97706">SCARF</text>
+  <text x="40" y="508" font-size="9" fill="#4B5560">1 · GRIND A TAPER TO SOUND LAMINATE</text>
+
+  <path d="M300 400 H428 L508 488 H300 Z" fill="#E4ECF3" stroke="#1C2329" stroke-width="1.5"/>
+  <path d="M428 400 L508 488" fill="none" stroke="#D97706" stroke-width="1.6"/>
+  <path d="M340 400 H428 L500 480" fill="none" stroke="#245682" stroke-width="3"/>
+  <path d="M324 400 H436 L512 490" fill="none" stroke="#245682" stroke-width="2.2"/>
+  <path d="M308 400 H444 L524 500" fill="none" stroke="#245682" stroke-width="1.6"/>
+  <text x="338" y="448" font-size="10" fill="#245682">CLOTH + RESIN</text>
+  <text x="300" y="508" font-size="9" fill="#4B5560">2 · EACH CLOTH LAYER LARGER THAN THE LAST</text>
+
+  <text x="40" y="532" font-size="10" fill="#1C2329">A PATCH ON PAINT IS A STICKER. ALUMINUM: PEEN LOOSE RIVETS. SMALL LEAKS TAKE MARINE EPOXY.</text>
+  <text x="40" y="550" font-size="10" fill="#D97706">EPOXY BONDS TO CURED POLYESTER. POLYESTER DOES NOT BOND WELL TO CURED EPOXY.</text>
+</svg>

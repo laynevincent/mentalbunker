@@ -304,5 +304,35 @@
     "pages": 6,
     "guideId": "FG-46",
     "title": "Practical Meteorology & Reading the Weather Without Radar"
+  },
+  "fg-47-small-diesel-and-tractor-basics.pdf": {
+    "bytes": 64742,
+    "pages": 5,
+    "guideId": "FG-47",
+    "title": "Small Diesel & Tractor Basics"
+  },
+  "fg-48-electric-motors-bearings-and-belt-drives.pdf": {
+    "bytes": 62550,
+    "pages": 5,
+    "guideId": "FG-48",
+    "title": "Electric Motors, Bearings & Belt Drives"
+  },
+  "fg-49-air-compressors-pressure-washers-and-shop-air.pdf": {
+    "bytes": 63303,
+    "pages": 5,
+    "guideId": "FG-49",
+    "title": "Air Compressors, Pressure Washers & Shop Air"
+  },
+  "fg-50-masonry-bricklaying-and-earthen-building.pdf": {
+    "bytes": 56284,
+    "pages": 5,
+    "guideId": "FG-50",
+    "title": "Masonry, Bricklaying & Earthen Building"
+  },
+  "fg-51-small-boats-outboards-and-watercraft-repair.pdf": {
+    "bytes": 56990,
+    "pages": 5,
+    "guideId": "FG-51",
+    "title": "Small Boats, Outboards & Watercraft Repair"
   }
 }

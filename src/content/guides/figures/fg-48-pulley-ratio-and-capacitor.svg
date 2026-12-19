@@ -1,0 +1,102 @@
+<svg viewBox="0 0 720 580" xmlns="http://www.w3.org/2000/svg" font-family="IBM Plex Mono, monospace">
+  <title>Pulley speed-ratio and belt deflection, plus a single-phase start-capacitor circuit</title>
+  <defs>
+    <marker id="fg48-arrow" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse">
+      <path d="M0 0 L10 5 L0 10 z" fill="#1C2329"/>
+    </marker>
+    <marker id="fg48-steel" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse">
+      <path d="M0 0 L10 5 L0 10 z" fill="#245682"/>
+    </marker>
+    <marker id="fg48-amber" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse">
+      <path d="M0 0 L10 5 L0 10 z" fill="#D97706"/>
+    </marker>
+  </defs>
+
+  <rect x="548" y="12" width="156" height="46" fill="#FFFFFF" stroke="#1C2329" stroke-width="1.5"/>
+  <path d="M548 34 H704 M636 34 V58" fill="none" stroke="#1C2329" stroke-width="1"/>
+  <text x="558" y="28" font-size="11" fill="#1C2329">MB · MOTOR</text>
+  <text x="558" y="50" font-size="10" fill="#4B5560">SCALE NTS</text>
+  <text x="646" y="50" font-size="10" fill="#4B5560">REV A</text>
+  <text x="16" y="28" font-size="12" fill="#245682">FIG. 1 · PULLEYS, BELT, AND START CAPACITOR</text>
+
+  <rect x="16" y="64" width="688" height="248" fill="#FFFFFF" stroke="#1C2329" stroke-width="1.4"/>
+  <rect x="16" y="64" width="688" height="22" fill="#245682"/>
+  <text x="28" y="79" font-size="11" fill="#FFFFFF">SPEED RATIO · D1 × N1 = D2 × N2 · ALIGN AND TENSION THE BELT</text>
+
+  <circle cx="100" cy="188" r="40" fill="#FFFFFF" stroke="#1C2329" stroke-width="2"/>
+  <circle cx="100" cy="188" r="10" fill="#245682"/>
+  <text x="100" y="192" text-anchor="middle" font-size="8" fill="#FFFFFF">N1</text>
+  <text x="100" y="246" text-anchor="middle" font-size="10" fill="#1C2329">DRIVER D1</text>
+  <text x="100" y="260" text-anchor="middle" font-size="9" fill="#4B5560">MOTOR RPM</text>
+
+  <circle cx="286" cy="188" r="64" fill="#FFFFFF" stroke="#245682" stroke-width="2"/>
+  <circle cx="286" cy="188" r="10" fill="#245682"/>
+  <text x="286" y="192" text-anchor="middle" font-size="8" fill="#FFFFFF">N2</text>
+  <text x="286" y="268" text-anchor="middle" font-size="10" fill="#245682">DRIVEN D2</text>
+  <text x="286" y="282" text-anchor="middle" font-size="9" fill="#4B5560">SLOWER IF LARGER</text>
+
+  <path d="M100 148 L286 124" fill="none" stroke="#1C2329" stroke-width="2.2"/>
+  <path d="M100 228 L286 252" fill="none" stroke="#1C2329" stroke-width="2.2"/>
+
+  <path d="M176 138 V154" fill="none" stroke="#D97706" stroke-width="1.5" marker-end="url(#fg48-amber)"/>
+  <text x="184" y="150" font-size="9" fill="#D97706">DEFLECT</text>
+  <text x="184" y="164" font-size="8" fill="#4B5560">MID-SPAN</text>
+
+  <path d="M56 188 H354" fill="none" stroke="#245682" stroke-width="1" stroke-dasharray="4 3"/>
+  <text x="392" y="118" font-size="11" fill="#1C2329">D1 × N1 = D2 × N2</text>
+  <text x="392" y="140" font-size="10" fill="#1C2329">EXAMPLE: 3 IN × 1750 = 5 IN × 1050</text>
+  <text x="392" y="162" font-size="10" fill="#1C2329">A LARGER DRIVEN PULLEY SLOWS THE LOAD.</text>
+  <text x="392" y="184" font-size="10" fill="#1C2329">A STRAIGHTEDGE ACROSS BOTH FACES</text>
+  <text x="392" y="200" font-size="10" fill="#1C2329">SHOWS COCKED PULLEYS.</text>
+  <text x="392" y="222" font-size="10" fill="#D97706">TOO TIGHT KILLS BEARINGS.</text>
+  <text x="392" y="240" font-size="10" fill="#D97706">TOO LOOSE SLIPS, GLAZES, AND SQUEALS.</text>
+  <text x="392" y="262" font-size="10" fill="#4B5560">A / 4L ≈ 1/2 IN. B / 5L ≈ 21/32 IN.</text>
+  <text x="392" y="280" font-size="10" fill="#4B5560">3L ≈ 3/8 IN. MATCH THE GROOVE.</text>
+  <text x="28" y="298" font-size="9" fill="#4B5560">DEFLECTION ABOUT 1/64 IN PER INCH OF SPAN, UNLESS THE BELT MAKER PRINTS A TABLE.</text>
+
+  <rect x="16" y="324" width="688" height="240" fill="#FFFFFF" stroke="#1C2329" stroke-width="1.4"/>
+  <rect x="16" y="324" width="688" height="22" fill="#245682"/>
+  <text x="28" y="339" font-size="11" fill="#FFFFFF">SINGLE-PHASE INDUCTION · START CAPACITOR LEAVES WHEN THE SWITCH OPENS</text>
+
+  <rect x="36" y="368" width="56" height="32" fill="#FFFFFF" stroke="#1C2329" stroke-width="1.4"/>
+  <text x="64" y="388" text-anchor="middle" font-size="10" fill="#1C2329">L1</text>
+  <rect x="36" y="456" width="56" height="32" fill="#FFFFFF" stroke="#1C2329" stroke-width="1.4"/>
+  <text x="64" y="476" text-anchor="middle" font-size="10" fill="#1C2329">L2</text>
+
+  <path d="M92 384 H128 V400" fill="none" stroke="#1C2329" stroke-width="1.6"/>
+  <path d="M92 472 H128 V448" fill="none" stroke="#1C2329" stroke-width="1.6"/>
+  <path d="M128 384 V472" fill="none" stroke="#1C2329" stroke-width="1.6"/>
+
+  <rect x="148" y="360" width="128" height="44" fill="#E4ECF3" stroke="#245682" stroke-width="1.4"/>
+  <text x="212" y="378" text-anchor="middle" font-size="10" fill="#245682">RUN WINDING</text>
+  <text x="212" y="394" text-anchor="middle" font-size="8" fill="#1C2329">ALWAYS IN CIRCUIT</text>
+
+  <rect x="148" y="424" width="128" height="44" fill="#FFFFFF" stroke="#1C2329" stroke-width="1.4"/>
+  <text x="212" y="442" text-anchor="middle" font-size="10" fill="#1C2329">START WINDING</text>
+  <text x="212" y="458" text-anchor="middle" font-size="8" fill="#4B5560">ONLY TO START</text>
+
+  <path d="M128 382 H148" fill="none" stroke="#245682" stroke-width="1.6"/>
+  <path d="M128 446 H148" fill="none" stroke="#1C2329" stroke-width="1.6"/>
+  <path d="M276 382 H520" fill="none" stroke="#245682" stroke-width="1.6"/>
+  <path d="M276 446 H300" fill="none" stroke="#1C2329" stroke-width="1.6"/>
+
+  <rect x="300" y="428" width="88" height="36" fill="#FEF3E0" stroke="#D97706" stroke-width="1.4"/>
+  <text x="344" y="450" text-anchor="middle" font-size="9" fill="#D97706">START CAP</text>
+
+  <path d="M388 446 H412" fill="none" stroke="#1C2329" stroke-width="1.6"/>
+  <rect x="412" y="424" width="108" height="44" fill="#FFFFFF" stroke="#1C2329" stroke-width="1.4"/>
+  <text x="466" y="442" text-anchor="middle" font-size="9" fill="#1C2329">CENTRIFUGAL</text>
+  <text x="466" y="458" text-anchor="middle" font-size="9" fill="#1C2329">SWITCH</text>
+
+  <path d="M520 446 H548" fill="none" stroke="#1C2329" stroke-width="1.6"/>
+  <path d="M520 382 V446" fill="none" stroke="#245682" stroke-width="1.6"/>
+  <circle cx="580" cy="414" r="30" fill="#FFFFFF" stroke="#1C2329" stroke-width="1.6"/>
+  <text x="580" y="410" text-anchor="middle" font-size="9" fill="#1C2329">ROTOR</text>
+  <text x="580" y="424" text-anchor="middle" font-size="8" fill="#4B5560">SQUIRREL</text>
+  <path d="M548 414 H550" fill="none" stroke="#1C2329" stroke-width="1.6"/>
+
+  <text x="36" y="508" font-size="10" fill="#1C2329">START CAP: HIGH µF, SHORT DUTY. RUN CAP: LOWER µF, STAYS IN ON PSC MOTORS.</text>
+  <text x="36" y="526" font-size="10" fill="#D97706">DISCHARGE A CAPACITOR WITH A BLEED RESISTOR. NEVER A SCREWDRIVER SHORT.</text>
+  <text x="36" y="544" font-size="10" fill="#1C2329">SWITCH STUCK OPEN: HUMS, WILL NOT START. STUCK CLOSED: START WINDING COOKS.</text>
+  <text x="36" y="558" font-size="10" fill="#4B5560">LOCK OUT THE DISCONNECT. A NAMEPLATE IS THE SPEC. GUESSING VOLTAGE IS A FIRE.</text>
+</svg>

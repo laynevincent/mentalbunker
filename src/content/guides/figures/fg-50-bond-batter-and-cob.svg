@@ -1,0 +1,88 @@
+<svg viewBox="0 0 720 580" xmlns="http://www.w3.org/2000/svg" font-family="IBM Plex Mono, monospace">
+  <title>Running-bond brick wall, dry-stone batter with through-stones, and a cob wall with hat and boots</title>
+  <defs>
+    <marker id="fg50-arrow" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse">
+      <path d="M0 0 L10 5 L0 10 z" fill="#1C2329"/>
+    </marker>
+    <marker id="fg50-steel" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse">
+      <path d="M0 0 L10 5 L0 10 z" fill="#245682"/>
+    </marker>
+  </defs>
+
+  <rect x="548" y="12" width="156" height="46" fill="#FFFFFF" stroke="#1C2329" stroke-width="1.5"/>
+  <path d="M548 34 H704 M636 34 V58" fill="none" stroke="#1C2329" stroke-width="1"/>
+  <text x="558" y="28" font-size="11" fill="#1C2329">MB · MASON</text>
+  <text x="558" y="50" font-size="10" fill="#4B5560">SCALE NTS</text>
+  <text x="646" y="50" font-size="10" fill="#4B5560">REV A</text>
+  <text x="16" y="28" font-size="12" fill="#245682">FIG. 1 · BOND, BATTER, AND COB HAT AND BOOTS</text>
+
+  <rect x="16" y="64" width="224" height="500" fill="#FFFFFF" stroke="#1C2329" stroke-width="1.4"/>
+  <rect x="16" y="64" width="224" height="22" fill="#245682"/>
+  <text x="28" y="79" font-size="11" fill="#FFFFFF">RUNNING BOND</text>
+
+  <rect x="36" y="108" width="184" height="18" fill="#E4ECF3" stroke="#1C2329" stroke-width="1"/>
+  <rect x="36" y="130" width="88" height="18" fill="#FFFFFF" stroke="#1C2329" stroke-width="1"/>
+  <rect x="128" y="130" width="92" height="18" fill="#FFFFFF" stroke="#1C2329" stroke-width="1"/>
+  <rect x="36" y="152" width="184" height="18" fill="#E4ECF3" stroke="#1C2329" stroke-width="1"/>
+  <rect x="36" y="174" width="88" height="18" fill="#FFFFFF" stroke="#1C2329" stroke-width="1"/>
+  <rect x="128" y="174" width="92" height="18" fill="#FFFFFF" stroke="#1C2329" stroke-width="1"/>
+  <rect x="36" y="196" width="184" height="18" fill="#E4ECF3" stroke="#1C2329" stroke-width="1"/>
+  <rect x="36" y="218" width="88" height="18" fill="#FFFFFF" stroke="#1C2329" stroke-width="1"/>
+  <rect x="128" y="218" width="92" height="18" fill="#FFFFFF" stroke="#1C2329" stroke-width="1"/>
+  <rect x="36" y="240" width="184" height="18" fill="#E4ECF3" stroke="#1C2329" stroke-width="1"/>
+
+  <path d="M28 108 V258" fill="none" stroke="#D97706" stroke-width="1.4"/>
+  <text x="36" y="276" font-size="9" fill="#D97706">MASON'S LINE</text>
+
+  <rect x="36" y="292" width="184" height="14" fill="#4B5560"/>
+  <text x="128" y="322" text-anchor="middle" font-size="9" fill="#1C2329">FOOTING / SLAB</text>
+
+  <text x="28" y="348" font-size="9" fill="#1C2329">JOINTS ABOUT 3/8 IN.</text>
+  <text x="28" y="366" font-size="9" fill="#1C2329">HEAD JOINTS STAGGER.</text>
+  <text x="28" y="384" font-size="9" fill="#1C2329">TOOL WHEN THUMB-PRINT</text>
+  <text x="28" y="400" font-size="9" fill="#1C2329">HARD, FOR WEATHER.</text>
+  <text x="28" y="424" font-size="9" fill="#1C2329">CMU: REBAR IN CELLS,</text>
+  <text x="28" y="440" font-size="9" fill="#1C2329">THEN GROUT THOSE CELLS.</text>
+  <text x="28" y="464" font-size="9" fill="#D97706">SOFT OLD BRICK WANTS</text>
+  <text x="28" y="480" font-size="9" fill="#D97706">LIME-RICH MORTAR.</text>
+  <text x="28" y="504" font-size="9" fill="#4B5560">TYPE N: ABOVE GRADE.</text>
+  <text x="28" y="520" font-size="9" fill="#4B5560">S / M: HARDER, BELOW.</text>
+  <text x="28" y="536" font-size="9" fill="#4B5560">O: SOFT, INTERIOR / OLD.</text>
+  <text x="28" y="552" font-size="9" fill="#4B5560">FG-40 HOLDS 1:3 MORTAR.</text>
+
+  <rect x="248" y="64" width="224" height="500" fill="#FFFFFF" stroke="#1C2329" stroke-width="1.4"/>
+  <rect x="248" y="64" width="224" height="22" fill="#245682"/>
+  <text x="260" y="79" font-size="11" fill="#FFFFFF">DRY STONE · BATTER</text>
+
+  <polygon points="292,500 428,500 404,140 316,140" fill="#F2F3EF" stroke="#1C2329" stroke-width="1.6"/>
+  <path d="M300 460 H420 M304 420 H416 M308 380 H412 M312 340 H408 M316 300 H404 M320 260 H400 M324 220 H396 M328 180 H392" fill="none" stroke="#245682" stroke-width="1.2"/>
+  <rect x="318" y="300" width="84" height="10" fill="#D97706"/>
+  <text x="360" y="292" text-anchor="middle" font-size="8" fill="#D97706">THROUGH-STONE</text>
+
+  <path d="M292 500 L316 140" fill="none" stroke="#D97706" stroke-width="1.2" stroke-dasharray="3 2"/>
+  <text x="268" y="330" font-size="8" fill="#D97706" transform="rotate(-90 268 330)">BATTER IN</text>
+
+  <text x="260" y="528" font-size="9" fill="#1C2329">TWO OVER ONE. CROSS THE JOINTS.</text>
+  <text x="260" y="544" font-size="9" fill="#1C2329">WIDE BASE. LEAN BOTH FACES IN.</text>
+  <text x="260" y="558" font-size="9" fill="#4B5560">NO MORTAR. GRAVITY IS THE GLUE.</text>
+
+  <rect x="480" y="64" width="224" height="500" fill="#FFFFFF" stroke="#1C2329" stroke-width="1.4"/>
+  <rect x="480" y="64" width="224" height="22" fill="#245682"/>
+  <text x="492" y="79" font-size="11" fill="#FFFFFF">COB · HAT AND BOOTS</text>
+
+  <polygon points="508,168 676,168 660,148 524,148" fill="#E4ECF3" stroke="#245682" stroke-width="1.4"/>
+  <text x="592" y="162" text-anchor="middle" font-size="9" fill="#245682">OVERHANG HAT</text>
+
+  <rect x="536" y="168" width="112" height="250" fill="#FEF3E0" stroke="#D97706" stroke-width="1.5"/>
+  <text x="592" y="290" text-anchor="middle" font-size="10" fill="#D97706">COB WALL</text>
+  <text x="592" y="306" text-anchor="middle" font-size="8" fill="#1C2329">CLAY+SAND+STRAW</text>
+
+  <rect x="520" y="418" width="144" height="48" fill="#FFFFFF" stroke="#1C2329" stroke-width="1.6"/>
+  <text x="592" y="446" text-anchor="middle" font-size="9" fill="#1C2329">STONE STEM BOOTS</text>
+  <rect x="508" y="466" width="168" height="22" fill="#4B5560"/>
+  <text x="592" y="481" text-anchor="middle" font-size="8" fill="#FFFFFF">FOOTING</text>
+
+  <text x="492" y="512" font-size="9" fill="#1C2329">HAT SHEDS RAIN. BOOTS LIFT</text>
+  <text x="492" y="528" font-size="9" fill="#1C2329">THE WALL OUT OF SPLASH.</text>
+  <text x="492" y="548" font-size="9" fill="#D97706">EARTH IN A PUDDLE MELTS.</text>
+</svg>
