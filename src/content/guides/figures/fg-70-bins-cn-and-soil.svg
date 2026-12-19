@@ -1,0 +1,105 @@
+<svg viewBox="0 0 720 620" xmlns="http://www.w3.org/2000/svg" font-family="IBM Plex Mono, monospace">
+  <title>Three-bin hot composting system with carbon and nitrogen layers, plus a soil texture triangle and clay versus sand amendments</title>
+  <defs>
+    <marker id="fg70-arrow" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse">
+      <path d="M0 0 L10 5 L0 10 z" fill="#1C2329"/>
+    </marker>
+    <marker id="fg70-steel" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse">
+      <path d="M0 0 L10 5 L0 10 z" fill="#245682"/>
+    </marker>
+    <marker id="fg70-amber" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse">
+      <path d="M0 0 L10 5 L0 10 z" fill="#D97706"/>
+    </marker>
+  </defs>
+
+  <rect x="548" y="12" width="156" height="46" fill="#FFFFFF" stroke="#1C2329" stroke-width="1.5"/>
+  <path d="M548 34 H704 M636 34 V58" fill="none" stroke="#1C2329" stroke-width="1"/>
+  <text x="558" y="28" font-size="11" fill="#1C2329">MB · SOIL</text>
+  <text x="558" y="50" font-size="10" fill="#4B5560">SCALE NTS</text>
+  <text x="646" y="50" font-size="10" fill="#4B5560">REV A</text>
+  <text x="16" y="28" font-size="12" fill="#245682">FIG. 1 · THREE BINS, C:N LAYERS, AND THE DIRT YOU HAVE</text>
+
+  <rect x="16" y="64" width="688" height="268" fill="#FFFFFF" stroke="#1C2329" stroke-width="1.4"/>
+  <rect x="16" y="64" width="688" height="22" fill="#245682"/>
+  <text x="28" y="79" font-size="11" fill="#FFFFFF">HOT COMPOST · AT LEAST 3×3×3 FT · TURN SO THE CORE STAYS 131–160°F</text>
+
+  <rect x="36" y="104" width="140" height="140" fill="#FEF3E0" stroke="#D97706" stroke-width="1.4"/>
+  <text x="106" y="124" text-anchor="middle" font-size="10" fill="#D97706">BIN A · BUILD</text>
+  <rect x="52" y="136" width="108" height="18" fill="#E4ECF3" stroke="#245682"/>
+  <text x="106" y="149" text-anchor="middle" font-size="8" fill="#245682">BROWNS · C</text>
+  <rect x="52" y="156" width="108" height="18" fill="#FFFFFF" stroke="#1C2329"/>
+  <text x="106" y="169" text-anchor="middle" font-size="8" fill="#1C2329">GREENS · N</text>
+  <rect x="52" y="176" width="108" height="18" fill="#E4ECF3" stroke="#245682"/>
+  <text x="106" y="189" text-anchor="middle" font-size="8" fill="#245682">BROWNS · C</text>
+  <rect x="52" y="196" width="108" height="18" fill="#FFFFFF" stroke="#1C2329"/>
+  <text x="106" y="209" text-anchor="middle" font-size="8" fill="#1C2329">GREENS · N</text>
+  <text x="106" y="232" text-anchor="middle" font-size="8" fill="#4B5560">WRUNG SPONGE</text>
+
+  <path d="M184 174 H216" fill="none" stroke="#245682" stroke-width="1.5" marker-end="url(#fg70-steel)"/>
+  <text x="200" y="166" text-anchor="middle" font-size="8" fill="#245682">TURN</text>
+
+  <rect x="224" y="104" width="140" height="140" fill="#E4ECF3" stroke="#245682" stroke-width="1.4"/>
+  <text x="294" y="124" text-anchor="middle" font-size="10" fill="#245682">BIN B · COOK</text>
+  <circle cx="294" cy="176" r="36" fill="#FFFFFF" stroke="#D97706" stroke-width="1.6"/>
+  <text x="294" y="172" text-anchor="middle" font-size="9" fill="#D97706">CORE</text>
+  <text x="294" y="186" text-anchor="middle" font-size="8" fill="#1C2329">131–160°F</text>
+  <text x="294" y="232" text-anchor="middle" font-size="8" fill="#4B5560">OUTSIDE GOES IN</text>
+
+  <path d="M372 174 H404" fill="none" stroke="#245682" stroke-width="1.5" marker-end="url(#fg70-steel)"/>
+  <text x="388" y="166" text-anchor="middle" font-size="8" fill="#245682">CURE</text>
+
+  <rect x="412" y="104" width="140" height="140" fill="#F2F3EF" stroke="#1C2329" stroke-width="1.4"/>
+  <text x="482" y="124" text-anchor="middle" font-size="10" fill="#1C2329">BIN C · FINISH</text>
+  <text x="482" y="160" text-anchor="middle" font-size="8" fill="#1C2329">DARK · CRUMBLY</text>
+  <text x="482" y="176" text-anchor="middle" font-size="8" fill="#1C2329">EARTH SMELL</text>
+  <text x="482" y="192" text-anchor="middle" font-size="8" fill="#4B5560">NO AMMONIA</text>
+  <text x="482" y="232" text-anchor="middle" font-size="8" fill="#245682">THEN THE BED</text>
+
+  <rect x="568" y="104" width="120" height="140" fill="#FFFFFF" stroke="#1C2329" stroke-width="1.2"/>
+  <text x="628" y="124" text-anchor="middle" font-size="9" fill="#245682">C:N TARGET</text>
+  <text x="628" y="146" text-anchor="middle" font-size="11" fill="#1C2329">25–30 : 1</text>
+  <text x="628" y="170" text-anchor="middle" font-size="8" fill="#4B5560">BROWNS: LEAF</text>
+  <text x="628" y="184" text-anchor="middle" font-size="8" fill="#4B5560">STRAW, CARD</text>
+  <text x="628" y="204" text-anchor="middle" font-size="8" fill="#D97706">GREENS: SCRAPS</text>
+  <text x="628" y="218" text-anchor="middle" font-size="8" fill="#D97706">GRASS, MANURE</text>
+
+  <text x="36" y="268" font-size="9" fill="#1C2329">COLD PILE: SLOWER, STILL WORKS. WORMS: SHADE, DAMP BEDDING, NO CITRUS FLOOD.</text>
+  <text x="36" y="286" font-size="9" fill="#4B5560">MEAT, DAIRY, AND PET WASTE STAY OUT OF A BACKYARD HEAP. THEY INVITE THE WRONG GUESTS.</text>
+  <text x="36" y="308" font-size="9" fill="#D97706">A PILE SMALLER THAN 3 FT ON A SIDE STRUGGLES TO HOLD HEAT. A SOGGY PILE SMELLS AND SULKS.</text>
+
+  <rect x="16" y="344" width="688" height="260" fill="#FFFFFF" stroke="#1C2329" stroke-width="1.4"/>
+  <rect x="16" y="344" width="688" height="22" fill="#245682"/>
+  <text x="28" y="359" font-size="11" fill="#FFFFFF">SOIL · FEED BOTH CLAY AND SAND WITH ORGANIC MATTER · COVER THE GROUND</text>
+
+  <polygon points="160,392 80,548 240,548" fill="#F2F3EF" stroke="#1C2329" stroke-width="1.4"/>
+  <text x="160" y="384" text-anchor="middle" font-size="9" fill="#1C2329">CLAY</text>
+  <text x="68" y="564" text-anchor="middle" font-size="9" fill="#1C2329">SAND</text>
+  <text x="252" y="564" text-anchor="middle" font-size="9" fill="#1C2329">SILT</text>
+  <circle cx="148" cy="500" r="5" fill="#245682"/>
+  <text x="160" y="492" font-size="8" fill="#245682">LOAM</text>
+  <text x="160" y="528" text-anchor="middle" font-size="8" fill="#4B5560">TEXTURE TRIANGLE</text>
+
+  <rect x="280" y="384" width="200" height="196" fill="#FEF3E0" stroke="#D97706" stroke-width="1.3"/>
+  <text x="380" y="406" text-anchor="middle" font-size="10" fill="#D97706">HEAVY CLAY</text>
+  <text x="296" y="430" font-size="8" fill="#1C2329">HOLDS WATER · PACKS HARD</text>
+  <text x="296" y="448" font-size="8" fill="#1C2329">ADD COMPOST, NOT A</text>
+  <text x="296" y="462" font-size="8" fill="#1C2329">THIN DUSTING OF SAND</text>
+  <text x="296" y="482" font-size="8" fill="#1C2329">DAIKON AND COVER CROP</text>
+  <text x="296" y="496" font-size="8" fill="#1C2329">ROOTS OPEN HARDPAN</text>
+  <text x="296" y="516" font-size="8" fill="#1C2329">MULCH · NO-TILL</text>
+  <text x="296" y="536" font-size="8" fill="#4B5560">WALKING WET CLAY</text>
+  <text x="296" y="550" font-size="8" fill="#4B5560">MAKES BRICK</text>
+  <text x="296" y="568" font-size="8" fill="#D97706">GYPSUM IS A LOCAL CALL</text>
+
+  <rect x="496" y="384" width="192" height="196" fill="#E4ECF3" stroke="#245682" stroke-width="1.3"/>
+  <text x="592" y="406" text-anchor="middle" font-size="10" fill="#245682">SANDY SOIL</text>
+  <text x="512" y="430" font-size="8" fill="#1C2329">DRAINS FAST · LEACHES</text>
+  <text x="512" y="448" font-size="8" fill="#1C2329">COMPOST AND MULCH</text>
+  <text x="512" y="462" font-size="8" fill="#1C2329">HOLD WATER AND FOOD</text>
+  <text x="512" y="482" font-size="8" fill="#1C2329">CHARGE BIOCHAR FIRST</text>
+  <text x="512" y="496" font-size="8" fill="#1C2329">IN COMPOST TEA OR</text>
+  <text x="512" y="510" font-size="8" fill="#1C2329">FINISHED COMPOST</text>
+  <text x="512" y="530" font-size="8" fill="#1C2329">WOOD ASH: SPARINGLY</text>
+  <text x="512" y="544" font-size="8" fill="#4B5560">ASH RAISES pH</text>
+  <text x="512" y="568" font-size="8" fill="#245682">CLOVER, VETCH, RYE</text>
+</svg>

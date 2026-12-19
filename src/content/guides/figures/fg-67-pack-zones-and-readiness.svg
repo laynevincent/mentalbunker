@@ -1,0 +1,119 @@
+<svg viewBox="0 0 720 600" xmlns="http://www.w3.org/2000/svg" font-family="IBM Plex Mono, monospace">
+  <title>Backpack weight-distribution zones beside a get-home bag, a bug-out bag, and a vehicle trunk readiness checklist</title>
+  <defs>
+    <marker id="fg67-arrow" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse">
+      <path d="M0 0 L10 5 L0 10 z" fill="#1C2329"/>
+    </marker>
+    <marker id="fg67-steel" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse">
+      <path d="M0 0 L10 5 L0 10 z" fill="#245682"/>
+    </marker>
+    <marker id="fg67-amber" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse">
+      <path d="M0 0 L10 5 L0 10 z" fill="#D97706"/>
+    </marker>
+  </defs>
+
+  <rect x="548" y="12" width="156" height="46" fill="#FFFFFF" stroke="#1C2329" stroke-width="1.5"/>
+  <path d="M548 34 H704 M636 34 V58" fill="none" stroke="#1C2329" stroke-width="1"/>
+  <text x="558" y="28" font-size="11" fill="#1C2329">MB · KITS</text>
+  <text x="558" y="50" font-size="10" fill="#4B5560">SCALE NTS</text>
+  <text x="646" y="50" font-size="10" fill="#4B5560">REV A</text>
+  <text x="16" y="28" font-size="12" fill="#245682">FIG. 1 · PACK ZONES, TWO BAGS, AND THE TRUNK</text>
+
+  <rect x="16" y="64" width="340" height="332" fill="#FFFFFF" stroke="#1C2329" stroke-width="1.4"/>
+  <rect x="16" y="64" width="340" height="22" fill="#245682"/>
+  <text x="28" y="79" font-size="11" fill="#FFFFFF">PACK · HEAVY CLOSE TO THE SPINE</text>
+
+  <path d="M78 118 C70 118 62 128 62 148 L58 318 C58 338 72 352 96 352 L168 352 C192 352 206 338 206 318 L202 148 C202 128 194 118 186 118 Z" fill="#F2F3EF" stroke="#1C2329" stroke-width="1.6"/>
+  <path d="M92 118 C92 96 172 96 172 118" fill="none" stroke="#1C2329" stroke-width="1.6"/>
+  <rect x="86" y="128" width="92" height="36" fill="#E4ECF3" stroke="#245682" stroke-width="1.2"/>
+  <text x="132" y="150" text-anchor="middle" font-size="8" fill="#245682">TOP LID · LIGHT</text>
+  <rect x="86" y="172" width="92" height="88" fill="#FEF3E0" stroke="#D97706" stroke-width="1.4"/>
+  <text x="132" y="208" text-anchor="middle" font-size="8" fill="#D97706">MID-BACK</text>
+  <text x="132" y="222" text-anchor="middle" font-size="8" fill="#1C2329">HEAVY · WATER</text>
+  <text x="132" y="236" text-anchor="middle" font-size="8" fill="#1C2329">CLOSE TO SPINE</text>
+  <rect x="86" y="268" width="92" height="52" fill="#FFFFFF" stroke="#1C2329" stroke-width="1.2"/>
+  <text x="132" y="290" text-anchor="middle" font-size="8" fill="#1C2329">BOTTOM</text>
+  <text x="132" y="304" text-anchor="middle" font-size="8" fill="#4B5560">SLEEP · SPARE</text>
+  <rect x="48" y="176" width="22" height="70" fill="#FFFFFF" stroke="#1C2329" stroke-width="1.1"/>
+  <text x="59" y="214" text-anchor="middle" font-size="7" fill="#4B5560" transform="rotate(-90 59 214)">SIDE</text>
+  <rect x="194" y="176" width="22" height="70" fill="#FFFFFF" stroke="#1C2329" stroke-width="1.1"/>
+  <text x="205" y="214" text-anchor="middle" font-size="7" fill="#4B5560" transform="rotate(90 205 214)">SIDE</text>
+
+  <path d="M228 216 H252" fill="none" stroke="#D97706" stroke-width="1.4" marker-end="url(#fg67-amber)"/>
+  <text x="258" y="140" font-size="9" fill="#245682">HIP BELT TAKES</text>
+  <text x="258" y="154" font-size="9" fill="#245682">MOST OF THE LOAD</text>
+  <text x="258" y="178" font-size="9" fill="#1C2329">SHOULDERS STEER</text>
+  <text x="258" y="202" font-size="9" fill="#D97706">HEAVY AT THE TOP</text>
+  <text x="258" y="216" font-size="9" fill="#D97706">PULLS YOU BACK</text>
+  <text x="258" y="240" font-size="9" fill="#1C2329">AIM 15–25 LB</text>
+  <text x="258" y="254" font-size="9" fill="#4B5560">CEILING ~20% BODY</text>
+  <text x="258" y="278" font-size="9" fill="#1C2329">WALK IT ONCE</text>
+  <text x="258" y="292" font-size="9" fill="#4B5560">BEFORE YOU TRUST IT</text>
+  <text x="258" y="316" font-size="9" fill="#245682">GOOD SHOES BEAT</text>
+  <text x="258" y="330" font-size="9" fill="#245682">A TACTICAL PATCH</text>
+  <text x="28" y="372" font-size="8" fill="#4B5560">SIDE POCKETS: LIGHT, MAP, SNACK.</text>
+  <text x="28" y="386" font-size="8" fill="#4B5560">KEEP THE CENTER OF MASS ON YOUR BACK.</text>
+
+  <rect x="368" y="64" width="336" height="332" fill="#FFFFFF" stroke="#1C2329" stroke-width="1.4"/>
+  <rect x="368" y="64" width="336" height="22" fill="#245682"/>
+  <text x="380" y="79" font-size="11" fill="#FFFFFF">TWO BAGS · DIFFERENT JOBS</text>
+
+  <rect x="384" y="98" width="148" height="168" fill="#E4ECF3" stroke="#245682" stroke-width="1.4"/>
+  <text x="458" y="118" text-anchor="middle" font-size="10" fill="#245682">GET-HOME BAG</text>
+  <text x="458" y="134" text-anchor="middle" font-size="8" fill="#1C2329">WALK HOME FROM WORK</text>
+  <text x="396" y="156" font-size="8" fill="#1C2329">WATER · FILTER</text>
+  <text x="396" y="170" font-size="8" fill="#1C2329">BROKEN-IN SHOES</text>
+  <text x="396" y="184" font-size="8" fill="#1C2329">LIGHT · MAP · CASH</text>
+  <text x="396" y="198" font-size="8" fill="#1C2329">RAIN SHELL · HAT</text>
+  <text x="396" y="212" font-size="8" fill="#1C2329">SNACKS · MEDS</text>
+  <text x="396" y="226" font-size="8" fill="#1C2329">PHONE CABLE</text>
+  <text x="396" y="248" font-size="8" fill="#4B5560">15 MILES IS A DAY</text>
+
+  <rect x="540" y="98" width="148" height="168" fill="#FEF3E0" stroke="#D97706" stroke-width="1.4"/>
+  <text x="614" y="118" text-anchor="middle" font-size="10" fill="#D97706">BUG-OUT BAG</text>
+  <text x="614" y="134" text-anchor="middle" font-size="8" fill="#1C2329">LEAVE THE HOUSE</text>
+  <text x="552" y="156" font-size="8" fill="#1C2329">DOCS · MEDS · IDS</text>
+  <text x="552" y="170" font-size="8" fill="#1C2329">3 DAYS WATER/FOOD</text>
+  <text x="552" y="184" font-size="8" fill="#1C2329">PET LEASH · FOOD</text>
+  <text x="552" y="198" font-size="8" fill="#1C2329">CHANGE OF CLOTHES</text>
+  <text x="552" y="212" font-size="8" fill="#1C2329">RADIO · CHARGER</text>
+  <text x="552" y="226" font-size="8" fill="#1C2329">SEASONAL LAYER</text>
+  <text x="552" y="248" font-size="8" fill="#4B5560">FAMILY, NOT SOLO CAMP</text>
+
+  <text x="384" y="286" font-size="9" fill="#1C2329">WATER · SHELTER · FIRE · LIGHT</text>
+  <text x="384" y="302" font-size="9" fill="#1C2329">CASH IN SMALL BILLS · PAPER MAP</text>
+  <text x="384" y="318" font-size="9" fill="#D97706">SUMMER: SHADE, ELECTROLYTES, EXTRA WATER</text>
+  <text x="384" y="334" font-size="9" fill="#245682">WINTER: WOOL, HAT, GLOVES, EXTRA SOCKS</text>
+  <text x="384" y="358" font-size="9" fill="#4B5560">A 65 LB PACK IS COSTUME. A WALKABLE PACK IS A PLAN.</text>
+  <text x="384" y="378" font-size="9" fill="#4B5560">FG-01 WATER · FG-27 GRAB LIST · FG-28 THE CAR</text>
+
+  <rect x="16" y="408" width="688" height="176" fill="#FFFFFF" stroke="#1C2329" stroke-width="1.4"/>
+  <rect x="16" y="408" width="688" height="22" fill="#245682"/>
+  <text x="28" y="423" font-size="11" fill="#FFFFFF">TRUNK · THE CAR IS A KIT THAT ALREADY HAS WHEELS</text>
+
+  <rect x="32" y="444" width="150" height="52" fill="#E4ECF3" stroke="#245682" stroke-width="1.2"/>
+  <text x="107" y="464" text-anchor="middle" font-size="9" fill="#245682">JUMP</text>
+  <text x="107" y="480" text-anchor="middle" font-size="8" fill="#1C2329">CABLES OR PACK</text>
+  <rect x="194" y="444" width="150" height="52" fill="#FFFFFF" stroke="#1C2329" stroke-width="1.2"/>
+  <text x="269" y="464" text-anchor="middle" font-size="9" fill="#1C2329">TOW STRAP</text>
+  <text x="269" y="480" text-anchor="middle" font-size="8" fill="#4B5560">RATED · NO CHAIN</text>
+  <rect x="356" y="444" width="150" height="52" fill="#FFFFFF" stroke="#1C2329" stroke-width="1.2"/>
+  <text x="431" y="464" text-anchor="middle" font-size="9" fill="#1C2329">PLUG KIT</text>
+  <text x="431" y="480" text-anchor="middle" font-size="8" fill="#4B5560">TREAD ONLY</text>
+  <rect x="518" y="444" width="170" height="52" fill="#FFFFFF" stroke="#1C2329" stroke-width="1.2"/>
+  <text x="603" y="464" text-anchor="middle" font-size="9" fill="#1C2329">12V COMPRESSOR</text>
+  <text x="603" y="480" text-anchor="middle" font-size="8" fill="#4B5560">DOOR-PLACARD PSI</text>
+
+  <rect x="32" y="508" width="150" height="52" fill="#FEF3E0" stroke="#D97706" stroke-width="1.2"/>
+  <text x="107" y="528" text-anchor="middle" font-size="9" fill="#D97706">WOOL BLANKET</text>
+  <text x="107" y="544" text-anchor="middle" font-size="8" fill="#1C2329">NOT A COTTON TOWEL</text>
+  <rect x="194" y="508" width="150" height="52" fill="#E4ECF3" stroke="#245682" stroke-width="1.2"/>
+  <text x="269" y="528" text-anchor="middle" font-size="9" fill="#245682">WATER</text>
+  <text x="269" y="544" text-anchor="middle" font-size="8" fill="#1C2329">ROTATE · DO NOT COOK</text>
+  <rect x="356" y="508" width="150" height="52" fill="#FFFFFF" stroke="#1C2329" stroke-width="1.2"/>
+  <text x="431" y="528" text-anchor="middle" font-size="9" fill="#1C2329">HALF TANK</text>
+  <text x="431" y="544" text-anchor="middle" font-size="8" fill="#4B5560">STORM SEASON</text>
+  <rect x="518" y="508" width="170" height="52" fill="#FFFFFF" stroke="#1C2329" stroke-width="1.2"/>
+  <text x="603" y="528" text-anchor="middle" font-size="9" fill="#1C2329">GHB IN THE CABIN</text>
+  <text x="603" y="544" text-anchor="middle" font-size="8" fill="#4B5560">TRUNK MAY BE JAMMED</text>
+</svg>

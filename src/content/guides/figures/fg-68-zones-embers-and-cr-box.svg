@@ -1,0 +1,135 @@
+<svg viewBox="0 0 720 620" xmlns="http://www.w3.org/2000/svg" font-family="IBM Plex Mono, monospace">
+  <title>Defensible space zones 0, 1, and 2 around a house, ember-entry points, and a four-filter Corsi-Rosenthal box assembly</title>
+  <defs>
+    <marker id="fg68-arrow" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse">
+      <path d="M0 0 L10 5 L0 10 z" fill="#1C2329"/>
+    </marker>
+    <marker id="fg68-steel" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse">
+      <path d="M0 0 L10 5 L0 10 z" fill="#245682"/>
+    </marker>
+    <marker id="fg68-amber" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse">
+      <path d="M0 0 L10 5 L0 10 z" fill="#D97706"/>
+    </marker>
+  </defs>
+
+  <rect x="548" y="12" width="156" height="46" fill="#FFFFFF" stroke="#1C2329" stroke-width="1.5"/>
+  <path d="M548 34 H704 M636 34 V58" fill="none" stroke="#1C2329" stroke-width="1"/>
+  <text x="558" y="28" font-size="11" fill="#1C2329">MB · FIRE</text>
+  <text x="558" y="50" font-size="10" fill="#4B5560">SCALE NTS</text>
+  <text x="646" y="50" font-size="10" fill="#4B5560">REV A</text>
+  <text x="16" y="28" font-size="12" fill="#245682">FIG. 1 · ZONES, EMBERS, AND A FOUR-FILTER BOX</text>
+
+  <rect x="16" y="64" width="400" height="292" fill="#FFFFFF" stroke="#1C2329" stroke-width="1.4"/>
+  <rect x="16" y="64" width="400" height="22" fill="#245682"/>
+  <text x="28" y="79" font-size="11" fill="#FFFFFF">YARD · ZONE 0 FIRST, THEN 1, THEN 2</text>
+
+  <rect x="32" y="98" width="236" height="196" fill="#F2F3EF" stroke="#1C2329" stroke-width="1.2"/>
+  <rect x="42" y="108" width="216" height="176" fill="none" stroke="#4B5560" stroke-width="1.2" stroke-dasharray="5 3"/>
+  <text x="150" y="122" text-anchor="middle" font-size="8" fill="#4B5560">ZONE 2 · 30–100 FT</text>
+  <rect x="68" y="132" width="164" height="128" fill="none" stroke="#245682" stroke-width="1.4" stroke-dasharray="5 3"/>
+  <text x="150" y="146" text-anchor="middle" font-size="8" fill="#245682">ZONE 1 · 5–30 FT</text>
+  <rect x="96" y="156" width="108" height="84" fill="none" stroke="#D97706" stroke-width="1.6" stroke-dasharray="4 3"/>
+  <text x="150" y="170" text-anchor="middle" font-size="8" fill="#D97706">ZONE 0 · 0–5 FT</text>
+  <rect x="128" y="184" width="44" height="32" fill="#FFFFFF" stroke="#1C2329" stroke-width="1.6"/>
+  <path d="M122 184 L150 166 L178 184" fill="#FFFFFF" stroke="#1C2329" stroke-width="1.6"/>
+  <rect x="142" y="198" width="16" height="18" fill="#E4ECF3" stroke="#245682" stroke-width="1.1"/>
+  <text x="150" y="196" text-anchor="middle" font-size="7" fill="#1C2329">HOUSE</text>
+  <text x="150" y="228" text-anchor="middle" font-size="7" fill="#D97706">NO MULCH</text>
+  <text x="150" y="308" text-anchor="middle" font-size="8" fill="#1C2329">GRAVEL AT THE WALL</text>
+  <text x="150" y="324" text-anchor="middle" font-size="8" fill="#4B5560">THIN FUEL AS YOU WALK OUT</text>
+
+  <text x="280" y="112" font-size="9" fill="#D97706">ZONE 0</text>
+  <text x="280" y="126" font-size="8" fill="#1C2329">NO BARK MULCH</text>
+  <text x="280" y="140" font-size="8" fill="#1C2329">NO FIREWOOD</text>
+  <text x="280" y="154" font-size="8" fill="#1C2329">NO DEAD LEAVES</text>
+  <text x="280" y="178" font-size="9" fill="#245682">ZONE 1</text>
+  <text x="280" y="192" font-size="8" fill="#1C2329">LEAN, CLEAN, GREEN</text>
+  <text x="280" y="206" font-size="8" fill="#1C2329">SPACE THE PLANTS</text>
+  <text x="280" y="220" font-size="8" fill="#1C2329">DEAD STUFF GONE</text>
+  <text x="280" y="244" font-size="9" fill="#4B5560">ZONE 2</text>
+  <text x="280" y="258" font-size="8" fill="#1C2329">LADDER FUELS UP</text>
+  <text x="280" y="272" font-size="8" fill="#1C2329">FUEL BREAKS</text>
+  <text x="280" y="300" font-size="8" fill="#D97706">START AT THE WALL</text>
+  <text x="280" y="314" font-size="8" fill="#4B5560">THEN WORK OUT</text>
+  <text x="280" y="336" font-size="8" fill="#4B5560">A WET LAWN IS</text>
+  <text x="280" y="348" font-size="8" fill="#4B5560">NOT THE PLAN</text>
+
+  <rect x="428" y="64" width="276" height="292" fill="#FFFFFF" stroke="#1C2329" stroke-width="1.4"/>
+  <rect x="428" y="64" width="276" height="22" fill="#245682"/>
+  <text x="440" y="79" font-size="11" fill="#FFFFFF">EMBERS · WHERE THE HOUSE LIGHTS</text>
+
+  <rect x="448" y="100" width="236" height="132" fill="#F2F3EF" stroke="#1C2329" stroke-width="1.3"/>
+  <path d="M468 148 L566 112 L664 148" fill="#FFFFFF" stroke="#1C2329" stroke-width="1.5"/>
+  <rect x="492" y="148" width="148" height="72" fill="#FFFFFF" stroke="#1C2329" stroke-width="1.4"/>
+  <rect x="548" y="176" width="28" height="44" fill="#E4ECF3" stroke="#245682" stroke-width="1.1"/>
+  <rect x="504" y="156" width="28" height="16" fill="#FEF3E0" stroke="#D97706" stroke-width="1.1"/>
+  <text x="518" y="168" text-anchor="middle" font-size="7" fill="#D97706">VENT</text>
+  <rect x="600" y="156" width="28" height="16" fill="#FEF3E0" stroke="#D97706" stroke-width="1.1"/>
+  <text x="614" y="168" text-anchor="middle" font-size="7" fill="#D97706">VENT</text>
+  <rect x="492" y="172" width="148" height="6" fill="#E4ECF3" stroke="#245682" stroke-width="1"/>
+  <text x="566" y="196" text-anchor="middle" font-size="7" fill="#245682">GUTTER</text>
+  <rect x="492" y="200" width="28" height="20" fill="#FFFFFF" stroke="#1C2329"/>
+  <text x="506" y="214" text-anchor="middle" font-size="6" fill="#4B5560">CRAWL</text>
+  <text x="566" y="228" text-anchor="middle" font-size="8" fill="#1C2329">CLASS A ROOF</text>
+
+  <text x="448" y="252" font-size="8" fill="#1C2329">1/8 IN METAL MESH ON ATTIC,</text>
+  <text x="448" y="266" font-size="8" fill="#1C2329">SOFFIT, AND CRAWL VENTS</text>
+  <text x="448" y="284" font-size="8" fill="#1C2329">CLEAN METAL GUTTERS</text>
+  <text x="448" y="298" font-size="8" fill="#1C2329">GARAGE DOOR SWEEP SEALED</text>
+  <text x="448" y="316" font-size="8" fill="#D97706">EMBERS TRAVEL PAST THE FLAME</text>
+  <text x="448" y="334" font-size="8" fill="#4B5560">LEAVE EARLY WHEN TOLD</text>
+
+  <rect x="16" y="368" width="688" height="236" fill="#FFFFFF" stroke="#1C2329" stroke-width="1.4"/>
+  <rect x="16" y="368" width="688" height="22" fill="#245682"/>
+  <text x="28" y="383" font-size="11" fill="#FFFFFF">CORSI-ROSENTHAL · FOUR MERV-13 FILTERS, A 20 IN FAN, A SHROUD</text>
+
+  <rect x="40" y="408" width="28" height="88" fill="#E4ECF3" stroke="#245682" stroke-width="1.3"/>
+  <text x="54" y="456" text-anchor="middle" font-size="7" fill="#245682" transform="rotate(-90 54 456)">FILTER</text>
+  <rect x="68" y="408" width="88" height="28" fill="#E4ECF3" stroke="#245682" stroke-width="1.3"/>
+  <text x="112" y="426" text-anchor="middle" font-size="8" fill="#245682">FILTER</text>
+  <rect x="156" y="408" width="28" height="88" fill="#E4ECF3" stroke="#245682" stroke-width="1.3"/>
+  <text x="170" y="456" text-anchor="middle" font-size="7" fill="#245682" transform="rotate(90 170 456)">FILTER</text>
+  <rect x="68" y="468" width="88" height="28" fill="#E4ECF3" stroke="#245682" stroke-width="1.3"/>
+  <text x="112" y="486" text-anchor="middle" font-size="8" fill="#245682">FILTER</text>
+  <rect x="68" y="436" width="88" height="32" fill="#FFFFFF" stroke="#1C2329" stroke-width="1.1"/>
+  <text x="112" y="456" text-anchor="middle" font-size="8" fill="#4B5560">OPEN CORE</text>
+  <rect x="56" y="500" width="112" height="16" fill="#F2F3EF" stroke="#1C2329" stroke-width="1.1"/>
+  <text x="112" y="512" text-anchor="middle" font-size="8" fill="#1C2329">CARDBOARD BASE</text>
+  <text x="112" y="536" text-anchor="middle" font-size="8" fill="#4B5560">TAPE EVERY SEAM</text>
+  <text x="112" y="552" text-anchor="middle" font-size="8" fill="#4B5560">20×20 FILTERS</text>
+  <text x="112" y="572" text-anchor="middle" font-size="8" fill="#D97706">AIR IN THROUGH SIDES</text>
+
+  <path d="M196 452 H228" fill="none" stroke="#245682" stroke-width="1.5" marker-end="url(#fg68-steel)"/>
+
+  <rect x="240" y="408" width="120" height="88" fill="#FFFFFF" stroke="#1C2329" stroke-width="1.5"/>
+  <circle cx="300" cy="452" r="32" fill="#F2F3EF" stroke="#245682" stroke-width="1.4"/>
+  <circle cx="300" cy="452" r="8" fill="#245682"/>
+  <path d="M300 420 L308 444 L300 452 L292 444 Z" fill="#E4ECF3" stroke="#245682"/>
+  <path d="M332 452 L308 460 L300 452 L308 444 Z" fill="#E4ECF3" stroke="#245682"/>
+  <path d="M300 484 L292 460 L300 452 L308 460 Z" fill="#E4ECF3" stroke="#245682"/>
+  <path d="M268 452 L292 444 L300 452 L292 460 Z" fill="#E4ECF3" stroke="#245682"/>
+  <text x="300" y="516" text-anchor="middle" font-size="8" fill="#1C2329">20 IN BOX FAN</text>
+  <text x="300" y="532" text-anchor="middle" font-size="8" fill="#4B5560">ON TOP, BLOWING UP</text>
+  <text x="300" y="552" text-anchor="middle" font-size="8" fill="#D97706">SEAL FAN SIDES</text>
+  <text x="300" y="572" text-anchor="middle" font-size="8" fill="#4B5560">ARROWS ON FILTERS IN</text>
+
+  <path d="M372 452 H404" fill="none" stroke="#245682" stroke-width="1.5" marker-end="url(#fg68-steel)"/>
+
+  <rect x="416" y="408" width="120" height="88" fill="#F2F3EF" stroke="#1C2329" stroke-width="1.5"/>
+  <circle cx="476" cy="452" r="28" fill="#FFFFFF" stroke="#D97706" stroke-width="1.6"/>
+  <text x="476" y="456" text-anchor="middle" font-size="8" fill="#D97706">~16 IN</text>
+  <text x="476" y="516" text-anchor="middle" font-size="8" fill="#1C2329">CARDBOARD SHROUD</text>
+  <text x="476" y="532" text-anchor="middle" font-size="8" fill="#4B5560">STOPS CORNER BYPASS</text>
+  <text x="476" y="552" text-anchor="middle" font-size="8" fill="#245682">EPA CADR ~400 CFM</text>
+  <text x="476" y="572" text-anchor="middle" font-size="8" fill="#4B5560">SMOKE, CLEAN FILTERS</text>
+
+  <rect x="552" y="408" width="136" height="168" fill="#FFFFFF" stroke="#1C2329" stroke-width="1.2"/>
+  <text x="620" y="428" text-anchor="middle" font-size="9" fill="#245682">INDOOR SMOKE</text>
+  <text x="564" y="450" font-size="8" fill="#1C2329">CLOSE WINDOWS</text>
+  <text x="564" y="466" font-size="8" fill="#1C2329">RUN THE BOX</text>
+  <text x="564" y="482" font-size="8" fill="#1C2329">CHANGE DARK FILTERS</text>
+  <text x="564" y="506" font-size="8" fill="#D97706">N95 / P100 IF FITTED</text>
+  <text x="564" y="522" font-size="8" fill="#1C2329">SURGICAL: LOOSE</text>
+  <text x="564" y="546" font-size="8" fill="#4B5560">LEAVE EARLY</text>
+  <text x="564" y="562" font-size="8" fill="#4B5560">CAR FACING OUT</text>
+</svg>

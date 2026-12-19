@@ -1,12 +1,12 @@
 {
   "version": "2026-12-19",
   "buildDate": "2026-12-19",
-  "fieldGuideCount": 66,
+  "fieldGuideCount": 71,
   "vaultCount": 5,
-  "pdfCount": 71,
-  "totalPdfBytes": 4480188,
-  "zipBytes": 4180476,
-  "zipSha256": "4a9e98c92584f1cf942ac0890586336b5ea9419794cc7897f955f4e0fe221c87",
+  "pdfCount": 76,
+  "totalPdfBytes": 4831839,
+  "zipBytes": 4495211,
+  "zipSha256": "98cdd1deed724c3f08fd8117af6e204fa01c1679f3d6cee0c940df2f14a01c66",
   "files": [
     {
       "guideId": "FG-01",
@@ -601,6 +601,51 @@
       "bytes": 63733,
       "pages": 5,
       "sha256": "4cf470da53259a1428a4c36e1aacccdde7a66fbdf8164ed78c5a518d6bb0ac58"
+    },
+    {
+      "guideId": "FG-67",
+      "wing": "field-guides",
+      "title": "Bug-Out Bags, Get-Home Kits & Vehicle Readiness",
+      "filename": "fg-67-bug-out-bags-get-home-kits-and-vehicle-readiness.pdf",
+      "bytes": 70432,
+      "pages": 6,
+      "sha256": "252de97b6da1e5fa0de5a895a2d701583cd83a0f167a818c0ef9d958137dbbca"
+    },
+    {
+      "guideId": "FG-68",
+      "wing": "field-guides",
+      "title": "Wildfire Defense, Smoke Filtration & Home Hardening",
+      "filename": "fg-68-wildfire-defense-smoke-filtration-and-home-hardening.pdf",
+      "bytes": 72578,
+      "pages": 5,
+      "sha256": "ae4d6ae9412e84b34270d1fe776afae5fa51555e6686f8643d916f3dad1508f7"
+    },
+    {
+      "guideId": "FG-69",
+      "wing": "field-guides",
+      "title": "Winter Storms, Ice, Burst Pipes & Grid-Down Freeze Prep",
+      "filename": "fg-69-winter-storms-ice-burst-pipes-and-grid-down-freeze-prep.pdf",
+      "bytes": 70630,
+      "pages": 5,
+      "sha256": "eb5bf7a0e8f4627075b0c17d6f0d2d30e9d8aa44ad42477268926e75a11d70a4"
+    },
+    {
+      "guideId": "FG-70",
+      "wing": "field-guides",
+      "title": "Composting, Soil Building & Natural Fertilizers",
+      "filename": "fg-70-composting-soil-building-and-natural-fertilizers.pdf",
+      "bytes": 70381,
+      "pages": 5,
+      "sha256": "2a9d41033a594b5bad8f9f55412ca7d40a1de421da9f9098addad86eeb321e03"
+    },
+    {
+      "guideId": "FG-71",
+      "wing": "field-guides",
+      "title": "Water Testing, Driven Wells, Hand Pumps & Spring Boxes",
+      "filename": "fg-71-water-testing-driven-wells-hand-pumps-and-spring-boxes.pdf",
+      "bytes": 67630,
+      "pages": 6,
+      "sha256": "8229cc69f0e90055f774fa7dcb88b617c2e7a787054887fa8459a9af902a4447"
     },
     {
       "guideId": "V-01",
