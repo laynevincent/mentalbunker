@@ -155,6 +155,7 @@ export const nav = [
   { href: '/', label: 'Home' },
   { href: '/field-guides', label: 'Field Guides' },
   { href: '/vault', label: 'The Vault' },
+  { href: '/vault/maps', label: 'Maps' },
   { href: '/shop-manuals', label: 'Shop Manuals' },
   { href: '/archive', label: 'Archive' },
 ] as const;

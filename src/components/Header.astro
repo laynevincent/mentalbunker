@@ -7,7 +7,11 @@ const archive = archiveManifest();
 const path = Astro.url.pathname.replace(/\/$/, '') || '/';
 function current(href: string): 'page' | undefined {
   if (href === '/') return path === '/' ? 'page' : undefined;
-  return path === href || path.startsWith(`${href}/`) ? 'page' : undefined;
+  const ranked = nav
+    .filter((item) => item.href !== '/')
+    .filter((item) => path === item.href || path.startsWith(`${item.href}/`))
+    .sort((a, b) => b.href.length - a.href.length);
+  return ranked[0]?.href === href ? 'page' : undefined;
 }
 ---
 

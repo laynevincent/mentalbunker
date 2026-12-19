@@ -1,0 +1,124 @@
+---
+import { formatTopoPdfSize, type TopoQuad } from '../lib/maps';
+
+interface Props {
+  title: string;
+  subtitle?: string;
+  quads: TopoQuad[];
+  defaultSlug?: string;
+}
+
+const { title, subtitle, quads, defaultSlug } = Astro.props;
+const selected = quads.find((quad) => quad.slug === defaultSlug) ?? quads[0];
+if (!selected) {
+  throw new Error('TopoQuadViewer needs at least one quad.');
+}
+
+const payload = JSON.stringify({
+  defaultSlug: selected.slug,
+  quads: quads.map((quad) => ({
+    slug: quad.slug,
+    name: quad.name,
+    filename: quad.filename,
+    pdfUrl: quad.pdfUrl,
+    pdfBytes: quad.pdfBytes,
+    viewUrl: quad.viewUrl,
+    width: quad.width,
+    height: quad.height,
+    publicationDate: quad.publicationDate,
+  })),
+}).replace(/</g, '\\u003c');
+---
+
+<section class="topo-viewer" data-topo-viewer>
+  <header class="topo-viewer-hd">
+    <div>
+      <p class="k">USGS 1:24,000 · 7.5-minute</p>
+      <h2>{title}</h2>
+      {subtitle && <p class="sub">{subtitle}</p>}
+    </div>
+    <p class="count">{quads.length} quads</p>
+  </header>
+
+  <div class="topo-thumbs" role="listbox" aria-label="Topographic quads">
+    {
+      quads.map((quad) => (
+        <button
+          type="button"
+          class="topo-thumb"
+          role="option"
+          data-quad-slug={quad.slug}
+          aria-selected={quad.slug === selected.slug ? 'true' : 'false'}
+        >
+          <img
+            src={quad.thumbUrl}
+            width={quad.thumbWidth}
+            height={quad.thumbHeight}
+            loading="lazy"
+            decoding="async"
+            alt={`${quad.name} USGS topographic thumbnail`}
+          />
+          <span class="name">{quad.name}</span>
+          <span class="meta">
+            {quad.publicationDate} · {formatTopoPdfSize(quad.pdfBytes)} GeoPDF
+          </span>
+        </button>
+      ))
+    }
+  </div>
+
+  <div class="topo-stage" data-topo-stage>
+    <div class="topo-toolbar">
+      <div class="topo-quad-nav">
+        <button type="button" data-topo-prev>Previous</button>
+        <p class="topo-current">
+          <b data-topo-name>{selected.name}</b>
+          <span data-topo-date>{selected.publicationDate}</span>
+        </p>
+        <button type="button" data-topo-next>Next</button>
+      </div>
+      <div class="topo-zoom-tools" role="group" aria-label="Map zoom">
+        <button type="button" data-topo-zoom-out aria-label="Zoom out">−</button>
+        <button type="button" data-topo-zoom-in aria-label="Zoom in">+</button>
+        <button type="button" data-topo-fit>Fit</button>
+        <button type="button" data-topo-hundred>100%</button>
+        <button type="button" data-topo-full>Fullscreen</button>
+        <span class="topo-zoom-label" data-topo-zoom>Fit</span>
+      </div>
+    </div>
+
+    <div class="topo-actions">
+      <a data-topo-open-pdf href={selected.pdfUrl} target="_blank" rel="noopener noreferrer">Open GeoPDF</a>
+      <a data-topo-download-pdf href={selected.pdfUrl} download={selected.filename}>Download GeoPDF</a>
+      <a data-topo-open-view href={selected.viewUrl} target="_blank" rel="noopener noreferrer">Open Full-Res Image</a>
+    </div>
+
+    <div
+      class="topo-viewport"
+      data-topo-viewport
+      tabindex="0"
+      role="application"
+      aria-label={`${selected.name} topographic map viewer`}
+    >
+      <img
+        data-topo-image
+        src={selected.viewUrl}
+        width={selected.width}
+        height={selected.height}
+        alt={`${selected.name} USGS 1:24,000 topographic map`}
+        draggable="false"
+      />
+      <div class="topo-loading" data-topo-loading hidden>
+        <span class="topo-spinner" aria-hidden="true"></span>
+        <span>Loading high-res quad…</span>
+      </div>
+    </div>
+    <p class="topo-hint">Scroll or pinch to zoom · drag to pan · Fit shows the whole sheet</p>
+  </div>
+
+  <script type="application/json" data-topo-data set:html={payload} />
+</section>
+
+<script>
+  import '../scripts/topo-quad-viewer';
+</script>

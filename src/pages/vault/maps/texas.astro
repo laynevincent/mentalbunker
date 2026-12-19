@@ -1,22 +1,27 @@
 ---
 import Base from '../../../layouts/Base.astro';
+import TopoQuadViewer from '../../../components/TopoQuadViewer.astro';
+import ellisTopos from '../../../data/maps/texas-ellis-topos-manifest.json';
 import {
   ellisQuads,
   packById,
   texasAtlasPages,
   texasJumps,
   texasManifestUrl,
+  texasToposManifestUrl,
   texasUsgsIndexUrl,
+  type TopoManifest,
 } from '../../../lib/maps';
 
 const atlas = packById('atlas');
 const streets = packById('pmtiles');
 const topos = packById('usgs');
+const topoManifest = ellisTopos as TopoManifest;
 ---
 
 <Base
   title="Texas 3-Tier Map Showcase"
-  description="Live Texas street map plus three offline downloads: a 4.5 MB printable atlas, a 664.1 MB PMTiles street archive, and a 224.2 MB Ellis County USGS topo pack."
+  description="Live Texas street map, viewable printable atlas, pan-and-zoom Ellis County USGS 1:24,000 topos, plus three offline downloads: a 4.5 MB atlas, a 664.1 MB PMTiles street archive, and a 224.2 MB topo pack."
   footerNote="Texas maps · Public domain + ODbL"
 >
   <section class="guide-wrap">
@@ -108,13 +113,29 @@ const topos = packById('usgs');
                 <span class="sz">{atlas.sizeLabel}</span>
               </div>
               <p>{atlas.summary} Sources: U.S. Census TIGER/Line 2023 and Natural Earth 10m, both public domain.</p>
-              <a class="pdf-btn" href={atlas.href}>
-                <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" aria-hidden="true">
-                  <path d="M12 3v12m0 0-4.5-4.5M12 15l4.5-4.5M4 21h16"></path>
-                </svg>
-                <span>Download atlas PDF</span>
-                <span class="sz">{atlas.sizeLabel}</span>
-              </a>
+              <div class="map-action-row">
+                <a class="pdf-btn" href={atlas.href}>
+                  <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" aria-hidden="true">
+                    <path d="M12 3v12m0 0-4.5-4.5M12 15l4.5-4.5M4 21h16"></path>
+                  </svg>
+                  <span>Download atlas PDF</span>
+                  <span class="sz">{atlas.sizeLabel}</span>
+                </a>
+                <a class="pdf-btn pdf-btn-steel" href={atlas.href} target="_blank" rel="noopener noreferrer">
+                  <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" aria-hidden="true">
+                    <path d="M2 12s4-7 10-7 10 7 10 7-4 7-10 7S2 12 2 12z"></path>
+                    <circle cx="12" cy="12" r="3"></circle>
+                  </svg>
+                  <span>View Atlas PDF</span>
+                  <span class="sz">{atlas.sizeLabel}</span>
+                </a>
+                <button class="pdf-btn pdf-btn-steel" type="button" data-atlas-toggle aria-expanded="false" aria-controls="atlas-inline">
+                  <span>Show atlas on this page</span>
+                </button>
+              </div>
+              <div class="atlas-inline" id="atlas-inline" data-atlas-inline data-atlas-src={atlas.href} hidden>
+                <iframe data-atlas-frame title="Texas printable atlas PDF" loading="lazy"></iframe>
+              </div>
               <ol class="atlas-pages">
                 {texasAtlasPages.map((page) => <li>{page}</li>)}
               </ol>
@@ -182,6 +203,12 @@ const topos = packById('usgs');
                 <span>Download Ellis County topos</span>
                 <span class="sz">{topos.sizeLabel}</span>
               </a>
+              <TopoQuadViewer
+                title="Ellis County USGS topographic sheets"
+                subtitle="Pan and zoom the 1:24,000 US Topo quads. Waxahachie is the default sheet; click a thumbnail to switch."
+                quads={topoManifest.quads}
+                defaultSlug="waxahachie"
+              />
               <div class="table-scroll">
                 <table class="data">
                   <caption>Eight USGS 7.5-minute US Topo GeoPDFs in this ZIP.</caption>
@@ -234,6 +261,8 @@ const topos = packById('usgs');
             <a href={texasManifestUrl}>texas-maps-manifest.json</a>
             ·
             <a href={texasUsgsIndexUrl}>usgs-texas-index.json</a>
+            ·
+            <a href={texasToposManifestUrl}>topos/manifest.json</a>
           </p>
 
           <h2>Sources and attribution</h2>
@@ -265,6 +294,25 @@ const topos = packById('usgs');
 
 <script>
   import '../../../scripts/texas-map';
+
+  const atlasToggle = document.querySelector<HTMLButtonElement>('[data-atlas-toggle]');
+  const atlasInline = document.querySelector<HTMLElement>('[data-atlas-inline]');
+  const atlasFrame = document.querySelector<HTMLIFrameElement>('[data-atlas-frame]');
+  atlasToggle?.addEventListener('click', () => {
+    if (!atlasInline || !atlasFrame) return;
+    const open = atlasInline.hasAttribute('hidden');
+    if (open) {
+      const atlasHref = atlasInline.dataset.atlasSrc;
+      if (atlasHref && !atlasFrame.src) atlasFrame.src = atlasHref;
+      atlasInline.removeAttribute('hidden');
+      atlasToggle.setAttribute('aria-expanded', 'true');
+      atlasToggle.querySelector('span')!.textContent = 'Hide atlas on this page';
+    } else {
+      atlasInline.setAttribute('hidden', '');
+      atlasToggle.setAttribute('aria-expanded', 'false');
+      atlasToggle.querySelector('span')!.textContent = 'Show atlas on this page';
+    }
+  });
 
   document.querySelectorAll<HTMLButtonElement>('[data-copy]').forEach((button) => {
     button.addEventListener('click', async () => {
