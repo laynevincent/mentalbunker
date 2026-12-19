@@ -1,0 +1,107 @@
+<svg viewBox="0 0 720 640" xmlns="http://www.w3.org/2000/svg" font-family="IBM Plex Mono, monospace">
+  <title>Half-wave wire dipole and quarter-wave ground-plane dimensions, plus VHF line-of-sight versus HF NVIS and skywave</title>
+  <defs>
+    <marker id="fg81-arrow" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse">
+      <path d="M0 0 L10 5 L0 10 z" fill="#1C2329"/>
+    </marker>
+    <marker id="fg81-steel" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse">
+      <path d="M0 0 L10 5 L0 10 z" fill="#245682"/>
+    </marker>
+    <marker id="fg81-amber" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse">
+      <path d="M0 0 L10 5 L0 10 z" fill="#D97706"/>
+    </marker>
+  </defs>
+
+  <rect x="548" y="12" width="156" height="46" fill="#FFFFFF" stroke="#1C2329" stroke-width="1.5"/>
+  <path d="M548 34 H704 M636 34 V58" fill="none" stroke="#1C2329" stroke-width="1"/>
+  <text x="558" y="28" font-size="11" fill="#1C2329">MB · RF</text>
+  <text x="558" y="50" font-size="10" fill="#4B5560">SCALE NTS</text>
+  <text x="646" y="50" font-size="10" fill="#4B5560">REV A</text>
+  <text x="16" y="28" font-size="12" fill="#245682">FIG. 1 · DIPOLE, GROUND-PLANE, AND PROPAGATION PATHS</text>
+
+  <rect x="16" y="64" width="688" height="292" fill="#FFFFFF" stroke="#1C2329" stroke-width="1.4"/>
+  <rect x="16" y="64" width="688" height="22" fill="#245682"/>
+  <text x="28" y="79" font-size="11" fill="#FFFFFF">HALF-WAVE DIPOLE 468 / f(MHz) FT · QUARTER-WAVE GROUND-PLANE 234 / f(MHz) · TRIM TO SWR</text>
+
+  <circle cx="48" cy="128" r="6" fill="#FFFFFF" stroke="#1C2329" stroke-width="1.3"/>
+  <path d="M54 128 H168" fill="none" stroke="#245682" stroke-width="2"/>
+  <circle cx="176" cy="128" r="8" fill="#FEF3E0" stroke="#D97706" stroke-width="1.4"/>
+  <path d="M184 128 H298" fill="none" stroke="#245682" stroke-width="2"/>
+  <circle cx="304" cy="128" r="6" fill="#FFFFFF" stroke="#1C2329" stroke-width="1.3"/>
+  <text x="176" y="112" text-anchor="middle" font-size="8" fill="#D97706">CENTER FEED</text>
+  <path d="M176 136 V168" fill="none" stroke="#1C2329" stroke-width="1.4"/>
+  <text x="184" y="164" font-size="8" fill="#1C2329">COAX</text>
+  <path d="M54 148 H168" fill="none" stroke="#245682" stroke-width="1.2"/>
+  <path d="M54 144 V152 M168 144 V152" fill="none" stroke="#245682" stroke-width="1.2"/>
+  <text x="111" y="162" text-anchor="middle" font-size="8" fill="#245682">234 / f FT</text>
+  <path d="M184 148 H298" fill="none" stroke="#245682" stroke-width="1.2"/>
+  <path d="M184 144 V152 M298 144 V152" fill="none" stroke="#245682" stroke-width="1.2"/>
+  <text x="241" y="162" text-anchor="middle" font-size="8" fill="#245682">234 / f FT</text>
+  <text x="176" y="188" text-anchor="middle" font-size="9" fill="#1C2329">HALF-WAVE DIPOLE</text>
+  <text x="176" y="202" text-anchor="middle" font-size="8" fill="#1C2329">468 / f(MHz) FT TOTAL</text>
+  <text x="48" y="224" font-size="8" fill="#4B5560">2 m ~ 3.2 FT AT 146.5 MHz</text>
+  <text x="48" y="238" font-size="8" fill="#4B5560">40 m ~ 65.5 FT AT 7.150 MHz</text>
+  <text x="48" y="252" font-size="8" fill="#4B5560">20 m ~ 33.0 FT AT 14.200 MHz</text>
+  <text x="48" y="272" font-size="8" fill="#D97706">CUT LONG. TRIM BOTH LEGS EQUALLY.</text>
+  <text x="48" y="286" font-size="8" fill="#D97706">SWR GOAL BELOW 1.5:1</text>
+  <text x="48" y="308" font-size="8" fill="#4B5560">HANG BROADSIDE. HEIGHT BEATS</text>
+  <text x="48" y="322" font-size="8" fill="#4B5560">THE LAST QUARTER INCH.</text>
+  <text x="48" y="344" font-size="8" fill="#1C2329">LICENSE FIRST. FG-22 IS THE RULEBOOK.</text>
+
+  <path d="M400 248 V132" fill="none" stroke="#245682" stroke-width="2.2"/>
+  <circle cx="400" cy="124" r="5" fill="#FFFFFF" stroke="#1C2329"/>
+  <path d="M400 248 L360 276 M400 248 L440 276 M400 248 L376 284 M400 248 L424 284" fill="none" stroke="#D97706" stroke-width="1.6"/>
+  <text x="400" y="112" text-anchor="middle" font-size="8" fill="#245682">RADIATOR</text>
+  <text x="412" y="188" font-size="8" fill="#245682">234 / f</text>
+  <text x="400" y="304" text-anchor="middle" font-size="8" fill="#D97706">RADIALS ~ 234 / f</text>
+  <text x="400" y="318" text-anchor="middle" font-size="8" fill="#1C2329">QUARTER-WAVE GP</text>
+  <text x="400" y="332" text-anchor="middle" font-size="8" fill="#4B5560">2 m ~ 19 IN</text>
+  <text x="400" y="346" text-anchor="middle" font-size="8" fill="#4B5560">GMRS ~ 6 IN</text>
+
+  <rect x="500" y="100" width="184" height="236" fill="#E4ECF3" stroke="#245682" stroke-width="1.3"/>
+  <text x="512" y="120" font-size="10" fill="#245682">FEED AND TUNE</text>
+  <text x="512" y="142" font-size="8" fill="#1C2329">CUT LONG. TRIM.</text>
+  <text x="512" y="158" font-size="8" fill="#1C2329">EQUAL DIPOLE LEGS</text>
+  <text x="512" y="174" font-size="8" fill="#1C2329">SWR BELOW 1.5:1</text>
+  <text x="512" y="198" font-size="8" fill="#1C2329">RG-58 EATS UHF</text>
+  <text x="512" y="214" font-size="8" fill="#1C2329">RG-8X COMPROMISE</text>
+  <text x="512" y="230" font-size="8" fill="#1C2329">LMR-400-CLASS LOW LOSS</text>
+  <text x="512" y="254" font-size="8" fill="#D97706">PL-259 / BNC / SMA</text>
+  <text x="512" y="270" font-size="8" fill="#D97706">SELF-AMALGAMATING</text>
+  <text x="512" y="286" font-size="8" fill="#D97706">TAPE OUTDOORS</text>
+  <text x="512" y="310" font-size="8" fill="#4B5560">J-POLE: FG-22 START</text>
+  <text x="512" y="326" font-size="8" fill="#4B5560">58 IN / 19 IN ON 2 m</text>
+
+  <rect x="16" y="368" width="688" height="256" fill="#FFFFFF" stroke="#1C2329" stroke-width="1.4"/>
+  <rect x="16" y="368" width="688" height="22" fill="#245682"/>
+  <text x="28" y="383" font-size="11" fill="#FFFFFF">VHF / UHF LINE-OF-SIGHT · HF NVIS REGIONAL BOUNCE · NIGHTTIME SKYWAVE SKIP</text>
+
+  <path d="M40 548 H340" fill="none" stroke="#4B5560" stroke-width="1.2"/>
+  <rect x="56" y="488" width="16" height="60" fill="#E4ECF3" stroke="#245682" stroke-width="1.2"/>
+  <path d="M64 488 V456" fill="none" stroke="#245682" stroke-width="1.6"/>
+  <rect x="292" y="488" width="16" height="60" fill="#E4ECF3" stroke="#245682" stroke-width="1.2"/>
+  <path d="M300 488 V456" fill="none" stroke="#245682" stroke-width="1.6"/>
+  <path d="M72 464 H284" fill="none" stroke="#245682" stroke-width="1.4" marker-end="url(#fg81-steel)"/>
+  <text x="140" y="456" font-size="8" fill="#245682">VHF / UHF LINE-OF-SIGHT</text>
+  <path d="M160 548 L200 492 L240 548" fill="#FEF3E0" stroke="#D97706" stroke-width="1.2"/>
+  <text x="200" y="536" text-anchor="middle" font-size="8" fill="#D97706">RIDGE</text>
+  <text x="40" y="568" font-size="8" fill="#4B5560">HEIGHT AND A REPEATER BEAT WATTAGE.</text>
+  <text x="40" y="582" font-size="8" fill="#4B5560">A RUBBER DUCK IN A BASEMENT IS A LOCAL RUMOR.</text>
+  <text x="40" y="600" font-size="8" fill="#D97706">ARRESTOR AT ENTRY, BONDED TO HOUSE GROUND.</text>
+  <text x="40" y="614" font-size="8" fill="#D97706">DISCONNECT COAX IN A STORM.</text>
+
+  <path d="M380 548 H680" fill="none" stroke="#4B5560" stroke-width="1.2"/>
+  <path d="M400 500 H460" fill="none" stroke="#245682" stroke-width="2"/>
+  <text x="430" y="492" text-anchor="middle" font-size="8" fill="#245682">LOW HF DIPOLE</text>
+  <path d="M430 500 V430" fill="none" stroke="#D97706" stroke-width="1.4" marker-end="url(#fg81-amber)"/>
+  <path d="M400 420 H660" fill="none" stroke="#D97706" stroke-width="1.2"/>
+  <text x="530" y="412" font-size="8" fill="#D97706">IONOSPHERE</text>
+  <path d="M430 430 Q500 404 560 500" fill="none" stroke="#D97706" stroke-width="1.4" marker-end="url(#fg81-amber)"/>
+  <text x="500" y="456" font-size="8" fill="#D97706">NVIS DOWN</text>
+  <path d="M430 500 Q560 368 660 500" fill="none" stroke="#245682" stroke-width="1.4" marker-end="url(#fg81-steel)"/>
+  <text x="600" y="456" font-size="8" fill="#245682">SKYWAVE SKIP</text>
+  <text x="380" y="568" font-size="8" fill="#4B5560">NVIS: REGIONAL, OFTEN 40 / 80 m.</text>
+  <text x="380" y="582" font-size="8" fill="#4B5560">GENERAL-CLASS VOICE. SKIP IS DISTANCE.</text>
+  <text x="380" y="600" font-size="8" fill="#1C2329">FG-06 PLAN · FG-22 LICENSE · FG-42 METER</text>
+  <text x="380" y="614" font-size="8" fill="#D97706">A 2 m J-POLE WILL NOT DO 40 m NVIS.</text>
+</svg>

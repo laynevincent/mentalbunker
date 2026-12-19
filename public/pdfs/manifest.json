@@ -484,5 +484,35 @@
     "pages": 5,
     "guideId": "FG-76",
     "title": "Mental Resilience, Stress First Aid & Group Morale"
+  },
+  "fg-77-glass-cutting-window-glazing-and-screen-repair.pdf": {
+    "bytes": 64960,
+    "pages": 6,
+    "guideId": "FG-77",
+    "title": "Glass Cutting, Window Glazing & Screen Repair"
+  },
+  "fg-78-timber-framing-joinery-and-hand-cut-carpentry.pdf": {
+    "bytes": 66293,
+    "pages": 6,
+    "guideId": "FG-78",
+    "title": "Timber Framing, Joinery & Hand-Cut Carpentry"
+  },
+  "fg-79-backyard-aluminum-foundry-and-sand-casting-basics.pdf": {
+    "bytes": 62425,
+    "pages": 5,
+    "guideId": "FG-79",
+    "title": "Backyard Aluminum Foundry & Sand Casting Basics"
+  },
+  "fg-80-fencing-h-braces-wire-stretchers-and-heavy-gates.pdf": {
+    "bytes": 62032,
+    "pages": 5,
+    "guideId": "FG-80",
+    "title": "Fencing, H-Braces, Wire Stretchers & Heavy Gates"
+  },
+  "fg-81-diy-antennas-coax-grounding-and-signal-propagation.pdf": {
+    "bytes": 67265,
+    "pages": 6,
+    "guideId": "FG-81",
+    "title": "DIY Antennas, Coax, Grounding & Signal Propagation"
   }
 }

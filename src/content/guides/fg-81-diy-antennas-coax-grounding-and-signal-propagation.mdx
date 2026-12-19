@@ -1,0 +1,149 @@
+---
+title: "DIY Antennas, Coax, Grounding & Signal Propagation"
+subtitle: A Wire in a Tree, a Coax That Does Not Eat the Signal, and a Ground That Survives the Storm
+crumb: Antennas and Propagation
+printLabel: "FG-81  ·  Antennas"
+guideId: FG-81
+wing: field-guides
+category: power-comms
+summary: Build a half-wave dipole from 468 / f(MHz) feet, or a 2 m / GMRS ground-plane or copper J-pole; choose coax that does not waste UHF; trim for SWR below 1.5:1; bond a lightning arrestor to the station ground; and read VHF line-of-sight against HF NVIS and nighttime skywave.
+copyrightProvenance: original
+sourceNote: >
+  Original Mental Bunker field guide and schematic. The half-wave dipole starting length of about 468 / f(MHz) feet total, and 234 / f(MHz) per leg, is the usual shortened-for-wire ham formula already introduced on FG-22. A quarter-wave ground-plane uses about 234 / f(MHz) for the radiator and for each radial. A copper J-pole is a half-wave radiator beside a quarter-wave matching stub; FG-22 already gives a 2-meter copper-pipe start near 58 inches and 19 inches, then trim. Coax loss — RG-58 as a short, lossy cable, RG-8X as a compromise, and LMR-400-class cable as a low-loss run — is ordinary RF practice; exact dB figures live on the cable maker’s chart. PL-259, BNC, and SMA want a clean, tight joint; self-amalgamating tape weatherproofs the outside. SWR is the standing-wave ratio of forward to reflected power; many radios are content below about 1.5:1, and a high SWR can fold back a transmitter. Lightning protection — a coax arrestor at the entry panel bonded to the house ground, and disconnecting coax in a storm — follows ordinary station-grounding practice and NEC-style bonding ideas, rewritten here. Propagation notes — VHF/UHF line-of-sight, HF NVIS as a regional near-vertical bounce, and nighttime skywave skip — sit beside FG-22. Licenses and services stay on FG-06 and FG-22. Meter work stays on FG-42. Confirm current rules at fcc.gov. This sheet is not a license to transmit and not a tower-climbing certification.
+revision: A
+updatedDate: 2026-12-19
+tools:
+  - SWR meter
+  - Wire cutters
+  - Coax tools
+timeEstimate: An afternoon
+skill: Beginner
+people: "1–2"
+specs:
+  - label: Dipole
+    value: 468 / f ft
+  - label: SWR goal
+    value: Below 1.5:1
+pdfFilename: fg-81-diy-antennas-coax-grounding-and-signal-propagation.pdf
+---
+
+import Procedure from '../../components/Procedure.astro';
+import Step from '../../components/Step.astro';
+import Warning from '../../components/Warning.astro';
+import Caution from '../../components/Caution.astro';
+import Tip from '../../components/Tip.astro';
+import QuickRef from '../../components/QuickRef.astro';
+import Checklist from '../../components/Checklist.astro';
+import Schematic from '../../components/Schematic.astro';
+
+<p class="intro">A handheld with a rubber duck is a convenient radio and a short antenna. A cheap wire, hung where it can see, often beats an expensive radio that is still talking into a coat pocket. The family plan and weather radio live on <a href="/guides/fg-06-off-grid-comms-and-family-plan">FG-06</a>. Licenses, bands, calling frequencies, and the first notes on dipoles and J-poles live on <a href="/guides/fg-22-ham-radio-gmrs-and-off-grid-messaging">FG-22</a>. Meters, grounds, and honest voltage live on <a href="/guides/fg-42-multimeters-diagnostics-and-low-voltage-electronics">FG-42</a>. This page is the antenna, the coax, the SWR, the lightning bond, and which path the wave actually takes.</p>
+
+<Warning title="A wire in a tree is still next to power lines, and a transmitter is not a toy.">
+  Raise antennas clear of overhead wires. A mast that touches a line kills. Do not climb a wet tree with a coil of wire. Stay off roofs in wind and ice. Transmit only on a service you are licensed to use, on a radio certified for that service. FG-22 already drew that line. RF at the antenna can burn skin; keep hands off a driven element while transmitting. In a thunderstorm, disconnect coax and do not hold a radio that is still tied to an outdoor wire. Lightning wants the tallest conductor that volunteered.
+</Warning>
+
+<Schematic src="fg-81-dipole-groundplane-and-paths.svg" sheetId="FG-81-S1" title="Schematic · Fig. 1 · Dipole, ground-plane, and propagation paths" caption="Fig. 1 — A half-wave dipole is about 468 / f(MHz) feet end to end, about 234 / f(MHz) per leg, fed in the center. A quarter-wave ground-plane uses about 234 / f(MHz) for the radiator and each radial. VHF and UHF are mostly line-of-sight and repeater height. HF NVIS goes up and comes back down inside the region. Nighttime skywave skip lands much farther and is not a local plan." />
+
+## The math that gets you on the air
+
+A **half-wave dipole** in free space is about 492 / f(MHz) feet. Real wire is a little shorter. The household starting figure is:
+
+- **Total length ≈ 468 / f(MHz) feet**
+- **Each leg ≈ 234 / f(MHz) feet**
+
+At 146.5 MHz that is about 3.2 feet end to end, about 19 inches a side, the same start FG-22 already used. At 7.150 MHz on 40 meters, about 65.5 feet total, about 32.7 feet a leg. At 14.200 MHz on 20 meters, about 33.0 feet total, about 16.5 feet a leg. Cut long. You can trim. You cannot glue copper back on with hope.
+
+Feed the center. Keep the two legs equal. Hang the dipole broadside to the station you want; a dipole is quieter off the ends. Height still beats the last quarter inch, which is FG-22’s whole sermon.
+
+A **quarter-wave ground-plane** is a vertical radiator about **234 / f(MHz)** feet, with several radials of about the same length. On 2 meters that radiator is about 19 inches. On GMRS near 462 MHz it is about 6 inches. The radials are the missing half of the antenna. A vertical without radials is a rumor.
+
+A **J-pole** is a half-wave radiator beside a quarter-wave matching stub, so coax can feed it without a nest of radials. FG-22 already gave the 2-meter copper-pipe start: long leg about 58 inches, short leg about 19 inches, then slide the feedpoint and trim. Twin-lead versions shrink by the velocity factor of that line. Build it, measure it, and do not transmit with the coil in your pocket.
+
+## Coax: the cable that can eat the station
+
+The antenna can be perfect and the coax can still throw the signal away as heat. **RG-58** is thin and convenient. On HF, a short jumper is often fine. On UHF and GMRS, RG-58 is hungry; a long run wastes watts you paid for. **RG-8X** is a reasonable compromise for many household runs. **LMR-400-class** cable is the low-loss choice when the run is long or the band is high. Read the maker’s loss chart for the frequency and the length. The chart wins over a brand story.
+
+Connectors want a clean braid, a tight center pin, and no whisker of shield touching the center. **PL-259** is the usual HF/VHF plug. **BNC** and **SMA** show up on handhelds and scanners. A connector that is “almost tight” is a resistor. Weatherproof the outside with **self-amalgamating tape**, stretched as you wrap, then a UV jacket if the sun will live there. Electrical tape alone is a temporary bandage that becomes a sponge.
+
+Keep coax runs as short as the station allows. Coil leftover cable loosely if you must; a tight coil is an inductor you did not design.
+
+## SWR: the meter that tells you the antenna is arguing
+
+**Standing wave ratio** compares the wave going up the coax with the wave coming back. A perfect match is 1:1. Real antennas live a little above that. Many radios are content at **1.5:1 or below**. Around 2:1 is a conversation. A high SWR means power is reflecting, the feedline is heating, and some transmitters fold back or fail.
+
+Trim a dipole by shortening **both legs equally**. A ground-plane moves by trimming the radiator and checking the radials. A J-pole moves by sliding the feedpoint and trimming the tips. Measure at the frequency you actually use, not at a neighbor’s favorite channel. Recheck after the antenna is in the air; the ground and the tree change the number.
+
+<Caution title="Do not chase 1.0:1 by cutting one leg shorter than the other.">
+  A lopsided dipole is a different antenna. Trim both sides. If SWR stays high, look at the feed, the coax, and the height before you turn the wire into a souvenir.
+</Caution>
+
+<Procedure id="PROC 01" title="Cut, hang, and trim a wire dipole">
+  <Step title="Pick the frequency you may legally use.">License first. FG-22 is the rulebook.</Step>
+  <Step title="Cut each leg a little long of 234 / f feet.">Equal legs. Insulators at the ends.</Step>
+  <Step title="Feed the center. Hang it as high as safety allows.">Clear of power lines. Broadside to the path.</Step>
+  <Step title="Measure SWR. Trim both legs equally.">Stop near 1.5:1 or better on the working channel.</Step>
+  <Step title="Weatherproof the connector. Strain-relief the coax.">Water in the braid is a slow death.</Step>
+</Procedure>
+
+## Lightning and a ground that is actually a ground
+
+An outdoor antenna is a lightning rod that happens to receive. Put a **coax lightning arrestor** at the entry panel, and **bond that arrestor to the house ground rod** with a short, heavy conductor. A ground wire that tours the attic is an inductor, not a drain. Bond station equipment to the same ground so a strike does not find a voltage difference between the radio and the desk.
+
+Disconnect coax during storms. Unplug the radio. A surge protector on the AC line is not a lightning plan. FG-42 is the meter habit; this is the sky habit.
+
+## Which way the wave goes
+
+**VHF and UHF** — 2 meters, 70 centimeters, GMRS — are mostly **line-of-sight**. Height, a ridge, and a repeater decide the day. FG-22 already gave the horizon rule of thumb. A rubber duck in a basement is a local rumor. The same radio on a ground-plane in a tree is a different instrument.
+
+**HF NVIS** — near-vertical incidence skywave — is a dipole kept fairly low so energy goes up and the ionosphere bends it back down inside a few hundred miles. It is a regional tool on lower HF, often 40 and 80 meters, and it depends on the hour. Voice there is a General-class amateur privilege, as FG-22 already said.
+
+**Nighttime skywave skip** is the long hop: a shallower bounce that can land hundreds or thousands of miles away. It is useful and it is not a neighborhood net. Daytime absorption on the lowest HF bands can erase the skip you heard after supper.
+
+Match the antenna to the path. A 2-meter J-pole will not do 40-meter NVIS. A low 40-meter dipole will not talk through a ridge on GMRS.
+
+<QuickRef title="Antenna figures">
+
+<div class="table-scroll">
+<table class="data">
+  <caption>Starting figures. Trim to SWR. The license and the cable chart still win.</caption>
+  <thead>
+    <tr><th>Item</th><th>Figure</th><th>Watch for</th></tr>
+  </thead>
+  <tbody>
+    <tr><td>Half-wave dipole</td><td>468 / f(MHz) ft total</td><td>Unequal legs</td></tr>
+    <tr><td>Each dipole leg</td><td>234 / f(MHz) ft</td><td>Cutting short on the first try</td></tr>
+    <tr><td>2 m dipole</td><td>About 3.2 ft at 146.5 MHz</td><td>A rubber duck in a basement</td></tr>
+    <tr><td>GMRS quarter-wave</td><td>About 6 in near 462 MHz</td><td>A vertical with no radials</td></tr>
+    <tr><td>SWR goal</td><td>Below about 1.5:1</td><td>A high SWR and a hot foldback</td></tr>
+    <tr><td>UHF coax</td><td>RG-8X or LMR-400-class</td><td>A long RG-58 run on GMRS</td></tr>
+  </tbody>
+</table>
+</div>
+
+</QuickRef>
+
+<Tip title="Hang the antenna first. Buy the amplifier last.">
+  Height and a clear path beat wattage. FG-22 already said so. This page is how you give the radio something to talk through.
+</Tip>
+
+<Checklist title="Antenna and station kit">
+
+- Wire, insulators, and a feedpoint for a dipole, or copper for a J-pole
+- Coax matched to the band and the run, plus PL-259, BNC, or SMA as the radio wants
+- SWR meter, cutters, and a way to trim both legs equally
+- Self-amalgamating tape and a UV wrap for outdoor connectors
+- Lightning arrestor bonded to the house ground, and a disconnect plan for storms
+- License and channel card from FG-06 and FG-22
+
+</Checklist>
+
+## Ways a homemade antenna becomes a dummy load
+
+- Transmitting without the license the service requires.
+- Raising a mast under a power line.
+- Feeding a GMRS antenna through a long run of RG-58.
+- Trimming one dipole leg and calling it tuned.
+- Leaving coax connected through a thunderstorm.
+- Expecting a VHF vertical to do nighttime HF skip.
+
+Cut the wire a little long. Hang it high and clear. Use coax that does not eat UHF. Trim to SWR. Bond the arrestor. Match the antenna to the path. FG-06 is the family plan. FG-22 is the license and the band. FG-42 is the meter. This page is the wire that makes those radios useful.

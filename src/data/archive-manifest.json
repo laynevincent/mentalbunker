@@ -1,12 +1,12 @@
 {
   "version": "2026-12-19",
   "buildDate": "2026-12-19",
-  "fieldGuideCount": 76,
+  "fieldGuideCount": 81,
   "vaultCount": 5,
-  "pdfCount": 81,
-  "totalPdfBytes": 5172893,
-  "zipBytes": 4808535,
-  "zipSha256": "dfe1f09bc5c192565180952ed1ae9c36eeca032709eacaeaa784c842a14de617",
+  "pdfCount": 86,
+  "totalPdfBytes": 5495868,
+  "zipBytes": 5113494,
+  "zipSha256": "9700c4f5336c0c5efb1c0befd84b04d83a37b47ce568ba9a852aa7be1b3e697d",
   "files": [
     {
       "guideId": "FG-01",
@@ -691,6 +691,51 @@
       "bytes": 65553,
       "pages": 5,
       "sha256": "7d8df8aec3944b833d7f35741dd825e23ec253f1282b1e5107e73131a766d573"
+    },
+    {
+      "guideId": "FG-77",
+      "wing": "field-guides",
+      "title": "Glass Cutting, Window Glazing & Screen Repair",
+      "filename": "fg-77-glass-cutting-window-glazing-and-screen-repair.pdf",
+      "bytes": 64960,
+      "pages": 6,
+      "sha256": "8e851af135918a5a10b3d5470d5d88aa8ff1bf38948a3941226d1e6843a8018a"
+    },
+    {
+      "guideId": "FG-78",
+      "wing": "field-guides",
+      "title": "Timber Framing, Joinery & Hand-Cut Carpentry",
+      "filename": "fg-78-timber-framing-joinery-and-hand-cut-carpentry.pdf",
+      "bytes": 66293,
+      "pages": 6,
+      "sha256": "84184f864418e2f2e5fa0f11472b00731f8b101fc08091e1e098664aac98d86f"
+    },
+    {
+      "guideId": "FG-79",
+      "wing": "field-guides",
+      "title": "Backyard Aluminum Foundry & Sand Casting Basics",
+      "filename": "fg-79-backyard-aluminum-foundry-and-sand-casting-basics.pdf",
+      "bytes": 62425,
+      "pages": 5,
+      "sha256": "0699323e1cae3a7c814d48e1c6714c1ab80675814b1ad8d8495d03f94cd75a9f"
+    },
+    {
+      "guideId": "FG-80",
+      "wing": "field-guides",
+      "title": "Fencing, H-Braces, Wire Stretchers & Heavy Gates",
+      "filename": "fg-80-fencing-h-braces-wire-stretchers-and-heavy-gates.pdf",
+      "bytes": 62032,
+      "pages": 5,
+      "sha256": "09b3fbf37fa2f57b22e48c2ad218cc5337e7161843d9f62610dec5d05c1a45f2"
+    },
+    {
+      "guideId": "FG-81",
+      "wing": "field-guides",
+      "title": "DIY Antennas, Coax, Grounding & Signal Propagation",
+      "filename": "fg-81-diy-antennas-coax-grounding-and-signal-propagation.pdf",
+      "bytes": 67265,
+      "pages": 6,
+      "sha256": "a5a4cd19a2a2a78dfbdcf07524d0974f5871ca701c82056514893d2a4a1108e5"
     },
     {
       "guideId": "V-01",
