@@ -334,5 +334,35 @@
     "pages": 5,
     "guideId": "FG-51",
     "title": "Small Boats, Outboards & Watercraft Repair"
+  },
+  "fg-52-manual-typewriters-and-mechanical-clocks.pdf": {
+    "bytes": 62482,
+    "pages": 6,
+    "guideId": "FG-52",
+    "title": "Manual Typewriters & Mechanical Clocks"
+  },
+  "fg-53-optics-binoculars-and-simple-lenses.pdf": {
+    "bytes": 65003,
+    "pages": 6,
+    "guideId": "FG-53",
+    "title": "Optics, Binoculars & Simple Lenses"
+  },
+  "fg-54-dairy-cheesemaking-and-cultured-foods.pdf": {
+    "bytes": 68543,
+    "pages": 5,
+    "guideId": "FG-54",
+    "title": "Dairy, Cheesemaking & Cultured Foods"
+  },
+  "fg-55-greenhouses-cold-frames-and-season-extension.pdf": {
+    "bytes": 56227,
+    "pages": 5,
+    "guideId": "FG-55",
+    "title": "Greenhouses, Cold Frames & Season Extension"
+  },
+  "fg-56-soap-candles-tallow-and-rendering.pdf": {
+    "bytes": 64691,
+    "pages": 5,
+    "guideId": "FG-56",
+    "title": "Soap, Candles, Tallow & Rendering"
   }
 }

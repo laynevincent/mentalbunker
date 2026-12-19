@@ -1,0 +1,102 @@
+<svg viewBox="0 0 720 580" xmlns="http://www.w3.org/2000/svg" font-family="IBM Plex Mono, monospace">
+  <title>Manual typewriter keylever-to-platen linkage with drawband and mainspring, plus an anchor escapement and pendulum beat adjustment</title>
+  <defs>
+    <marker id="fg52-arrow" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse">
+      <path d="M0 0 L10 5 L0 10 z" fill="#1C2329"/>
+    </marker>
+    <marker id="fg52-steel" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse">
+      <path d="M0 0 L10 5 L0 10 z" fill="#245682"/>
+    </marker>
+    <marker id="fg52-amber" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse">
+      <path d="M0 0 L10 5 L0 10 z" fill="#D97706"/>
+    </marker>
+  </defs>
+
+  <rect x="548" y="12" width="156" height="46" fill="#FFFFFF" stroke="#1C2329" stroke-width="1.5"/>
+  <path d="M548 34 H704 M636 34 V58" fill="none" stroke="#1C2329" stroke-width="1"/>
+  <text x="558" y="28" font-size="11" fill="#1C2329">MB · SHOP</text>
+  <text x="558" y="50" font-size="10" fill="#4B5560">SCALE NTS</text>
+  <text x="646" y="50" font-size="10" fill="#4B5560">REV A</text>
+  <text x="16" y="28" font-size="12" fill="#245682">FIG. 1 · TYPEBAR LINKAGE AND ANCHOR ESCAPEMENT</text>
+
+  <rect x="16" y="64" width="688" height="248" fill="#FFFFFF" stroke="#1C2329" stroke-width="1.4"/>
+  <rect x="16" y="64" width="688" height="22" fill="#245682"/>
+  <text x="28" y="79" font-size="11" fill="#FFFFFF">MANUAL TYPEWRITER · KEYLEVER TO PLATEN · DRAWBAND AND MAINSPRING</text>
+
+  <rect x="36" y="236" width="64" height="22" fill="#E4ECF3" stroke="#245682" stroke-width="1.4"/>
+  <text x="68" y="251" text-anchor="middle" font-size="9" fill="#245682">KEY</text>
+  <path d="M100 247 H156" fill="none" stroke="#1C2329" stroke-width="2"/>
+  <circle cx="156" cy="247" r="5" fill="#FFFFFF" stroke="#1C2329" stroke-width="1.4"/>
+  <text x="156" y="270" text-anchor="middle" font-size="8" fill="#4B5560">PIVOT</text>
+  <path d="M156 242 L236 168" fill="none" stroke="#1C2329" stroke-width="2.2"/>
+  <text x="168" y="196" font-size="8" fill="#1C2329">KEYLEVER</text>
+  <path d="M236 168 L286 128" fill="none" stroke="#245682" stroke-width="2.2"/>
+  <text x="248" y="142" font-size="8" fill="#245682">LINK</text>
+  <path d="M286 128 L318 112" fill="none" stroke="#1C2329" stroke-width="2.4"/>
+  <rect x="300" y="96" width="36" height="16" fill="#FEF3E0" stroke="#D97706" stroke-width="1.4"/>
+  <text x="318" y="108" text-anchor="middle" font-size="8" fill="#D97706">TYPE</text>
+
+  <circle cx="430" cy="128" r="34" fill="#FFFFFF" stroke="#1C2329" stroke-width="2"/>
+  <circle cx="430" cy="128" r="10" fill="#E4ECF3" stroke="#245682" stroke-width="1.4"/>
+  <text x="430" y="176" text-anchor="middle" font-size="9" fill="#1C2329">PLATEN</text>
+  <text x="430" y="190" text-anchor="middle" font-size="8" fill="#4B5560">RUBBER DRUM</text>
+  <path d="M336 104 H392" fill="none" stroke="#D97706" stroke-width="1.6" marker-end="url(#fg52-amber)"/>
+
+  <rect x="500" y="104" width="88" height="44" fill="#FFFFFF" stroke="#1C2329" stroke-width="1.5"/>
+  <text x="544" y="122" text-anchor="middle" font-size="9" fill="#1C2329">CARRIAGE</text>
+  <text x="544" y="136" text-anchor="middle" font-size="8" fill="#4B5560">ESCAPEMENT</text>
+  <path d="M464 128 H500" fill="none" stroke="#245682" stroke-width="1.6" marker-end="url(#fg52-steel)"/>
+
+  <rect x="500" y="164" width="88" height="36" fill="#E4ECF3" stroke="#245682" stroke-width="1.4"/>
+  <text x="544" y="180" text-anchor="middle" font-size="8" fill="#245682">MAINSPRING</text>
+  <text x="544" y="192" text-anchor="middle" font-size="8" fill="#1C2329">DRUM</text>
+  <path d="M500 182 H468" fill="none" stroke="#245682" stroke-width="1.5"/>
+  <path d="M468 182 V162" fill="none" stroke="#245682" stroke-width="1.5" marker-end="url(#fg52-steel)"/>
+  <text x="392" y="214" font-size="8" fill="#245682">DRAWBAND</text>
+
+  <text x="36" y="292" font-size="9" fill="#1C2329">DRAWBAND TIES THE SPRING DRUM TO THE CARRIAGE. A SLACK BAND IS A CARRIAGE THAT WILL NOT RETURN.</text>
+  <text x="36" y="306" font-size="9" fill="#D97706">NEVER WD-40 OR GUMMY OIL IN THE SEGMENT. MINERAL SPIRITS ON STICKY TYPEBARS, THEN DRY.</text>
+
+  <rect x="16" y="324" width="688" height="240" fill="#FFFFFF" stroke="#1C2329" stroke-width="1.4"/>
+  <rect x="16" y="324" width="688" height="22" fill="#245682"/>
+  <text x="28" y="339" font-size="11" fill="#FFFFFF">CLOCK · ANCHOR ESCAPEMENT, PENDULUM, AND BEAT</text>
+
+  <circle cx="118" cy="430" r="40" fill="#FFFFFF" stroke="#1C2329" stroke-width="1.8"/>
+  <g stroke="#1C2329" stroke-width="1.4">
+    <path d="M118 390 V402"/>
+    <path d="M118 458 V470"/>
+    <path d="M78 430 H90"/>
+    <path d="M146 430 H158"/>
+    <path d="M90 402 L98 410"/>
+    <path d="M138 450 L146 458"/>
+    <path d="M90 458 L98 450"/>
+    <path d="M138 402 L146 410"/>
+  </g>
+  <circle cx="118" cy="430" r="8" fill="#E4ECF3" stroke="#245682" stroke-width="1.3"/>
+  <text x="118" y="486" text-anchor="middle" font-size="9" fill="#1C2329">ESCAPE WHEEL</text>
+
+  <path d="M88 372 L118 392 L148 372" fill="none" stroke="#D97706" stroke-width="2.4"/>
+  <path d="M88 372 L78 384" fill="none" stroke="#D97706" stroke-width="2.4"/>
+  <path d="M148 372 L158 384" fill="none" stroke="#D97706" stroke-width="2.4"/>
+  <text x="118" y="364" text-anchor="middle" font-size="9" fill="#D97706">ANCHOR / PALLETS</text>
+
+  <path d="M196 368 V500" fill="none" stroke="#245682" stroke-width="2"/>
+  <circle cx="196" cy="516" r="14" fill="#FFFFFF" stroke="#245682" stroke-width="1.8"/>
+  <text x="216" y="520" font-size="8" fill="#245682">BOB</text>
+  <path d="M196 470 H236" fill="none" stroke="#1C2329" stroke-width="1.2" marker-end="url(#fg52-arrow)"/>
+  <text x="240" y="474" font-size="8" fill="#1C2329">SWING</text>
+  <text x="196" y="360" text-anchor="middle" font-size="8" fill="#245682">PENDULUM</text>
+  <path d="M148 396 H196" fill="none" stroke="#D97706" stroke-width="1.4"/>
+  <text x="152" y="412" font-size="8" fill="#D97706">CRUTCH</text>
+
+  <rect x="280" y="360" width="400" height="184" fill="#FFFFFF" stroke="#1C2329" stroke-width="1.2"/>
+  <text x="296" y="382" font-size="11" fill="#245682">RATE AND BEAT</text>
+  <text x="296" y="404" font-size="10" fill="#1C2329">SHORTER PENDULUM: FASTER. RAISE THE BOB.</text>
+  <text x="296" y="422" font-size="10" fill="#1C2329">LONGER PENDULUM: SLOWER. LOWER THE BOB.</text>
+  <text x="296" y="444" font-size="10" fill="#1C2329">IN BEAT: TICK AND TOCK ARE EVENLY SPACED.</text>
+  <text x="296" y="462" font-size="10" fill="#1C2329">OUT OF BEAT: TICK-tock ... TICK-tock.</text>
+  <text x="296" y="484" font-size="10" fill="#D97706">LEVEL THE CASE, THEN NUDGE THE CRUTCH</text>
+  <text x="296" y="500" font-size="10" fill="#D97706">OR THE MOVEMENT UNTIL THE BEAT IS EVEN.</text>
+  <text x="296" y="522" font-size="10" fill="#1C2329">LET THE MAINSPRING DOWN BEFORE YOU OPEN A BARREL.</text>
+  <text x="296" y="538" font-size="10" fill="#4B5560">CLOCK OIL ON PIVOTS. HOUSEHOLD OIL GUMS A MOVEMENT.</text>
+</svg>
