@@ -1,0 +1,94 @@
+<svg viewBox="0 0 720 548" xmlns="http://www.w3.org/2000/svg" font-family="IBM Plex Mono, monospace">
+  <title>Elevated cistern, solar DC pump, pressure tank, and check valve with head-pressure callouts</title>
+  <defs>
+    <marker id="fg33-arrow" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse">
+      <path d="M0 0 L10 5 L0 10 z" fill="#245682"/>
+    </marker>
+    <marker id="fg33-dim" viewBox="0 0 10 10" refX="5" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse">
+      <path d="M0 0 L10 5 L0 10 z" fill="#245682"/>
+    </marker>
+    <pattern id="fg33-water" width="6" height="6" patternUnits="userSpaceOnUse" patternTransform="rotate(45)">
+      <line x1="0" y1="0" x2="0" y2="6" stroke="#245682" stroke-width="1" opacity="0.45"/>
+    </pattern>
+    <pattern id="fg33-pv" width="10" height="8" patternUnits="userSpaceOnUse">
+      <path d="M0 0 H10 V8 H0 Z" fill="none" stroke="#245682" stroke-width="0.7"/>
+    </pattern>
+  </defs>
+
+  <rect x="548" y="12" width="156" height="46" fill="#FFFFFF" stroke="#1C2329" stroke-width="1.5"/>
+  <path d="M548 34 H704 M636 34 V58" stroke="#1C2329" stroke-width="1"/>
+  <text x="558" y="28" font-size="11" fill="#1C2329">MB · WATER</text>
+  <text x="558" y="50" font-size="10" fill="#4B5560">SCALE NTS</text>
+  <text x="646" y="50" font-size="10" fill="#4B5560">REV A</text>
+  <text x="16" y="28" font-size="12" fill="#245682">FIG. 1 · HEAD, PUMP, TANK, CHECK</text>
+
+  <path d="M36 86 H200" fill="none" stroke="#245682" stroke-width="1.2" marker-start="url(#fg33-dim)" marker-end="url(#fg33-dim)"/>
+  <rect x="78" y="78" width="76" height="14" fill="#FBFCFB"/>
+  <text x="116" y="89" text-anchor="middle" font-size="10" fill="#245682">20 FT HEAD</text>
+
+  <rect x="48" y="96" width="140" height="88" fill="#FFFFFF" stroke="#1C2329" stroke-width="1.8"/>
+  <rect x="52" y="118" width="132" height="62" fill="url(#fg33-water)"/>
+  <path d="M52 118 H184" stroke="#245682" stroke-width="1.4"/>
+  <text x="118" y="112" text-anchor="middle" font-size="10" fill="#1C2329">CISTERN</text>
+  <text x="118" y="154" text-anchor="middle" font-size="10" fill="#1C2329">NON-POTABLE</text>
+  <rect x="168" y="100" width="14" height="12" fill="#FFFFFF" stroke="#1C2329" stroke-width="1.2"/>
+
+  <path d="M188 168 H248 V248" fill="none" stroke="#1C2329" stroke-width="6"/>
+  <path d="M188 168 H248 V248" fill="none" stroke="#245682" stroke-width="1.6"/>
+  <path d="M248 220 V248" fill="none" stroke="#245682" stroke-width="1.6" marker-end="url(#fg33-arrow)"/>
+
+  <path d="M28 184 V400" fill="none" stroke="#245682" stroke-width="1.2" marker-start="url(#fg33-dim)" marker-end="url(#fg33-dim)"/>
+  <text x="34" y="292" font-size="10" fill="#245682">20 FT</text>
+  <text x="34" y="306" font-size="10" fill="#245682">~8.7 PSI</text>
+
+  <rect x="214" y="248" width="70" height="36" fill="#FFFFFF" stroke="#1C2329" stroke-width="1.6"/>
+  <circle cx="249" cy="266" r="10" fill="#E4ECF3" stroke="#245682" stroke-width="1.3"/>
+  <text x="249" y="300" text-anchor="middle" font-size="10" fill="#1C2329">DC PUMP</text>
+
+  <rect x="300" y="96" width="88" height="48" fill="url(#fg33-pv)" stroke="#1C2329" stroke-width="1.5"/>
+  <text x="344" y="124" text-anchor="middle" font-size="10" fill="#245682">PV</text>
+  <path d="M344 144 V168 H249 V248" fill="none" stroke="#D97706" stroke-width="1.6"/>
+  <text x="352" y="162" font-size="10" fill="#D97706">12/24 V</text>
+
+  <path d="M284 266 H360" fill="none" stroke="#1C2329" stroke-width="6"/>
+  <path d="M284 266 H352" fill="none" stroke="#245682" stroke-width="1.6" marker-end="url(#fg33-arrow)"/>
+
+  <polygon points="360,254 384,266 360,278" fill="#FEF3E0" stroke="#1C2329" stroke-width="1.4"/>
+  <path d="M384 254 V278" stroke="#1C2329" stroke-width="1.6"/>
+  <text x="372" y="298" text-anchor="middle" font-size="10" fill="#D97706">CHECK</text>
+
+  <path d="M384 266 H430" fill="none" stroke="#1C2329" stroke-width="6"/>
+  <path d="M384 266 H422" fill="none" stroke="#245682" stroke-width="1.6"/>
+
+  <rect x="430" y="214" width="72" height="104" rx="8" fill="#FFFFFF" stroke="#1C2329" stroke-width="1.8"/>
+  <rect x="438" y="268" width="56" height="42" fill="url(#fg33-water)"/>
+  <path d="M438 268 H494" stroke="#245682" stroke-width="1.3"/>
+  <ellipse cx="466" cy="246" rx="22" ry="14" fill="#E4ECF3" stroke="#245682" stroke-width="1.2"/>
+  <text x="466" y="250" text-anchor="middle" font-size="9" fill="#245682">AIR</text>
+  <text x="466" y="336" text-anchor="middle" font-size="10" fill="#1C2329">PRESSURE TANK</text>
+
+  <path d="M502 266 H560" fill="none" stroke="#1C2329" stroke-width="6"/>
+  <path d="M502 266 H552" fill="none" stroke="#245682" stroke-width="1.6" marker-end="url(#fg33-arrow)"/>
+  <rect x="560" y="248" width="28" height="36" fill="#FFFFFF" stroke="#1C2329" stroke-width="1.5"/>
+  <path d="M574 248 V236 H610" fill="none" stroke="#1C2329" stroke-width="1.6"/>
+  <circle cx="618" cy="236" r="8" fill="#FFFFFF" stroke="#1C2329" stroke-width="1.4"/>
+  <text x="628" y="240" font-size="10" fill="#1C2329">TAP</text>
+  <text x="560" y="300" font-size="10" fill="#4B5560">HOUSE</text>
+
+  <rect x="48" y="348" width="300" height="88" fill="#FFFFFF" stroke="#1C2329" stroke-width="1.4"/>
+  <text x="60" y="370" font-size="11" fill="#245682">HEAD MATH</text>
+  <text x="60" y="390" font-size="11" fill="#1C2329">1 FT OF WATER  ≈  0.433 PSI</text>
+  <text x="60" y="408" font-size="11" fill="#1C2329">10 FT  ≈  4.3 PSI    20 FT  ≈  8.7 PSI</text>
+  <text x="60" y="426" font-size="11" fill="#4B5560">A SHOWER WANTS MORE THAN A PORCH TANK.</text>
+
+  <rect x="360" y="348" width="332" height="88" fill="#FFFFFF" stroke="#1C2329" stroke-width="1.4"/>
+  <text x="372" y="370" font-size="11" fill="#245682">SUCTION LIMIT</text>
+  <text x="372" y="390" font-size="11" fill="#1C2329">PITCHER PUMP: ABOUT 25 FT AT SEA LEVEL</text>
+  <text x="372" y="408" font-size="11" fill="#1C2329">DEEPER WATER: CYLINDER DOWN IN THE WELL</text>
+  <text x="372" y="426" font-size="11" fill="#D97706">FOOT VALVE HOLDS PRIME. DRAIN BEFORE A FREEZE.</text>
+
+  <rect x="16" y="452" width="688" height="80" fill="#FFFFFF" stroke="#1C2329" stroke-width="1.4"/>
+  <path d="M16 492 H704" stroke="#1C2329" stroke-width="1"/>
+  <text x="28" y="476" font-size="12" fill="#1C2329">GRAVITY GIVES PRESSURE ONLY FROM HEIGHT. A PUMP MAKES THE REST, THEN THE TANK STORES IT.</text>
+  <text x="28" y="516" font-size="12" fill="#245682">CHECK VALVE STOPS BACKFLOW. TREAT A DRINKING GALLON ON FG-01. CATCHMENT IS FG-07.</text>
+</svg>

@@ -1,0 +1,81 @@
+<svg viewBox="0 0 720 548" xmlns="http://www.w3.org/2000/svg" font-family="IBM Plex Mono, monospace">
+  <title>Clean emergency delivery checklist, newborn warmth, and cord-tie spacing</title>
+  <defs>
+    <marker id="fg36-dim" viewBox="0 0 10 10" refX="5" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse">
+      <path d="M0 0 L10 5 L0 10 z" fill="#245682"/>
+    </marker>
+  </defs>
+
+  <rect x="548" y="12" width="156" height="46" fill="#FFFFFF" stroke="#1C2329" stroke-width="1.5"/>
+  <path d="M548 34 H704 M636 34 V58" stroke="#1C2329" stroke-width="1"/>
+  <text x="558" y="28" font-size="11" fill="#1C2329">MB · BIRTH</text>
+  <text x="558" y="50" font-size="10" fill="#4B5560">EDUCATIONAL</text>
+  <text x="646" y="50" font-size="10" fill="#4B5560">REV A</text>
+  <text x="16" y="28" font-size="12" fill="#245682">FIG. 1 · SUPPORT, WARMTH, CORD</text>
+
+  <rect x="16" y="64" width="340" height="248" fill="#FFFFFF" stroke="#1C2329" stroke-width="1.4"/>
+  <rect x="16" y="64" width="340" height="22" fill="#245682"/>
+  <text x="28" y="79" font-size="11" fill="#FFFFFF">DELIVERY · SUPPORT, DO NOT PULL</text>
+
+  <ellipse cx="92" cy="176" rx="46" ry="62" fill="#F2C58A" stroke="#1C2329" stroke-width="1.6"/>
+  <circle cx="92" cy="132" r="18" fill="#F2C58A" stroke="#1C2329" stroke-width="1.5"/>
+  <path d="M56 176 C50 206 66 230 92 238 C118 230 134 206 128 176" fill="#F2C58A" stroke="#1C2329" stroke-width="1.4"/>
+  <path d="M62 168 C48 152 54 132 70 126" fill="none" stroke="#245682" stroke-width="2"/>
+  <path d="M122 168 C136 152 130 132 114 126" fill="none" stroke="#245682" stroke-width="2"/>
+  <text x="92" y="262" text-anchor="middle" font-size="10" fill="#245682">SUPPORT</text>
+  <text x="92" y="278" text-anchor="middle" font-size="10" fill="#D97706">DO NOT PULL</text>
+
+  <text x="156" y="112" font-size="10" fill="#1C2329">1 CLEAN HANDS</text>
+  <text x="156" y="132" font-size="10" fill="#1C2329">2 SUPPORT THE HEAD</text>
+  <text x="156" y="152" font-size="10" fill="#1C2329">3 FEEL FOR CORD</text>
+  <text x="156" y="172" font-size="10" fill="#1C2329">4 WIPE MOUTH, NOSE</text>
+  <text x="156" y="192" font-size="10" fill="#1C2329">5 SKIN TO SKIN. HAT.</text>
+  <text x="156" y="212" font-size="10" fill="#1C2329">6 CORD WAITS</text>
+  <text x="156" y="232" font-size="10" fill="#1C2329">7 PLACENTA: NO TUG</text>
+  <text x="156" y="260" font-size="10" fill="#D97706">BREECH OR HEAVY BLEED:</text>
+  <text x="156" y="276" font-size="10" fill="#D97706">CALL 911. DO NOT PULL.</text>
+  <text x="156" y="296" font-size="10" fill="#4B5560">CALL EMS IF PHONE WORKS.</text>
+
+  <rect x="368" y="64" width="336" height="248" fill="#FFFFFF" stroke="#1C2329" stroke-width="1.4"/>
+  <rect x="368" y="64" width="336" height="22" fill="#245682"/>
+  <text x="380" y="79" font-size="11" fill="#FFFFFF">NEWBORN · WARMTH FIRST</text>
+
+  <rect x="392" y="104" width="288" height="88" fill="#FEF3E0" stroke="#D97706" stroke-width="1.4"/>
+  <text x="536" y="128" text-anchor="middle" font-size="12" fill="#1C2329">SKIN TO SKIN</text>
+  <text x="536" y="148" text-anchor="middle" font-size="10" fill="#1C2329">DRY THE BABY. COVER BOTH.</text>
+  <text x="536" y="166" text-anchor="middle" font-size="10" fill="#1C2329">HAT ON. CHEST TO CHEST.</text>
+  <text x="536" y="184" text-anchor="middle" font-size="10" fill="#D97706">COLD IS THE FIRST RISK.</text>
+
+  <text x="392" y="216" font-size="10" fill="#1C2329">WIPE FACE. BULB: MOUTH, THEN NOSE.</text>
+  <text x="392" y="234" font-size="10" fill="#1C2329">A CRY IS GOOD. LIMP AND SILENT IS NOT.</text>
+  <text x="392" y="252" font-size="10" fill="#1C2329">NO CLEAN TIES? LEAVE CORD INTACT</text>
+  <text x="392" y="268" font-size="10" fill="#1C2329">UNTIL HELP. DO NOT CUT ON A HUNCH.</text>
+  <text x="392" y="290" font-size="10" fill="#245682">WARMTH BEATS A FANCY KNOT.</text>
+
+  <rect x="16" y="324" width="688" height="148" fill="#FFFFFF" stroke="#1C2329" stroke-width="1.4"/>
+  <rect x="16" y="324" width="688" height="22" fill="#245682"/>
+  <text x="28" y="339" font-size="11" fill="#FFFFFF">CORD TIES · AFTER THE PULSE STOPS</text>
+
+  <circle cx="72" cy="400" r="26" fill="#F2C58A" stroke="#1C2329" stroke-width="1.5"/>
+  <text x="72" y="404" text-anchor="middle" font-size="9" fill="#1C2329">BABY</text>
+
+  <path d="M98 400 H268" stroke="#D97706" stroke-width="6"/>
+  <rect x="150" y="388" width="10" height="24" fill="#1C2329"/>
+  <rect x="214" y="388" width="10" height="24" fill="#1C2329"/>
+
+  <path d="M98 430 H150" fill="none" stroke="#245682" stroke-width="1.2" marker-start="url(#fg36-dim)" marker-end="url(#fg36-dim)"/>
+  <text x="124" y="448" text-anchor="middle" font-size="10" fill="#245682">2–3 IN</text>
+  <path d="M160 430 H214" fill="none" stroke="#245682" stroke-width="1.2" marker-start="url(#fg36-dim)" marker-end="url(#fg36-dim)"/>
+  <text x="187" y="448" text-anchor="middle" font-size="10" fill="#245682">~2 IN</text>
+
+  <text x="292" y="372" font-size="10" fill="#1C2329">WAIT UNTIL PULSING STOPS, UNLESS THE</text>
+  <text x="292" y="388" font-size="10" fill="#1C2329">BABY NEEDS HELP BREATHING NOW.</text>
+  <text x="292" y="408" font-size="10" fill="#1C2329">TWO TIES. CUT BETWEEN THEM WITH</text>
+  <text x="292" y="424" font-size="10" fill="#1C2329">A CLEAN BLADE. TIES MUST NOT SLIP.</text>
+  <text x="292" y="444" font-size="10" fill="#D97706">NEVER PULL THE CORD FOR THE PLACENTA.</text>
+  <text x="292" y="460" font-size="10" fill="#4B5560">SHOESTRING IS LAST RESORT. BOIL FIRST.</text>
+
+  <rect x="16" y="484" width="688" height="48" fill="#FFFFFF" stroke="#1C2329" stroke-width="1.4"/>
+  <text x="28" y="504" font-size="12" fill="#1C2329">SUPPORT THE HEAD. WARM THE BABY. LEAVE THE PLACENTA UNTIL IT COMES.</text>
+  <text x="28" y="522" font-size="12" fill="#245682">THIS SHEET IS A BRIDGE UNTIL EMS ARRIVES. IT IS NOT A HOME-BIRTH COURSE.</text>
+</svg>

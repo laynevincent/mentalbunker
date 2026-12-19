@@ -125,36 +125,6 @@
     "guideId": "FG-21",
     "title": "DIY Solar & Off-Grid Battery Banks"
   },
-  "v-01-declaration-and-constitution.pdf": {
-    "bytes": 104556,
-    "pages": 24,
-    "guideId": "V-01",
-    "title": "The Declaration of Independence & U.S. Constitution"
-  },
-  "v-02-usda-home-canning-guide.pdf": {
-    "bytes": 62342,
-    "pages": 7,
-    "guideId": "V-02",
-    "title": "USDA Complete Guide to Home Canning"
-  },
-  "v-03-us-army-survival-manual-fm-21-76.pdf": {
-    "bytes": 57043,
-    "pages": 6,
-    "guideId": "V-03",
-    "title": "U.S. Army Survival Manual (FM 21-76)"
-  },
-  "v-04-us-army-first-aid-fm-4-25-11.pdf": {
-    "bytes": 55180,
-    "pages": 6,
-    "guideId": "V-04",
-    "title": "U.S. Army First Aid (FM 4-25.11)"
-  },
-  "v-05-the-art-of-war-sun-tzu.pdf": {
-    "bytes": 101164,
-    "pages": 22,
-    "guideId": "V-05",
-    "title": "The Art of War"
-  },
   "fg-22-ham-radio-gmrs-and-off-grid-messaging.pdf": {
     "bytes": 61675,
     "pages": 7,
@@ -214,5 +184,65 @@
     "pages": 5,
     "guideId": "FG-31",
     "title": "Practical Foraging and Poisonous Look-Alikes"
+  },
+  "fg-32-perennial-food-crops-orchards-and-backyard-beekeeping.pdf": {
+    "bytes": 65374,
+    "pages": 7,
+    "guideId": "FG-32",
+    "title": "Perennial Food Crops, Orchards & Backyard Beekeeping"
+  },
+  "fg-33-water-pumps-cistern-plumbing-and-gravity-systems.pdf": {
+    "bytes": 62689,
+    "pages": 6,
+    "guideId": "FG-33",
+    "title": "Water Pumps, Cistern Plumbing & Gravity-Fed Systems"
+  },
+  "fg-34-heat-illness-hypothermia-and-environmental-emergencies.pdf": {
+    "bytes": 57515,
+    "pages": 5,
+    "guideId": "FG-34",
+    "title": "Heat Illness, Hypothermia & Environmental Emergencies"
+  },
+  "fg-35-waterborne-illness-quarantine-and-home-nursing.pdf": {
+    "bytes": 59875,
+    "pages": 6,
+    "guideId": "FG-35",
+    "title": "Waterborne Illness, Quarantine & Home Nursing"
+  },
+  "fg-36-emergency-childbirth-and-infant-elder-care.pdf": {
+    "bytes": 59199,
+    "pages": 6,
+    "guideId": "FG-36",
+    "title": "Emergency Childbirth & Infant/Elder Care Basics"
+  },
+  "v-01-declaration-and-constitution.pdf": {
+    "bytes": 104556,
+    "pages": 24,
+    "guideId": "V-01",
+    "title": "The Declaration of Independence & U.S. Constitution"
+  },
+  "v-02-usda-home-canning-guide.pdf": {
+    "bytes": 62342,
+    "pages": 7,
+    "guideId": "V-02",
+    "title": "USDA Complete Guide to Home Canning"
+  },
+  "v-03-us-army-survival-manual-fm-21-76.pdf": {
+    "bytes": 57043,
+    "pages": 6,
+    "guideId": "V-03",
+    "title": "U.S. Army Survival Manual (FM 21-76)"
+  },
+  "v-04-us-army-first-aid-fm-4-25-11.pdf": {
+    "bytes": 55180,
+    "pages": 6,
+    "guideId": "V-04",
+    "title": "U.S. Army First Aid (FM 4-25.11)"
+  },
+  "v-05-the-art-of-war-sun-tzu.pdf": {
+    "bytes": 101164,
+    "pages": 22,
+    "guideId": "V-05",
+    "title": "The Art of War"
   }
 }
