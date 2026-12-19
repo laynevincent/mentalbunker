@@ -1,0 +1,83 @@
+<svg viewBox="0 0 720 540" xmlns="http://www.w3.org/2000/svg" font-family="IBM Plex Mono, monospace">
+  <title>Dutch oven coal placement for baking, and a rocket-stove L-chamber with haybox finish</title>
+  <defs>
+    <marker id="fg30-arrow" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse">
+      <path d="M0 0 L10 5 L0 10 z" fill="#1C2329"/>
+    </marker>
+    <marker id="fg30-steel" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse">
+      <path d="M0 0 L10 5 L0 10 z" fill="#245682"/>
+    </marker>
+    <marker id="fg30-amber" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse">
+      <path d="M0 0 L10 5 L0 10 z" fill="#D97706"/>
+    </marker>
+  </defs>
+
+  <rect x="548" y="12" width="156" height="46" fill="#FFFFFF" stroke="#1C2329" stroke-width="1.5"/>
+  <path d="M548 34 H704 M636 34 V58" stroke="#1C2329" stroke-width="1"/>
+  <text x="558" y="28" font-size="11" fill="#1C2329">MB · STAPLES</text>
+  <text x="558" y="50" font-size="10" fill="#4B5560">SCALE NTS</text>
+  <text x="646" y="50" font-size="10" fill="#4B5560">REV A</text>
+  <text x="16" y="28" font-size="12" fill="#245682">FIG. 1 · COALS, DRAFT, AND A HAYBOX</text>
+
+  <rect x="16" y="64" width="340" height="456" fill="#FFFFFF" stroke="#1C2329" stroke-width="1.4"/>
+  <rect x="16" y="64" width="340" height="22" fill="#245682"/>
+  <text x="28" y="79" font-size="11" fill="#FFFFFF">DUTCH OVEN · BAKE NEAR 350°F</text>
+
+  <ellipse cx="186" cy="168" rx="92" ry="22" fill="#FEF3E0" stroke="#D97706" stroke-width="1.6"/>
+  <text x="186" y="172" text-anchor="middle" font-size="10" fill="#D97706">LID RING · MORE COALS</text>
+  <rect x="108" y="176" width="156" height="70" fill="#FFFFFF" stroke="#1C2329" stroke-width="2"/>
+  <ellipse cx="186" cy="246" rx="78" ry="16" fill="#FFFFFF" stroke="#1C2329" stroke-width="1.6"/>
+  <text x="186" y="250" text-anchor="middle" font-size="10" fill="#1C2329">FOOD</text>
+  <ellipse cx="186" cy="286" rx="92" ry="18" fill="#E4ECF3" stroke="#245682" stroke-width="1.6"/>
+  <text x="186" y="290" text-anchor="middle" font-size="10" fill="#245682">BOTTOM · FEWER COALS</text>
+
+  <text x="36" y="328" font-size="10" fill="#1C2329">STARTING PATTERN, 12 IN OVEN:</text>
+  <text x="36" y="346" font-size="10" fill="#D97706">ABOUT 16–18 ON THE LID</text>
+  <text x="36" y="362" font-size="10" fill="#245682">ABOUT 8–9 UNDER THE POT</text>
+  <text x="36" y="382" font-size="10" fill="#4B5560">WIND, COAL SIZE, AND THE BRAND ALL VOTE.</text>
+  <text x="36" y="398" font-size="10" fill="#4B5560">ROTATE LID AND POT A QUARTER TURN.</text>
+  <text x="36" y="418" font-size="10" fill="#1C2329">FRYING AND BOILING: MORE HEAT BELOW.</text>
+  <text x="36" y="434" font-size="10" fill="#1C2329">BAKING: MORE HEAT ON THE LID.</text>
+  <text x="36" y="458" font-size="10" fill="#D97706">LIFT THE LID AWAY FROM YOUR FACE.</text>
+  <text x="36" y="478" font-size="10" fill="#4B5560">COALS GO IN A METAL CAN WHEN DONE.</text>
+  <text x="36" y="498" font-size="10" fill="#4B5560">THIS IS OUTDOOR COOKING. FG-03.</text>
+
+  <rect x="368" y="64" width="336" height="250" fill="#FFFFFF" stroke="#1C2329" stroke-width="1.4"/>
+  <rect x="368" y="64" width="336" height="22" fill="#245682"/>
+  <text x="380" y="79" font-size="11" fill="#FFFFFF">ROCKET STOVE · L-CHAMBER</text>
+
+  <rect x="400" y="168" width="70" height="28" fill="#FFFFFF" stroke="#1C2329" stroke-width="1.6"/>
+  <text x="435" y="186" text-anchor="middle" font-size="9" fill="#1C2329">FEED</text>
+  <rect x="470" y="148" width="36" height="70" fill="#FEF3E0" stroke="#D97706" stroke-width="1.8"/>
+  <text x="488" y="186" text-anchor="middle" font-size="8" fill="#D97706">BURN</text>
+  <rect x="506" y="108" width="28" height="110" fill="#E4ECF3" stroke="#245682" stroke-width="1.8"/>
+  <path d="M520 108 V96" fill="none" stroke="#245682" stroke-width="1.8" marker-end="url(#fg30-steel)"/>
+  <text x="538" y="104" font-size="9" fill="#245682">CHIMNEY</text>
+  <rect x="492" y="92" width="56" height="12" fill="#1C2329"/>
+  <text x="548" y="128" font-size="9" fill="#1C2329">POT</text>
+  <path d="M400 182 H388" fill="none" stroke="#245682" stroke-width="1.6" marker-end="url(#fg30-steel)"/>
+  <text x="380" y="206" font-size="9" fill="#245682">AIR IN</text>
+  <path d="M488 168 V140 H520" fill="none" stroke="#D97706" stroke-width="1.4" marker-end="url(#fg30-amber)"/>
+
+  <text x="380" y="236" font-size="10" fill="#1C2329">SMALL STICKS. INSULATED ELBOW.</text>
+  <text x="380" y="252" font-size="10" fill="#1C2329">HOT CHIMNEY PULLS THE DRAFT.</text>
+  <text x="380" y="268" font-size="10" fill="#1C2329">OUTDOORS. STABLE. WATCH IT.</text>
+  <text x="380" y="288" font-size="10" fill="#4B5560">A ROCKET IS NOT AN INDOOR HEATER.</text>
+
+  <rect x="368" y="326" width="336" height="194" fill="#FFFFFF" stroke="#1C2329" stroke-width="1.4"/>
+  <rect x="368" y="326" width="336" height="22" fill="#245682"/>
+  <text x="380" y="341" font-size="11" fill="#FFFFFF">HAYBOX · BOIL, THEN COAST</text>
+
+  <rect x="400" y="364" width="88" height="70" fill="#FFFFFF" stroke="#1C2329" stroke-width="1.6"/>
+  <rect x="412" y="376" width="64" height="46" fill="#E4ECF3" stroke="#245682" stroke-width="1.2"/>
+  <text x="444" y="404" text-anchor="middle" font-size="9" fill="#245682">POT</text>
+  <text x="444" y="450" text-anchor="middle" font-size="9" fill="#4B5560">BLANKETS</text>
+
+  <text x="504" y="376" font-size="10" fill="#1C2329">1 BRING TO A BOIL</text>
+  <text x="504" y="394" font-size="10" fill="#1C2329">2 LID ON, TIGHT</text>
+  <text x="504" y="412" font-size="10" fill="#1C2329">3 BURY IN INSULATION</text>
+  <text x="504" y="430" font-size="10" fill="#1C2329">4 WAIT. DO NOT PEEK.</text>
+  <text x="380" y="472" font-size="10" fill="#1C2329">BEANS AND GRAINS FINISH ON STORED HEAT.</text>
+  <text x="380" y="490" font-size="10" fill="#4B5560">SOAK FIRST. FUEL USE DROPS BY HALF OR MORE.</text>
+  <text x="380" y="508" font-size="10" fill="#D97706">MEAT STILL HAS TO REACH A SAFE TEMPERATURE.</text>
+</svg>

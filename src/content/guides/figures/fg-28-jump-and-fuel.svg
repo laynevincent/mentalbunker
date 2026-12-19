@@ -1,0 +1,99 @@
+<svg viewBox="0 0 720 540" xmlns="http://www.w3.org/2000/svg" font-family="IBM Plex Mono, monospace">
+  <title>Safe jump-start clamp order, tire plug, and stored-fuel rotation</title>
+  <defs>
+    <marker id="fg28-arrow" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse">
+      <path d="M0 0 L10 5 L0 10 z" fill="#1C2329"/>
+    </marker>
+  </defs>
+
+  <rect x="548" y="12" width="156" height="46" fill="#FFFFFF" stroke="#1C2329" stroke-width="1.5"/>
+  <path d="M548 34 H704 M636 34 V58" stroke="#1C2329" stroke-width="1"/>
+  <text x="558" y="28" font-size="11" fill="#1C2329">MB · VEHICLE</text>
+  <text x="558" y="50" font-size="10" fill="#4B5560">SCALE NTS</text>
+  <text x="646" y="50" font-size="10" fill="#4B5560">REV A</text>
+  <text x="16" y="28" font-size="12" fill="#245682">FIG. 1 · JUMP, PLUG, AND ROTATE</text>
+
+  <rect x="16" y="64" width="420" height="268" fill="#FFFFFF" stroke="#1C2329" stroke-width="1.4"/>
+  <rect x="16" y="64" width="420" height="22" fill="#245682"/>
+  <text x="28" y="79" font-size="11" fill="#FFFFFF">JUMP START · RED TO DEAD, BLACK TO GROUND</text>
+
+  <rect x="32" y="98" width="92" height="52" fill="#FEF3E0" stroke="#D97706" stroke-width="1.5"/>
+  <text x="78" y="118" text-anchor="middle" font-size="10" fill="#D97706">1 RED</text>
+  <text x="78" y="134" text-anchor="middle" font-size="9" fill="#1C2329">DEAD +</text>
+
+  <rect x="136" y="98" width="92" height="52" fill="#FEF3E0" stroke="#D97706" stroke-width="1.5"/>
+  <text x="182" y="118" text-anchor="middle" font-size="10" fill="#D97706">2 RED</text>
+  <text x="182" y="134" text-anchor="middle" font-size="9" fill="#1C2329">GOOD +</text>
+
+  <rect x="240" y="98" width="92" height="52" fill="#E4ECF3" stroke="#245682" stroke-width="1.5"/>
+  <text x="286" y="118" text-anchor="middle" font-size="10" fill="#245682">3 BLACK</text>
+  <text x="286" y="134" text-anchor="middle" font-size="9" fill="#1C2329">GOOD −</text>
+
+  <rect x="344" y="98" width="76" height="52" fill="#E4ECF3" stroke="#245682" stroke-width="1.5"/>
+  <text x="382" y="118" text-anchor="middle" font-size="10" fill="#245682">4 BLACK</text>
+  <text x="382" y="134" text-anchor="middle" font-size="9" fill="#1C2329">BARE METAL</text>
+
+  <rect x="32" y="162" width="188" height="70" fill="#FFFFFF" stroke="#1C2329" stroke-width="1.4"/>
+  <text x="126" y="180" text-anchor="middle" font-size="10" fill="#1C2329">DEAD CAR</text>
+  <rect x="48" y="190" width="70" height="28" fill="#FEF3E0" stroke="#D97706" stroke-width="1.4"/>
+  <text x="83" y="208" text-anchor="middle" font-size="12" fill="#D97706">+</text>
+  <rect x="134" y="190" width="70" height="28" fill="#FFFFFF" stroke="#1C2329" stroke-width="1.4"/>
+  <text x="169" y="208" text-anchor="middle" font-size="12" fill="#1C2329">−</text>
+  <text x="126" y="226" text-anchor="middle" font-size="8" fill="#D97706">DO NOT CLAMP −</text>
+
+  <rect x="232" y="162" width="188" height="70" fill="#FFFFFF" stroke="#1C2329" stroke-width="1.4"/>
+  <text x="326" y="180" text-anchor="middle" font-size="10" fill="#1C2329">GOOD CAR</text>
+  <rect x="248" y="190" width="70" height="28" fill="#FEF3E0" stroke="#D97706" stroke-width="1.4"/>
+  <text x="283" y="208" text-anchor="middle" font-size="12" fill="#D97706">+</text>
+  <rect x="334" y="190" width="70" height="28" fill="#E4ECF3" stroke="#245682" stroke-width="1.4"/>
+  <text x="369" y="208" text-anchor="middle" font-size="12" fill="#245682">−</text>
+
+  <text x="32" y="252" font-size="10" fill="#1C2329">5 START GOOD CAR. THEN DEAD CAR.</text>
+  <text x="32" y="268" font-size="10" fill="#1C2329">6 REMOVE IN REVERSE: METAL, GOOD −,</text>
+  <text x="32" y="284" font-size="10" fill="#1C2329">GOOD +, THEN DEAD +.</text>
+  <text x="32" y="308" font-size="10" fill="#D97706">LAST SPARK STAYS OFF THE DEAD BATTERY.</text>
+
+  <rect x="448" y="64" width="256" height="268" fill="#FFFFFF" stroke="#1C2329" stroke-width="1.4"/>
+  <rect x="448" y="64" width="256" height="22" fill="#245682"/>
+  <text x="460" y="79" font-size="11" fill="#FFFFFF">TIRE PLUG · TREAD ONLY</text>
+
+  <circle cx="576" cy="168" r="62" fill="#FFFFFF" stroke="#1C2329" stroke-width="2"/>
+  <circle cx="576" cy="168" r="28" fill="#F2F3EF" stroke="#1C2329" stroke-width="1.4"/>
+  <path d="M528 128 A62 62 0 0 1 624 128" fill="none" stroke="#245682" stroke-width="8"/>
+  <text x="576" y="172" text-anchor="middle" font-size="10" fill="#1C2329">HUB</text>
+  <circle cx="576" cy="112" r="5" fill="#D97706"/>
+  <text x="588" y="104" font-size="9" fill="#D97706">TREAD</text>
+  <text x="460" y="248" font-size="10" fill="#1C2329">REAM. INSERT PLUG. TRIM.</text>
+  <text x="460" y="264" font-size="10" fill="#1C2329">INFLATE TO THE DOOR PLACARD.</text>
+  <text x="460" y="284" font-size="10" fill="#D97706">SIDEWALL DAMAGE = NO PLUG.</text>
+  <text x="460" y="304" font-size="10" fill="#4B5560">A PLUG IS A GET-HOME REPAIR.</text>
+  <text x="460" y="320" font-size="10" fill="#4B5560">REPLACE THE TIRE WHEN YOU CAN.</text>
+
+  <rect x="16" y="344" width="688" height="176" fill="#FFFFFF" stroke="#1C2329" stroke-width="1.4"/>
+  <rect x="16" y="344" width="688" height="22" fill="#245682"/>
+  <text x="28" y="359" font-size="11" fill="#FFFFFF">FUEL · ROTATE, STORE OUTSIDE, NEVER MOUTH-SIPHON</text>
+
+  <rect x="36" y="380" width="150" height="56" fill="#FFFFFF" stroke="#1C2329" stroke-width="1.4"/>
+  <text x="111" y="402" text-anchor="middle" font-size="11" fill="#1C2329">BUY / FILL</text>
+  <text x="111" y="418" text-anchor="middle" font-size="9" fill="#4B5560">DATE THE CAN</text>
+  <path d="M186 408 H214" fill="none" stroke="#1C2329" stroke-width="1.6" marker-end="url(#fg28-arrow)"/>
+
+  <rect x="214" y="380" width="150" height="56" fill="#E4ECF3" stroke="#245682" stroke-width="1.4"/>
+  <text x="289" y="402" text-anchor="middle" font-size="11" fill="#245682">STABILIZE</text>
+  <text x="289" y="418" text-anchor="middle" font-size="9" fill="#1C2329">E0 IF YOU CAN</text>
+  <path d="M364 408 H392" fill="none" stroke="#1C2329" stroke-width="1.6" marker-end="url(#fg28-arrow)"/>
+
+  <rect x="392" y="380" width="150" height="56" fill="#FFFFFF" stroke="#1C2329" stroke-width="1.4"/>
+  <text x="467" y="402" text-anchor="middle" font-size="11" fill="#1C2329">USE OLDEST</text>
+  <text x="467" y="418" text-anchor="middle" font-size="9" fill="#4B5560">THEN REFILL</text>
+  <path d="M542 408 H570" fill="none" stroke="#1C2329" stroke-width="1.6" marker-end="url(#fg28-arrow)"/>
+
+  <rect x="570" y="380" width="114" height="56" fill="#FEF3E0" stroke="#D97706" stroke-width="1.4"/>
+  <text x="627" y="402" text-anchor="middle" font-size="11" fill="#D97706">HALF TANK</text>
+  <text x="627" y="418" text-anchor="middle" font-size="9" fill="#1C2329">STORM SEASON</text>
+
+  <text x="36" y="460" font-size="10" fill="#1C2329">APPROVED CANS, OUTDOORS, AWAY FROM THE HOUSE AND ANY FLAME.</text>
+  <text x="36" y="476" font-size="10" fill="#1C2329">JIGGLER HOSE ONLY. ENGINE OFF. NO SMOKING. NO GLASS JUGS.</text>
+  <text x="36" y="496" font-size="10" fill="#D97706">GASOLINE IN THE MOUTH IS A HOSPITAL TRIP, NOT A SHORTCUT.</text>
+  <text x="36" y="512" font-size="10" fill="#4B5560">TRANSFER FUEL YOU OWN OR HAVE PERMISSION TO MOVE.</text>
+</svg>

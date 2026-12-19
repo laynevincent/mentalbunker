@@ -1,0 +1,89 @@
+<svg viewBox="0 0 720 540" xmlns="http://www.w3.org/2000/svg" font-family="IBM Plex Mono, monospace">
+  <title>Wood-stove draft and clearances, plus fire-extinguisher classes A, B, C, and K</title>
+  <defs>
+    <marker id="fg29-arrow" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse">
+      <path d="M0 0 L10 5 L0 10 z" fill="#1C2329"/>
+    </marker>
+    <marker id="fg29-steel" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse">
+      <path d="M0 0 L10 5 L0 10 z" fill="#245682"/>
+    </marker>
+    <marker id="fg29-amber" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse">
+      <path d="M0 0 L10 5 L0 10 z" fill="#D97706"/>
+    </marker>
+  </defs>
+
+  <rect x="548" y="12" width="156" height="46" fill="#FFFFFF" stroke="#1C2329" stroke-width="1.5"/>
+  <path d="M548 34 H704 M636 34 V58" stroke="#1C2329" stroke-width="1"/>
+  <text x="558" y="28" font-size="11" fill="#1C2329">MB · FIRE</text>
+  <text x="558" y="50" font-size="10" fill="#4B5560">SCALE NTS</text>
+  <text x="646" y="50" font-size="10" fill="#4B5560">REV A</text>
+  <text x="16" y="28" font-size="12" fill="#245682">FIG. 1 · STOVE DRAFT AND EXTINGUISHERS</text>
+
+  <rect x="16" y="64" width="360" height="456" fill="#FFFFFF" stroke="#1C2329" stroke-width="1.4"/>
+  <rect x="16" y="64" width="360" height="22" fill="#245682"/>
+  <text x="28" y="79" font-size="11" fill="#FFFFFF">WOOD STOVE · DRAFT UP, CLEARANCE OUT</text>
+
+  <rect x="168" y="100" width="36" height="70" fill="#FFFFFF" stroke="#1C2329" stroke-width="1.8"/>
+  <path d="M186 100 V86" fill="none" stroke="#245682" stroke-width="2" marker-end="url(#fg29-steel)"/>
+  <text x="196" y="96" font-size="9" fill="#245682">FLUE</text>
+  <rect x="148" y="170" width="76" height="18" fill="#E4ECF3" stroke="#245682" stroke-width="1.4"/>
+  <text x="186" y="183" text-anchor="middle" font-size="8" fill="#245682">DAMPER</text>
+  <rect x="128" y="188" width="116" height="88" fill="#FFFFFF" stroke="#1C2329" stroke-width="2"/>
+  <rect x="148" y="210" width="76" height="44" fill="#FEF3E0" stroke="#D97706" stroke-width="1.4"/>
+  <text x="186" y="236" text-anchor="middle" font-size="10" fill="#D97706">FIREBOX</text>
+  <rect x="108" y="276" width="156" height="14" fill="#1C2329"/>
+  <text x="186" y="308" text-anchor="middle" font-size="9" fill="#1C2329">HEARTH PAD</text>
+
+  <path d="M128 232 H72" fill="none" stroke="#D97706" stroke-width="1.4" marker-end="url(#fg29-amber)"/>
+  <text x="36" y="228" font-size="9" fill="#D97706">36 IN</text>
+  <text x="36" y="242" font-size="8" fill="#4B5560">TYPICAL</text>
+  <path d="M244 232 H300" fill="none" stroke="#D97706" stroke-width="1.4" marker-end="url(#fg29-amber)"/>
+  <text x="304" y="228" font-size="9" fill="#D97706">36 IN</text>
+  <text x="304" y="242" font-size="8" fill="#4B5560">TO BURNABLES</text>
+
+  <path d="M148 250 H108 V268" fill="none" stroke="#245682" stroke-width="1.6" marker-end="url(#fg29-steel)"/>
+  <text x="36" y="268" font-size="9" fill="#245682">AIR IN</text>
+
+  <text x="36" y="332" font-size="10" fill="#1C2329">OPEN THE DAMPER BEFORE YOU LIGHT.</text>
+  <text x="36" y="348" font-size="10" fill="#1C2329">SEASONED HARDWOOD, UNDER 20% MOISTURE.</text>
+  <text x="36" y="364" font-size="10" fill="#1C2329">CREOSOTE IS UNBURNED SMOKE ON A COOL FLUE.</text>
+  <text x="36" y="380" font-size="10" fill="#1C2329">SWEEP WHEN THE GLAZE BUILDS, NOT “SOMEDAY.”</text>
+  <text x="36" y="400" font-size="10" fill="#D97706">THE MANUAL AND THE LISTING WIN.</text>
+  <text x="36" y="416" font-size="10" fill="#4B5560">36 IN IS A COMMON UNPROTECTED CLEARANCE.</text>
+  <text x="36" y="432" font-size="10" fill="#4B5560">A LISTED STOVE MAY ALLOW LESS. READ IT.</text>
+  <text x="36" y="456" font-size="10" fill="#1C2329">SMOKE ALARM. CO ALARM. SCREEN OR DOOR.</text>
+  <text x="36" y="472" font-size="10" fill="#1C2329">ASHES IN A METAL CAN, OUTSIDE, ON DIRT.</text>
+  <text x="36" y="496" font-size="10" fill="#4B5560">A FIREPLACE YOU HAVE NEVER USED IS NOT</text>
+  <text x="36" y="510" font-size="10" fill="#4B5560">A PLACE TO LEARN DRAFT DURING AN OUTAGE.</text>
+
+  <rect x="388" y="64" width="316" height="456" fill="#FFFFFF" stroke="#1C2329" stroke-width="1.4"/>
+  <rect x="388" y="64" width="316" height="22" fill="#245682"/>
+  <text x="400" y="79" font-size="11" fill="#FFFFFF">EXTINGUISHERS · MATCH THE FIRE</text>
+
+  <rect x="404" y="98" width="284" height="52" fill="#FFFFFF" stroke="#1C2329" stroke-width="1.3"/>
+  <text x="416" y="118" font-size="12" fill="#245682">A · ORDINARY</text>
+  <text x="416" y="136" font-size="10" fill="#1C2329">WOOD, PAPER, CLOTH. WATER WORKS.</text>
+
+  <rect x="404" y="158" width="284" height="52" fill="#FEF3E0" stroke="#D97706" stroke-width="1.3"/>
+  <text x="416" y="178" font-size="12" fill="#D97706">B · LIQUIDS</text>
+  <text x="416" y="196" font-size="10" fill="#1C2329">GAS, OIL, GREASE. WATER SPREADS IT.</text>
+
+  <rect x="404" y="218" width="284" height="52" fill="#FEF3E0" stroke="#D97706" stroke-width="1.3"/>
+  <text x="416" y="238" font-size="12" fill="#D97706">C · ELECTRICAL</text>
+  <text x="416" y="256" font-size="10" fill="#1C2329">LIVE GEAR. WATER CONDUCTS. KILL POWER.</text>
+
+  <rect x="404" y="278" width="284" height="52" fill="#FFFFFF" stroke="#1C2329" stroke-width="1.3"/>
+  <text x="416" y="298" font-size="12" fill="#245682">K · COOKING OIL</text>
+  <text x="416" y="316" font-size="10" fill="#1C2329">KITCHEN FAT. A WET LID, THEN K AGENT.</text>
+
+  <rect x="404" y="342" width="284" height="86" fill="#E4ECF3" stroke="#245682" stroke-width="1.4"/>
+  <text x="416" y="362" font-size="11" fill="#245682">PASS</text>
+  <text x="416" y="380" font-size="10" fill="#1C2329">PULL THE PIN</text>
+  <text x="416" y="396" font-size="10" fill="#1C2329">AIM AT THE BASE</text>
+  <text x="416" y="412" font-size="10" fill="#1C2329">SQUEEZE · SWEEP SIDE TO SIDE</text>
+
+  <text x="404" y="452" font-size="10" fill="#1C2329">ABC IS THE HOUSEHOLD DEFAULT.</text>
+  <text x="404" y="468" font-size="10" fill="#1C2329">KEEP ONE IN THE KITCHEN PATH.</text>
+  <text x="404" y="488" font-size="10" fill="#D97706">IF IT IS GROWING, GET OUT AND CALL.</text>
+  <text x="404" y="504" font-size="10" fill="#4B5560">AN EXTINGUISHER IS FOR A SMALL FIRE.</text>
+</svg>

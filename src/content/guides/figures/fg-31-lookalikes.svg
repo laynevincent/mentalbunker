@@ -1,0 +1,82 @@
+<svg viewBox="0 0 720 560" xmlns="http://www.w3.org/2000/svg" font-family="IBM Plex Mono, monospace">
+  <title>Wild onion versus death camas, and Queen Anne's lace versus poison hemlock</title>
+  <defs>
+    <marker id="fg31-arrow" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse">
+      <path d="M0 0 L10 5 L0 10 z" fill="#1C2329"/>
+    </marker>
+  </defs>
+
+  <rect x="548" y="12" width="156" height="46" fill="#FFFFFF" stroke="#1C2329" stroke-width="1.5"/>
+  <path d="M548 34 H704 M636 34 V58" stroke="#1C2329" stroke-width="1"/>
+  <text x="558" y="28" font-size="11" fill="#1C2329">MB · FORAGE</text>
+  <text x="558" y="50" font-size="10" fill="#4B5560">SCALE NTS</text>
+  <text x="646" y="50" font-size="10" fill="#4B5560">REV A</text>
+  <text x="16" y="28" font-size="12" fill="#245682">FIG. 1 · TWO PAIRS THAT KILL THE CARELESS</text>
+
+  <rect x="16" y="64" width="340" height="268" fill="#FFFFFF" stroke="#1C2329" stroke-width="1.4"/>
+  <rect x="16" y="64" width="340" height="22" fill="#245682"/>
+  <text x="28" y="79" font-size="11" fill="#FFFFFF">WILD ONION · NOT DEATH CAMAS</text>
+
+  <rect x="28" y="96" width="152" height="168" fill="#E4ECF3" stroke="#245682" stroke-width="1.5"/>
+  <text x="104" y="114" text-anchor="middle" font-size="11" fill="#245682">WILD ONION</text>
+  <path d="M104 128 V200" stroke="#245682" stroke-width="2"/>
+  <path d="M104 140 C88 150 86 176 104 188" fill="none" stroke="#245682" stroke-width="1.6"/>
+  <path d="M104 140 C120 150 122 176 104 188" fill="none" stroke="#245682" stroke-width="1.6"/>
+  <ellipse cx="104" cy="214" rx="16" ry="12" fill="#FFFFFF" stroke="#245682" stroke-width="1.4"/>
+  <text x="104" y="240" text-anchor="middle" font-size="9" fill="#1C2329">HOLLOW LEAF</text>
+  <text x="104" y="254" text-anchor="middle" font-size="9" fill="#1C2329">ONION SMELL</text>
+
+  <rect x="192" y="96" width="152" height="168" fill="#FEF3E0" stroke="#D97706" stroke-width="1.5"/>
+  <text x="268" y="114" text-anchor="middle" font-size="11" fill="#D97706">DEATH CAMAS</text>
+  <path d="M268 128 V200" stroke="#D97706" stroke-width="2"/>
+  <path d="M252 136 L268 200 L284 136" fill="none" stroke="#D97706" stroke-width="1.6"/>
+  <circle cx="268" cy="214" r="12" fill="#FFFFFF" stroke="#D97706" stroke-width="1.4"/>
+  <text x="268" y="240" text-anchor="middle" font-size="9" fill="#1C2329">NO ONION SMELL</text>
+  <text x="268" y="254" text-anchor="middle" font-size="9" fill="#1C2329">SOLID LEAF</text>
+
+  <text x="28" y="284" font-size="10" fill="#1C2329">CRUSH A LEAF. NO ONION SMELL = LEAVE IT.</text>
+  <text x="28" y="300" font-size="10" fill="#D97706">FLOWERS ALONE ARE NOT ENOUGH.</text>
+  <text x="28" y="316" font-size="10" fill="#4B5560">DIG ONLY WHAT YOU HAVE ALREADY SMELLED.</text>
+
+  <rect x="368" y="64" width="336" height="268" fill="#FFFFFF" stroke="#1C2329" stroke-width="1.4"/>
+  <rect x="368" y="64" width="336" height="22" fill="#245682"/>
+  <text x="380" y="79" font-size="11" fill="#FFFFFF">QUEEN ANNE’S LACE · NOT HEMLOCK</text>
+
+  <rect x="380" y="96" width="152" height="168" fill="#E4ECF3" stroke="#245682" stroke-width="1.5"/>
+  <text x="456" y="114" text-anchor="middle" font-size="11" fill="#245682">WILD CARROT</text>
+  <path d="M456 128 V210" stroke="#245682" stroke-width="2.4"/>
+  <path d="M448 150 H464 M446 166 H466 M448 182 H464" stroke="#245682" stroke-width="1.2"/>
+  <circle cx="456" cy="128" r="14" fill="#FFFFFF" stroke="#245682" stroke-width="1.4"/>
+  <text x="456" y="240" text-anchor="middle" font-size="9" fill="#1C2329">HAIRY STEM</text>
+  <text x="456" y="254" text-anchor="middle" font-size="9" fill="#1C2329">CARROT SMELL</text>
+
+  <rect x="540" y="96" width="152" height="168" fill="#FEF3E0" stroke="#D97706" stroke-width="1.5"/>
+  <text x="616" y="114" text-anchor="middle" font-size="11" fill="#D97706">POISON HEMLOCK</text>
+  <path d="M616 128 V210" stroke="#D97706" stroke-width="2.4"/>
+  <circle cx="608" cy="150" r="3" fill="#D97706"/>
+  <circle cx="624" cy="168" r="3.5" fill="#D97706"/>
+  <circle cx="610" cy="188" r="3" fill="#D97706"/>
+  <circle cx="616" cy="128" r="14" fill="#FFFFFF" stroke="#D97706" stroke-width="1.4"/>
+  <text x="616" y="240" text-anchor="middle" font-size="9" fill="#1C2329">SMOOTH STEM</text>
+  <text x="616" y="254" text-anchor="middle" font-size="9" fill="#1C2329">PURPLE BLOTCHES</text>
+
+  <text x="380" y="284" font-size="10" fill="#1C2329">HAIRS ON THE STEM. CARROT SMELL AT THE ROOT.</text>
+  <text x="380" y="300" font-size="10" fill="#D97706">SMOOTH + PURPLE SPOTS = WALK AWAY.</text>
+  <text x="380" y="316" font-size="10" fill="#4B5560">WATER HEMLOCK LIVES WET AND IS WORSE.</text>
+
+  <rect x="16" y="344" width="688" height="196" fill="#FFFFFF" stroke="#1C2329" stroke-width="1.4"/>
+  <rect x="16" y="344" width="688" height="22" fill="#245682"/>
+  <text x="28" y="359" font-size="11" fill="#FFFFFF">OTHER HARD STOPS</text>
+
+  <text x="28" y="386" font-size="11" fill="#1C2329">CATTAIL VS IRIS</text>
+  <text x="28" y="402" font-size="10" fill="#4B5560">CATTAIL: FLAT LEAVES, BROWN SAUSAGE SPIKE. IRIS: FAN OF SWORDS, SHOWY FLOWER, TOXIC.</text>
+
+  <text x="28" y="426" font-size="11" fill="#1C2329">PINE VS YEW</text>
+  <text x="28" y="442" font-size="10" fill="#4B5560">PINE: NEEDLES IN BUNDLES. YEW: FLAT SINGLE NEEDLES, RED ARILS. YEW IS DEADLY. NO TEA.</text>
+
+  <text x="28" y="466" font-size="11" fill="#1C2329">BERRIES</text>
+  <text x="28" y="482" font-size="10" fill="#4B5560">BLACKBERRY AND MULBERRY ARE AGGREGATE FRUIT. POKEWEED AND NIGHTSHADE ARE NOT A SNACK.</text>
+
+  <text x="28" y="506" font-size="11" fill="#D97706">WILD MUSHROOMS</text>
+  <text x="28" y="522" font-size="10" fill="#1C2329">NEVER EAT ONE UNLESS 100% POSITIVELY IDENTIFIED BY MULTIPLE TRAITS. THIS SHEET IS NOT THAT ID.</text>
+</svg>
