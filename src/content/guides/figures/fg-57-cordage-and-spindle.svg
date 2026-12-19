@@ -1,0 +1,106 @@
+<svg viewBox="0 0 720 580" xmlns="http://www.w3.org/2000/svg" font-family="IBM Plex Mono, monospace">
+  <title>Reverse-wrap two-ply cordage steps, plus a top-whorl drop spindle and the drafting triangle</title>
+  <defs>
+    <marker id="fg57-arrow" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse">
+      <path d="M0 0 L10 5 L0 10 z" fill="#1C2329"/>
+    </marker>
+    <marker id="fg57-steel" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse">
+      <path d="M0 0 L10 5 L0 10 z" fill="#245682"/>
+    </marker>
+    <marker id="fg57-amber" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse">
+      <path d="M0 0 L10 5 L0 10 z" fill="#D97706"/>
+    </marker>
+  </defs>
+
+  <rect x="548" y="12" width="156" height="46" fill="#FFFFFF" stroke="#1C2329" stroke-width="1.5"/>
+  <path d="M548 34 H704 M636 34 V58" fill="none" stroke="#1C2329" stroke-width="1"/>
+  <text x="558" y="28" font-size="11" fill="#1C2329">MB · FIBER</text>
+  <text x="558" y="50" font-size="10" fill="#4B5560">SCALE NTS</text>
+  <text x="646" y="50" font-size="10" fill="#4B5560">REV A</text>
+  <text x="16" y="28" font-size="12" fill="#245682">FIG. 1 · REVERSE-WRAP CORDAGE AND A DROP SPINDLE</text>
+
+  <rect x="16" y="64" width="688" height="248" fill="#FFFFFF" stroke="#1C2329" stroke-width="1.4"/>
+  <rect x="16" y="64" width="688" height="22" fill="#245682"/>
+  <text x="28" y="79" font-size="11" fill="#FFFFFF">REVERSE WRAP · TWIST EACH PLY ONE WAY · WRAP THE PAIR THE OTHER WAY</text>
+
+  <rect x="32" y="100" width="150" height="148" fill="#FFFFFF" stroke="#1C2329" stroke-width="1.2"/>
+  <text x="107" y="118" text-anchor="middle" font-size="9" fill="#245682">1 · TWO SINGLES</text>
+  <path d="M78 132 V220" fill="none" stroke="#245682" stroke-width="2.2"/>
+  <path d="M136 132 V220" fill="none" stroke="#245682" stroke-width="2.2"/>
+  <text x="78" y="236" text-anchor="middle" font-size="8" fill="#1C2329">A</text>
+  <text x="136" y="236" text-anchor="middle" font-size="8" fill="#1C2329">B</text>
+  <text x="107" y="252" text-anchor="middle" font-size="8" fill="#4B5560">EVEN THICKNESS</text>
+
+  <path d="M186 174 H206" fill="none" stroke="#245682" stroke-width="1.5" marker-end="url(#fg57-steel)"/>
+
+  <rect x="210" y="100" width="150" height="148" fill="#FFFFFF" stroke="#1C2329" stroke-width="1.2"/>
+  <text x="285" y="118" text-anchor="middle" font-size="9" fill="#245682">2 · TWIST EACH</text>
+  <path d="M256 132 C248 150 264 168 256 186 C248 204 264 220 256 228" fill="none" stroke="#245682" stroke-width="2.2"/>
+  <path d="M314 132 C306 150 322 168 314 186 C306 204 322 220 314 228" fill="none" stroke="#245682" stroke-width="2.2"/>
+  <text x="285" y="248" text-anchor="middle" font-size="8" fill="#1C2329">SAME DIRECTION</text>
+  <text x="285" y="262" text-anchor="middle" font-size="8" fill="#4B5560">AWAY FROM YOU</text>
+
+  <path d="M364 174 H384" fill="none" stroke="#245682" stroke-width="1.5" marker-end="url(#fg57-steel)"/>
+
+  <rect x="388" y="100" width="150" height="148" fill="#FFFFFF" stroke="#D97706" stroke-width="1.4"/>
+  <text x="463" y="118" text-anchor="middle" font-size="9" fill="#D97706">3 · WRAP OVER</text>
+  <path d="M430 132 V168" fill="none" stroke="#245682" stroke-width="2.2"/>
+  <path d="M496 132 V168" fill="none" stroke="#245682" stroke-width="2.2"/>
+  <path d="M430 168 C430 188 496 188 496 208" fill="none" stroke="#D97706" stroke-width="2.4"/>
+  <path d="M496 168 C496 188 430 188 430 208" fill="none" stroke="#245682" stroke-width="2.4"/>
+  <path d="M430 208 V228" fill="none" stroke="#D97706" stroke-width="2.2"/>
+  <path d="M496 208 V228" fill="none" stroke="#245682" stroke-width="2.2"/>
+  <text x="463" y="248" text-anchor="middle" font-size="8" fill="#1C2329">OPPOSITE TWIST</text>
+  <text x="463" y="262" text-anchor="middle" font-size="8" fill="#4B5560">TOWARD YOU</text>
+
+  <path d="M542 174 H562" fill="none" stroke="#245682" stroke-width="1.5" marker-end="url(#fg57-steel)"/>
+
+  <rect x="566" y="100" width="122" height="148" fill="#FFFFFF" stroke="#1C2329" stroke-width="1.2"/>
+  <text x="627" y="118" text-anchor="middle" font-size="9" fill="#245682">4 · LOCKED</text>
+  <path d="M616 132 C640 148 604 164 628 180 C652 196 604 212 628 232" fill="none" stroke="#1C2329" stroke-width="2.6"/>
+  <path d="M638 132 C614 148 650 164 626 180 C602 196 650 212 626 232" fill="none" stroke="#245682" stroke-width="2.6"/>
+  <text x="627" y="256" text-anchor="middle" font-size="8" fill="#1C2329">TWO-PLY</text>
+  <text x="627" y="270" text-anchor="middle" font-size="8" fill="#4B5560">HOLDS ITSELF</text>
+
+  <text x="28" y="292" font-size="9" fill="#1C2329">FEED NEW FIBER AT THE THIN SPOT. KEEP THE TWO LEGS EVEN. A CORD THAT UNTWISTS IN THE HAND WAS PLIED THE SAME WAY IT WAS SPUN.</text>
+  <text x="28" y="306" font-size="9" fill="#D97706">REVERSE WRAP LOCKS BECAUSE THE PLY TWIST FIGHTS THE SINGLES TWIST.</text>
+
+  <rect x="16" y="324" width="688" height="240" fill="#FFFFFF" stroke="#1C2329" stroke-width="1.4"/>
+  <rect x="16" y="324" width="688" height="22" fill="#245682"/>
+  <text x="28" y="339" font-size="11" fill="#FFFFFF">TOP-WHORL DROP SPINDLE · DRAFT IN THE TRIANGLE · TWIST ENTERS THE THIN ZONE</text>
+
+  <path d="M92 360 V372" fill="none" stroke="#1C2329" stroke-width="1.6"/>
+  <path d="M86 372 H98" fill="none" stroke="#1C2329" stroke-width="1.6"/>
+  <path d="M92 372 V500" fill="none" stroke="#1C2329" stroke-width="2.2"/>
+  <ellipse cx="92" cy="392" rx="28" ry="8" fill="#E4ECF3" stroke="#245682" stroke-width="1.6"/>
+  <circle cx="92" cy="500" r="4" fill="#1C2329"/>
+  <path d="M92 360 C70 348 58 360 70 372" fill="none" stroke="#D97706" stroke-width="1.6"/>
+  <text x="92" y="356" text-anchor="middle" font-size="8" fill="#D97706">HOOK</text>
+  <text x="128" y="396" font-size="8" fill="#245682">WHORL</text>
+  <text x="108" y="450" font-size="8" fill="#1C2329">SHAFT</text>
+  <text x="92" y="522" text-anchor="middle" font-size="8" fill="#4B5560">TIP</text>
+  <text x="92" y="540" text-anchor="middle" font-size="8" fill="#245682">TOP-WHORL</text>
+
+  <path d="M168 430 H196" fill="none" stroke="#245682" stroke-width="1.5" marker-end="url(#fg57-steel)"/>
+
+  <rect x="204" y="360" width="250" height="180" fill="#FFFFFF" stroke="#1C2329" stroke-width="1.2"/>
+  <text x="220" y="380" font-size="10" fill="#245682">DRAFTING TRIANGLE</text>
+  <path d="M248 492 L328 404 L408 492 Z" fill="#FEF3E0" stroke="#D97706" stroke-width="1.5"/>
+  <text x="328" y="456" text-anchor="middle" font-size="8" fill="#D97706">DRAFT ZONE</text>
+  <text x="328" y="472" text-anchor="middle" font-size="8" fill="#1C2329">FIBERS SLIDE</text>
+  <rect x="214" y="500" width="52" height="22" fill="#E4ECF3" stroke="#245682" stroke-width="1.2"/>
+  <text x="240" y="515" text-anchor="middle" font-size="8" fill="#245682">SUPPLY</text>
+  <rect x="392" y="500" width="48" height="22" fill="#FFFFFF" stroke="#1C2329" stroke-width="1.2"/>
+  <text x="416" y="515" text-anchor="middle" font-size="8" fill="#1C2329">YARN</text>
+  <text x="220" y="536" font-size="8" fill="#1C2329">TWIST STOPS AT THE PINCH.</text>
+
+  <rect x="470" y="360" width="216" height="180" fill="#FFFFFF" stroke="#1C2329" stroke-width="1.2"/>
+  <text x="486" y="380" font-size="10" fill="#245682">S AND Z TWIST</text>
+  <path d="M508 396 C496 412 520 428 508 444 C496 460 520 476 508 492" fill="none" stroke="#245682" stroke-width="2.2"/>
+  <text x="532" y="430" font-size="9" fill="#245682">S · SLANTS</text>
+  <text x="532" y="446" font-size="9" fill="#1C2329">LIKE THE S</text>
+  <path d="M508 504 C520 516 496 528 508 540" fill="none" stroke="#D97706" stroke-width="2.2"/>
+  <text x="532" y="516" font-size="9" fill="#D97706">Z · SLANTS</text>
+  <text x="532" y="532" font-size="9" fill="#1C2329">LIKE THE Z</text>
+  <text x="486" y="552" font-size="8" fill="#4B5560">PLY OPPOSITE THE SINGLES.</text>
+</svg>

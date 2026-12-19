@@ -1,0 +1,113 @@
+<svg viewBox="0 0 720 580" xmlns="http://www.w3.org/2000/svg" font-family="IBM Plex Mono, monospace">
+  <title>Punnett squares for an open-pollinated heirloom versus an F1 hybrid, plus a soil food web and nitrogen cycle cross-section</title>
+  <defs>
+    <marker id="fg61-arrow" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse">
+      <path d="M0 0 L10 5 L0 10 z" fill="#1C2329"/>
+    </marker>
+    <marker id="fg61-steel" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse">
+      <path d="M0 0 L10 5 L0 10 z" fill="#245682"/>
+    </marker>
+  </defs>
+
+  <rect x="548" y="12" width="156" height="46" fill="#FFFFFF" stroke="#1C2329" stroke-width="1.5"/>
+  <path d="M548 34 H704 M636 34 V58" fill="none" stroke="#1C2329" stroke-width="1"/>
+  <text x="558" y="28" font-size="11" fill="#1C2329">MB · LIFE</text>
+  <text x="558" y="50" font-size="10" fill="#4B5560">SCALE NTS</text>
+  <text x="646" y="50" font-size="10" fill="#4B5560">REV A</text>
+  <text x="16" y="28" font-size="12" fill="#245682">FIG. 1 · PUNNETT SQUARES AND THE LIVING SOIL</text>
+
+  <rect x="16" y="64" width="688" height="248" fill="#FFFFFF" stroke="#1C2329" stroke-width="1.4"/>
+  <rect x="16" y="64" width="688" height="22" fill="#245682"/>
+  <text x="28" y="79" font-size="11" fill="#FFFFFF">HEIRLOOM TT STAYS TRUE · F2 OF AN F1 HYBRID RESHUFFLES · SAVE THE OPEN LINE</text>
+
+  <text x="128" y="104" text-anchor="middle" font-size="10" fill="#245682">HEIRLOOM  TT × TT</text>
+  <rect x="56" y="116" width="36" height="28" fill="#FFFFFF" stroke="#1C2329"/>
+  <rect x="92" y="116" width="40" height="28" fill="#E4ECF3" stroke="#245682"/>
+  <text x="112" y="135" text-anchor="middle" font-size="10" fill="#245682">T</text>
+  <rect x="132" y="116" width="40" height="28" fill="#E4ECF3" stroke="#245682"/>
+  <text x="152" y="135" text-anchor="middle" font-size="10" fill="#245682">T</text>
+  <rect x="56" y="144" width="36" height="32" fill="#E4ECF3" stroke="#245682"/>
+  <text x="74" y="165" text-anchor="middle" font-size="10" fill="#245682">T</text>
+  <rect x="92" y="144" width="40" height="32" fill="#FFFFFF" stroke="#1C2329"/>
+  <text x="112" y="165" text-anchor="middle" font-size="10" fill="#1C2329">TT</text>
+  <rect x="132" y="144" width="40" height="32" fill="#FFFFFF" stroke="#1C2329"/>
+  <text x="152" y="165" text-anchor="middle" font-size="10" fill="#1C2329">TT</text>
+  <rect x="56" y="176" width="36" height="32" fill="#E4ECF3" stroke="#245682"/>
+  <text x="74" y="197" text-anchor="middle" font-size="10" fill="#245682">T</text>
+  <rect x="92" y="176" width="40" height="32" fill="#FFFFFF" stroke="#1C2329"/>
+  <text x="112" y="197" text-anchor="middle" font-size="10" fill="#1C2329">TT</text>
+  <rect x="132" y="176" width="40" height="32" fill="#FFFFFF" stroke="#1C2329"/>
+  <text x="152" y="197" text-anchor="middle" font-size="10" fill="#1C2329">TT</text>
+  <text x="128" y="228" text-anchor="middle" font-size="8" fill="#1C2329">ALL TALL. SAVE SEED.</text>
+  <text x="128" y="244" text-anchor="middle" font-size="8" fill="#4B5560">OPEN-POLLINATED LINE</text>
+
+  <text x="292" y="104" text-anchor="middle" font-size="10" fill="#D97706">F2 OF HYBRID  Tt × Tt</text>
+  <rect x="220" y="116" width="36" height="28" fill="#FFFFFF" stroke="#1C2329"/>
+  <rect x="256" y="116" width="40" height="28" fill="#FEF3E0" stroke="#D97706"/>
+  <text x="276" y="135" text-anchor="middle" font-size="10" fill="#D97706">T</text>
+  <rect x="296" y="116" width="40" height="28" fill="#FEF3E0" stroke="#D97706"/>
+  <text x="316" y="135" text-anchor="middle" font-size="10" fill="#D97706">t</text>
+  <rect x="220" y="144" width="36" height="32" fill="#FEF3E0" stroke="#D97706"/>
+  <text x="238" y="165" text-anchor="middle" font-size="10" fill="#D97706">T</text>
+  <rect x="256" y="144" width="40" height="32" fill="#FFFFFF" stroke="#1C2329"/>
+  <text x="276" y="165" text-anchor="middle" font-size="10" fill="#1C2329">TT</text>
+  <rect x="296" y="144" width="40" height="32" fill="#FFFFFF" stroke="#1C2329"/>
+  <text x="316" y="165" text-anchor="middle" font-size="10" fill="#1C2329">Tt</text>
+  <rect x="220" y="176" width="36" height="32" fill="#FEF3E0" stroke="#D97706"/>
+  <text x="238" y="197" text-anchor="middle" font-size="10" fill="#D97706">t</text>
+  <rect x="256" y="176" width="40" height="32" fill="#FFFFFF" stroke="#1C2329"/>
+  <text x="276" y="197" text-anchor="middle" font-size="10" fill="#1C2329">Tt</text>
+  <rect x="296" y="176" width="40" height="32" fill="#FFFFFF" stroke="#1C2329"/>
+  <text x="316" y="197" text-anchor="middle" font-size="10" fill="#1C2329">tt</text>
+  <text x="292" y="228" text-anchor="middle" font-size="8" fill="#1C2329">1 TT : 2 Tt : 1 tt</text>
+  <text x="292" y="244" text-anchor="middle" font-size="8" fill="#D97706">EAT F1. DO NOT BANK F2.</text>
+
+  <rect x="360" y="100" width="324" height="192" fill="#FFFFFF" stroke="#1C2329" stroke-width="1.2"/>
+  <text x="376" y="122" font-size="10" fill="#245682">SEED AND HERD RULES</text>
+  <text x="376" y="146" font-size="9" fill="#1C2329">DOMINANT SHOWS IN Tt.</text>
+  <text x="376" y="164" font-size="9" fill="#1C2329">RECESSIVE SHOWS IN tt.</text>
+  <text x="376" y="182" font-size="9" fill="#1C2329">SELFERS: BEANS, PEAS, MOST TOMATOES.</text>
+  <text x="376" y="200" font-size="9" fill="#1C2329">CROSSERS: CORN, SQUASH, BRASSICAS.</text>
+  <text x="376" y="222" font-size="9" fill="#D97706">A CLOSED HERD OF COUSINS</text>
+  <text x="376" y="240" font-size="9" fill="#D97706">LOSES VIGOR. KEEP RECORDS.</text>
+  <text x="376" y="262" font-size="9" fill="#1C2329">FG-08 IS THE SEED DESK.</text>
+  <text x="376" y="280" font-size="8" fill="#4B5560">ISOLATE CROSSERS OR HAND-POLLINATE.</text>
+
+  <rect x="16" y="324" width="688" height="240" fill="#FFFFFF" stroke="#1C2329" stroke-width="1.4"/>
+  <rect x="16" y="324" width="688" height="22" fill="#245682"/>
+  <text x="28" y="339" font-size="11" fill="#FFFFFF">SOIL FOOD WEB · NITROGEN CYCLE · KEEP THE GROUND COVERED AND AEROBIC</text>
+
+  <rect x="32" y="360" width="656" height="28" fill="#E4ECF3" stroke="#245682" stroke-width="1.2"/>
+  <text x="360" y="378" text-anchor="middle" font-size="9" fill="#245682">PLANTS · PHOTOSYNTHESIS FEEDS THE ROOTS · XYLEM UP · PHLOEM DOWN</text>
+
+  <rect x="32" y="400" width="656" height="88" fill="#FEF3E0" stroke="#1C2329" stroke-width="1"/>
+  <text x="48" y="416" font-size="8" fill="#1C2329">LITTER AND MULCH</text>
+  <path d="M88 388 V448 M88 420 L68 444 M88 420 L108 446" fill="none" stroke="#245682" stroke-width="2"/>
+  <path d="M168 388 V456 M168 424 L148 450 M168 424 L188 452" fill="none" stroke="#245682" stroke-width="2"/>
+  <path d="M248 388 V448 M248 420 L228 444 M248 420 L268 446" fill="none" stroke="#245682" stroke-width="2"/>
+  <path d="M68 444 Q128 472 168 452 Q208 432 248 456 Q288 472 328 448" fill="none" stroke="#D97706" stroke-width="2.2"/>
+  <text x="200" y="480" text-anchor="middle" font-size="8" fill="#D97706">MYCORRHIZAL THREADS</text>
+  <circle cx="360" cy="456" r="11" fill="#FFFFFF" stroke="#245682"/>
+  <text x="360" y="459" text-anchor="middle" font-size="7" fill="#245682">BACT</text>
+  <circle cx="392" cy="456" r="11" fill="#FFFFFF" stroke="#245682"/>
+  <text x="392" y="459" text-anchor="middle" font-size="7" fill="#245682">FUNG</text>
+  <circle cx="424" cy="456" r="11" fill="#FFFFFF" stroke="#D97706"/>
+  <text x="424" y="459" text-anchor="middle" font-size="7" fill="#D97706">NEM</text>
+  <circle cx="456" cy="456" r="11" fill="#FFFFFF" stroke="#1C2329"/>
+  <text x="456" y="459" text-anchor="middle" font-size="7" fill="#1C2329">WORM</text>
+  <text x="484" y="436" font-size="8" fill="#1C2329">RHIZOBIA IN LEGUME NODULES</text>
+  <text x="484" y="452" font-size="8" fill="#1C2329">FIX N2 INTO PLANT FOOD</text>
+  <text x="484" y="472" font-size="8" fill="#D97706">COMPOST C:N ABOUT 25–30:1</text>
+
+  <rect x="32" y="500" width="200" height="48" fill="#FFFFFF" stroke="#245682" stroke-width="1.2"/>
+  <text x="132" y="520" text-anchor="middle" font-size="8" fill="#245682">N2 AIR → NH4 / NO3</text>
+  <text x="132" y="536" text-anchor="middle" font-size="8" fill="#1C2329">THEN BACK AS N2</text>
+
+  <rect x="248" y="500" width="216" height="48" fill="#FFFFFF" stroke="#1C2329" stroke-width="1.2"/>
+  <text x="356" y="520" text-anchor="middle" font-size="8" fill="#1C2329">AEROBIC PILE. TURN FOR AIR.</text>
+  <text x="356" y="536" text-anchor="middle" font-size="8" fill="#4B5560">WET SLIME IS THE WRONG SMELL.</text>
+
+  <rect x="480" y="500" width="208" height="48" fill="#FFFFFF" stroke="#D97706" stroke-width="1.2"/>
+  <text x="584" y="520" text-anchor="middle" font-size="8" fill="#D97706">BARE SOIL AND HARD TILLAGE</text>
+  <text x="584" y="536" text-anchor="middle" font-size="8" fill="#1C2329">STARVE AND SHRED THE WEB.</text>
+</svg>

@@ -1,0 +1,122 @@
+<svg viewBox="0 0 720 580" xmlns="http://www.w3.org/2000/svg" font-family="IBM Plex Mono, monospace">
+  <title>Block-and-tackle mechanical advantage at 1 to 1 through 4 to 1, plus a Pascal hydraulic press and water-head pressure</title>
+  <defs>
+    <marker id="fg60-arrow" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse">
+      <path d="M0 0 L10 5 L0 10 z" fill="#1C2329"/>
+    </marker>
+    <marker id="fg60-steel" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse">
+      <path d="M0 0 L10 5 L0 10 z" fill="#245682"/>
+    </marker>
+    <marker id="fg60-amber" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse">
+      <path d="M0 0 L10 5 L0 10 z" fill="#D97706"/>
+    </marker>
+  </defs>
+
+  <rect x="548" y="12" width="156" height="46" fill="#FFFFFF" stroke="#1C2329" stroke-width="1.5"/>
+  <path d="M548 34 H704 M636 34 V58" fill="none" stroke="#1C2329" stroke-width="1"/>
+  <text x="558" y="28" font-size="11" fill="#1C2329">MB · MECH</text>
+  <text x="558" y="50" font-size="10" fill="#4B5560">SCALE NTS</text>
+  <text x="646" y="50" font-size="10" fill="#4B5560">REV A</text>
+  <text x="16" y="28" font-size="12" fill="#245682">FIG. 1 · PULLEY RATIOS, PASCAL PRESS, AND WATER HEAD</text>
+
+  <rect x="16" y="64" width="688" height="248" fill="#FFFFFF" stroke="#1C2329" stroke-width="1.4"/>
+  <rect x="16" y="64" width="688" height="22" fill="#245682"/>
+  <text x="28" y="79" font-size="11" fill="#FFFFFF">IDEAL ADVANTAGE = ROPE PARTS THAT HOLD THE LOAD · FRICTION TAKES A CUT</text>
+
+  <rect x="28" y="98" width="160" height="196" fill="#FFFFFF" stroke="#1C2329" stroke-width="1.2"/>
+  <text x="108" y="116" text-anchor="middle" font-size="9" fill="#245682">1:1 FIXED</text>
+  <rect x="78" y="128" width="60" height="12" fill="#E4ECF3" stroke="#245682" stroke-width="1.2"/>
+  <circle cx="108" cy="168" r="16" fill="#FFFFFF" stroke="#1C2329" stroke-width="1.6"/>
+  <circle cx="108" cy="168" r="4" fill="#1C2329"/>
+  <path d="M92 168 V140 H78" fill="none" stroke="#245682" stroke-width="1.6"/>
+  <path d="M124 168 V230" fill="none" stroke="#D97706" stroke-width="1.6" marker-end="url(#fg60-amber)"/>
+  <rect x="86" y="232" width="44" height="22" fill="#FEF3E0" stroke="#D97706" stroke-width="1.2"/>
+  <text x="108" y="247" text-anchor="middle" font-size="8" fill="#D97706">LOAD</text>
+  <text x="108" y="272" text-anchor="middle" font-size="8" fill="#1C2329">CHANGES PULL</text>
+  <text x="108" y="286" text-anchor="middle" font-size="8" fill="#4B5560">DIRECTION ONLY</text>
+
+  <rect x="196" y="98" width="160" height="196" fill="#FFFFFF" stroke="#1C2329" stroke-width="1.2"/>
+  <text x="276" y="116" text-anchor="middle" font-size="9" fill="#245682">2:1 MOVING</text>
+  <rect x="246" y="128" width="60" height="12" fill="#E4ECF3" stroke="#245682" stroke-width="1.2"/>
+  <path d="M258 140 V196 A18 18 0 0 0 294 196 V148" fill="none" stroke="#245682" stroke-width="1.6"/>
+  <circle cx="276" cy="196" r="16" fill="#FFFFFF" stroke="#1C2329" stroke-width="1.6"/>
+  <circle cx="276" cy="196" r="4" fill="#245682"/>
+  <path d="M294 148 H318 V176" fill="none" stroke="#D97706" stroke-width="1.6" marker-end="url(#fg60-amber)"/>
+  <path d="M276 212 V228" fill="none" stroke="#1C2329" stroke-width="1.4"/>
+  <rect x="254" y="228" width="44" height="22" fill="#FEF3E0" stroke="#D97706" stroke-width="1.2"/>
+  <text x="276" y="243" text-anchor="middle" font-size="8" fill="#D97706">LOAD</text>
+  <text x="276" y="268" text-anchor="middle" font-size="8" fill="#1C2329">TWO PARTS HOLD</text>
+  <text x="276" y="282" text-anchor="middle" font-size="8" fill="#4B5560">HAUL 2 FT / LIFT 1</text>
+
+  <rect x="364" y="98" width="160" height="196" fill="#FFFFFF" stroke="#1C2329" stroke-width="1.2"/>
+  <text x="444" y="116" text-anchor="middle" font-size="9" fill="#245682">3:1 Z-DRAG</text>
+  <rect x="414" y="126" width="60" height="12" fill="#E4ECF3" stroke="#245682" stroke-width="1.2"/>
+  <path d="M444 138 V146" fill="none" stroke="#1C2329" stroke-width="1.4"/>
+  <circle cx="444" cy="160" r="13" fill="#FFFFFF" stroke="#1C2329" stroke-width="1.5"/>
+  <circle cx="444" cy="160" r="3.5" fill="#1C2329"/>
+  <circle cx="412" cy="206" r="13" fill="#FFFFFF" stroke="#245682" stroke-width="1.5"/>
+  <circle cx="412" cy="206" r="3.5" fill="#245682"/>
+  <path d="M444 228 V173" fill="none" stroke="#245682" stroke-width="1.6"/>
+  <path d="M431 160 H400 V206" fill="none" stroke="#245682" stroke-width="1.6"/>
+  <path d="M457 160 V206 H425" fill="none" stroke="#245682" stroke-width="1.6"/>
+  <path d="M399 206 H378 V176" fill="none" stroke="#D97706" stroke-width="1.6" marker-end="url(#fg60-amber)"/>
+  <rect x="422" y="228" width="44" height="22" fill="#FEF3E0" stroke="#D97706" stroke-width="1.2"/>
+  <text x="444" y="243" text-anchor="middle" font-size="8" fill="#D97706">LOAD</text>
+  <text x="444" y="268" text-anchor="middle" font-size="8" fill="#1C2329">THREE PARTS</text>
+  <text x="444" y="282" text-anchor="middle" font-size="8" fill="#4B5560">COUNT THE HOLDS</text>
+
+  <rect x="532" y="98" width="156" height="196" fill="#FFFFFF" stroke="#1C2329" stroke-width="1.2"/>
+  <text x="610" y="116" text-anchor="middle" font-size="9" fill="#245682">4:1 TACKLE</text>
+  <rect x="574" y="126" width="72" height="12" fill="#E4ECF3" stroke="#245682" stroke-width="1.2"/>
+  <path d="M598 138 V146 M622 138 V146" fill="none" stroke="#1C2329" stroke-width="1.3"/>
+  <circle cx="598" cy="158" r="12" fill="#FFFFFF" stroke="#1C2329" stroke-width="1.4"/>
+  <circle cx="622" cy="158" r="12" fill="#FFFFFF" stroke="#1C2329" stroke-width="1.4"/>
+  <circle cx="598" cy="204" r="12" fill="#FFFFFF" stroke="#245682" stroke-width="1.4"/>
+  <circle cx="622" cy="204" r="12" fill="#FFFFFF" stroke="#245682" stroke-width="1.4"/>
+  <path d="M586 158 V192 M610 170 V192 M610 158 V170 M634 158 V192" fill="none" stroke="#245682" stroke-width="1.4"/>
+  <path d="M586 216 V228 M634 216 V228" fill="none" stroke="#1C2329" stroke-width="1.3"/>
+  <path d="M634 146 H658 V176" fill="none" stroke="#D97706" stroke-width="1.5" marker-end="url(#fg60-amber)"/>
+  <rect x="588" y="228" width="44" height="22" fill="#FEF3E0" stroke="#D97706" stroke-width="1.2"/>
+  <text x="610" y="243" text-anchor="middle" font-size="8" fill="#D97706">LOAD</text>
+  <text x="610" y="268" text-anchor="middle" font-size="8" fill="#1C2329">FOUR PARTS</text>
+  <text x="610" y="282" text-anchor="middle" font-size="8" fill="#4B5560">MORE SHEAVES, TAX</text>
+
+  <rect x="16" y="324" width="688" height="240" fill="#FFFFFF" stroke="#1C2329" stroke-width="1.4"/>
+  <rect x="16" y="324" width="688" height="22" fill="#245682"/>
+  <text x="28" y="339" font-size="11" fill="#FFFFFF">PASCAL: PRESSURE IS SHARED · HEAD: 0.433 PSI PER FOOT OF FRESH WATER</text>
+
+  <rect x="32" y="360" width="36" height="88" fill="#E4ECF3" stroke="#245682" stroke-width="1.5"/>
+  <rect x="36" y="392" width="28" height="12" fill="#245682"/>
+  <text x="50" y="384" text-anchor="middle" font-size="8" fill="#245682">F1</text>
+  <rect x="68" y="424" width="120" height="24" fill="#E4ECF3" stroke="#245682" stroke-width="1.5"/>
+  <rect x="188" y="360" width="88" height="88" fill="#E4ECF3" stroke="#245682" stroke-width="1.5"/>
+  <rect x="196" y="372" width="72" height="16" fill="#245682"/>
+  <text x="232" y="384" text-anchor="middle" font-size="8" fill="#FFFFFF">F2 LARGER</text>
+  <text x="154" y="468" text-anchor="middle" font-size="9" fill="#1C2329">P = F / A  SAME IN THE FLUID</text>
+  <text x="154" y="486" text-anchor="middle" font-size="8" fill="#4B5560">SMALL PISTON, SMALL FORCE</text>
+  <text x="154" y="502" text-anchor="middle" font-size="8" fill="#4B5560">LARGE PISTON, LARGE FORCE</text>
+  <text x="154" y="522" text-anchor="middle" font-size="8" fill="#D97706">THE LARGE PISTON MOVES LESS</text>
+  <text x="154" y="542" text-anchor="middle" font-size="8" fill="#245682">HYDRAULIC JACK</text>
+
+  <path d="M300 360 V500" fill="none" stroke="#1C2329" stroke-width="1"/>
+
+  <rect x="328" y="368" width="70" height="140" fill="#FFFFFF" stroke="#1C2329" stroke-width="1.5"/>
+  <rect x="330" y="400" width="66" height="106" fill="#E4ECF3"/>
+  <path d="M398 400 H430" fill="none" stroke="#245682" stroke-width="1.4"/>
+  <text x="436" y="396" font-size="8" fill="#245682">SURFACE</text>
+  <path d="M398 506 H430" fill="none" stroke="#D97706" stroke-width="1.4"/>
+  <text x="436" y="510" font-size="8" fill="#D97706">10 FT ≈ 4.3 PSI</text>
+  <text x="363" y="392" text-anchor="middle" font-size="8" fill="#245682">WATER</text>
+  <text x="363" y="528" text-anchor="middle" font-size="8" fill="#1C2329">HEAD</text>
+
+  <rect x="500" y="360" width="188" height="184" fill="#FFFFFF" stroke="#1C2329" stroke-width="1.2"/>
+  <text x="516" y="380" font-size="10" fill="#245682">LIFT LIMITS</text>
+  <text x="516" y="402" font-size="9" fill="#1C2329">ATM ≈ 14.7 PSI</text>
+  <text x="516" y="420" font-size="9" fill="#1C2329">THEORY ≈ 33.9 FT</text>
+  <text x="516" y="438" font-size="9" fill="#1C2329">PRACTICAL ≈ 25 FT</text>
+  <text x="516" y="460" font-size="9" fill="#1C2329">SIPHON NEEDS A</text>
+  <text x="516" y="476" font-size="9" fill="#1C2329">FULL TUBE AND A</text>
+  <text x="516" y="492" font-size="9" fill="#1C2329">LOWER OUTLET.</text>
+  <text x="516" y="516" font-size="9" fill="#D97706">FG-33 HOLDS THE</text>
+  <text x="516" y="532" font-size="9" fill="#D97706">CISTERN HEAD MATH.</text>
+</svg>

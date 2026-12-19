@@ -1,0 +1,163 @@
+---
+title: "Practical Physics & Mechanics Reference"
+subtitle: Machines, Motion, Fluids, Heat, and the Few Formulas a Shop Actually Uses
+crumb: Shop Physics
+printLabel: "FG-60  ·  Shop Physics"
+guideId: FG-60
+wing: field-guides
+category: rebuilding-civilization
+summary: A shop reference for the six simple machines, Newton’s laws, torque, work, power, hydraulics, water head, heat transfer, and Ohm’s and Watt’s laws, with the numbers a bench can use.
+copyrightProvenance: original
+sourceNote: >
+  Original Mental Bunker field guide and schematic. The six classical simple machines, lever classes, and ideal mechanical advantage are standard mechanics. Ideal pulley advantage equals the rope parts supporting the load; real advantage is lower because of friction. Newton’s laws, torque τ = r × F, work W = F · d, power P = W / t, and the horsepower conversions 1 hp = 746 W = 550 ft·lb/s are standard SI and customary relations. Pascal’s law, hydraulic force multiplication by piston area, fresh-water head of about 0.433 psi per foot, and a practical suction lift near 25 feet against a theoretical atmospheric limit near 33.9 feet match ordinary fluid practice already used on FG-33. Conduction, convection, radiation, R-value, and the specific heat of water as 1 calorie per gram per degree Celsius, or about 1 BTU per pound per degree Fahrenheit, are standard thermal figures. Ohm’s law V = I × R and Watt’s law P = V × I, plus series and parallel resistance, match FG-42. Shop arithmetic lives on FG-23. Heat colors and metalwork live on FG-25. Heavy moves and cribbing live on FG-45. This sheet is not an engineering stamp and not a license for mains electrical work.
+revision: A
+updatedDate: 2026-12-19
+tools:
+  - Tape
+  - Scale
+  - Notebook
+timeEstimate: Post it
+skill: Beginner
+people: "1"
+specs:
+  - label: 1 hp
+    value: 746 W
+  - label: Water head
+    value: 0.433 psi/ft
+pdfFilename: fg-60-practical-physics-and-mechanics-reference.pdf
+---
+
+import Procedure from '../../components/Procedure.astro';
+import Step from '../../components/Step.astro';
+import Warning from '../../components/Warning.astro';
+import Caution from '../../components/Caution.astro';
+import Tip from '../../components/Tip.astro';
+import QuickRef from '../../components/QuickRef.astro';
+import Checklist from '../../components/Checklist.astro';
+import Schematic from '../../components/Schematic.astro';
+
+<p class="intro">A shop argument is often a physics argument wearing dirty clothes. How hard, how far, how hot, how much head, how many amps. The conversions and the square live on <a href="/guides/fg-23-practical-shop-math-weights-and-measures">FG-23</a>. Heat colors and a hammer live on <a href="/guides/fg-25-cold-metalworking-blacksmithing-and-sharpening">FG-25</a>. Counted pulleys and cribbing live on <a href="/guides/fg-45-simple-machines-pulleys-levers-and-heavy-loads">FG-45</a>. This page is the grease-stained card of laws behind those jobs.</p>
+
+<Warning title="A formula does not crib a load or prove a circuit dead.">
+  Mechanical advantage multiplies force and also multiplies the cost of a failed rope, a burst hose, or a jack used as a stand. Stay out of the crush zone. Hydraulic fittings store energy. Electricity stores a different kind. Household mains stay on FG-19. Low-voltage meter work stays on FG-42. A number from this sheet is a planning figure. The rating on the tool, the rope, and the tank still wins.
+</Warning>
+
+<Schematic src="fg-60-pulleys-hydraulics-head.svg" sheetId="FG-60-S1" title="Schematic · Fig. 1 · Pulley ratios, Pascal press, and water head" caption="Fig. 1 — A fixed pulley is 1:1 and changes direction. A moving pulley is 2:1. A Z-drag is 3:1. A four-part tackle is 4:1. Count the rope parts that hold the load. Friction takes a cut. A hydraulic jack shares pressure through the fluid: a small piston and a small force can raise a large piston and a large force, and the large piston moves less. Fresh water presses about 0.433 psi per foot of head. Atmospheric lift is about 33.9 feet in theory and about 25 feet in a practical suction pump." />
+
+## Six simple machines, and what advantage means
+
+**Mechanical advantage** is load divided by effort, in the ideal. Real machines pay friction.
+
+**Lever.** Class 1 puts the fulcrum between effort and load: a crowbar. Class 2 puts the load in the middle: a wheelbarrow. Class 3 puts the effort in the middle: tweezers, or a shovel used as a toss. Ideal advantage is effort arm divided by load arm.
+
+**Wheel and axle.** A large wheel turning a smaller axle multiplies force. A screwdriver, a windlass, a doorknob.
+
+**Pulley.** A fixed pulley is 1:1 and changes direction. Count the rope parts that actually support the load. That count is the ideal advantage. FG-45 is the rigging page.
+
+**Inclined plane.** A ramp. Ideal advantage is length divided by height.
+
+**Wedge.** A ramp you drive. An axe or a splitting wedge turns a downward blow into a sideways split.
+
+**Screw.** An inclined plane wrapped on a shaft. Pitch is the advance per turn. A smaller pitch is a slower, stronger push. A screw jack still needs cribbing under the load.
+
+## Newton, torque, work, power, efficiency
+
+**First law.** A body keeps its motion unless a force changes it. A rolling cart wants chocks.
+
+**Second law.** **F = m a**. Force equals mass times acceleration. In shop units, be consistent: newtons with kilograms, or pounds-force with slugs, or use weight carefully. A heavier load needs more force for the same acceleration.
+
+**Third law.** Forces come in pairs. The jack pushes the beam, and the beam pushes the jack. The ground has to take that pair.
+
+**Torque** is **τ = r × F** when the force is perpendicular to the lever arm. A longer wrench is more torque and more risk of a broken fastener. FG-45 already banned the cheater pipe on a come-along.
+
+**Work** is **W = F · d** when force and motion share a direction. Lifting 100 pounds by 10 feet is 1,000 foot-pounds of work, before friction.
+
+**Power** is **P = W / t**. The same work done faster is more power. **1 horsepower = 550 ft·lb/s = 746 watts.**
+
+**Efficiency** is useful work out divided by work in. Friction, heat, and a dirty sheave spend the rest. A 4:1 tackle that feels like 3:1 is telling you the efficiency.
+
+## Fluids: Pascal, head, siphons, and the lift limit
+
+**Pascal’s law:** pressure applied to a confined fluid is transmitted through the fluid. Pressure **P = F / A**. A hydraulic jack uses a small piston to make pressure and a large piston to turn that pressure back into a large force. The large piston moves a shorter distance. Energy still balances, minus leaks and friction.
+
+Fresh water weighs about 62.4 pounds per cubic foot, which is **about 0.433 psi per foot of head**. Ten feet is about 4.3 psi. FG-33 already uses that figure for cisterns. FG-23 states the same head in shop math. A barrel on a stump fills a can. It does not impersonate a city main.
+
+A **siphon** moves liquid over a rise and down to an outlet lower than the source, if the tube stays full and the rise stays inside the lift limit. Atmospheric pressure is about 14.7 psi. The theoretical water lift is about **33.9 feet**. A practical suction pump lives nearer **25 feet** at sea level, less when hot, high, or leaky. FG-07 and FG-33 already treat that limit as a hard shop fact.
+
+<Procedure id="PROC 01" title="Estimate a lift or a jack before you rig it">
+  <Step title="Name the load and the height.">Weight, distance, and whether people will be near it.</Step>
+  <Step title="Pick the machine.">Lever, ramp, pulley count, screw, or hydraulic jack.</Step>
+  <Step title="Compute the ideal, then add friction.">If the ideal already looks tight, the real job is too big.</Step>
+  <Step title="Rate every part.">Rope, hose, fitting, jack, anchor. The weakest part is the system.</Step>
+  <Step title="Crib or block before anyone reaches in.">A formula is not a stand.</Step>
+</Procedure>
+
+## Heat: three roads, R-value, and water’s appetite
+
+**Conduction** moves heat through a solid: a skillet handle, a cold floor. **Convection** moves heat with a fluid: warm air rising, water circulating. **Radiation** moves heat as infrared: a stove face, the sun, a night sky that steals warmth from a roof.
+
+**R-value** is resistance to heat flow. Higher R means slower loss. Gaps, wet insulation, and wind wash the rating away. FG-04 is the household warmth page.
+
+Water’s **specific heat** is about **1 calorie per gram per °C**, or about **1 BTU per pound per °F**. It takes a lot of energy to warm water, and water gives that energy back slowly. That is why a barrel tempers a cold frame on FG-55, and why a scald is a serious burn.
+
+<Caution title="Heat capacity is why a pot of water stays dangerous after the flame is out.">
+  Steam holds still more energy. A lid, a sleeve, and a clear path beat a hurried pour.
+</Caution>
+
+## Electricity, in the same shop language
+
+**Ohm’s law:** **V = I × R**. Volts equal amps times ohms. **Watt’s law:** **P = V × I**. Power equals volts times amps. FG-42 is the meter page. FG-19 is household mains.
+
+**Series:** resistances add. The same current runs through each. One open switch kills the string.
+
+**Parallel:** voltages match across branches. Currents add. Total resistance falls. Household circuits are parallel so one lamp can go dark without killing the next.
+
+A 12-volt battery can still weld a ring. Size the fuse to the wire. FG-21 and FG-37 already said that.
+
+<QuickRef title="Shop physics figures">
+
+<div class="table-scroll">
+<table class="data">
+  <caption>Planning figures. Ratings on the tool still win.</caption>
+  <thead>
+    <tr><th>Item</th><th>Figure</th><th>Watch for</th></tr>
+  </thead>
+  <tbody>
+    <tr><td>Pulley MA</td><td>Parts holding the load</td><td>Friction and a weak anchor</td></tr>
+    <tr><td>Force</td><td>F = m a</td><td>Mixed units</td></tr>
+    <tr><td>Work / power</td><td>W = F d · P = W / t</td><td>Calling force “power”</td></tr>
+    <tr><td>Horsepower</td><td>746 W = 550 ft·lb/s</td><td>Peak hp versus continuous</td></tr>
+    <tr><td>Water head</td><td>0.433 psi per foot</td><td>A barrel asked to be a shower</td></tr>
+    <tr><td>Suction lift</td><td>~25 ft practical</td><td>A pump asked to lift 30 ft</td></tr>
+    <tr><td>Ohm / Watt</td><td>V = I R · P = V I</td><td>A fuse larger than the wire</td></tr>
+  </tbody>
+</table>
+</div>
+
+</QuickRef>
+
+<Tip title="Write the ideal advantage and the real pull on the same scrap.">
+  The gap between those numbers is friction, and friction is also heat, wear, and a reason to oversize the rope.
+</Tip>
+
+<Checklist title="Shop physics kit">
+
+- A tape, a known weight or a scale, and a notebook
+- FG-23 conversions posted where the pencil lives
+- Rated rope, jacks, and cribbing from FG-45 before a heavy move
+- A pressure gauge if hydraulics or water head are the job
+- FG-42 meter habits before any low-voltage measurement
+- The refusal to treat a jack as a stand
+
+</Checklist>
+
+## Ways a formula becomes a clinic visit
+
+- Counting a pulley’s sheaves instead of the rope parts that hold the load.
+- Using a jack as a stand because the math said the lift was easy.
+- Asking a suction pump to beat the atmosphere.
+- Mixing pounds and kilograms in F = m a.
+- Fitting a larger fuse because the small one kept dying.
+- Standing in the line of a hydraulic hose that stores pressure.
+
+Name the machine, compute the ideal, pay the friction, and keep bodies out of the stored energy. FG-23 is the arithmetic. FG-25 is the metal. FG-45 is the heavy move. This page is the laws those sheets are already using.
