@@ -215,6 +215,36 @@
     "guideId": "FG-36",
     "title": "Emergency Childbirth & Infant/Elder Care Basics"
   },
+  "fg-37-basic-automotive-maintenance-and-roadside-repair.pdf": {
+    "bytes": 66577,
+    "pages": 6,
+    "guideId": "FG-37",
+    "title": "Basic Automotive Maintenance & Roadside Repair"
+  },
+  "fg-38-bicycles-and-human-powered-transport-maintenance.pdf": {
+    "bytes": 64807,
+    "pages": 5,
+    "guideId": "FG-38",
+    "title": "Bicycles & Human-Powered Transport Maintenance"
+  },
+  "fg-39-stick-welding-brazing-and-structural-metal-repair.pdf": {
+    "bytes": 62024,
+    "pages": 6,
+    "guideId": "FG-39",
+    "title": "Stick Welding, Brazing & Structural Metal Repair"
+  },
+  "fg-40-roofing-framing-and-emergency-structural-repairs.pdf": {
+    "bytes": 59153,
+    "pages": 6,
+    "guideId": "FG-40",
+    "title": "Roofing, Framing & Emergency Structural Repairs"
+  },
+  "fg-41-leatherwork-canvas-tarps-and-boot-repair.pdf": {
+    "bytes": 58504,
+    "pages": 5,
+    "guideId": "FG-41",
+    "title": "Leatherwork, Canvas, Tarps & Boot Repair"
+  },
   "v-01-declaration-and-constitution.pdf": {
     "bytes": 104556,
     "pages": 24,

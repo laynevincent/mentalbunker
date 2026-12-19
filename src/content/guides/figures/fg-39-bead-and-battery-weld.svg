@@ -1,0 +1,101 @@
+<svg viewBox="0 0 720 580" xmlns="http://www.w3.org/2000/svg" font-family="IBM Plex Mono, monospace">
+  <title>SMAW electrode angle and weld-bead diagnosis, plus a 24-volt emergency battery-series hookup with hydrogen warnings</title>
+  <defs>
+    <marker id="fg39-arrow" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse">
+      <path d="M0 0 L10 5 L0 10 z" fill="#1C2329"/>
+    </marker>
+    <marker id="fg39-steel" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse">
+      <path d="M0 0 L10 5 L0 10 z" fill="#245682"/>
+    </marker>
+    <marker id="fg39-amber" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse">
+      <path d="M0 0 L10 5 L0 10 z" fill="#D97706"/>
+    </marker>
+  </defs>
+
+  <rect x="548" y="12" width="156" height="46" fill="#FFFFFF" stroke="#1C2329" stroke-width="1.5"/>
+  <path d="M548 34 H704 M636 34 V58" stroke="#1C2329" stroke-width="1"/>
+  <text x="558" y="28" font-size="11" fill="#1C2329">MB · WELD</text>
+  <text x="558" y="50" font-size="10" fill="#4B5560">SCALE NTS</text>
+  <text x="646" y="50" font-size="10" fill="#4B5560">REV A</text>
+  <text x="16" y="28" font-size="12" fill="#245682">FIG. 1 · BEAD, ANGLE, AND 24 V HOOKUP</text>
+
+  <rect x="16" y="64" width="688" height="200" fill="#FFFFFF" stroke="#1C2329" stroke-width="1.4"/>
+  <rect x="16" y="64" width="688" height="22" fill="#245682"/>
+  <text x="28" y="79" font-size="11" fill="#FFFFFF">STICK · ANGLE, ARC, AND WHAT THE BEAD ADMITS</text>
+
+  <rect x="32" y="100" width="200" height="148" fill="#FFFFFF" stroke="#1C2329" stroke-width="1.2"/>
+  <text x="44" y="118" font-size="10" fill="#245682">WORK ANGLE</text>
+  <rect x="52" y="196" width="160" height="18" fill="#E4ECF3" stroke="#245682" stroke-width="1.2"/>
+  <text x="132" y="209" text-anchor="middle" font-size="9" fill="#245682">PLATE</text>
+  <path d="M132 196 L168 128" stroke="#1C2329" stroke-width="3"/>
+  <path d="M132 196 L132 140" stroke="#D97706" stroke-width="1.2" stroke-dasharray="3 3"/>
+  <text x="176" y="148" font-size="9" fill="#1C2329">~15–20°</text>
+  <text x="176" y="162" font-size="9" fill="#4B5560">DRAG</text>
+  <text x="44" y="236" font-size="9" fill="#4B5560">ARC ≈ ROD DIAMETER</text>
+
+  <rect x="244" y="100" width="140" height="148" fill="#FFFFFF" stroke="#1C2329" stroke-width="1.2"/>
+  <text x="256" y="118" font-size="10" fill="#245682">GOOD BEAD</text>
+  <path d="M264 168 C276 156, 288 180, 300 168 C312 156, 324 180, 336 168 C348 156, 360 180, 368 168" fill="none" stroke="#245682" stroke-width="3"/>
+  <text x="256" y="200" font-size="9" fill="#1C2329">EVEN RIPPLES</text>
+  <text x="256" y="216" font-size="9" fill="#1C2329">TIED INTO BOTH</text>
+  <text x="256" y="232" font-size="9" fill="#1C2329">TOES. FLAT FACE.</text>
+
+  <rect x="396" y="100" width="140" height="148" fill="#FFFFFF" stroke="#1C2329" stroke-width="1.2"/>
+  <text x="408" y="118" font-size="10" fill="#D97706">COLD / ROPEY</text>
+  <path d="M416 176 C428 160, 440 192, 452 176 C464 160, 476 192, 488 176 C500 160, 512 188, 520 176" fill="none" stroke="#D97706" stroke-width="4"/>
+  <text x="408" y="200" font-size="9" fill="#1C2329">HIGH CROWN</text>
+  <text x="408" y="216" font-size="9" fill="#1C2329">POOR TIE-IN</text>
+  <text x="408" y="232" font-size="9" fill="#1C2329">AMPS TOO LOW</text>
+
+  <rect x="548" y="100" width="140" height="148" fill="#FFFFFF" stroke="#1C2329" stroke-width="1.2"/>
+  <text x="560" y="118" font-size="10" fill="#D97706">UNDERCUT</text>
+  <path d="M560 176 H668" stroke="#1C2329" stroke-width="1.4"/>
+  <path d="M576 176 C588 164, 640 164, 652 176" fill="none" stroke="#245682" stroke-width="3"/>
+  <path d="M572 176 V186 M656 176 V186" stroke="#D97706" stroke-width="2"/>
+  <text x="560" y="208" font-size="9" fill="#1C2329">GROOVE AT TOE</text>
+  <text x="560" y="224" font-size="9" fill="#1C2329">AMPS OR SPEED</text>
+  <text x="560" y="240" font-size="9" fill="#1C2329">TOO HIGH</text>
+
+  <rect x="16" y="276" width="688" height="184" fill="#FFFFFF" stroke="#1C2329" stroke-width="1.4"/>
+  <rect x="16" y="276" width="688" height="22" fill="#245682"/>
+  <text x="28" y="291" font-size="11" fill="#FFFFFF">EMERGENCY 24 V · TWO 12 V BATTERIES IN SERIES · OFF THE VEHICLE</text>
+
+  <rect x="36" y="314" width="120" height="72" fill="#FFFFFF" stroke="#1C2329" stroke-width="1.6"/>
+  <text x="96" y="334" text-anchor="middle" font-size="10" fill="#1C2329">BATTERY A</text>
+  <text x="60" y="360" font-size="12" fill="#D97706">+</text>
+  <text x="124" y="360" font-size="12" fill="#245682">−</text>
+  <text x="96" y="376" text-anchor="middle" font-size="8" fill="#4B5560">12 V</text>
+
+  <rect x="196" y="314" width="120" height="72" fill="#FFFFFF" stroke="#1C2329" stroke-width="1.6"/>
+  <text x="256" y="334" text-anchor="middle" font-size="10" fill="#1C2329">BATTERY B</text>
+  <text x="220" y="360" font-size="12" fill="#D97706">+</text>
+  <text x="284" y="360" font-size="12" fill="#245682">−</text>
+  <text x="256" y="376" text-anchor="middle" font-size="8" fill="#4B5560">12 V</text>
+
+  <path d="M132 356 H212" fill="none" stroke="#D97706" stroke-width="2.2" marker-end="url(#fg39-amber)"/>
+  <text x="148" y="348" font-size="8" fill="#D97706">SERIES JUMPER</text>
+
+  <path d="M52 356 H28 V410 H360" fill="none" stroke="#245682" stroke-width="2"/>
+  <text x="36" y="404" font-size="8" fill="#245682">WORK</text>
+
+  <path d="M292 356 H340 V330 H400" fill="none" stroke="#1C2329" stroke-width="2"/>
+  <rect x="400" y="314" width="88" height="32" fill="#FEF3E0" stroke="#D97706" stroke-width="1.4"/>
+  <text x="444" y="334" text-anchor="middle" font-size="10" fill="#D97706">STINGER</text>
+
+  <rect x="360" y="392" width="80" height="28" fill="#E4ECF3" stroke="#245682" stroke-width="1.4"/>
+  <text x="400" y="410" text-anchor="middle" font-size="9" fill="#245682">WORK</text>
+
+  <text x="508" y="328" font-size="10" fill="#1C2329">24 V OPEN CIRCUIT</text>
+  <text x="508" y="346" font-size="10" fill="#1C2329">6011 OR 6013</text>
+  <text x="508" y="364" font-size="10" fill="#1C2329">SMALL ROD FIRST</text>
+  <text x="508" y="382" font-size="10" fill="#D97706">HYDROGEN GAS</text>
+  <text x="508" y="400" font-size="10" fill="#D97706">VENT. NO SPARK</text>
+  <text x="508" y="418" font-size="10" fill="#D97706">AT THE POSTS.</text>
+  <text x="508" y="440" font-size="10" fill="#4B5560">THREE BATTERIES = 36 V</text>
+
+  <rect x="16" y="472" width="688" height="92" fill="#FFFFFF" stroke="#1C2329" stroke-width="1.4"/>
+  <text x="28" y="494" font-size="11" fill="#245682">THREE RODS, THEN THE SAFETY THAT STAYS ON</text>
+  <text x="28" y="514" font-size="10" fill="#1C2329">6011: DIRTY OR RUSTY STEEL, DEEP BITE.  6013: THIN SHEET, EASY ARC.  7018: STRUCTURAL, KEEP DRY.</text>
+  <text x="28" y="530" font-size="10" fill="#1C2329">SHADE 10–12. LEATHER. COTTON OR WOOL. NO SYNTHETICS. FIRE WATCH AFTER THE ARC GOES OUT.</text>
+  <text x="28" y="548" font-size="10" fill="#D97706">A BATTERY BANK IS NOT A TOY WELDER. ACID, SPARKS, AND HYDROGEN SHARE THE SAME BOX.</text>
+</svg>

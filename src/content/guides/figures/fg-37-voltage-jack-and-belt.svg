@@ -1,0 +1,100 @@
+<svg viewBox="0 0 720 560" xmlns="http://www.w3.org/2000/svg" font-family="IBM Plex Mono, monospace">
+  <title>Charging-system voltage checks, safe jacking with wheel chocks, and a generic serpentine belt path</title>
+  <defs>
+    <marker id="fg37-arrow" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse">
+      <path d="M0 0 L10 5 L0 10 z" fill="#1C2329"/>
+    </marker>
+    <marker id="fg37-steel" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse">
+      <path d="M0 0 L10 5 L0 10 z" fill="#245682"/>
+    </marker>
+    <marker id="fg37-amber" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse">
+      <path d="M0 0 L10 5 L0 10 z" fill="#D97706"/>
+    </marker>
+  </defs>
+
+  <rect x="548" y="12" width="156" height="46" fill="#FFFFFF" stroke="#1C2329" stroke-width="1.5"/>
+  <path d="M548 34 H704 M636 34 V58" stroke="#1C2329" stroke-width="1"/>
+  <text x="558" y="28" font-size="11" fill="#1C2329">MB · AUTO</text>
+  <text x="558" y="50" font-size="10" fill="#4B5560">SCALE NTS</text>
+  <text x="646" y="50" font-size="10" fill="#4B5560">REV A</text>
+  <text x="16" y="28" font-size="12" fill="#245682">FIG. 1 · VOLTAGE, JACK, AND BELT</text>
+
+  <rect x="16" y="64" width="688" height="168" fill="#FFFFFF" stroke="#1C2329" stroke-width="1.4"/>
+  <rect x="16" y="64" width="688" height="22" fill="#245682"/>
+  <text x="28" y="79" font-size="11" fill="#FFFFFF">CHARGING SYSTEM · READ THE POSTS, NOT THE DASH LIGHT</text>
+
+  <rect x="32" y="98" width="150" height="52" fill="#FFFFFF" stroke="#1C2329" stroke-width="1.4"/>
+  <text x="107" y="118" text-anchor="middle" font-size="10" fill="#1C2329">RESTING</text>
+  <text x="107" y="136" text-anchor="middle" font-size="11" fill="#245682">12.6 V</text>
+
+  <path d="M182 124 H214" fill="none" stroke="#1C2329" stroke-width="1.6" marker-end="url(#fg37-arrow)"/>
+
+  <rect x="214" y="98" width="168" height="52" fill="#E4ECF3" stroke="#245682" stroke-width="1.4"/>
+  <text x="298" y="118" text-anchor="middle" font-size="10" fill="#245682">ENGINE RUNNING</text>
+  <text x="298" y="136" text-anchor="middle" font-size="11" fill="#1C2329">13.8–14.4 V</text>
+
+  <path d="M382 124 H414" fill="none" stroke="#1C2329" stroke-width="1.6" marker-end="url(#fg37-arrow)"/>
+
+  <rect x="414" y="98" width="132" height="52" fill="#FEF3E0" stroke="#D97706" stroke-width="1.4"/>
+  <text x="480" y="118" text-anchor="middle" font-size="10" fill="#D97706">STILL ~12 V</text>
+  <text x="480" y="136" text-anchor="middle" font-size="9" fill="#1C2329">BELT / ALT / CABLE</text>
+
+  <rect x="558" y="98" width="128" height="52" fill="#FEF3E0" stroke="#D97706" stroke-width="1.4"/>
+  <text x="622" y="118" text-anchor="middle" font-size="10" fill="#D97706">OVER 15 V</text>
+  <text x="622" y="136" text-anchor="middle" font-size="9" fill="#1C2329">REGULATOR FAULT</text>
+
+  <text x="32" y="172" font-size="10" fill="#1C2329">REST THE CAR. SURFACE CHARGE LIES. A HEALTHY 12 V BATTERY SITS NEAR 12.6 V.</text>
+  <text x="32" y="190" font-size="10" fill="#1C2329">RUNNING, THE ALTERNATOR SHOULD LIFT THE POSTS INTO THE 13.8 TO 14.4 BAND.</text>
+  <text x="32" y="208" font-size="10" fill="#D97706">A BATTERY LIGHT IS A CLUE. THE METER AT THE POSTS IS THE MEASUREMENT.</text>
+  <text x="32" y="224" font-size="10" fill="#4B5560">SMART CHARGING CAN DIP. READ THE MANUAL IF THE CAR HAS ONE. HYBRIDS ARE A DIFFERENT PAGE.</text>
+
+  <rect x="16" y="244" width="340" height="196" fill="#FFFFFF" stroke="#1C2329" stroke-width="1.4"/>
+  <rect x="16" y="244" width="340" height="22" fill="#245682"/>
+  <text x="28" y="259" font-size="11" fill="#FFFFFF">FLAT · CHOCK, JACK, THEN STANDS</text>
+
+  <rect x="36" y="282" width="88" height="36" fill="#E4ECF3" stroke="#245682" stroke-width="1.4"/>
+  <text x="80" y="304" text-anchor="middle" font-size="10" fill="#245682">CHOCK</text>
+  <rect x="140" y="278" width="92" height="44" fill="#FFFFFF" stroke="#1C2329" stroke-width="1.6"/>
+  <circle cx="186" cy="300" r="16" fill="#F2F3EF" stroke="#1C2329" stroke-width="1.4"/>
+  <text x="186" y="304" text-anchor="middle" font-size="8" fill="#1C2329">WHEEL</text>
+  <rect x="248" y="286" width="88" height="28" fill="#FEF3E0" stroke="#D97706" stroke-width="1.4"/>
+  <text x="292" y="304" text-anchor="middle" font-size="10" fill="#D97706">JACK PT</text>
+
+  <text x="36" y="344" font-size="10" fill="#1C2329">1 PARK BRAKE. CHOCK THE FAR WHEEL.</text>
+  <text x="36" y="360" font-size="10" fill="#1C2329">2 CRACK LUGS BEFORE THE TIRE LIFTS.</text>
+  <text x="36" y="376" font-size="10" fill="#1C2329">3 JACK ONLY AT THE MARKED POINT.</text>
+  <text x="36" y="392" font-size="10" fill="#1C2329">4 STANDS BEFORE ANY BODY GOES UNDER.</text>
+  <text x="36" y="416" font-size="10" fill="#D97706">A SCISSOR JACK IS A LIFT. IT IS NOT A STAND.</text>
+  <text x="36" y="432" font-size="10" fill="#4B5560">STAR-TIGHTEN LUGS. TORQUE ON THE GROUND.</text>
+
+  <rect x="368" y="244" width="336" height="196" fill="#FFFFFF" stroke="#1C2329" stroke-width="1.4"/>
+  <rect x="368" y="244" width="336" height="22" fill="#245682"/>
+  <text x="380" y="259" font-size="11" fill="#FFFFFF">SERPENTINE · FOLLOW THE HOOD STICKER</text>
+
+  <circle cx="430" cy="330" r="22" fill="#FFFFFF" stroke="#1C2329" stroke-width="1.6"/>
+  <text x="430" y="334" text-anchor="middle" font-size="8" fill="#1C2329">CRANK</text>
+  <circle cx="512" cy="300" r="16" fill="#FFFFFF" stroke="#245682" stroke-width="1.6"/>
+  <text x="512" y="304" text-anchor="middle" font-size="8" fill="#245682">ALT</text>
+  <circle cx="590" cy="330" r="16" fill="#FFFFFF" stroke="#1C2329" stroke-width="1.6"/>
+  <text x="590" y="334" text-anchor="middle" font-size="8" fill="#1C2329">PS</text>
+  <circle cx="512" cy="372" r="14" fill="#FEF3E0" stroke="#D97706" stroke-width="1.6"/>
+  <text x="512" y="376" text-anchor="middle" font-size="8" fill="#D97706">TEN</text>
+  <circle cx="650" cy="300" r="14" fill="#FFFFFF" stroke="#1C2329" stroke-width="1.4"/>
+  <text x="650" y="304" text-anchor="middle" font-size="8" fill="#1C2329">AC</text>
+
+  <path d="M448 318 C470 292, 490 292, 498 300" fill="none" stroke="#245682" stroke-width="2"/>
+  <path d="M526 292 C548 286, 572 292, 636 300" fill="none" stroke="#245682" stroke-width="2"/>
+  <path d="M650 314 C640 348, 610 348, 604 338" fill="none" stroke="#245682" stroke-width="2"/>
+  <path d="M576 338 C548 356, 530 360, 524 364" fill="none" stroke="#245682" stroke-width="2"/>
+  <path d="M500 368 C470 360, 448 348, 430 352" fill="none" stroke="#245682" stroke-width="2"/>
+
+  <text x="380" y="404" font-size="10" fill="#1C2329">CRACKS, GLAZE, MISSING RIBS: REPLACE.</text>
+  <text x="380" y="420" font-size="10" fill="#1C2329">TENSIONER THAT CHATTERS IS WORN.</text>
+  <text x="380" y="436" font-size="10" fill="#D97706">NO STICKER? PHOTOGRAPH BEFORE REMOVAL.</text>
+
+  <rect x="16" y="452" width="688" height="92" fill="#FFFFFF" stroke="#1C2329" stroke-width="1.4"/>
+  <text x="28" y="474" font-size="11" fill="#245682">ROADSIDE RULES THAT DO NOT BEND</text>
+  <text x="28" y="494" font-size="10" fill="#1C2329">NEVER OPEN A HOT RADIATOR CAP. STEAM AND COOLANT COME OUT AS A WEAPON.</text>
+  <text x="28" y="510" font-size="10" fill="#1C2329">TOW FROM A RATED RECOVERY POINT. A BUMPER COVER AND A CONTROL ARM ARE NOT HITCHES.</text>
+  <text x="28" y="526" font-size="10" fill="#D97706">STAND CLEAR OF A LOADED STRAP. A SNAPPED STRAP IS A FLYING BAR.</text>
+</svg>

@@ -1,0 +1,156 @@
+---
+title: "Stick Welding, Brazing & Structural Metal Repair"
+subtitle: Shade 10, a Dry 7018, and Batteries That Are Not a Toy
+crumb: Welding
+printLabel: "FG-39  ·  Welding"
+guideId: FG-39
+wing: field-guides
+category: craft-trades
+summary: Run a stick arc with the right shade, polarity, and rod — 6011, 6013, or 7018 — read a good bead against a cold or undercut one, braze cast iron and copper, and treat 24-volt battery welding as an emergency with hydrogen and acid in the same box.
+copyrightProvenance: original
+sourceNote: >
+  Original Mental Bunker shop manual and schematic. SMAW shade 10 to 12 for ordinary stick amperages, leather gloves, and natural-fiber clothing follow AWS and OSHA welding-safety practice: ultraviolet arc burn, fire, and fumes. Electrode families — 6011 for dirty or rusty steel and deep penetration, 6013 for thin sheet and an easy arc, 7018 as a low-hydrogen structural rod that must stay dry — are AWS A5.1 classifications, rewritten here. The rule of thumb of about one ampere per 0.001 inch of rod diameter is a starting neighborhood; the rod box wins. DCEP as electrode positive is standard shop language. Brazing and silver soldering join by melting a filler below the melting point of the base metal. Emergency battery-series welding at 24 or 36 volts is a known field expedient and a serious hydrogen, acid, and arc hazard; it is described with those limits, not as a substitute for a listed welder. Cold metalwork and heat colors live on FG-25. This sheet is not a certified welding procedure and not permission to weld a pressure vessel, a trailer hitch you have not designed, or galvanized steel without fume control.
+revision: A
+updatedDate: 2026-12-19
+tools:
+  - Welding helmet
+  - Leather gloves
+  - Chipping hammer
+timeEstimate: A shop day
+skill: Intermediate
+people: "1–2"
+specs:
+  - label: Shade
+    value: 10–12
+  - label: 1/8 in rod
+    value: "~125 A"
+pdfFilename: fg-39-stick-welding-brazing-and-structural-metal-repair.pdf
+---
+
+import Procedure from '../../components/Procedure.astro';
+import Step from '../../components/Step.astro';
+import Warning from '../../components/Warning.astro';
+import Caution from '../../components/Caution.astro';
+import Tip from '../../components/Tip.astro';
+import QuickRef from '../../components/QuickRef.astro';
+import Checklist from '../../components/Checklist.astro';
+import Schematic from '../../components/Schematic.astro';
+
+<p class="intro">Stick welding is a controlled short circuit with a flux coat. The rod melts, the flux makes a gas shield and a slag blanket, and the steel underneath either fuses or merely sits there looking welded. Brazing is the quieter cousin: the filler melts, the parent metal does not. Both will save a hinge, a bracket, or a cracked casting. Neither will forgive a polyester shirt, a damp 7018, or a battery bank treated like a hobby.</p>
+
+<Warning title="The arc burns eyes, skin, lungs, and the shop.">
+  Wear a helmet with shade 10 to 12 for ordinary stick work, leather gloves, and cotton or wool. Synthetics melt into skin. Cover every inch the arc can see, including the neck. An arc flash is a sunburn on the eye that arrives hours later. Keep a fire watch: sparks travel farther than the puddle, and they wait in sawdust. Weld outdoors or with real ventilation. Do not weld galvanized, plated, or painted mystery metal without stripping and fume control. Zinc fumes cause metal fume fever. Do not weld a tank, a drum, or a barrel that held fuel or solvent. Empty is not empty. Batteries give off hydrogen. A spark at a post can burst a case and throw acid. This page is shop practice, not a license to weld a pressure vessel or a structural joint you cannot inspect.
+</Warning>
+
+<Schematic src="fg-39-bead-and-battery-weld.svg" sheetId="FG-39-S1" title="Schematic · Fig. 1 · Bead, angle, and 24 V hookup" caption="Fig. 1 — Drag the rod about 15 to 20 degrees, arc length near the rod diameter. A good bead ties into both toes. A cold bead sits high and ropey. Undercut is a groove at the toe. Two 12-volt batteries in series make 24 volts for an emergency 6011 or 6013 arc, off the vehicle, with hydrogen and acid treated as the hazards they are." />
+
+## The machine, the clamp, and the clean steel
+
+Stick, or SMAW, wants a machine that can hold the amperage the rod asks for, a work clamp on bright metal, and a stinger that actually grips the rod. A clamp on paint is a resistor. Grind or wire-brush the joint to bright steel. Oil, rust scale, and mill scale make porosity and a bead that sits on dirt.
+
+Polarity is which way the electrons are asked to work. DCEP, electrode positive, is the common stick setup for 7018 and for 6011 when you want bite. DCEN, electrode negative, puts more heat in the rod and less in the plate, which some thin work prefers. AC is what many farm machines offer, and 6011 and 6013 are happy there. The rod box is the specification. A machine with no DC will not run a rod that insists on DCEP.
+
+Strike like a match, or tap and lift. Freeze the rod to the plate and you have a short, not a weld. Snap it free before the rod glows red and the coating cooks. Hold an arc about as long as the rod is thick. Too long, and the arc wanders and spatters. Too short, and the rod stubs out.
+
+Travel speed writes the bead. Too slow, and the puddle piles up and can burn through thin sheet. Too fast, and the bead is a skinny rope that never tied in. Watch the puddle, not the pretty light.
+
+## Three rods that cover most of a farm shop
+
+**6011.** Deep penetration, aggressive arc, works on steel that is less than laboratory-clean. AC or DCEP. The coating is cellulose. It freezes fast, which helps on a dirty repair and on vertical work. The bead is not the pretty one. The joint is often the strong one you could actually make in a field.
+
+**6013.** Easy arc, softer penetration, kinder to thin sheet and to a beginner’s first beads. AC or DC. It will not forgive a dirty joint the way 6011 will. Use it where burn-through is the enemy.
+
+**7018.** Low-hydrogen, strong, the structural rod. Usually DCEP. The coating drinks water from the air. Damp 7018 makes hydrogen cracks, which is a weld that looks finished and fails later. Keep the rods in a dry box, or in the sealed can they came in. Do not dry them in a kitchen oven and call it a rod oven unless you know that oven’s real temperature. If the rod has been wet, it is not a 7018 anymore. It is a hope.
+
+Amperage starts near one ampere per thousandth of an inch of rod diameter. A 1/8 inch rod is 0.125 inch, so about 125 amperes. A 3/32 inch rod starts near 90. A 1/16 inch rod starts near 60. Then listen and look. The rod box prints a range. Too cold, and the bead sits on top. Too hot, and you undercut, burn through, or wash the joint away.
+
+<QuickRef title="Rods, polarity, and a starting amp">
+
+<div class="table-scroll">
+<table class="data">
+  <caption>Starting neighborhoods. The box and the puddle win. Diameters are common shop sizes.</caption>
+  <thead>
+    <tr><th>Rod</th><th>Use</th><th>Polarity</th><th>1/8 in, about</th></tr>
+  </thead>
+  <tbody>
+    <tr><td>6011</td><td>Dirty, rusty, deep bite</td><td>AC or DCEP</td><td>90–125 A</td></tr>
+    <tr><td>6013</td><td>Thin sheet, easy arc</td><td>AC or DC</td><td>90–120 A</td></tr>
+    <tr><td>7018</td><td>Structural, dry rod</td><td>DCEP, some AC</td><td>110–140 A</td></tr>
+  </tbody>
+</table>
+</div>
+
+</QuickRef>
+
+## Reading the bead after the slag comes off
+
+Chip the slag. Wire-brush. Then look.
+
+A good bead is even, slightly crowned or nearly flat, with ripples that repeat, and toes that wet into both plates. You should not see a line of unmelted edge.
+
+A cold bead is high, ropey, and sitting on the plate. The toes look pasted on. Amperage was low, travel was fast, or the arc was too long. Turn the heat up or slow down. Do not stack another cold bead on the first and call it reinforcement.
+
+Undercut is a groove melted into the plate beside the bead, usually from too much amperage, too long an arc, or a work angle that pointed the heat at one toe. That groove is a thinner plate and a crack starter. Grind it out and weld it again, properly, rather than painting it.
+
+Porosity is holes, from dirt, moisture, wind that blew the shield away, or a damp low-hydrogen rod. Overlap is metal that rolled onto the plate without fusing. Both are rework, not character.
+
+<Procedure id="PROC 01" title="A first structural-looking bead on clean plate">
+  <Step title="Dress for the arc.">Helmet, gloves, natural fiber, fire watch, ventilation. Clear the floor of rags and fuel.</Step>
+  <Step title="Clean and clamp.">Bright metal. Work clamp on the work. Rod that matches the job and the machine.</Step>
+  <Step title="Set amperage in the rod’s range.">Start near the one-amp-per-thousandth rule, then adjust to the puddle.</Step>
+  <Step title="Strike, hold a short arc, travel steady.">Drag 6011 and 7018 in the direction the rod asks. Watch the puddle fill the joint.</Step>
+  <Step title="Chip, brush, and judge.">Good, cold, or undercut. Fix the cause before the next pass.</Step>
+</Procedure>
+
+## Brazing and silver soldering, when the parent metal should stay solid
+
+Brazing melts a filler above about 840°F and below the melting point of the base metal. The joint is capillary: clean, close-fitting surfaces, flux, and heat that pulls the filler in. Brass brazing rod on steel, with the matching flux, will repair a bracket, a farm implement, or a cast-iron crack that does not want the shock of a fusion weld.
+
+Cast iron is the metal that sulks. It is brittle, it holds carbon, and a sudden weld puddle can crack it further. Preheat the casting gently and evenly if you can, braze rather than stick-weld when the part allows, and cool it slowly, buried in dry sand or wrapped so it does not meet a draft. A cast-iron repair that rings like a cracked bell after it cools is a crack you did not finish.
+
+Silver soldering, often called silver brazing when the alloy is hot enough, joins copper, brass, and thin steel at a lower heat than bronze brazing. Clean the joint until it shines. Flux. Heat the metal, not the rod. The filler should flash and run into the joint. A blob sitting on dirty copper is not a joint. After it cools, wash the flux off. Leftover flux eats the metal.
+
+Do not braze a vessel that will see pressure or drinking water unless the filler and the flux are made for that service. Some old silver solders contained cadmium. Do not grind or overheat mystery rod. Buy filler with a known alloy.
+
+<Caution title="Galvanized and painted steel are fume jobs.">
+  Grind the coating back from the weld zone. Zinc smoke is metal fume fever: chills and fever hours later. Paint becomes a different smoke. FG-25 already refused galvanized metal in a forge. The arc is the same refusal with brighter light.
+</Caution>
+
+## Emergency 24-volt and 36-volt battery welding
+
+Two charged 12-volt batteries in series make about 24 volts. Three make about 36. That is enough open-circuit voltage to strike a small 6011 or 6013 rod. It is not a substitute for a welding machine, and it is hard on the batteries. Use spare batteries off the vehicle, not the battery that still has to start the truck, and not a bank that is feeding a house.
+
+Connect the batteries in series with a heavy jumper: negative of the first to positive of the second. The remaining free positive and free negative become the welding leads. Work clamp on the work, stinger on the rod, or the reverse if a test bead on scrap asks for the other polarity. Keep the connections tight. A loose clamp is a heater and a spark.
+
+Use a small rod, often 3/32 inch or 1/16 inch. The batteries will sag. Short beads. Let the batteries recover. Stop if a case swells, vents, or gets hot.
+
+Hydrogen is the quiet partner. Charging and discharging lead-acid batteries give off hydrogen. Weld downwind, outdoors, with the batteries away from the arc if the cables allow. No smoking. No grinding sparks at the posts. Eye protection for acid as well as for the arc. Neutralize a spill. Wash skin. A battery that is cracked is not a welding supply. It is a chemical spill.
+
+Do not series-connect batteries of different size, age, or charge and expect a polite result. Do not weld on a vehicle without understanding what the current will do to electronics. The honest emergency is a farm gate or a cracked bracket, done outdoors, with people who know the batteries can burst.
+
+<Tip title="Practice beads are cheap. Rework is not.">
+  Run beads on scrap of the same thickness before you touch the broken part. The scrap tells you the amperage. The broken part will not give you a second first impression.
+</Tip>
+
+<Checklist title="On the bench before the helmet drops">
+
+- Helmet with a known shade, spare lenses, and safety glasses under the hood
+- Leather gloves, jacket or sleeves, and cotton or wool
+- Fire extinguisher, water, and a watch who is not staring at the arc
+- Rods that match the job, 7018 kept dry
+- Grinder, wire brush, chipping hammer, and clamps
+- Known filler and flux if the job is braze, not stick
+- For a battery expedient: matched charged batteries, heavy cables, outdoor air, and a reason the machine is truly unavailable
+
+</Checklist>
+
+## Ways a weld looks finished and is not
+
+- A bead laid on rust because the grinder was across the shop.
+- 7018 left on the bench overnight in the rain.
+- A cold rope stacked three high and called strong.
+- Undercut painted over.
+- Cast iron quenched because someone was in a hurry.
+- Battery welding beside a charger, indoors, with a nylon jacket.
+
+Clean steel, a dry rod, a short arc, and a bead you actually inspected will hold a hinge. Skip those, and you have slag, light, and a story. The metal does not care how confident the spark looked.
