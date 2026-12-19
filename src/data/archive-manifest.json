@@ -1,12 +1,12 @@
 {
   "version": "2026-12-19",
   "buildDate": "2026-12-19",
-  "fieldGuideCount": 56,
+  "fieldGuideCount": 61,
   "vaultCount": 5,
-  "pdfCount": 61,
-  "totalPdfBytes": 3826483,
-  "zipBytes": 3584748,
-  "zipSha256": "aab525b767e1aa3b28441fb5d0c4188c87b3d343d444f1e4740ed61135d8bca2",
+  "pdfCount": 66,
+  "totalPdfBytes": 4165007,
+  "zipBytes": 3888122,
+  "zipSha256": "e98e0883b4e7852b1fc6110a7177e8e56d25918067602c0955e812dbe8c98664",
   "files": [
     {
       "guideId": "FG-01",
@@ -511,6 +511,51 @@
       "bytes": 64691,
       "pages": 5,
       "sha256": "66873afd9a2b26bd97e36846630d692460b5db8a5cc41cbcee286102da4eb11a"
+    },
+    {
+      "guideId": "FG-57",
+      "wing": "field-guides",
+      "title": "Natural Dyes, Cordage & Fiber Spinning",
+      "filename": "fg-57-natural-dyes-cordage-and-fiber-spinning.pdf",
+      "bytes": 65065,
+      "pages": 5,
+      "sha256": "efe8ab8d1666b13dee3c6f41da58272fa88976871e8b43f6e5ecc95a353674ab"
+    },
+    {
+      "guideId": "FG-58",
+      "wing": "field-guides",
+      "title": "Pest Control Without Store-Bought Sprays",
+      "filename": "fg-58-pest-control-without-store-bought-sprays.pdf",
+      "bytes": 66314,
+      "pages": 5,
+      "sha256": "34236456199f2323ad4fa625d9ecb93dbb0e1bef58e4bb80316daf4ebd0d023f"
+    },
+    {
+      "guideId": "FG-59",
+      "wing": "field-guides",
+      "title": "Basic Accounting, Ledgers & Double-Entry Bookkeeping",
+      "filename": "fg-59-basic-accounting-ledgers-and-double-entry-bookkeeping.pdf",
+      "bytes": 67607,
+      "pages": 5,
+      "sha256": "4a2e896bbcc5a8097b9eab6968d431816d6b49fae8945c6b064c109c12c1e66b"
+    },
+    {
+      "guideId": "FG-60",
+      "wing": "field-guides",
+      "title": "Practical Physics & Mechanics Reference",
+      "filename": "fg-60-practical-physics-and-mechanics-reference.pdf",
+      "bytes": 68709,
+      "pages": 5,
+      "sha256": "1bc6bad93bdd9299f4ec90c9f15f624a5856998aef7e975ad2df028d42342650"
+    },
+    {
+      "guideId": "FG-61",
+      "wing": "field-guides",
+      "title": "Foundational Biology, Genetics & Soil Microbiology",
+      "filename": "fg-61-foundational-biology-genetics-and-soil-microbiology.pdf",
+      "bytes": 70829,
+      "pages": 5,
+      "sha256": "8d970c8213f986cb08ab4a4233cf75e8cd4b8812fd068b32015dcf7129683b2d"
     },
     {
       "guideId": "V-01",

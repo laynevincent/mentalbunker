@@ -364,5 +364,35 @@
     "pages": 5,
     "guideId": "FG-56",
     "title": "Soap, Candles, Tallow & Rendering"
+  },
+  "fg-57-natural-dyes-cordage-and-fiber-spinning.pdf": {
+    "bytes": 65065,
+    "pages": 5,
+    "guideId": "FG-57",
+    "title": "Natural Dyes, Cordage & Fiber Spinning"
+  },
+  "fg-58-pest-control-without-store-bought-sprays.pdf": {
+    "bytes": 66314,
+    "pages": 5,
+    "guideId": "FG-58",
+    "title": "Pest Control Without Store-Bought Sprays"
+  },
+  "fg-59-basic-accounting-ledgers-and-double-entry-bookkeeping.pdf": {
+    "bytes": 67607,
+    "pages": 5,
+    "guideId": "FG-59",
+    "title": "Basic Accounting, Ledgers & Double-Entry Bookkeeping"
+  },
+  "fg-60-practical-physics-and-mechanics-reference.pdf": {
+    "bytes": 68709,
+    "pages": 5,
+    "guideId": "FG-60",
+    "title": "Practical Physics & Mechanics Reference"
+  },
+  "fg-61-foundational-biology-genetics-and-soil-microbiology.pdf": {
+    "bytes": 70829,
+    "pages": 5,
+    "guideId": "FG-61",
+    "title": "Foundational Biology, Genetics & Soil Microbiology"
   }
 }

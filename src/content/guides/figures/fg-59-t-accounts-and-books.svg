@@ -1,0 +1,98 @@
+<svg viewBox="0 0 720 580" xmlns="http://www.w3.org/2000/svg" font-family="IBM Plex Mono, monospace">
+  <title>T-account debit and credit cheat sheet, plus the paper flow from general journal to general ledger to trial balance</title>
+  <defs>
+    <marker id="fg59-arrow" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse">
+      <path d="M0 0 L10 5 L0 10 z" fill="#1C2329"/>
+    </marker>
+    <marker id="fg59-steel" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse">
+      <path d="M0 0 L10 5 L0 10 z" fill="#245682"/>
+    </marker>
+  </defs>
+
+  <rect x="548" y="12" width="156" height="46" fill="#FFFFFF" stroke="#1C2329" stroke-width="1.5"/>
+  <path d="M548 34 H704 M636 34 V58" fill="none" stroke="#1C2329" stroke-width="1"/>
+  <text x="558" y="28" font-size="11" fill="#1C2329">MB · BOOKS</text>
+  <text x="558" y="50" font-size="10" fill="#4B5560">SCALE NTS</text>
+  <text x="646" y="50" font-size="10" fill="#4B5560">REV A</text>
+  <text x="16" y="28" font-size="12" fill="#245682">FIG. 1 · T-ACCOUNTS AND THE PAPER BOOK FLOW</text>
+
+  <rect x="16" y="64" width="688" height="248" fill="#FFFFFF" stroke="#1C2329" stroke-width="1.4"/>
+  <rect x="16" y="64" width="688" height="22" fill="#245682"/>
+  <text x="28" y="79" font-size="11" fill="#FFFFFF">EVERY TRANSACTION HITS TWO ACCOUNTS · DEBITS LEFT · CREDITS RIGHT · TOTALS MATCH</text>
+
+  <rect x="32" y="100" width="200" height="120" fill="#FFFFFF" stroke="#1C2329" stroke-width="1.4"/>
+  <text x="132" y="118" text-anchor="middle" font-size="10" fill="#245682">CASH  (ASSET)</text>
+  <path d="M32 128 H232 M132 128 V220" fill="none" stroke="#1C2329" stroke-width="1.4"/>
+  <text x="82" y="146" text-anchor="middle" font-size="8" fill="#245682">DEBIT +</text>
+  <text x="182" y="146" text-anchor="middle" font-size="8" fill="#D97706">CREDIT −</text>
+  <text x="82" y="170" text-anchor="middle" font-size="9" fill="#1C2329">100 SALE</text>
+  <text x="182" y="170" text-anchor="middle" font-size="9" fill="#1C2329">40 SEED</text>
+  <text x="82" y="204" text-anchor="middle" font-size="8" fill="#4B5560">BAL 60 DR</text>
+
+  <rect x="248" y="100" width="200" height="120" fill="#FFFFFF" stroke="#1C2329" stroke-width="1.4"/>
+  <text x="348" y="118" text-anchor="middle" font-size="10" fill="#245682">SALES  (INCOME)</text>
+  <path d="M248 128 H448 M348 128 V220" fill="none" stroke="#1C2329" stroke-width="1.4"/>
+  <text x="298" y="146" text-anchor="middle" font-size="8" fill="#245682">DEBIT −</text>
+  <text x="398" y="146" text-anchor="middle" font-size="8" fill="#D97706">CREDIT +</text>
+  <text x="398" y="170" text-anchor="middle" font-size="9" fill="#1C2329">100 SALE</text>
+  <text x="348" y="204" text-anchor="middle" font-size="8" fill="#4B5560">BAL 100 CR</text>
+
+  <rect x="464" y="100" width="220" height="124" fill="#FFFFFF" stroke="#D97706" stroke-width="1.4"/>
+  <text x="574" y="118" text-anchor="middle" font-size="10" fill="#D97706">THE EQUATION</text>
+  <text x="480" y="140" font-size="9" fill="#1C2329">ASSETS =</text>
+  <text x="480" y="156" font-size="9" fill="#1C2329">LIABILITIES + EQUITY</text>
+  <text x="480" y="176" font-size="9" fill="#1C2329">EQUITY GROWS WITH</text>
+  <text x="480" y="192" font-size="9" fill="#1C2329">INCOME, SHRINKS WITH</text>
+  <text x="480" y="208" font-size="9" fill="#1C2329">EXPENSE AND DRAWS.</text>
+
+  <rect x="32" y="232" width="652" height="64" fill="#FEF3E0" stroke="#D97706" stroke-width="1.2"/>
+  <text x="48" y="254" font-size="9" fill="#D97706">WORKED SALE: DEBIT CASH 100. CREDIT SALES 100. THE TWO SIDES MATCH.</text>
+  <text x="48" y="274" font-size="9" fill="#1C2329">SEED BOUGHT FOR CASH: DEBIT SEED EXPENSE 40. CREDIT CASH 40.</text>
+  <text x="48" y="290" font-size="8" fill="#4B5560">A ONE-SIDED ENTRY IS A NOTE, NOT A BOOK.</text>
+
+  <rect x="16" y="324" width="688" height="240" fill="#FFFFFF" stroke="#1C2329" stroke-width="1.4"/>
+  <rect x="16" y="324" width="688" height="22" fill="#245682"/>
+  <text x="28" y="339" font-size="11" fill="#FFFFFF">GENERAL JOURNAL → GENERAL LEDGER → TRIAL BALANCE → STATEMENTS</text>
+
+  <rect x="32" y="360" width="140" height="88" fill="#E4ECF3" stroke="#245682" stroke-width="1.3"/>
+  <text x="102" y="382" text-anchor="middle" font-size="9" fill="#245682">1 JOURNAL</text>
+  <text x="102" y="402" text-anchor="middle" font-size="8" fill="#1C2329">DATE ORDER</text>
+  <text x="102" y="418" text-anchor="middle" font-size="8" fill="#1C2329">BOTH SIDES</text>
+  <text x="102" y="434" text-anchor="middle" font-size="8" fill="#4B5560">WHAT HAPPENED</text>
+
+  <path d="M176 404 H200" fill="none" stroke="#245682" stroke-width="1.5" marker-end="url(#fg59-steel)"/>
+
+  <rect x="204" y="360" width="140" height="88" fill="#FFFFFF" stroke="#1C2329" stroke-width="1.3"/>
+  <text x="274" y="382" text-anchor="middle" font-size="9" fill="#245682">2 LEDGER</text>
+  <text x="274" y="402" text-anchor="middle" font-size="8" fill="#1C2329">ONE PAGE PER</text>
+  <text x="274" y="418" text-anchor="middle" font-size="8" fill="#1C2329">ACCOUNT</text>
+  <text x="274" y="434" text-anchor="middle" font-size="8" fill="#4B5560">RUNNING BALANCE</text>
+
+  <path d="M348 404 H372" fill="none" stroke="#245682" stroke-width="1.5" marker-end="url(#fg59-steel)"/>
+
+  <rect x="376" y="360" width="148" height="88" fill="#FFFFFF" stroke="#1C2329" stroke-width="1.3"/>
+  <text x="450" y="382" text-anchor="middle" font-size="9" fill="#245682">3 TRIAL BALANCE</text>
+  <text x="450" y="402" text-anchor="middle" font-size="8" fill="#1C2329">LIST EVERY BALANCE</text>
+  <text x="450" y="418" text-anchor="middle" font-size="8" fill="#1C2329">DR TOTAL = CR TOTAL</text>
+  <text x="450" y="434" text-anchor="middle" font-size="8" fill="#4B5560">MATH CHECK</text>
+
+  <path d="M528 404 H552" fill="none" stroke="#245682" stroke-width="1.5" marker-end="url(#fg59-steel)"/>
+
+  <rect x="556" y="360" width="128" height="88" fill="#FEF3E0" stroke="#D97706" stroke-width="1.3"/>
+  <text x="620" y="382" text-anchor="middle" font-size="9" fill="#D97706">4 STATEMENTS</text>
+  <text x="620" y="402" text-anchor="middle" font-size="8" fill="#1C2329">P AND L</text>
+  <text x="620" y="418" text-anchor="middle" font-size="8" fill="#1C2329">BALANCE SHEET</text>
+  <text x="620" y="434" text-anchor="middle" font-size="8" fill="#4B5560">CASH FLOW</text>
+
+  <rect x="32" y="464" width="320" height="80" fill="#FFFFFF" stroke="#1C2329" stroke-width="1.2"/>
+  <text x="48" y="484" font-size="10" fill="#245682">CASH VS ACCRUAL</text>
+  <text x="48" y="504" font-size="9" fill="#1C2329">CASH: WHEN MONEY MOVES.</text>
+  <text x="48" y="522" font-size="9" fill="#1C2329">ACCRUAL: WHEN THE DEAL HAPPENS.</text>
+  <text x="48" y="538" font-size="8" fill="#4B5560">A CREDIT SALE IS INCOME BEFORE THE COIN.</text>
+
+  <rect x="368" y="464" width="316" height="80" fill="#FFFFFF" stroke="#D97706" stroke-width="1.2"/>
+  <text x="384" y="484" font-size="10" fill="#D97706">HONEST BOOKS</text>
+  <text x="384" y="504" font-size="9" fill="#1C2329">NUMBERED RECEIPTS. TWO PEOPLE.</text>
+  <text x="384" y="522" font-size="9" fill="#1C2329">COUNT THE BIN. MATCH THE PAGE.</text>
+  <text x="384" y="538" font-size="8" fill="#4B5560">FG-26 IS THE NEIGHBOR LEDGER.</text>
+</svg>
