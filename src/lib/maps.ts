@@ -7,6 +7,57 @@ export const texasBounds: [number, number, number, number] = [-106.65, 25.83, -9
 export const texasPmtilesUrl = `${MAPS_BASE_URL}/texas.pmtiles`;
 export const texasManifestUrl = `${MAPS_BASE_URL}/texas-maps-manifest.json`;
 export const texasUsgsIndexUrl = `${MAPS_BASE_URL}/usgs-texas-index.json`;
+export const texasToposManifestUrl = `${MAPS_BASE_URL}/topos/manifest.json`;
+
+export interface TopoBoundingBox {
+  minX: number;
+  maxX: number;
+  minY: number;
+  maxY: number;
+}
+
+export interface TopoQuad {
+  slug: string;
+  name: string;
+  title: string;
+  filename: string;
+  pdfUrl: string;
+  pdfBytes: number;
+  pdfSha256: string;
+  thumbUrl: string;
+  thumbBytes: number;
+  thumbWidth: number;
+  thumbHeight: number;
+  thumbSha256: string;
+  viewUrl: string;
+  viewBytes: number;
+  width: number;
+  height: number;
+  viewSha256: string;
+  publicationDate: string;
+  lastUpdated: string;
+  extent: string;
+  scale: string;
+  format: string;
+  boundingBox: TopoBoundingBox;
+  sourceDownloadURL: string;
+  metaUrl: string;
+}
+
+export interface TopoManifest {
+  collection: string;
+  source: string;
+  license: string;
+  generatedFrom: string;
+  baseUrl: string;
+  quadCount: number;
+  quads: TopoQuad[];
+}
+
+/** Decimal megabytes, matching the rest of the maps shelf. */
+export function formatTopoPdfSize(bytes: number): string {
+  return `${(bytes / 1_000_000).toFixed(1)} MB`;
+}
 
 export interface MapPackFile {
   id: 'atlas' | 'pmtiles' | 'usgs';
