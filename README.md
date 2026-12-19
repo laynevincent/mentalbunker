@@ -97,6 +97,7 @@ Sheets on the shelf so far:
 - **V-04** — U.S. Army First Aid, FM 4-25.11 (2002), core field edition (U.S. government work).
 - **V-05** — Sun Tzŭ, *The Art of War*, the 1910 Lionel Giles translation (U.S. public domain, pre-1931).
 - **V-06** — The Complete Works of William Shakespeare, a Vault collection: 37 plays (the First Folio plus Pericles), the 154 Sonnets, and the narrative poems. Text from Project Gutenberg eBook #100 with the Gutenberg header, footer, license, and trademark removed. Web pages are generated from per-work JSON. The PDFs and ZIP are built locally and are not committed.
+- **Maps & Atlases** — Vault shelf at `/vault/maps`. Texas is the live prototype at `/vault/maps/texas`: a printable atlas PDF, a statewide PMTiles street archive, and an Ellis County USGS 1:24,000 topo pack, hosted on R2 under `https://downloads.mentalbunker.com/maps/texas/`.
 
 Shop manuals will be original generic sheets. Branded owner’s manuals are not hosted. See [About & copyright](src/pages/about.astro).
 

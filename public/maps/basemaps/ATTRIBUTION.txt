@@ -1,0 +1,10 @@
+Self-hosted map viewer assets for Mental Bunker.
+
+Noto Sans Regular, Medium, and Italic glyph ranges
+  Copyright 2022 The Noto Project Authors
+  SIL Open Font License 1.1 — see OFL-NotoSans.txt
+  Source PBFs: Protomaps basemaps-assets
+
+Protomaps v4 light sprites
+  Protomaps basemap assets, used with the BSD-licensed @protomaps/basemaps style
+  https://github.com/protomaps/basemaps-assets
