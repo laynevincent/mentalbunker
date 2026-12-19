@@ -1,0 +1,1439 @@
+{
+  "source": "National Archives, Avalon Project, Project Gutenberg eBook #1404, Constitution Society, and the Bliss copy of the Gettysburg Address",
+  "sourceNote": "Declaration, Constitution, Bill of Rights, Amendments XI–XXVII, Articles of Confederation, and the Emancipation Proclamation follow National Archives transcriptions, which are United States government works. The Federalist Papers follow Project Gutenberg eBook #1404, a U.S. public-domain text, with the Gutenberg header, footer, license, and trademark removed. Articles-era companions from the Avalon Project at Yale Law School supply the Mayflower Compact, Washington’s Farewell Address, and the Avalon English translation of Magna Carta (1215). Brutus No. 1 and Federal Farmer Letter I follow the Constitution Society transcriptions of the 1787–88 essays. Cato No. 3 follows the Documentary History transcription of the New-York Journal text, with the modern editorial insertion removed. The Gettysburg Address is the Bliss copy, the last copy in Lincoln’s hand and the one he signed and dated. No modern copyrighted commentary is included. Shelf notes, page design, and this footer are original Mental Bunker writing.",
+  "workCount": 96,
+  "works": [
+    {
+      "slug": "declaration-of-independence",
+      "title": "Declaration of Independence",
+      "fullTitle": "The unanimous Declaration of the thirteen united States of America",
+      "kind": "document",
+      "shelf": "charters",
+      "order": 1,
+      "words": 1479,
+      "author": "Continental Congress",
+      "date": "1776",
+      "parts": [
+        "Declaration",
+        "Signers"
+      ]
+    },
+    {
+      "slug": "constitution-of-the-united-states",
+      "title": "Constitution of the United States",
+      "fullTitle": "The Constitution of the United States, including the Bill of Rights and Amendments XI–XXVII",
+      "kind": "document",
+      "shelf": "charters",
+      "order": 2,
+      "words": 9071,
+      "author": "Constitutional Convention",
+      "date": "1787–1992",
+      "parts": [
+        "Preamble",
+        "Article. I.",
+        "Article. II.",
+        "Article. III.",
+        "Article. IV.",
+        "Article. V.",
+        "Article. VI.",
+        "Article. VII.",
+        "Signers",
+        "Bill of Rights",
+        "Amendments XI–XXVII"
+      ]
+    },
+    {
+      "slug": "articles-of-confederation",
+      "title": "Articles of Confederation",
+      "fullTitle": "Articles of Confederation and perpetual Union",
+      "kind": "document",
+      "shelf": "charters",
+      "order": 3,
+      "words": 3527,
+      "author": "Continental Congress",
+      "date": "1781",
+      "parts": [
+        "Preamble",
+        "Article I",
+        "Article II",
+        "Article III",
+        "Article IV",
+        "Article V",
+        "Article VI",
+        "Article VII",
+        "Article VIII",
+        "Article IX",
+        "Article X",
+        "Article XI",
+        "Article XII",
+        "Article XIII"
+      ]
+    },
+    {
+      "slug": "mayflower-compact",
+      "title": "Mayflower Compact",
+      "fullTitle": "Agreement Between the Settlers at New Plymouth, 1620",
+      "kind": "document",
+      "shelf": "charters",
+      "order": 4,
+      "words": 388,
+      "author": "Plymouth settlers",
+      "date": "1620",
+      "parts": [
+        "Compact",
+        "Signers"
+      ]
+    },
+    {
+      "slug": "magna-carta",
+      "title": "Magna Carta",
+      "fullTitle": "Magna Carta, 1215",
+      "kind": "document",
+      "shelf": "charters",
+      "order": 5,
+      "words": 4987,
+      "author": "King John and the barons",
+      "date": "1215",
+      "parts": [
+        "Preamble",
+        "Clause 1",
+        "Clause 2",
+        "Clause 3",
+        "Clause 4",
+        "Clause 5",
+        "Clause 6",
+        "Clause 7",
+        "Clause 8",
+        "Clause 9",
+        "Clause 10",
+        "Clause 11",
+        "Clause 12",
+        "Clause 13",
+        "Clause 14",
+        "Clause 15",
+        "Clause 16",
+        "Clause 17",
+        "Clause 18",
+        "Clause 19",
+        "Clause 20",
+        "Clause 21",
+        "Clause 22",
+        "Clause 23",
+        "Clause 24",
+        "Clause 25",
+        "Clause 26",
+        "Clause 27",
+        "Clause 28",
+        "Clause 29",
+        "Clause 30",
+        "Clause 31",
+        "Clause 32",
+        "Clause 33",
+        "Clause 34",
+        "Clause 35",
+        "Clause 36",
+        "Clause 37",
+        "Clause 38",
+        "Clause 39",
+        "Clause 40",
+        "Clause 41",
+        "Clause 42",
+        "Clause 43",
+        "Clause 44",
+        "Clause 45",
+        "Clause 46",
+        "Clause 47",
+        "Clause 48",
+        "Clause 49",
+        "Clause 50",
+        "Clause 51",
+        "Clause 52",
+        "Clause 53",
+        "Clause 54",
+        "Clause 55",
+        "Clause 56",
+        "Clause 57",
+        "Clause 58",
+        "Clause 59",
+        "Clause 60",
+        "Clause 61",
+        "Clause 62",
+        "Clause 63"
+      ]
+    },
+    {
+      "slug": "federalist-01",
+      "title": "Federalist No. 1",
+      "fullTitle": "General Introduction",
+      "kind": "essay",
+      "shelf": "federalist",
+      "order": 1,
+      "words": 1632,
+      "author": "Alexander Hamilton",
+      "date": "1787–1788",
+      "parts": [
+        "General Introduction"
+      ]
+    },
+    {
+      "slug": "federalist-02",
+      "title": "Federalist No. 2",
+      "fullTitle": "Concerning Dangers from Foreign Force and Influence",
+      "kind": "essay",
+      "shelf": "federalist",
+      "order": 2,
+      "words": 1691,
+      "author": "John Jay",
+      "date": "1787–1788",
+      "parts": [
+        "Concerning Dangers from Foreign Force and Influence"
+      ]
+    },
+    {
+      "slug": "federalist-03",
+      "title": "Federalist No. 3",
+      "fullTitle": "The Same Subject Continued (Concerning Dangers From Foreign Force and Influence)",
+      "kind": "essay",
+      "shelf": "federalist",
+      "order": 3,
+      "words": 1469,
+      "author": "John Jay",
+      "date": "1787–1788",
+      "parts": [
+        "The Same Subject Continued (Concerning Dangers From Foreign Force and Influence)"
+      ]
+    },
+    {
+      "slug": "federalist-04",
+      "title": "Federalist No. 4",
+      "fullTitle": "The Same Subject Continued (Concerning Dangers From Foreign Force and Influence)",
+      "kind": "essay",
+      "shelf": "federalist",
+      "order": 4,
+      "words": 1664,
+      "author": "John Jay",
+      "date": "1787–1788",
+      "parts": [
+        "The Same Subject Continued (Concerning Dangers From Foreign Force and Influence)"
+      ]
+    },
+    {
+      "slug": "federalist-05",
+      "title": "Federalist No. 5",
+      "fullTitle": "The Same Subject Continued (Concerning Dangers From Foreign Force and Influence)",
+      "kind": "essay",
+      "shelf": "federalist",
+      "order": 5,
+      "words": 1367,
+      "author": "John Jay",
+      "date": "1787–1788",
+      "parts": [
+        "The Same Subject Continued (Concerning Dangers From Foreign Force and Influence)"
+      ]
+    },
+    {
+      "slug": "federalist-06",
+      "title": "Federalist No. 6",
+      "fullTitle": "Concerning Dangers from Dissensions Between the States",
+      "kind": "essay",
+      "shelf": "federalist",
+      "order": 6,
+      "words": 2260,
+      "author": "Alexander Hamilton",
+      "date": "1787–1788",
+      "parts": [
+        "Concerning Dangers from Dissensions Between the States"
+      ]
+    },
+    {
+      "slug": "federalist-07",
+      "title": "Federalist No. 7",
+      "fullTitle": "The Same Subject Continued (Concerning Dangers from Dissensions Between the States)",
+      "kind": "essay",
+      "shelf": "federalist",
+      "order": 7,
+      "words": 2334,
+      "author": "Alexander Hamilton",
+      "date": "1787–1788",
+      "parts": [
+        "The Same Subject Continued (Concerning Dangers from Dissensions Between the States)"
+      ]
+    },
+    {
+      "slug": "federalist-08",
+      "title": "Federalist No. 8",
+      "fullTitle": "The Consequences of Hostilities Between the States",
+      "kind": "essay",
+      "shelf": "federalist",
+      "order": 8,
+      "words": 2077,
+      "author": "Alexander Hamilton",
+      "date": "1787–1788",
+      "parts": [
+        "The Consequences of Hostilities Between the States"
+      ]
+    },
+    {
+      "slug": "federalist-09",
+      "title": "Federalist No. 9",
+      "fullTitle": "The Union as a Safeguard Against Domestic Faction and Insurrection",
+      "kind": "essay",
+      "shelf": "federalist",
+      "order": 9,
+      "words": 2015,
+      "author": "Alexander Hamilton",
+      "date": "1787–1788",
+      "parts": [
+        "The Union as a Safeguard Against Domestic Faction and Insurrection"
+      ]
+    },
+    {
+      "slug": "federalist-10",
+      "title": "Federalist No. 10",
+      "fullTitle": "The Same Subject Continued (The Union as a Safeguard Against Domestic Faction and Insurrection)",
+      "kind": "essay",
+      "shelf": "federalist",
+      "order": 10,
+      "words": 3031,
+      "author": "James Madison",
+      "date": "1787–1788",
+      "parts": [
+        "The Same Subject Continued (The Union as a Safeguard Against Domestic Faction and Insurrection)"
+      ]
+    },
+    {
+      "slug": "federalist-11",
+      "title": "Federalist No. 11",
+      "fullTitle": "The Utility of the Union in Respect to Commercial Relations and a Navy",
+      "kind": "essay",
+      "shelf": "federalist",
+      "order": 11,
+      "words": 2531,
+      "author": "Alexander Hamilton",
+      "date": "1787–1788",
+      "parts": [
+        "The Utility of the Union in Respect to Commercial Relations and a Navy"
+      ]
+    },
+    {
+      "slug": "federalist-12",
+      "title": "Federalist No. 12",
+      "fullTitle": "The Utility of the Union In Respect to Revenue",
+      "kind": "essay",
+      "shelf": "federalist",
+      "order": 12,
+      "words": 2189,
+      "author": "Alexander Hamilton",
+      "date": "1787–1788",
+      "parts": [
+        "The Utility of the Union In Respect to Revenue"
+      ]
+    },
+    {
+      "slug": "federalist-13",
+      "title": "Federalist No. 13",
+      "fullTitle": "Advantage of the Union in Respect to Economy in Government",
+      "kind": "essay",
+      "shelf": "federalist",
+      "order": 13,
+      "words": 988,
+      "author": "Alexander Hamilton",
+      "date": "1787–1788",
+      "parts": [
+        "Advantage of the Union in Respect to Economy in Government"
+      ]
+    },
+    {
+      "slug": "federalist-14",
+      "title": "Federalist No. 14",
+      "fullTitle": "Objections to the Proposed Constitution From Extent of Territory Answered",
+      "kind": "essay",
+      "shelf": "federalist",
+      "order": 14,
+      "words": 2179,
+      "author": "James Madison",
+      "date": "1787–1788",
+      "parts": [
+        "Objections to the Proposed Constitution From Extent of Territory Answered"
+      ]
+    },
+    {
+      "slug": "federalist-15",
+      "title": "Federalist No. 15",
+      "fullTitle": "The Insufficiency of the Present Confederation to Preserve the Union",
+      "kind": "essay",
+      "shelf": "federalist",
+      "order": 15,
+      "words": 3113,
+      "author": "Alexander Hamilton",
+      "date": "1787–1788",
+      "parts": [
+        "The Insufficiency of the Present Confederation to Preserve the Union"
+      ]
+    },
+    {
+      "slug": "federalist-16",
+      "title": "Federalist No. 16",
+      "fullTitle": "The Same Subject Continued (The Insufficiency of the Present Confederation to Preserve the Union)",
+      "kind": "essay",
+      "shelf": "federalist",
+      "order": 16,
+      "words": 2070,
+      "author": "Alexander Hamilton",
+      "date": "1787–1788",
+      "parts": [
+        "The Same Subject Continued (The Insufficiency of the Present Confederation to Preserve the Union)"
+      ]
+    },
+    {
+      "slug": "federalist-17",
+      "title": "Federalist No. 17",
+      "fullTitle": "The Same Subject Continued (The Insufficiency of the Present Confederation to Preserve the Union)",
+      "kind": "essay",
+      "shelf": "federalist",
+      "order": 17,
+      "words": 1596,
+      "author": "Alexander Hamilton",
+      "date": "1787–1788",
+      "parts": [
+        "The Same Subject Continued (The Insufficiency of the Present Confederation to Preserve the Union)"
+      ]
+    },
+    {
+      "slug": "federalist-18",
+      "title": "Federalist No. 18",
+      "fullTitle": "The Same Subject Continued (The Insufficiency of the Present Confederation to Preserve the Union)",
+      "kind": "essay",
+      "shelf": "federalist",
+      "order": 18,
+      "words": 2130,
+      "author": "James Madison, with Alexander Hamilton",
+      "date": "1787–1788",
+      "parts": [
+        "The Same Subject Continued (The Insufficiency of the Present Confederation to Preserve the Union)"
+      ]
+    },
+    {
+      "slug": "federalist-19",
+      "title": "Federalist No. 19",
+      "fullTitle": "The Same Subject Continued (The Insufficiency of the Present Confederation to Preserve the Union)",
+      "kind": "essay",
+      "shelf": "federalist",
+      "order": 19,
+      "words": 2078,
+      "author": "James Madison, with Alexander Hamilton",
+      "date": "1787–1788",
+      "parts": [
+        "The Same Subject Continued (The Insufficiency of the Present Confederation to Preserve the Union)"
+      ]
+    },
+    {
+      "slug": "federalist-20",
+      "title": "Federalist No. 20",
+      "fullTitle": "The Same Subject Continued (The Insufficiency of the Present Confederation to Preserve the Union)",
+      "kind": "essay",
+      "shelf": "federalist",
+      "order": 20,
+      "words": 1554,
+      "author": "James Madison, with Alexander Hamilton",
+      "date": "1787–1788",
+      "parts": [
+        "The Same Subject Continued (The Insufficiency of the Present Confederation to Preserve the Union)"
+      ]
+    },
+    {
+      "slug": "federalist-21",
+      "title": "Federalist No. 21",
+      "fullTitle": "Other Defects of the Present Confederation",
+      "kind": "essay",
+      "shelf": "federalist",
+      "order": 21,
+      "words": 2017,
+      "author": "Alexander Hamilton",
+      "date": "1787–1788",
+      "parts": [
+        "Other Defects of the Present Confederation"
+      ]
+    },
+    {
+      "slug": "federalist-22",
+      "title": "Federalist No. 22",
+      "fullTitle": "The Same Subject Continued (Other Defects of the Present Confederation)",
+      "kind": "essay",
+      "shelf": "federalist",
+      "order": 22,
+      "words": 3584,
+      "author": "Alexander Hamilton",
+      "date": "1787–1788",
+      "parts": [
+        "The Same Subject Continued (Other Defects of the Present Confederation)"
+      ]
+    },
+    {
+      "slug": "federalist-23",
+      "title": "Federalist No. 23",
+      "fullTitle": "The Necessity of a Government as Energetic as the One Proposed to the Preservation of the Union",
+      "kind": "essay",
+      "shelf": "federalist",
+      "order": 23,
+      "words": 1833,
+      "author": "Alexander Hamilton",
+      "date": "1787–1788",
+      "parts": [
+        "The Necessity of a Government as Energetic as the One Proposed to the Preservation of the Union"
+      ]
+    },
+    {
+      "slug": "federalist-24",
+      "title": "Federalist No. 24",
+      "fullTitle": "The Powers Necessary to the Common Defense Further Considered",
+      "kind": "essay",
+      "shelf": "federalist",
+      "order": 24,
+      "words": 2029,
+      "author": "Alexander Hamilton",
+      "date": "1787–1788",
+      "parts": [
+        "The Powers Necessary to the Common Defense Further Considered"
+      ]
+    },
+    {
+      "slug": "federalist-25",
+      "title": "Federalist No. 25",
+      "fullTitle": "The Same Subject Continued (The Powers Necessary to the Common Defense Further Considered)",
+      "kind": "essay",
+      "shelf": "federalist",
+      "order": 25,
+      "words": 2014,
+      "author": "Alexander Hamilton",
+      "date": "1787–1788",
+      "parts": [
+        "The Same Subject Continued (The Powers Necessary to the Common Defense Further Considered)"
+      ]
+    },
+    {
+      "slug": "federalist-26",
+      "title": "Federalist No. 26",
+      "fullTitle": "The Idea of Restraining the Legislative Authority in Regard to the Common Defense Considered.",
+      "kind": "essay",
+      "shelf": "federalist",
+      "order": 26,
+      "words": 2412,
+      "author": "Alexander Hamilton",
+      "date": "1787–1788",
+      "parts": [
+        "The Idea of Restraining the Legislative Authority in Regard to the Common Defense Considered."
+      ]
+    },
+    {
+      "slug": "federalist-27",
+      "title": "Federalist No. 27",
+      "fullTitle": "The Same Subject Continued (The Idea of Restraining the Legislative Authority in Regard to the Common Defense Considered)",
+      "kind": "essay",
+      "shelf": "federalist",
+      "order": 27,
+      "words": 1487,
+      "author": "Alexander Hamilton",
+      "date": "1787–1788",
+      "parts": [
+        "The Same Subject Continued (The Idea of Restraining the Legislative Authority in Regard to the Common Defense Considered)"
+      ]
+    },
+    {
+      "slug": "federalist-28",
+      "title": "Federalist No. 28",
+      "fullTitle": "The Same Subject Continued (The Idea of Restraining the Legislative Authority in Regard to the Common Defense Considered)",
+      "kind": "essay",
+      "shelf": "federalist",
+      "order": 28,
+      "words": 1635,
+      "author": "Alexander Hamilton",
+      "date": "1787–1788",
+      "parts": [
+        "The Same Subject Continued (The Idea of Restraining the Legislative Authority in Regard to the Common Defense Considered)"
+      ]
+    },
+    {
+      "slug": "federalist-29",
+      "title": "Federalist No. 29",
+      "fullTitle": "Concerning the Militia",
+      "kind": "essay",
+      "shelf": "federalist",
+      "order": 29,
+      "words": 2261,
+      "author": "Alexander Hamilton",
+      "date": "1787–1788",
+      "parts": [
+        "Concerning the Militia"
+      ]
+    },
+    {
+      "slug": "federalist-30",
+      "title": "Federalist No. 30",
+      "fullTitle": "Concerning the General Power of Taxation",
+      "kind": "essay",
+      "shelf": "federalist",
+      "order": 30,
+      "words": 1989,
+      "author": "Alexander Hamilton",
+      "date": "1787–1788",
+      "parts": [
+        "Concerning the General Power of Taxation"
+      ]
+    },
+    {
+      "slug": "federalist-31",
+      "title": "Federalist No. 31",
+      "fullTitle": "The Same Subject Continued (Concerning the General Power of Taxation)",
+      "kind": "essay",
+      "shelf": "federalist",
+      "order": 31,
+      "words": 1759,
+      "author": "Alexander Hamilton",
+      "date": "1787–1788",
+      "parts": [
+        "The Same Subject Continued (Concerning the General Power of Taxation)"
+      ]
+    },
+    {
+      "slug": "federalist-32",
+      "title": "Federalist No. 32",
+      "fullTitle": "The Same Subject Continued (Concerning the General Power of Taxation)",
+      "kind": "essay",
+      "shelf": "federalist",
+      "order": 32,
+      "words": 1511,
+      "author": "Alexander Hamilton",
+      "date": "1787–1788",
+      "parts": [
+        "The Same Subject Continued (Concerning the General Power of Taxation)"
+      ]
+    },
+    {
+      "slug": "federalist-33",
+      "title": "Federalist No. 33",
+      "fullTitle": "The Same Subject Continued (Concerning the General Power of Taxation)",
+      "kind": "essay",
+      "shelf": "federalist",
+      "order": 33,
+      "words": 1712,
+      "author": "Alexander Hamilton",
+      "date": "1787–1788",
+      "parts": [
+        "The Same Subject Continued (Concerning the General Power of Taxation)"
+      ]
+    },
+    {
+      "slug": "federalist-34",
+      "title": "Federalist No. 34",
+      "fullTitle": "The Same Subject Continued (Concerning the General Power of Taxation)",
+      "kind": "essay",
+      "shelf": "federalist",
+      "order": 34,
+      "words": 2238,
+      "author": "Alexander Hamilton",
+      "date": "1787–1788",
+      "parts": [
+        "The Same Subject Continued (Concerning the General Power of Taxation)"
+      ]
+    },
+    {
+      "slug": "federalist-35",
+      "title": "Federalist No. 35",
+      "fullTitle": "The Same Subject Continued (Concerning the General Power of Taxation)",
+      "kind": "essay",
+      "shelf": "federalist",
+      "order": 35,
+      "words": 2279,
+      "author": "Alexander Hamilton",
+      "date": "1787–1788",
+      "parts": [
+        "The Same Subject Continued (Concerning the General Power of Taxation)"
+      ]
+    },
+    {
+      "slug": "federalist-36",
+      "title": "Federalist No. 36",
+      "fullTitle": "The Same Subject Continued (Concerning the General Power of Taxation)",
+      "kind": "essay",
+      "shelf": "federalist",
+      "order": 36,
+      "words": 2993,
+      "author": "Alexander Hamilton",
+      "date": "1787–1788",
+      "parts": [
+        "The Same Subject Continued (Concerning the General Power of Taxation)"
+      ]
+    },
+    {
+      "slug": "federalist-37",
+      "title": "Federalist No. 37",
+      "fullTitle": "Concerning the Difficulties of the Convention in Devising a Proper Form of Government.",
+      "kind": "essay",
+      "shelf": "federalist",
+      "order": 37,
+      "words": 2739,
+      "author": "James Madison",
+      "date": "1787–1788",
+      "parts": [
+        "Concerning the Difficulties of the Convention in Devising a Proper Form of Government."
+      ]
+    },
+    {
+      "slug": "federalist-38",
+      "title": "Federalist No. 38",
+      "fullTitle": "The Same Subject Continued, and the Incoherence of the Objections to the New Plan Exposed.",
+      "kind": "essay",
+      "shelf": "federalist",
+      "order": 38,
+      "words": 3352,
+      "author": "James Madison",
+      "date": "1787–1788",
+      "parts": [
+        "The Same Subject Continued, and the Incoherence of the Objections to the New Plan Exposed."
+      ]
+    },
+    {
+      "slug": "federalist-39",
+      "title": "Federalist No. 39",
+      "fullTitle": "The Conformity of the Plan to Republican Principles",
+      "kind": "essay",
+      "shelf": "federalist",
+      "order": 39,
+      "words": 2632,
+      "author": "James Madison",
+      "date": "1787–1788",
+      "parts": [
+        "The Conformity of the Plan to Republican Principles"
+      ]
+    },
+    {
+      "slug": "federalist-40",
+      "title": "Federalist No. 40",
+      "fullTitle": "On the Powers of the Convention to Form a Mixed Government Examined and Sustained",
+      "kind": "essay",
+      "shelf": "federalist",
+      "order": 40,
+      "words": 3051,
+      "author": "James Madison",
+      "date": "1787–1788",
+      "parts": [
+        "On the Powers of the Convention to Form a Mixed Government Examined and Sustained"
+      ]
+    },
+    {
+      "slug": "federalist-41",
+      "title": "Federalist No. 41",
+      "fullTitle": "General View of the Powers Conferred by The Constitution",
+      "kind": "essay",
+      "shelf": "federalist",
+      "order": 41,
+      "words": 3577,
+      "author": "James Madison",
+      "date": "1787–1788",
+      "parts": [
+        "General View of the Powers Conferred by The Constitution"
+      ]
+    },
+    {
+      "slug": "federalist-42",
+      "title": "Federalist No. 42",
+      "fullTitle": "The Powers Conferred by the Constitution Further Considered",
+      "kind": "essay",
+      "shelf": "federalist",
+      "order": 42,
+      "words": 2803,
+      "author": "James Madison",
+      "date": "1787–1788",
+      "parts": [
+        "The Powers Conferred by the Constitution Further Considered"
+      ]
+    },
+    {
+      "slug": "federalist-43",
+      "title": "Federalist No. 43",
+      "fullTitle": "The Same Subject Continued (The Powers Conferred by the Constitution Further Considered)",
+      "kind": "essay",
+      "shelf": "federalist",
+      "order": 43,
+      "words": 3467,
+      "author": "James Madison",
+      "date": "1787–1788",
+      "parts": [
+        "The Same Subject Continued (The Powers Conferred by the Constitution Further Considered)"
+      ]
+    },
+    {
+      "slug": "federalist-44",
+      "title": "Federalist No. 44",
+      "fullTitle": "Restrictions on the Authority of the Several States",
+      "kind": "essay",
+      "shelf": "federalist",
+      "order": 44,
+      "words": 2929,
+      "author": "James Madison",
+      "date": "1787–1788",
+      "parts": [
+        "Restrictions on the Authority of the Several States"
+      ]
+    },
+    {
+      "slug": "federalist-45",
+      "title": "Federalist No. 45",
+      "fullTitle": "The Alleged Danger From the Powers of the Union to the State Governments.",
+      "kind": "essay",
+      "shelf": "federalist",
+      "order": 45,
+      "words": 2148,
+      "author": "James Madison",
+      "date": "1787–1788",
+      "parts": [
+        "The Alleged Danger From the Powers of the Union to the State Governments."
+      ]
+    },
+    {
+      "slug": "federalist-46",
+      "title": "Federalist No. 46",
+      "fullTitle": "The Influence of the State and Federal Governments Compared",
+      "kind": "essay",
+      "shelf": "federalist",
+      "order": 46,
+      "words": 2642,
+      "author": "James Madison",
+      "date": "1787–1788",
+      "parts": [
+        "The Influence of the State and Federal Governments Compared"
+      ]
+    },
+    {
+      "slug": "federalist-47",
+      "title": "Federalist No. 47",
+      "fullTitle": "The Particular Structure of the New Government and the Distribution of Power Among Its Different Parts.",
+      "kind": "essay",
+      "shelf": "federalist",
+      "order": 47,
+      "words": 2773,
+      "author": "James Madison",
+      "date": "1787–1788",
+      "parts": [
+        "The Particular Structure of the New Government and the Distribution of Power Among Its Different Parts."
+      ]
+    },
+    {
+      "slug": "federalist-48",
+      "title": "Federalist No. 48",
+      "fullTitle": "These Departments Should Not Be So Far Separated as to Have No Constitutional Control Over Each Other.",
+      "kind": "essay",
+      "shelf": "federalist",
+      "order": 48,
+      "words": 1899,
+      "author": "James Madison",
+      "date": "1787–1788",
+      "parts": [
+        "These Departments Should Not Be So Far Separated as to Have No Constitutional Control Over Each Other."
+      ]
+    },
+    {
+      "slug": "federalist-49",
+      "title": "Federalist No. 49",
+      "fullTitle": "Method of Guarding Against the Encroachments of Any One Department of Government by Appealing to the People Through a Convention.",
+      "kind": "essay",
+      "shelf": "federalist",
+      "order": 49,
+      "words": 1685,
+      "author": "James Madison",
+      "date": "1787–1788",
+      "parts": [
+        "Method of Guarding Against the Encroachments of Any One Department of Government by Appealing to the People Through a Convention."
+      ]
+    },
+    {
+      "slug": "federalist-50",
+      "title": "Federalist No. 50",
+      "fullTitle": "Periodical Appeals to the People Considered",
+      "kind": "essay",
+      "shelf": "federalist",
+      "order": 50,
+      "words": 1128,
+      "author": "James Madison",
+      "date": "1787–1788",
+      "parts": [
+        "Periodical Appeals to the People Considered"
+      ]
+    },
+    {
+      "slug": "federalist-51",
+      "title": "Federalist No. 51",
+      "fullTitle": "The Structure of the Government Must Furnish the Proper Checks and Balances Between the Different Departments.",
+      "kind": "essay",
+      "shelf": "federalist",
+      "order": 51,
+      "words": 1948,
+      "author": "James Madison",
+      "date": "1787–1788",
+      "parts": [
+        "The Structure of the Government Must Furnish the Proper Checks and Balances Between the Different Departments."
+      ]
+    },
+    {
+      "slug": "federalist-52",
+      "title": "Federalist No. 52",
+      "fullTitle": "The House of Representatives",
+      "kind": "essay",
+      "shelf": "federalist",
+      "order": 52,
+      "words": 1867,
+      "author": "James Madison",
+      "date": "1787–1788",
+      "parts": [
+        "The House of Representatives"
+      ]
+    },
+    {
+      "slug": "federalist-53",
+      "title": "Federalist No. 53",
+      "fullTitle": "The Same Subject Continued (The House of Representatives)",
+      "kind": "essay",
+      "shelf": "federalist",
+      "order": 53,
+      "words": 2190,
+      "author": "James Madison",
+      "date": "1787–1788",
+      "parts": [
+        "The Same Subject Continued (The House of Representatives)"
+      ]
+    },
+    {
+      "slug": "federalist-54",
+      "title": "Federalist No. 54",
+      "fullTitle": "The Apportionment of Members Among the States",
+      "kind": "essay",
+      "shelf": "federalist",
+      "order": 54,
+      "words": 2022,
+      "author": "James Madison",
+      "date": "1787–1788",
+      "parts": [
+        "The Apportionment of Members Among the States"
+      ]
+    },
+    {
+      "slug": "federalist-55",
+      "title": "Federalist No. 55",
+      "fullTitle": "The Total Number of the House of Representatives",
+      "kind": "essay",
+      "shelf": "federalist",
+      "order": 55,
+      "words": 2069,
+      "author": "James Madison",
+      "date": "1787–1788",
+      "parts": [
+        "The Total Number of the House of Representatives"
+      ]
+    },
+    {
+      "slug": "federalist-56",
+      "title": "Federalist No. 56",
+      "fullTitle": "The Same Subject Continued (The Total Number of the House of Representatives)",
+      "kind": "essay",
+      "shelf": "federalist",
+      "order": 56,
+      "words": 1682,
+      "author": "James Madison",
+      "date": "1787–1788",
+      "parts": [
+        "The Same Subject Continued (The Total Number of the House of Representatives)"
+      ]
+    },
+    {
+      "slug": "federalist-57",
+      "title": "Federalist No. 57",
+      "fullTitle": "The Alleged Tendency of the New Plan to Elevate the Few at the Expense of the Many Considered in Connection with Representation.",
+      "kind": "essay",
+      "shelf": "federalist",
+      "order": 57,
+      "words": 2247,
+      "author": "James Madison",
+      "date": "1787–1788",
+      "parts": [
+        "The Alleged Tendency of the New Plan to Elevate the Few at the Expense of the Many Considered in Connection with Representation."
+      ]
+    },
+    {
+      "slug": "federalist-58",
+      "title": "Federalist No. 58",
+      "fullTitle": "Objection That The Number of Members Will Not Be Augmented as the Progress of Population Demands.",
+      "kind": "essay",
+      "shelf": "federalist",
+      "order": 58,
+      "words": 2118,
+      "author": "James Madison",
+      "date": "1787–1788",
+      "parts": [
+        "Objection That The Number of Members Will Not Be Augmented as the Progress of Population Demands."
+      ]
+    },
+    {
+      "slug": "federalist-59",
+      "title": "Federalist No. 59",
+      "fullTitle": "Concerning the Power of Congress to Regulate the Election of Members",
+      "kind": "essay",
+      "shelf": "federalist",
+      "order": 59,
+      "words": 1939,
+      "author": "Alexander Hamilton",
+      "date": "1787–1788",
+      "parts": [
+        "Concerning the Power of Congress to Regulate the Election of Members"
+      ]
+    },
+    {
+      "slug": "federalist-60",
+      "title": "Federalist No. 60",
+      "fullTitle": "The Same Subject Continued (Concerning the Power of Congress to Regulate the Election of Members)",
+      "kind": "essay",
+      "shelf": "federalist",
+      "order": 60,
+      "words": 2283,
+      "author": "Alexander Hamilton",
+      "date": "1787–1788",
+      "parts": [
+        "The Same Subject Continued (Concerning the Power of Congress to Regulate the Election of Members)"
+      ]
+    },
+    {
+      "slug": "federalist-61",
+      "title": "Federalist No. 61",
+      "fullTitle": "The Same Subject Continued (Concerning the Power of Congress to Regulate the Election of Members)",
+      "kind": "essay",
+      "shelf": "federalist",
+      "order": 61,
+      "words": 1550,
+      "author": "Alexander Hamilton",
+      "date": "1787–1788",
+      "parts": [
+        "The Same Subject Continued (Concerning the Power of Congress to Regulate the Election of Members)"
+      ]
+    },
+    {
+      "slug": "federalist-62",
+      "title": "Federalist No. 62",
+      "fullTitle": "The Senate",
+      "kind": "essay",
+      "shelf": "federalist",
+      "order": 62,
+      "words": 2407,
+      "author": "James Madison",
+      "date": "1787–1788",
+      "parts": [
+        "The Senate"
+      ]
+    },
+    {
+      "slug": "federalist-63",
+      "title": "Federalist No. 63",
+      "fullTitle": "The Senate Continued",
+      "kind": "essay",
+      "shelf": "federalist",
+      "order": 63,
+      "words": 3060,
+      "author": "James Madison",
+      "date": "1787–1788",
+      "parts": [
+        "The Senate Continued"
+      ]
+    },
+    {
+      "slug": "federalist-64",
+      "title": "Federalist No. 64",
+      "fullTitle": "The Powers of the Senate",
+      "kind": "essay",
+      "shelf": "federalist",
+      "order": 64,
+      "words": 2328,
+      "author": "John Jay",
+      "date": "1787–1788",
+      "parts": [
+        "The Powers of the Senate"
+      ]
+    },
+    {
+      "slug": "federalist-65",
+      "title": "Federalist No. 65",
+      "fullTitle": "The Powers of the Senate Continued",
+      "kind": "essay",
+      "shelf": "federalist",
+      "order": 65,
+      "words": 2041,
+      "author": "Alexander Hamilton",
+      "date": "1787–1788",
+      "parts": [
+        "The Powers of the Senate Continued"
+      ]
+    },
+    {
+      "slug": "federalist-66",
+      "title": "Federalist No. 66",
+      "fullTitle": "Objections to the Power of the Senate To Set as a Court for Impeachments Further Considered.",
+      "kind": "essay",
+      "shelf": "federalist",
+      "order": 66,
+      "words": 2295,
+      "author": "Alexander Hamilton",
+      "date": "1787–1788",
+      "parts": [
+        "Objections to the Power of the Senate To Set as a Court for Impeachments Further Considered."
+      ]
+    },
+    {
+      "slug": "federalist-67",
+      "title": "Federalist No. 67",
+      "fullTitle": "The Executive Department",
+      "kind": "essay",
+      "shelf": "federalist",
+      "order": 67,
+      "words": 1673,
+      "author": "Alexander Hamilton",
+      "date": "1787–1788",
+      "parts": [
+        "The Executive Department"
+      ]
+    },
+    {
+      "slug": "federalist-68",
+      "title": "Federalist No. 68",
+      "fullTitle": "The Mode of Electing the President",
+      "kind": "essay",
+      "shelf": "federalist",
+      "order": 68,
+      "words": 1542,
+      "author": "Alexander Hamilton",
+      "date": "1787–1788",
+      "parts": [
+        "The Mode of Electing the President"
+      ]
+    },
+    {
+      "slug": "federalist-69",
+      "title": "Federalist No. 69",
+      "fullTitle": "The Real Character of the Executive",
+      "kind": "essay",
+      "shelf": "federalist",
+      "order": 69,
+      "words": 3016,
+      "author": "Alexander Hamilton",
+      "date": "1787–1788",
+      "parts": [
+        "The Real Character of the Executive"
+      ]
+    },
+    {
+      "slug": "federalist-70",
+      "title": "Federalist No. 70",
+      "fullTitle": "The Executive Department Further Considered",
+      "kind": "essay",
+      "shelf": "federalist",
+      "order": 70,
+      "words": 3377,
+      "author": "Alexander Hamilton",
+      "date": "1787–1788",
+      "parts": [
+        "The Executive Department Further Considered"
+      ]
+    },
+    {
+      "slug": "federalist-71",
+      "title": "Federalist No. 71",
+      "fullTitle": "The Duration in Office of the Executive",
+      "kind": "essay",
+      "shelf": "federalist",
+      "order": 71,
+      "words": 1771,
+      "author": "Alexander Hamilton",
+      "date": "1787–1788",
+      "parts": [
+        "The Duration in Office of the Executive"
+      ]
+    },
+    {
+      "slug": "federalist-72",
+      "title": "Federalist No. 72",
+      "fullTitle": "The Same Subject Continued, and Re-Eligibility of the Executive Considered.",
+      "kind": "essay",
+      "shelf": "federalist",
+      "order": 72,
+      "words": 2068,
+      "author": "Alexander Hamilton",
+      "date": "1787–1788",
+      "parts": [
+        "The Same Subject Continued, and Re-Eligibility of the Executive Considered."
+      ]
+    },
+    {
+      "slug": "federalist-73",
+      "title": "Federalist No. 73",
+      "fullTitle": "The Provision For The Support of the Executive, and the Veto Power",
+      "kind": "essay",
+      "shelf": "federalist",
+      "order": 73,
+      "words": 2395,
+      "author": "Alexander Hamilton",
+      "date": "1787–1788",
+      "parts": [
+        "The Provision For The Support of the Executive, and the Veto Power"
+      ]
+    },
+    {
+      "slug": "federalist-74",
+      "title": "Federalist No. 74",
+      "fullTitle": "The Command of the Military and Naval Forces, and the Pardoning Power of the Executive.",
+      "kind": "essay",
+      "shelf": "federalist",
+      "order": 74,
+      "words": 1034,
+      "author": "Alexander Hamilton",
+      "date": "1787–1788",
+      "parts": [
+        "The Command of the Military and Naval Forces, and the Pardoning Power of the Executive."
+      ]
+    },
+    {
+      "slug": "federalist-75",
+      "title": "Federalist No. 75",
+      "fullTitle": "The Treaty-Making Power of the Executive",
+      "kind": "essay",
+      "shelf": "federalist",
+      "order": 75,
+      "words": 1967,
+      "author": "Alexander Hamilton",
+      "date": "1787–1788",
+      "parts": [
+        "The Treaty-Making Power of the Executive"
+      ]
+    },
+    {
+      "slug": "federalist-76",
+      "title": "Federalist No. 76",
+      "fullTitle": "The Appointing Power of the Executive",
+      "kind": "essay",
+      "shelf": "federalist",
+      "order": 76,
+      "words": 1956,
+      "author": "Alexander Hamilton",
+      "date": "1787–1788",
+      "parts": [
+        "The Appointing Power of the Executive"
+      ]
+    },
+    {
+      "slug": "federalist-77",
+      "title": "Federalist No. 77",
+      "fullTitle": "The Appointing Power Continued and Other Powers of the Executive Considered.",
+      "kind": "essay",
+      "shelf": "federalist",
+      "order": 77,
+      "words": 2017,
+      "author": "Alexander Hamilton",
+      "date": "1787–1788",
+      "parts": [
+        "The Appointing Power Continued and Other Powers of the Executive Considered."
+      ]
+    },
+    {
+      "slug": "federalist-78",
+      "title": "Federalist No. 78",
+      "fullTitle": "The Judiciary Department",
+      "kind": "essay",
+      "shelf": "federalist",
+      "order": 78,
+      "words": 3086,
+      "author": "Alexander Hamilton",
+      "date": "1787–1788",
+      "parts": [
+        "The Judiciary Department"
+      ]
+    },
+    {
+      "slug": "federalist-79",
+      "title": "Federalist No. 79",
+      "fullTitle": "The Judiciary Continued",
+      "kind": "essay",
+      "shelf": "federalist",
+      "order": 79,
+      "words": 1054,
+      "author": "Alexander Hamilton",
+      "date": "1787–1788",
+      "parts": [
+        "The Judiciary Continued"
+      ]
+    },
+    {
+      "slug": "federalist-80",
+      "title": "Federalist No. 80",
+      "fullTitle": "The Powers of the Judiciary",
+      "kind": "essay",
+      "shelf": "federalist",
+      "order": 80,
+      "words": 2474,
+      "author": "Alexander Hamilton",
+      "date": "1787–1788",
+      "parts": [
+        "The Powers of the Judiciary"
+      ]
+    },
+    {
+      "slug": "federalist-81",
+      "title": "Federalist No. 81",
+      "fullTitle": "The Judiciary Continued, and the Distribution of the Judicial Authority.",
+      "kind": "essay",
+      "shelf": "federalist",
+      "order": 81,
+      "words": 3952,
+      "author": "Alexander Hamilton",
+      "date": "1787–1788",
+      "parts": [
+        "The Judiciary Continued, and the Distribution of the Judicial Authority."
+      ]
+    },
+    {
+      "slug": "federalist-82",
+      "title": "Federalist No. 82",
+      "fullTitle": "The Judiciary Continued.",
+      "kind": "essay",
+      "shelf": "federalist",
+      "order": 82,
+      "words": 1565,
+      "author": "Alexander Hamilton",
+      "date": "1787–1788",
+      "parts": [
+        "The Judiciary Continued."
+      ]
+    },
+    {
+      "slug": "federalist-83",
+      "title": "Federalist No. 83",
+      "fullTitle": "The Judiciary Continued in Relation to Trial by Jury",
+      "kind": "essay",
+      "shelf": "federalist",
+      "order": 83,
+      "words": 5874,
+      "author": "Alexander Hamilton",
+      "date": "1787–1788",
+      "parts": [
+        "The Judiciary Continued in Relation to Trial by Jury"
+      ]
+    },
+    {
+      "slug": "federalist-84",
+      "title": "Federalist No. 84",
+      "fullTitle": "Certain General and Miscellaneous Objections to the Constitution Considered and Answered.",
+      "kind": "essay",
+      "shelf": "federalist",
+      "order": 84,
+      "words": 4254,
+      "author": "Alexander Hamilton",
+      "date": "1787–1788",
+      "parts": [
+        "Certain General and Miscellaneous Objections to the Constitution Considered and Answered."
+      ]
+    },
+    {
+      "slug": "federalist-85",
+      "title": "Federalist No. 85",
+      "fullTitle": "Concluding Remarks",
+      "kind": "essay",
+      "shelf": "federalist",
+      "order": 85,
+      "words": 2731,
+      "author": "Alexander Hamilton",
+      "date": "1787–1788",
+      "parts": [
+        "Concluding Remarks"
+      ]
+    },
+    {
+      "slug": "brutus-no-1",
+      "title": "Brutus No. 1",
+      "fullTitle": "Brutus No. 1, 18 October 1787",
+      "kind": "essay",
+      "shelf": "anti-federalist",
+      "order": 1,
+      "words": 4724,
+      "author": "Brutus",
+      "date": "1787",
+      "parts": [
+        "Brutus No. 1"
+      ]
+    },
+    {
+      "slug": "cato-no-3",
+      "title": "Cato No. 3",
+      "fullTitle": "Cato No. 3, New-York Journal, 25 October 1787",
+      "kind": "essay",
+      "shelf": "anti-federalist",
+      "order": 2,
+      "words": 1727,
+      "author": "Cato",
+      "date": "1787",
+      "parts": [
+        "Cato No. 3"
+      ]
+    },
+    {
+      "slug": "federal-farmer-letter-i",
+      "title": "Federal Farmer Letter I",
+      "fullTitle": "Letters from the Federal Farmer to the Republican, Letter I",
+      "kind": "essay",
+      "shelf": "anti-federalist",
+      "order": 3,
+      "words": 3521,
+      "author": "The Federal Farmer",
+      "date": "1787",
+      "parts": [
+        "Letter I"
+      ]
+    },
+    {
+      "slug": "washingtons-farewell-address",
+      "title": "Washington’s Farewell Address",
+      "fullTitle": "Washington's Farewell Address, 1796",
+      "kind": "document",
+      "shelf": "addresses",
+      "order": 1,
+      "words": 6094,
+      "author": "George Washington",
+      "date": "1796",
+      "parts": [
+        "Address"
+      ]
+    },
+    {
+      "slug": "emancipation-proclamation",
+      "title": "Emancipation Proclamation",
+      "fullTitle": "Emancipation Proclamation, January 1, 1863",
+      "kind": "document",
+      "shelf": "addresses",
+      "order": 2,
+      "words": 728,
+      "author": "Abraham Lincoln",
+      "date": "1863",
+      "parts": [
+        "Proclamation"
+      ]
+    },
+    {
+      "slug": "gettysburg-address",
+      "title": "Gettysburg Address",
+      "fullTitle": "Gettysburg Address, Bliss copy",
+      "kind": "document",
+      "shelf": "addresses",
+      "order": 3,
+      "words": 277,
+      "author": "Abraham Lincoln",
+      "date": "1863",
+      "parts": [
+        "Address"
+      ]
+    }
+  ]
+}

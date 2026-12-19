@@ -71,12 +71,31 @@ if (work.kind === 'sonnets') {
   }
 
   {
-    work.kind === 'poem' &&
+    (work.kind === 'poem' || work.kind === 'document' || work.kind === 'essay') &&
       work.sections?.map((section) => (
-        <section class="poem-section" id={section.id}>
+        <section class:list={[work.kind === 'poem' ? 'poem-section' : 'doc-section']} id={section.id}>
           <h2>{section.label}</h2>
-          {section.blocks.map((block) => {
+          {section.blocks.map((block, blockIndex) => {
+            if (block.type === 'heading' && blockIndex === 0 && block.text.replace(/\.$/, '') === section.label.replace(/\.$/, '')) return null;
             if (block.type === 'heading') return <h3 set:html={renderInline(block.text)} />;
+            if (block.type === 'note') return <p class="amend-note">{block.text}</p>;
+            if (block.type === 'meta') return <p class="amend-meta">{block.text}</p>;
+            if (block.type === 'signers') {
+              return (
+                <div class="signers">
+                  {block.groups.map((group) => (
+                    <div class="sign-group">
+                      <h4>{group.label}</h4>
+                      <ul>
+                        {group.names.map((name) => (
+                          <li>{name}</li>
+                        ))}
+                      </ul>
+                    </div>
+                  ))}
+                </div>
+              );
+            }
             if (block.type === 'prose') {
               return block.paragraphs.map((paragraph) => <p class="prose-line" set:html={renderInline(paragraph)} />);
             }

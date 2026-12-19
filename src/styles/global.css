@@ -1459,7 +1459,22 @@ footer.site a:hover { color: var(--white); }
   text-indent: -1.15em;
 }
 .line.indent { padding-left: 2.3em; }
-.act-block, .scene-block, .sonnet, .poem-section, .stanza { scroll-margin-top: 76px; }
+.act-block, .scene-block, .sonnet, .poem-section, .doc-section, .stanza { scroll-margin-top: 76px; }
+.doc-section .amend-meta {
+  font-family: var(--font-mono);
+  font-size: 12.5px;
+  letter-spacing: 0.04em;
+  text-transform: uppercase;
+  color: var(--steel);
+  margin: 0.2em 0 0.6em;
+}
+.doc-section .amend-note {
+  font-size: 0.92rem;
+  color: var(--muted);
+  border-left: 3px solid var(--steel);
+  padding-left: 10px;
+}
+.doc-section .signers { margin-top: 0.6em; }
 .sonnet { margin: 0 0 1.25em; }
 .sonnet .num {
   font-family: var(--font-mono);
@@ -1475,7 +1490,7 @@ footer.site a:hover { color: var(--white); }
 .range-anchor { display: block; position: relative; top: -72px; height: 0; }
 @media (max-width: 1100px) {
   .jumpbar { top: calc(var(--header-h) + 5px); }
-  .drama h2, .drama h3, .act-block, .scene-block, .sonnet, .poem-section {
+  .drama h2, .drama h3, .act-block, .scene-block, .sonnet, .poem-section, .doc-section {
     scroll-margin-top: calc(var(--header-h) + 72px);
   }
 }

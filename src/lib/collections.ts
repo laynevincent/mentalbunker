@@ -3,6 +3,9 @@ import path from 'node:path';
 import collectionMeta from '../data/collections/shakespeare/collection.json';
 import collectionIndex from '../data/collections/shakespeare/index.json';
 import collectionManifest from '../data/collections/shakespeare-manifest.json';
+import foundationalMeta from '../data/collections/us-foundational-documents/collection.json';
+import foundationalIndex from '../data/collections/us-foundational-documents/index.json';
+import foundationalManifest from '../data/collections/us-foundational-documents-manifest.json';
 
 export interface ShelfMeta {
   id: string;
@@ -20,7 +23,7 @@ export interface IndexWork {
   slug: string;
   title: string;
   fullTitle: string;
-  kind: 'play' | 'sonnets' | 'poem';
+  kind: 'play' | 'sonnets' | 'poem' | 'document' | 'essay';
   shelf: string;
   order: number;
   words: number;
@@ -29,6 +32,8 @@ export interface IndexWork {
   scenes?: number;
   sonnets?: number;
   sections?: string[];
+  author?: string;
+  date?: string;
 }
 
 export interface ManifestFile {
@@ -73,6 +78,9 @@ export interface CollectionRecord {
   sourceNote: string;
   provenance: string;
   updated: string;
+  hubSubtitle?: string;
+  zipLabel?: string;
+  zipNote?: string;
   files: CollectionFiles;
   shelves: ShelfMeta[];
   works: IndexWork[];
@@ -108,7 +116,17 @@ export interface HeadingBlock {
   text: string;
 }
 
-export type DramaBlock = SpeechBlock | DirectionBlock | VerseBlock | ProseBlock | HeadingBlock;
+export interface NoteBlock {
+  type: 'note' | 'meta';
+  text: string;
+}
+
+export interface SignersBlock {
+  type: 'signers';
+  groups: { label: string; names: string[] }[];
+}
+
+export type DramaBlock = SpeechBlock | DirectionBlock | VerseBlock | ProseBlock | HeadingBlock | NoteBlock | SignersBlock;
 
 export interface DramaScene {
   id: string;
@@ -133,7 +151,7 @@ export interface WorkDocument {
   slug: string;
   title: string;
   fullTitle: string;
-  kind: 'play' | 'sonnets' | 'poem';
+  kind: 'play' | 'sonnets' | 'poem' | 'document' | 'essay';
   shelf: string;
   order: number;
   locale?: string;
@@ -141,6 +159,13 @@ export interface WorkDocument {
   acts?: DramaAct[];
   sonnets?: { n: number; lines: string[] }[];
   sections?: DramaSection[];
+  author?: string;
+  date?: string;
+  byline?: string;
+  why?: string[];
+  sourceNote?: string;
+  provenance?: string;
+  searchAliases?: string[];
 }
 
 const shakespeare: CollectionRecord = {
@@ -152,7 +177,16 @@ const shakespeare: CollectionRecord = {
 };
 
 /** Add the next multi-volume Vault work here. Pages and the archive read this list. */
-const COLLECTIONS: CollectionRecord[] = [shakespeare];
+const foundational: CollectionRecord = {
+  ...(foundationalMeta as Omit<CollectionRecord, 'works' | 'manifest' | 'workCount'>),
+  wing: 'vault',
+  works: foundationalIndex.works as IndexWork[],
+  manifest: foundationalManifest as CollectionManifest,
+  workCount: foundationalIndex.workCount,
+};
+
+/** Add the next multi-volume Vault work here. Pages and the archive read this list. */
+const COLLECTIONS: CollectionRecord[] = [shakespeare, foundational];
 
 export function allCollections(): CollectionRecord[] {
   return COLLECTIONS;
@@ -214,6 +248,7 @@ export function workNeighbors(item: CollectionRecord, slug: string): {
 }
 
 export function prettyFullTitle(full: string, title: string): string {
+  if (full !== full.toUpperCase()) return full.toLowerCase() === title.toLowerCase() ? '' : full;
   const small = new Set(['a', 'an', 'and', 'of', 'or', 'the']);
   const pretty = full
     .split(/\s+/)
@@ -229,6 +264,9 @@ export function prettyFullTitle(full: string, title: string): string {
 export function workStat(work: IndexWork): string {
   if (work.kind === 'play') return `${work.acts ?? 0} acts · ${work.scenes ?? 0} scenes`;
   if (work.kind === 'sonnets') return `${work.sonnets ?? 0} sonnets`;
+  if (work.kind === 'document' || work.kind === 'essay') {
+    return [work.date, work.author].filter(Boolean).join(' · ') || (work.kind === 'essay' ? 'Essay' : 'Document');
+  }
   return 'Poem';
 }
 

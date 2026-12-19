@@ -1,0 +1,40 @@
+{
+  "slug": "gettysburg-address",
+  "title": "Gettysburg Address",
+  "fullTitle": "Gettysburg Address, Bliss copy",
+  "kind": "document",
+  "shelf": "addresses",
+  "order": 3,
+  "author": "Abraham Lincoln",
+  "date": "1863",
+  "byline": "Abraham Lincoln · November 19, 1863 · Bliss copy",
+  "why": [
+    "Two hundred seventy-two words, give or take a comma, depending on which copy you trust. This page uses the Bliss copy: the last one in Lincoln’s hand, the only one he signed and dated, and the text carved toward the Lincoln Memorial.",
+    "It is short enough to read while the kettle boils. It is also the speech people still reach for when they need to say what a republic is for."
+  ],
+  "sourceNote": "Bliss copy of the Gettysburg Address, November 19, 1863, as transcribed from Lincoln’s signed manuscript. The address is a U.S. public-domain work.",
+  "provenance": "us-public-domain-pre-1931",
+  "searchAliases": [
+    "Gettysburg Address",
+    "Bliss copy"
+  ],
+  "sections": [
+    {
+      "id": "text",
+      "label": "Address",
+      "blocks": [
+        {
+          "type": "prose",
+          "paragraphs": [
+            "Four score and seven years ago our fathers brought forth on this continent, a new nation, conceived in Liberty, and dedicated to the proposition that all men are created equal.",
+            "Now we are engaged in a great civil war, testing whether that nation, or any nation so conceived and so dedicated, can long endure. We are met on a great battle-field of that war. We have come to dedicate a portion of that field, as a final resting place for those who here gave their lives that that nation might live. It is altogether fitting and proper that we should do this.",
+            "But, in a larger sense, we can not dedicate -- we can not consecrate -- we can not hallow -- this ground. The brave men, living and dead, who struggled here, have consecrated it, far above our poor power to add or detract. The world will little note, nor long remember what we say here, but it can never forget what they did here. It is for us the living, rather, to be dedicated here to the unfinished work which they who fought here have thus far so nobly advanced. It is rather for us to be here dedicated to the great task remaining before us -- that from these honored dead we take increased devotion to that cause for which they gave the last full measure of devotion -- that we here highly resolve that these dead shall not have died in vain -- that this nation, under God, shall have a new birth of freedom -- and that government of the people, by the people, for the people, shall not perish from the earth.",
+            "Abraham Lincoln",
+            "November 19, 1863"
+          ]
+        }
+      ]
+    }
+  ],
+  "words": 277
+}

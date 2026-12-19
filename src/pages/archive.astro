@@ -42,8 +42,8 @@ const groups = [
           <h2>Vault collection packs · {pack.guideId}</h2>
           <p>
             {pack.title}. {pack.workCount} works. The ZIP holds a README, a manifest, and one PDF per work.
-            The four omnibus volumes are separate downloads, so you are not storing the same text twice.
-            Per-play files are linked from <a href={collectionHref(pack)}>the collection page</a>.
+            The {pack.manifest.omnibus.length} omnibus {pack.manifest.omnibus.length === 1 ? 'volume is a' : 'volumes are'} separate {pack.manifest.omnibus.length === 1 ? 'download' : 'downloads'}, so you are not storing the same text twice.
+            Per-work files are linked from <a href={collectionHref(pack)}>the collection page</a>.
           </p>
           {pack.manifest.zip.sha256 && (
             <p class="pdf-meta">ZIP SHA-256 {pack.manifest.zip.sha256}</p>

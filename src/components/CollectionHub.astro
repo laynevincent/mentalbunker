@@ -10,7 +10,7 @@ import {
   type CollectionRecord,
 } from '../lib/collections';
 import { formatBytes } from '../lib/pdf';
-import { provenanceLabel } from '../data/taxonomy';
+import { findCategory, provenanceLabel, type Provenance } from '../data/taxonomy';
 
 interface Props {
   collection: CollectionRecord;
@@ -19,6 +19,10 @@ interface Props {
 const { collection } = Astro.props;
 const zip = collection.manifest.zip;
 const zipHref = collectionZipHref(collection);
+const category = findCategory(collection.wing, collection.category);
+const provenance = provenanceLabel[collection.provenance as Provenance] ?? collection.provenance;
+const zipLabel = collection.zipLabel ?? `Download ${collection.guideId} (ZIP)`;
+const zipNote = collection.zipNote ?? `${collection.workCount} individual PDFs, a README, and a manifest.`;
 ---
 
 <section class="guide-wrap">
@@ -31,17 +35,17 @@ const zipHref = collectionZipHref(collection);
           <div class="crumbs">
             <a href="/vault">The Vault</a>
             {' / '}
-            <a href="/vault/literature-classics">Literature &amp; Classics</a>
-            {' / '}
+            {category && <a href={`/vault/${category.slug}`}>{category.title}</a>}
+            {category && ' / '}
             <b>{collection.guideId}</b>
           </div>
           <div class="tags">
             <span class="tag fg">{collection.guideId}</span>
-            <span class="tag">{provenanceLabel['us-public-domain-pre-1931']}</span>
+            <span class="tag">{provenance}</span>
             <span class="badge">Collection · {collection.workCount} works</span>
           </div>
           <h1>{collection.title}</h1>
-          <p class="subtitle">Four shelves · Web + print-ready PDF</p>
+          <p class="subtitle">{collection.hubSubtitle ?? `${collection.shelves.length} shelves · Web + print-ready PDF`}</p>
         </div>
       </header>
       <div class="sheet-body">
@@ -55,13 +59,12 @@ const zipHref = collectionZipHref(collection);
             <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" aria-hidden="true">
               <path d="M12 3v12m0 0-4.5-4.5M12 15l4.5-4.5M4 21h16"></path>
             </svg>
-            <span>Download Complete Shakespeare (ZIP)</span>
+            <span>{zipLabel}</span>
             {zip.bytes > 0 && <span class="sz">({formatBytes(zip.bytes)})</span>}
           </a>
           <p class="pdf-meta">
-            {collection.workCount} individual PDFs, a README, and a manifest.
+            {zipNote}
             {zip.sha256 ? ` SHA-256 ${zip.sha256.slice(0, 12)}…` : ''}
-            {' '}The four omnibus volumes are separate files, so the ZIP stays one copy of each work.
           </p>
           <div class="omnibus-row">
             {
@@ -120,7 +123,7 @@ const zipHref = collectionZipHref(collection);
         }
       </div>
       <footer class="sheet-source">
-        <div class="k">{provenanceLabel['us-public-domain-pre-1931']} · Updated {collection.updated}</div>
+        <div class="k">{provenance} · Updated {collection.updated}</div>
         <p>{collection.sourceNote}</p>
       </footer>
     </article>

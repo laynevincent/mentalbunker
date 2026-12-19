@@ -1,0 +1,18 @@
+---
+import Base from '../../../layouts/Base.astro';
+import CollectionHub from '../../../components/CollectionHub.astro';
+import { collectionBySlug } from '../../../lib/collections';
+
+const collection = collectionBySlug('v-07-us-foundational-documents');
+if (!collection) {
+  throw new Error('V-07 collection is not registered');
+}
+---
+
+<Base
+  title={`${collection.guideId} ${collection.title}`}
+  description={collection.summary}
+  footerNote={`${collection.guideId} · ${collection.workCount} works · Public domain`}
+>
+  <CollectionHub collection={collection} />
+</Base>

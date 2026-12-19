@@ -97,6 +97,7 @@ Sheets on the shelf so far:
 - **V-04** — U.S. Army First Aid, FM 4-25.11 (2002), core field edition (U.S. government work).
 - **V-05** — Sun Tzŭ, *The Art of War*, the 1910 Lionel Giles translation (U.S. public domain, pre-1931).
 - **V-06** — The Complete Works of William Shakespeare, a Vault collection: 37 plays (the First Folio plus Pericles), the 154 Sonnets, and the narrative poems. Text from Project Gutenberg eBook #100 with the Gutenberg header, footer, license, and trademark removed. Web pages are generated from per-work JSON. The PDFs and ZIP are built locally and are not committed.
+- **V-07** — U.S. Foundational Documents, a Vault collection: the Declaration, the Constitution with the Bill of Rights and Amendments XI–XXVII, the Articles of Confederation, the Mayflower Compact, Magna Carta, all 85 Federalist Papers, three Anti-Federalist counterpoints, Washington’s Farewell Address, the Emancipation Proclamation, and the Gettysburg Address (Bliss copy). Web pages are generated from per-work JSON. The PDFs and ZIP are built locally and are not committed.
 - **Maps & Atlases** — Vault shelf at `/vault/maps`. Texas is the live prototype at `/vault/maps/texas`: a printable atlas PDF, a statewide PMTiles street archive, and an Ellis County USGS 1:24,000 topo pack, hosted on R2 under `https://downloads.mentalbunker.com/maps/texas/`.
 
 Shop manuals will be original generic sheets. Branded owner’s manuals are not hosted. See [About & copyright](src/pages/about.astro).
@@ -146,6 +147,7 @@ src/data/archive-manifest.json   counts, sizes, SHA-256 for the site
 scripts/build-pdfs.py   WeasyPrint pipeline
 scripts/build-archive.py  offline ZIP and manifests
 scripts/build-shakespeare.py  collection PDFs, omnibus volumes, ZIP
+scripts/build-foundational.py  V-07 collection PDFs, omnibus volumes, ZIP
 scripts/print.css       paper stylesheet
 dist-collections/       gitignored collection PDFs and ZIPs
 ```

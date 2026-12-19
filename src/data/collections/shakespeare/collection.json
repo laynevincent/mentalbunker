@@ -15,6 +15,9 @@
   "sourceNote": "The text is the U.S. public-domain Complete Works of William Shakespeare as transcribed in Project Gutenberg eBook #100 (released 1994). Everything Project Gutenberg added around that text — the header, the footer, the license, and the trademark — has been removed. Shakespeare’s writings have been public domain for centuries; a pre-1931 printing of them is public domain in the United States. Wording, spelling, and punctuation follow that transcription. No modern copyrighted commentary is included. Shelf notes, page design, and this footer are original Mental Bunker writing.",
   "provenance": "us-public-domain-pre-1931",
   "updated": "2026-12-18",
+  "hubSubtitle": "Four shelves · Web + print-ready PDF",
+  "zipLabel": "Download Complete Shakespeare (ZIP)",
+  "zipNote": "43 individual PDFs, a README, and a manifest. The four omnibus volumes are separate files, so the ZIP stays one copy of each work.",
   "files": {
     "prefix": "shakespeare",
     "zip": "shakespeare-complete.zip",
