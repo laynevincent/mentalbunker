@@ -1,0 +1,284 @@
+---
+import Base from '../../../layouts/Base.astro';
+import {
+  ellisQuads,
+  packById,
+  texasAtlasPages,
+  texasJumps,
+  texasManifestUrl,
+  texasUsgsIndexUrl,
+} from '../../../lib/maps';
+
+const atlas = packById('atlas');
+const streets = packById('pmtiles');
+const topos = packById('usgs');
+---
+
+<Base
+  title="Texas 3-Tier Map Showcase"
+  description="Live Texas street map plus three offline downloads: a 4.5 MB printable atlas, a 664.1 MB PMTiles street archive, and a 224.2 MB Ellis County USGS topo pack."
+  footerNote="Texas maps · Public domain + ODbL"
+>
+  <section class="guide-wrap">
+    <div class="wrap">
+      <article class="sheet maps-sheet" data-pagefind-body>
+        <span class="visually-hidden" data-pagefind-filter="wing:The Vault"></span>
+        <span class="visually-hidden" data-pagefind-meta="guide:MAPS-TX"></span>
+        <header class="sheet-hd">
+          <div>
+            <div class="crumbs">
+              <a href="/vault">The Vault</a>
+              {' → '}
+              <a href="/vault/maps">Maps &amp; Atlases</a>
+              {' → '}
+              <b>Texas</b>
+            </div>
+            <div class="tags">
+              <span class="tag fg">MAPS-TX</span>
+              <span class="tag">Public domain + ODbL</span>
+              <span class="badge">Prototype — Live</span>
+            </div>
+            <h1>Texas 3-Tier Map Showcase</h1>
+            <p class="subtitle">Printable atlas · statewide streets · Ellis County topos</p>
+          </div>
+        </header>
+
+        <div class="specbar" style="--spec-cols:6">
+          <div><div class="k">Atlas</div><div class="v">{atlas.sizeLabel} PDF</div></div>
+          <div><div class="k">Streets</div><div class="v">{streets.sizeLabel}</div></div>
+          <div><div class="k">Topos</div><div class="v">{topos.sizeLabel} ZIP</div></div>
+          <div><div class="k">Counties</div><div class="v">254</div></div>
+          <div><div class="k">Street zoom</div><div class="v">0–14</div></div>
+          <div><div class="k">Local focus</div><div class="v">Waxahachie</div></div>
+        </div>
+
+        <div class="sheet-body prose">
+          <section class="why">
+            <div class="blk-h">
+              <span class="n">Why maps</span>
+              <h3>Why maps matter when the bars disappear</h3>
+            </div>
+            <div class="why-body">
+              <p>
+                A phone map is a convenience until the tower is busy, the battery is honest about its remaining
+                life, or the only “signal” is a rumor. Paper and a local file do not care. You can still find
+                the county road, the creek crossing, and the town that is not on the billboard.
+              </p>
+              <p>
+                Texas is a useful first state because it is large enough to punish a vague plan and ordinary
+                enough that most trips are still Waxahachie to Dallas, not a trek across legend. Download the
+                atlas for the glove box. Keep the street archive on a laptop. Print the USGS sheets if you
+                need contour lines more than turn-by-turn confidence.
+              </p>
+            </div>
+          </section>
+
+          <div class="texas-map" data-texas-map>
+            <div class="map-jump" role="group" aria-label="Jump to a Texas location">
+              {
+                texasJumps.map((jump, index) => (
+                  <button type="button" data-map-jump={jump.id} aria-pressed={index === 0 ? 'true' : 'false'}>
+                    {jump.label}
+                  </button>
+                ))
+              }
+            </div>
+            <div class="map-frame">
+              <div class="map-canvas" data-map-canvas role="application" aria-label="Interactive Texas street map"></div>
+              <p class="map-status" data-map-status data-state="loading">Loading the Texas street map…</p>
+            </div>
+            <div class="map-readout" aria-live="polite">
+              <span>Zoom <b data-map-zoom>5.4</b></span>
+              <span data-map-cursor>Move the pointer over the map</span>
+              <span>Tiles from the statewide PMTiles archive · no API key</span>
+            </div>
+          </div>
+
+          <h2>Three downloads</h2>
+          <p>
+            These packs are optional and heavier than the core bunker ZIP. Take what you will actually use.
+            Sizes below are decimal megabytes.
+          </p>
+
+          <div class="map-download-stack">
+            <section class="map-download" id="tier-1">
+              <div class="map-download-hd">
+                <span class="k">Tier 1</span>
+                <h3>Printable State &amp; Regional Atlas</h3>
+                <span class="sz">{atlas.sizeLabel}</span>
+              </div>
+              <p>{atlas.summary} Sources: U.S. Census TIGER/Line 2023 and Natural Earth 10m, both public domain.</p>
+              <a class="pdf-btn" href={atlas.href}>
+                <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" aria-hidden="true">
+                  <path d="M12 3v12m0 0-4.5-4.5M12 15l4.5-4.5M4 21h16"></path>
+                </svg>
+                <span>Download atlas PDF</span>
+                <span class="sz">{atlas.sizeLabel}</span>
+              </a>
+              <ol class="atlas-pages">
+                {texasAtlasPages.map((page) => <li>{page}</li>)}
+              </ol>
+              <aside class="callout tip">
+                <div class="callout-label">Print tips</div>
+                <div class="callout-body">
+                  <p>
+                    Print US Letter landscape, color if you have the ink, grayscale if you do not. Highways stay
+                    readable either way. Put the ten pages in a waterproof binder or a zip bag in the glove box.
+                    A wet atlas is still a better plan than a dead phone, but only just.
+                  </p>
+                </div>
+              </aside>
+            </section>
+
+            <section class="map-download" id="tier-2">
+              <div class="map-download-hd">
+                <span class="k">Tier 2</span>
+                <h3>Full-State Offline Street Map</h3>
+                <span class="sz">{streets.sizeLabel}</span>
+              </div>
+              <p>
+                {streets.summary} 407,609 tiles. Bounding box [-106.65, 25.83, -93.50, 36.50].
+                Sources: OpenStreetMap contributors (ODbL) via Protomaps, 2026-12-19 build.
+              </p>
+              <a class="pdf-btn pdf-btn-steel" href={streets.href}>
+                <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" aria-hidden="true">
+                  <path d="M12 3v12m0 0-4.5-4.5M12 15l4.5-4.5M4 21h16"></path>
+                </svg>
+                <span>Download texas.pmtiles</span>
+                <span class="sz">{streets.sizeLabel}</span>
+              </a>
+              <aside class="callout tip">
+                <div class="callout-label">How to use this offline</div>
+                <div class="callout-body">
+                  <p>
+                    While you still have a connection, drag the <span class="mono">.pmtiles</span> file onto{' '}
+                    <a href="https://pmtiles.io">pmtiles.io</a> to confirm it opens. After that, keep the file
+                    itself. On a laptop, QGIS can add a PMTiles layer, or run a one-command local viewer with{' '}
+                    <span class="mono">pmtiles serve texas.pmtiles</span> and point MapLibre at the local URL.
+                  </p>
+                  <p>
+                    Organic Maps and OsmAnd are the usual phone tools for offline streets, but they want their
+                    own map packages. This archive is the MapLibre / Protomaps file: one download, every Texas
+                    county, no account.
+                  </p>
+                </div>
+              </aside>
+            </section>
+
+            <section class="map-download" id="tier-3">
+              <div class="map-download-hd">
+                <span class="k">Tier 3</span>
+                <h3>Ellis County USGS 1:24,000 Topographic Pack</h3>
+                <span class="sz">{topos.sizeLabel}</span>
+              </div>
+              <p>
+                {topos.summary} Contour lines, creeks, elevation, power lines, and rural roads. Sources: U.S.
+                Geological Survey US Topo, public domain.
+              </p>
+              <a class="pdf-btn" href={topos.href}>
+                <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" aria-hidden="true">
+                  <path d="M12 3v12m0 0-4.5-4.5M12 15l4.5-4.5M4 21h16"></path>
+                </svg>
+                <span>Download Ellis County topos</span>
+                <span class="sz">{topos.sizeLabel}</span>
+              </a>
+              <div class="table-scroll">
+                <table class="data">
+                  <caption>Eight USGS 7.5-minute US Topo GeoPDFs in this ZIP.</caption>
+                  <thead>
+                    <tr><th>Quad</th><th>What it covers</th></tr>
+                  </thead>
+                  <tbody>
+                    {ellisQuads.map((quad) => (
+                      <tr>
+                        <td>{quad.name}</td>
+                        <td>{quad.note}</td>
+                      </tr>
+                    ))}
+                  </tbody>
+                </table>
+              </div>
+              <p>
+                Any other Texas county can be added on demand from the USGS National Map. This pack starts
+                with Ellis County so the local atlas sheet and the contour sheets describe the same ground.
+              </p>
+            </section>
+          </div>
+
+          <h2>Checksums</h2>
+          <p>If a download finishes and the hash does not match, download it again. A truncated 664 MB file is a very large paperweight.</p>
+          <div class="table-scroll">
+            <table class="data checksum-table">
+              <thead>
+                <tr><th>File</th><th>Bytes</th><th>SHA-256</th></tr>
+              </thead>
+              <tbody>
+                {[atlas, streets, topos].map((file) => (
+                  <tr>
+                    <td>
+                      <a href={file.href}>{file.filename}</a>
+                      <div class="pdf-meta">{file.sizeLabel}</div>
+                    </td>
+                    <td class="mono">{file.bytes.toLocaleString('en-US')}</td>
+                    <td>
+                      <code class="sha">{file.sha256}</code>
+                      <button class="copy-btn" type="button" data-copy={file.sha256}>Copy</button>
+                    </td>
+                  </tr>
+                ))}
+              </tbody>
+            </table>
+          </div>
+          <p class="pdf-meta">
+            Manifests:
+            <a href={texasManifestUrl}>texas-maps-manifest.json</a>
+            ·
+            <a href={texasUsgsIndexUrl}>usgs-texas-index.json</a>
+          </p>
+
+          <h2>Sources and attribution</h2>
+          <ul>
+            <li>
+              <strong>U.S. Census Bureau TIGER/Line 2023.</strong> U.S. government work, public domain.
+              Used for the printable atlas boundaries, roads, and hydrography.
+            </li>
+            <li>
+              <strong>Natural Earth 10m.</strong> Public domain. Used for the atlas locator context beyond the state line.
+            </li>
+            <li>
+              <strong>USGS US Topo 1:24,000.</strong> U.S. government work, public domain. The Ellis County GeoPDF pack.
+            </li>
+            <li>
+              <strong>OpenStreetMap contributors.</strong> Street archive licensed under the Open Database License (ODbL).
+              © OpenStreetMap contributors. The live map and <span class="mono">texas.pmtiles</span> are produced works of that database.
+            </li>
+            <li>
+              <strong>Protomaps basemap.</strong> Tile schema and default style, BSD licensed. This page uses{' '}
+              <span class="mono">@protomaps/basemaps</span> with a Workshop Blueprint tint, self-hosted Noto Sans glyphs (SIL OFL), and MapLibre GL JS (BSD).
+            </li>
+          </ul>
+        </div>
+      </article>
+    </div>
+  </section>
+</Base>
+
+<script>
+  import '../../../scripts/texas-map';
+
+  document.querySelectorAll<HTMLButtonElement>('[data-copy]').forEach((button) => {
+    button.addEventListener('click', async () => {
+      const value = button.dataset.copy;
+      if (!value) return;
+      try {
+        await navigator.clipboard.writeText(value);
+        button.textContent = 'Copied';
+        window.setTimeout(() => {
+          button.textContent = 'Copy';
+        }, 1600);
+      } catch {
+        button.textContent = 'Select the hash';
+      }
+    });
+  });
+</script>

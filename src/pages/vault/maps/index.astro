@@ -1,0 +1,100 @@
+---
+import Base from '../../../layouts/Base.astro';
+import { texasPacks } from '../../../lib/maps';
+
+const atlas = texasPacks[0];
+const streets = texasPacks[1];
+const topos = texasPacks[2];
+---
+
+<Base
+  title="Maps & Atlases"
+  description="Offline map packs for the Vault: a printable atlas, a full-state street archive, and USGS topographic sheets. Texas is the live prototype."
+  footerNote="Maps & Atlases · 100% copyright-clean"
+>
+  <div class="wrap page-intro" data-pagefind-body>
+    <span class="visually-hidden" data-pagefind-filter="wing:The Vault"></span>
+    <div class="crumbs">
+      <a href="/vault">The Vault</a>
+      {' / '}
+      <b>Maps &amp; Atlases</b>
+    </div>
+    <div class="spec-strip">
+      <span class="hl">Wing 2</span>
+      <span>Maps &amp; Atlases</span>
+      <span>Offline packs</span>
+    </div>
+    <h1>Maps &amp; Atlases</h1>
+    <p>
+      Paper still works when the cell bars do not. This shelf holds three kinds of map for the same ground:
+      a printable atlas you can put in a binder, a street-level vector archive for a laptop, and USGS
+      topographic sheets for the county you actually live in.
+    </p>
+  </div>
+
+  <div class="wrap catalog maps-shelf" data-pagefind-body>
+    <span class="visually-hidden" data-pagefind-filter="wing:The Vault"></span>
+
+    <section class="why">
+      <div class="blk-h">
+        <span class="n">3 tiers</span>
+        <h3>How a state pack is built</h3>
+      </div>
+      <div class="why-body">
+        <p>
+          Each state is meant to ship as the same three downloads. Take the small PDF even if you skip the
+          rest. Add the street archive if you want to pan a whole state with the radios off. Add the topo
+          pack when contour lines matter more than coffee shops.
+        </p>
+      </div>
+    </section>
+
+    <div class="map-tier-grid">
+      <article class="map-tier-card">
+        <span class="k">Tier 1 · Print</span>
+        <h2>Printable atlas PDF</h2>
+        <p>US Letter landscape sheets: statewide corridors, regional overviews, and one local focus map. Light enough to download on a tired connection.</p>
+      </article>
+      <article class="map-tier-card">
+        <span class="k">Tier 2 · Streets</span>
+        <h2>State PMTiles archive</h2>
+        <p>One vector file for the whole state, zoomed from the state outline down to town streets. MapLibre reads it with HTTP Range requests. No tile server and no API key.</p>
+      </article>
+      <article class="map-tier-card">
+        <span class="k">Tier 3 · Topo</span>
+        <h2>County USGS 1:24,000</h2>
+        <p>Official US Topo GeoPDFs: contours, creeks, elevation, rural roads. Start with the home county. Other counties can be pulled from The National Map when you need them.</p>
+      </article>
+    </div>
+
+    <h2 class="wh" style="margin-top:28px">
+      <span class="tag">Prototype</span>
+      <span style="font-family:var(--font-display);text-transform:uppercase">On the shelf</span>
+      <span class="rule"></span>
+    </h2>
+
+    <a class="map-state-card" href="/vault/maps/texas">
+      <div class="map-state-hd">
+        <span class="badge">Prototype — Live</span>
+        <span class="mono">Texas · 254 counties</span>
+      </div>
+      <h2>Texas 3-Tier Map Showcase</h2>
+      <p>
+        Live MapLibre preview of the statewide street archive, plus the three downloads:
+        atlas {atlas.sizeLabel}, streets {streets.sizeLabel}, Ellis County topos {topos.sizeLabel}.
+        Waxahachie is the local example because a map of everywhere is less useful than a map of the roads you actually drive.
+      </p>
+      <div class="map-state-meta">
+        <span>Atlas PDF · {atlas.sizeLabel}</span>
+        <span>PMTiles · {streets.sizeLabel}</span>
+        <span>USGS ZIP · {topos.sizeLabel}</span>
+      </div>
+    </a>
+
+    <p class="shelf-blurb" style="margin-top:18px">
+      Additional states and regional packs will roll out next, using the same three-tier layout.
+      Until then, Texas is the working pattern: public-domain Census and USGS sources for print and topo,
+      OpenStreetMap via Protomaps for streets.
+    </p>
+  </div>
+</Base>

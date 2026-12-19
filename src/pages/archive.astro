@@ -3,6 +3,7 @@ import Base from '../layouts/Base.astro';
 import BunkerCallout from '../components/BunkerCallout.astro';
 import { allCollections, collectionHref, omnibusHref } from '../lib/collections';
 import { archiveManifest, archiveUrl } from '../lib/archive';
+import { texasPacks } from '../lib/maps';
 import { formatBytes, pdfHref } from '../lib/pdf';
 import { wings } from '../data/taxonomy';
 
@@ -17,14 +18,14 @@ const groups = [
 
 <Base
   title="Download the Whole Bunker"
-  description="Two offline tiers: a lean core ZIP of the field guides and Vault manuals, plus Vault collection packs starting with the complete Shakespeare."
+  description="A lean core ZIP of the field guides and Vault manuals, Vault collection packs starting with Shakespeare, and optional large map packs starting with Texas."
   footerNote="100% copyright-clean"
 >
   <BunkerCallout />
   <div class="wrap archive-page" data-pagefind-body>
     <h1 class="visually-hidden">Download the Whole Bunker</h1>
     <p class="archive-lead">
-      Two tiers. The core bunker stays small. Multi-volume collections are their own packs.
+      The core bunker stays small. Multi-volume collections are their own packs. Maps are optional large downloads, listed separately so they do not inflate the everyday ZIP.
       The core file is <span class="mono">{href.replace('https://', '')}</span>.
       {archive.zipBytes > 0 && (
         <>
@@ -63,6 +64,26 @@ const groups = [
         </section>
       ))
     }
+
+    <section class="archive-block">
+      <h2>Maps &amp; Atlases (Optional Large Packs)</h2>
+      <p>
+        These files are not inside the core bunker ZIP. The Texas prototype is the first state pack:
+        a printable atlas, a full-state street archive, and an Ellis County USGS topo ZIP.
+        Open the <a href="/vault/maps/texas">Texas showcase</a> for the live map, print tips, and checksums.
+      </p>
+      <div class="omnibus-row maps-archive-row">
+        {
+          texasPacks.map((pack) => (
+            <a class="omnibus-card" href={pack.href}>
+              <span class="k">Tier {pack.tier} · Texas</span>
+              <strong>{pack.title}</strong>
+              <em>{pack.sizeLabel} · {pack.filename}</em>
+            </a>
+          ))
+        }
+      </div>
+    </section>
 
     <section class="archive-block">
       <h2>What is in the core ZIP</h2>
