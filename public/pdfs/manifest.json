@@ -424,5 +424,35 @@
     "pages": 5,
     "guideId": "FG-66",
     "title": "Salvaging, Scavenging & Rebuilding From Scrap"
+  },
+  "fg-67-bug-out-bags-get-home-kits-and-vehicle-readiness.pdf": {
+    "bytes": 70432,
+    "pages": 6,
+    "guideId": "FG-67",
+    "title": "Bug-Out Bags, Get-Home Kits & Vehicle Readiness"
+  },
+  "fg-68-wildfire-defense-smoke-filtration-and-home-hardening.pdf": {
+    "bytes": 72578,
+    "pages": 5,
+    "guideId": "FG-68",
+    "title": "Wildfire Defense, Smoke Filtration & Home Hardening"
+  },
+  "fg-69-winter-storms-ice-burst-pipes-and-grid-down-freeze-prep.pdf": {
+    "bytes": 70630,
+    "pages": 5,
+    "guideId": "FG-69",
+    "title": "Winter Storms, Ice, Burst Pipes & Grid-Down Freeze Prep"
+  },
+  "fg-70-composting-soil-building-and-natural-fertilizers.pdf": {
+    "bytes": 70381,
+    "pages": 5,
+    "guideId": "FG-70",
+    "title": "Composting, Soil Building & Natural Fertilizers"
+  },
+  "fg-71-water-testing-driven-wells-hand-pumps-and-spring-boxes.pdf": {
+    "bytes": 67630,
+    "pages": 6,
+    "guideId": "FG-71",
+    "title": "Water Testing, Driven Wells, Hand Pumps & Spring Boxes"
   }
 }

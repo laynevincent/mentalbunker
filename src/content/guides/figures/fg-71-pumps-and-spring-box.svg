@@ -1,0 +1,109 @@
+<svg viewBox="0 0 720 620" xmlns="http://www.w3.org/2000/svg" font-family="IBM Plex Mono, monospace">
+  <title>Pitcher pump suction limit versus a deep-well drop-cylinder hand pump, and a hillside spring-box cross-section</title>
+  <defs>
+    <marker id="fg71-arrow" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse">
+      <path d="M0 0 L10 5 L0 10 z" fill="#1C2329"/>
+    </marker>
+    <marker id="fg71-steel" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse">
+      <path d="M0 0 L10 5 L0 10 z" fill="#245682"/>
+    </marker>
+    <marker id="fg71-amber" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse">
+      <path d="M0 0 L10 5 L0 10 z" fill="#D97706"/>
+    </marker>
+    <pattern id="fg71-water" width="8" height="8" patternUnits="userSpaceOnUse">
+      <path d="M0 4 Q2 2 4 4 T8 4" fill="none" stroke="#245682" stroke-width="0.8"/>
+    </pattern>
+    <pattern id="fg71-gravel" width="6" height="6" patternUnits="userSpaceOnUse">
+      <circle cx="2" cy="2" r="1.1" fill="#4B5560"/>
+      <circle cx="5" cy="4.5" r="0.9" fill="#4B5560"/>
+    </pattern>
+  </defs>
+
+  <rect x="548" y="12" width="156" height="46" fill="#FFFFFF" stroke="#1C2329" stroke-width="1.5"/>
+  <path d="M548 34 H704 M636 34 V58" fill="none" stroke="#1C2329" stroke-width="1"/>
+  <text x="558" y="28" font-size="11" fill="#1C2329">MB · WELL</text>
+  <text x="558" y="50" font-size="10" fill="#4B5560">SCALE NTS</text>
+  <text x="646" y="50" font-size="10" fill="#4B5560">REV A</text>
+  <text x="16" y="28" font-size="12" fill="#245682">FIG. 1 · SUCTION LIMIT, DROP CYLINDER, AND A SPRING BOX</text>
+
+  <rect x="16" y="64" width="340" height="300" fill="#FFFFFF" stroke="#1C2329" stroke-width="1.4"/>
+  <rect x="16" y="64" width="340" height="22" fill="#245682"/>
+  <text x="28" y="79" font-size="11" fill="#FFFFFF">PITCHER PUMP · SUCTION · ~25 FT AT SEA LEVEL</text>
+
+  <rect x="36" y="100" width="300" height="188" fill="#F2F3EF" stroke="#1C2329" stroke-width="1.2"/>
+  <rect x="36" y="236" width="300" height="52" fill="url(#fg71-water)" stroke="#245682" stroke-width="1"/>
+  <text x="186" y="266" text-anchor="middle" font-size="8" fill="#245682">WATER TABLE</text>
+
+  <rect x="78" y="108" width="36" height="28" fill="#FFFFFF" stroke="#1C2329" stroke-width="1.4"/>
+  <path d="M114 118 H138" fill="none" stroke="#1C2329" stroke-width="2"/>
+  <circle cx="96" cy="122" r="4" fill="#245682"/>
+  <text x="96" y="104" text-anchor="middle" font-size="8" fill="#1C2329">PUMP</text>
+  <rect x="90" y="136" width="12" height="100" fill="#E4ECF3" stroke="#245682" stroke-width="1.2"/>
+  <text x="118" y="188" font-size="8" fill="#245682">DROP PIPE</text>
+  <path d="M70 236 H130" fill="none" stroke="#D97706" stroke-width="1.4"/>
+  <text x="148" y="232" font-size="8" fill="#D97706">LIFT ≤ ~25 FT</text>
+
+  <path d="M200 136 V236" fill="none" stroke="#4B5560" stroke-width="1" stroke-dasharray="3 2"/>
+  <path d="M196 136 H204 M196 236 H204" fill="none" stroke="#4B5560" stroke-width="1"/>
+  <text x="210" y="184" font-size="8" fill="#4B5560">MEASURE TO</text>
+  <text x="210" y="198" font-size="8" fill="#4B5560">RESTING WATER</text>
+  <text x="28" y="308" font-size="8" fill="#1C2329">AIR PRESSURE PUSHES WATER UP. PAST ~25 FT</text>
+  <text x="28" y="322" font-size="8" fill="#1C2329">THE ATMOSPHERE RUNS OUT.</text>
+  <text x="28" y="338" font-size="8" fill="#D97706">PRIME IT. A FOOT VALVE HOLDS THE PRIME.</text>
+  <text x="28" y="352" font-size="8" fill="#4B5560">HIGH ELEVATION STEALS ~1 FT PER 1,000 FT.</text>
+
+  <rect x="368" y="64" width="336" height="300" fill="#FFFFFF" stroke="#1C2329" stroke-width="1.4"/>
+  <rect x="368" y="64" width="336" height="22" fill="#245682"/>
+  <text x="380" y="79" font-size="11" fill="#FFFFFF">DEEP-WELL PUMP · CYLINDER DOWN IN THE WATER</text>
+
+  <rect x="388" y="100" width="296" height="188" fill="#F2F3EF" stroke="#1C2329" stroke-width="1.2"/>
+  <rect x="388" y="236" width="296" height="52" fill="url(#fg71-water)" stroke="#245682" stroke-width="1"/>
+  <text x="536" y="278" text-anchor="middle" font-size="8" fill="#245682">CYLINDER STAYS SUBMERGED</text>
+
+  <rect x="430" y="108" width="40" height="24" fill="#FFFFFF" stroke="#1C2329" stroke-width="1.4"/>
+  <path d="M470 116 H498" fill="none" stroke="#1C2329" stroke-width="2"/>
+  <text x="450" y="104" text-anchor="middle" font-size="8" fill="#1C2329">HANDLE</text>
+  <rect x="444" y="132" width="12" height="116" fill="#E4ECF3" stroke="#245682" stroke-width="1.2"/>
+  <rect x="447" y="132" width="6" height="108" fill="#D97706"/>
+  <text x="464" y="168" font-size="8" fill="#D97706">SUCKER ROD</text>
+  <rect x="432" y="240" width="36" height="36" fill="#FFFFFF" stroke="#1C2329" stroke-width="1.4"/>
+  <rect x="438" y="248" width="24" height="10" fill="#FEF3E0" stroke="#D97706"/>
+  <text x="476" y="228" font-size="8" fill="#1C2329">LIFT CYLINDER</text>
+  <text x="476" y="214" font-size="8" fill="#4B5560">CUP SEALS PUSH</text>
+  <text x="380" y="308" font-size="8" fill="#1C2329">THE 25 FT RULE DOES NOT APPLY.</text>
+  <text x="380" y="322" font-size="8" fill="#1C2329">THE PUMP PUSHES FROM BELOW.</text>
+  <text x="380" y="338" font-size="8" fill="#1C2329">CASING MUST FIT THE CYLINDER.</text>
+  <text x="380" y="352" font-size="8" fill="#4B5560">REPLACE WORN LEATHER CUPS.</text>
+
+  <rect x="16" y="376" width="688" height="228" fill="#FFFFFF" stroke="#1C2329" stroke-width="1.4"/>
+  <rect x="16" y="376" width="688" height="22" fill="#245682"/>
+  <text x="28" y="391" font-size="11" fill="#FFFFFF">SPRING BOX · CATCH THE SEEP · KEEP SURFACE WATER AND LIVESTOCK OUT</text>
+
+  <path d="M36 560 L150 430 L280 500 L280 572 L36 572 Z" fill="#F2F3EF" stroke="#1C2329" stroke-width="1.2"/>
+  <path d="M150 430 L210 468 L210 548 L150 548 Z" fill="url(#fg71-gravel)" stroke="#4B5560" stroke-width="1"/>
+  <text x="180" y="512" text-anchor="middle" font-size="8" fill="#1C2329">GRAVEL</text>
+  <text x="180" y="526" text-anchor="middle" font-size="8" fill="#1C2329">TRENCH</text>
+  <rect x="210" y="468" width="88" height="80" fill="#FFFFFF" stroke="#1C2329" stroke-width="1.5"/>
+  <rect x="218" y="500" width="72" height="40" fill="url(#fg71-water)"/>
+  <text x="254" y="488" text-anchor="middle" font-size="8" fill="#1C2329">CATCH BASIN</text>
+  <path d="M298 516 H348" fill="none" stroke="#245682" stroke-width="2" marker-end="url(#fg71-steel)"/>
+  <text x="322" y="508" text-anchor="middle" font-size="8" fill="#245682">OUTLET</text>
+  <path d="M298 484 H340" fill="none" stroke="#D97706" stroke-width="1.6" marker-end="url(#fg71-amber)"/>
+  <text x="318" y="476" text-anchor="middle" font-size="8" fill="#D97706">OVERFLOW</text>
+  <rect x="238" y="452" width="32" height="16" fill="#E4ECF3" stroke="#245682"/>
+  <text x="254" y="448" text-anchor="middle" font-size="7" fill="#245682">SCREENED VENT</text>
+  <path d="M88 448 H128" fill="none" stroke="#D97706" stroke-width="1.4" marker-end="url(#fg71-amber)"/>
+  <text x="40" y="444" font-size="8" fill="#D97706">DIVERT RUNOFF</text>
+
+  <rect x="368" y="412" width="316" height="172" fill="#FFFFFF" stroke="#1C2329" stroke-width="1.2"/>
+  <text x="384" y="434" font-size="8" fill="#1C2329">FENCE LIVESTOCK UPSLOPE</text>
+  <text x="384" y="448" font-size="8" fill="#1C2329">AND AROUND THE BOX.</text>
+  <text x="384" y="466" font-size="8" fill="#1C2329">A TIGHT LID. NO OPEN TROUGH.</text>
+  <text x="384" y="488" font-size="8" fill="#D97706">TEST BEFORE ANYONE DRINKS.</text>
+  <text x="384" y="502" font-size="8" fill="#D97706">FG-01 TREATS A GALLON.</text>
+  <text x="384" y="520" font-size="8" fill="#4B5560">BOILING KILLS GERMS.</text>
+  <text x="384" y="534" font-size="8" fill="#4B5560">IT CONCENTRATES NITRATE.</text>
+  <text x="384" y="552" font-size="8" fill="#1C2329">SAND POINT: SCREENED DRIVE</text>
+  <text x="384" y="566" font-size="8" fill="#1C2329">POINT IN SAND OR GRAVEL.</text>
+  <text x="384" y="580" font-size="8" fill="#245682">FG-07 · FG-33 · TEST THE SOURCE</text>
+</svg>
