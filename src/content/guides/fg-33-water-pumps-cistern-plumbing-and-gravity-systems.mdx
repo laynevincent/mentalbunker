@@ -1,0 +1,147 @@
+---
+title: "Water Pumps, Cistern Plumbing & Gravity-Fed Systems"
+subtitle: Head Pressure, a Pump That Matches the Lift, and Pipes That Survive a Freeze
+crumb: Pumps and Cisterns
+printLabel: "FG-33  ·  Pumps and Cisterns"
+guideId: FG-33
+wing: field-guides
+category: food-water-wildcraft
+summary: Turn stored or well water into usable household pressure with head math, the right hand or DC pump, a check valve and a pressure tank, and freeze-proofing that does not wait for the first split riser.
+copyrightProvenance: original
+sourceNote: >
+  Original Mental Bunker field guide and schematic. Fresh water exerts about 0.433 psi per vertical foot of head, which is the ordinary conversion of 62.4 pounds per cubic foot. A surface suction pump’s practical lift of about 25 feet at sea level, and the deep-well cylinder that puts the working parts down at the water, are the same limits already stated on FG-07. Roof catchment, first flush, and keeping a rain tank out of household pipes are FG-07. Treating a drinking gallon is FG-01. DC fusing at the battery is FG-21. Household shutoffs and freeze draining of indoor pipes are FG-19 and FG-04. This sheet is not a well-driller’s license and not permission to cross-connect a cistern to a municipal line.
+revision: A
+updatedDate: 2026-12-19
+tools:
+  - Gauge
+  - Check valve
+  - Pump
+timeEstimate: A weekend
+skill: Intermediate
+people: Household
+specs:
+  - label: Head
+    value: 0.433 psi / ft
+  - label: Suction limit
+    value: "~25 ft"
+pdfFilename: fg-33-water-pumps-cistern-plumbing-and-gravity-systems.pdf
+---
+
+import Procedure from '../../components/Procedure.astro';
+import Step from '../../components/Step.astro';
+import Warning from '../../components/Warning.astro';
+import Caution from '../../components/Caution.astro';
+import Tip from '../../components/Tip.astro';
+import QuickRef from '../../components/QuickRef.astro';
+import Checklist from '../../components/Checklist.astro';
+import Schematic from '../../components/Schematic.astro';
+
+<p class="intro">A tank of water is a promise. Pressure is the part that fills a bucket without a heroic siphon and, if you planned it, runs a tap. Height makes a little pressure. A pump makes the rest. A check valve keeps the pump from doing the same work twice. Winter makes all of that brittle if you leave a riser full of water and call it rustic.</p>
+
+<Warning title="A cistern is not a second city main.">
+  Do not tie rainwater or an untreated cistern into household drinking pipes. A cross-connection can contaminate water that was already safe. Fill a can across an air gap, or keep a clearly labeled non-potable line for toilets and gardens. Treat what you will drink a gallon at a time, the way <a href="/guides/fg-01-emergency-water-purification">FG-01</a> describes. Catchment, first flush, and the tank itself are <a href="/guides/fg-07-rainwater-harvesting-and-well-backup">FG-07</a>. This page starts where that tank already holds water.
+</Warning>
+
+<Schematic src="fg-33-cistern-and-head.svg" sheetId="FG-33-S1" title="Schematic · Fig. 1 · Head, solar pump, pressure tank, and check valve" caption="Fig. 1 — Twenty feet of head is about 8.7 psi, enough for a slow tap and not a proud shower. A 12 or 24 volt DC pump lifts from the cistern, a check valve stops backflow, and a pressure tank stores the work so the pump is not cycling on every glass of water. Suction still fails past about 25 feet." />
+
+## The math is one number, used twice
+
+A foot of fresh water presses with about 0.433 pounds per square inch. Ten feet is about 4.3 psi. Twenty feet is about 8.7 psi. A typical house tap likes something in the 40 to 60 psi neighborhood. That would be roughly 90 to 140 feet of elevation. A cistern on a porch roof is not that. Gravity is honest. It will fill a watering can from a raised barrel. It will not impersonate the utility because you believed in it.
+
+The same 0.433 works in reverse. A pump that must lift water 20 feet is already spending about 8.7 psi before friction, fittings, and the pressure you wanted at the tap. Read the pump curve. A catalog that only prints a maximum head is telling you where the pump dies, not where it is happy.
+
+<QuickRef title="Head you can feel">
+
+<div class="table-scroll">
+<table class="data">
+  <caption>Planning figures for fresh water. Friction in a long skinny pipe steals more.</caption>
+  <thead>
+    <tr><th>Vertical feet</th><th>About</th><th>What it feels like</th></tr>
+  </thead>
+  <tbody>
+    <tr><td>2.3 ft</td><td>1 psi</td><td>A trickle from a low barrel</td></tr>
+    <tr><td>10 ft</td><td>4.3 psi</td><td>A garden tap that fills a can if you wait</td></tr>
+    <tr><td>20 ft</td><td>8.7 psi</td><td>Useful gravity. Not a shower</td></tr>
+    <tr><td>46 ft</td><td>20 psi</td><td>A modest household minimum, if friction is kind</td></tr>
+    <tr><td>115 ft</td><td>50 psi</td><td>Ordinary city pressure. Rarely a backyard tower</td></tr>
+  </tbody>
+</table>
+</div>
+
+</QuickRef>
+
+Measure vertical feet from the water surface to the outlet, not the romantic height of the tank roof. A full tank and a nearly empty tank are different pressures. That is why a gravity system that was fine in April sulks in August.
+
+## Hand pumps: suction, or a cylinder in the water
+
+A pitcher pump on a post is a suction pump. It makes a partial vacuum. Air pressure pushes water up the pipe. At sea level that trick runs out of atmosphere at a practical lift of about 25 feet, less if the seals are tired, the run is long, or you live up high. FG-07 already made this point for wells. It is still true for a cistern whose water sits far below the pump. If you have to stand the pump twenty feet above the water, you are near the edge on a good day.
+
+Prime a dry suction pump. Fill the body and the drop pipe with water so the leather or the seal has something to work against. A pump that only clicks is often empty, not broken. A foot valve at the bottom of the suction pipe is a check valve that holds that prime. Without it, the water falls back and you prime again every morning, which is a hobby, not a water system.
+
+A deep-well hand pump puts the cylinder down in the water and lifts with rods. It is pushing, so the 25-foot suction rule does not apply. The cylinder has to stay under the pumping water level, and the drop pipe has to fit the casing. Measure. A catalog drawing is not a well.
+
+<Procedure id="PROC 01" title="Match the hand pump to the water you measured">
+  <Step title="Measure the lift.">From the pump down to the resting water, then again while you pump if the level drops.</Step>
+  <Step title="Stay inside suction if that is the pump you own.">About 25 feet at sea level, and less if you are higher or the pipe is long and skinny.</Step>
+  <Step title="Fit a foot valve and prime.">Hold the prime. A suction line with a leak is a straw with a hole.</Step>
+  <Step title="Go to a cylinder in the water past that depth.">The handle stays up top. The work belongs at the water.</Step>
+  <Step title="Drain what can freeze.">A pitcher pump full of water will split. Open the drain the manufacturer gave you.</Step>
+</Procedure>
+
+## Solar DC pumps, without inventing a power plant
+
+A 12-volt or 24-volt DC pump can lift from a cistern or a well when the grid is out and the sun is in. Match the voltage. A 24-volt pump on a tired 12-volt battery is a paperweight with ambitions. Fuse the positive lead at the battery, the same habit as <a href="/guides/fg-21-diy-solar-and-off-grid-battery-banks">FG-21</a>. A submersible pump lives in the water and pushes. A surface transfer pump sucks, and therefore inherits the suction limit. Do not run a pump dry. Many of them use the water as coolant and lubricant. A dry run is a short career.
+
+Wire size matters on low voltage. A long skinny cord drops voltage and the pump sulks. Read the pump sheet for the run you actually have. A solar panel can drive some pumps directly in sun. A battery and a controller make the evening tap possible. Direct-sun pumping is honest and intermittent. Plan a tank so you are not waiting on a cloud to brush your teeth.
+
+<Caution title="A pressure switch is not a suggestion.">
+  If the pump feeds a pressure tank, the switch starts and stops it. A switch set wrong, or a tank with no air cushion, makes the pump chatter. Chatter kills pumps. Set the cut-in and cut-out to the tank and the pump sheet, not to a hopeful guess.
+</Caution>
+
+## Pressure tanks, check valves, and why the pump should rest
+
+A pressure tank is a small reservoir of already-pressurized water. Open a tap, and the tank gives you water while the pump wakes up. Without it, a pump either runs constantly or bangs on and off. A bladder or diaphragm tank keeps air and water apart. The air precharge is usually set a couple of psi below the cut-in pressure, with the tank empty of water. Check it with a tire gauge on the air valve, pump off and tank drained. A waterlogged tank is a steel drum that happens to be plumbed in.
+
+A check valve lets water go one way. Put one where backflow would empty the tank, lose prime, or spin a pump backward. On a well, the pump often has one already. On a cistern, a check valve on the discharge keeps the pressure tank from draining back through the pump overnight. Install it in the direction the arrow on the body points. A check valve installed backward is a very confident plug.
+
+<Procedure id="PROC 02" title="Plumb a small pressure set">
+  <Step title="Pump, then check valve, then tank.">The pump fills the tank. The valve keeps the tank full when the pump stops.</Step>
+  <Step title="Give the tank a gauge and a relief path.">You should be able to see pressure. A closed system with a pump and no relief is how fittings become stories.</Step>
+  <Step title="Keep the suction side airtight.">Every threaded joint on a suction line is a place air can enter and prime can leave.</Step>
+  <Step title="Label potable and non-potable.">Paint outlasts memory. Two hoses that look alike will eventually be the wrong hose.</Step>
+  <Step title="Test with the power you will actually have.">A pump that works on the grid and sulks on the battery is not a backup. It is a demonstration.</Step>
+</Procedure>
+
+## Freeze-proofing, which is mostly draining
+
+Water expands when it freezes. A riser, a valve, a pump head, or a pressure gauge left full will split on a hard night. Bury lines below the local frost depth where you can. Where you cannot, drain them. A frost-proof hydrant puts the valve down in the warm dirt and drains the standpipe when you shut it. An ordinary hose bib on an exposed cistern does not.
+
+Insulate what stays in service. Heat tape is a tool that needs power, a thermostat, and a listing for the pipe you wrapped. Heat tape on a plastic pipe, doubled back on itself, is a fire with a plumbing hobby. If the outage and the freeze arrive together, drain. FG-04 and FG-19 already cover indoor pipes and the main shutoff. This page is the outdoor half: the cistern riser, the pump, the tank, and the yard hydrant.
+
+<Tip title="A drain valve at the low point is cheaper than a new pump head.">
+  Put the drain where gravity can empty the exposed run. A drain you need a prayer and a shop-vac to use will not be used at dusk in January.
+</Tip>
+
+<Checklist title="On the bench">
+
+- A tape and the vertical lift, measured, not guessed from the porch
+- Pump curve or the sheet that came with the pump
+- Foot valve for a suction line, and a check valve for the discharge
+- Pressure gauge, and a tank whose air charge you know how to read
+- Fuse at the battery if the pump is DC
+- Drain valves, insulation, and a frost plan that does not depend on the grid
+- Labels: potable only after treatment, non-potable everywhere else
+- A way to treat a drinking gallon, from FG-01
+
+</Checklist>
+
+## Quiet ways to waste a good tank
+
+- Expecting a porch cistern to deliver shower pressure by gravity.
+- Hanging a pitcher pump twenty-eight feet above the water and blaming the leather.
+- Skipping the foot valve, then priming every morning as if that were character.
+- Running a DC pump through a doorbell wire and wondering why it hums.
+- Leaving the yard riser full because the forecast “looked mild.”
+- Piping the rain tank into the kitchen “just for the toilet” with a valve you will someday leave open.
+
+Water in a tank is storage. Water at a tap is a system: height, or a pump, plus a valve that remembers which way is forward, plus a winter plan. Build those four and the dry week is a chore. Skip them and the tank is a very heavy birdbath.

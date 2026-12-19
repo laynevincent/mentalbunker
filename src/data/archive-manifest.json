@@ -1,12 +1,12 @@
 {
   "version": "2026-12-19",
   "buildDate": "2026-12-19",
-  "fieldGuideCount": 31,
+  "fieldGuideCount": 36,
   "vaultCount": 5,
-  "pdfCount": 36,
-  "totalPdfBytes": 2260043,
-  "zipBytes": 2124526,
-  "zipSha256": "c305fdd09ba3bbfdea7ec9e0451ed539120a8c27a5cdf8a426b6b8ef013567a5",
+  "pdfCount": 41,
+  "totalPdfBytes": 2564695,
+  "zipBytes": 2412429,
+  "zipSha256": "bf8f4921c55792ad5c3cb49f37083fb45b22001e131a3ee6ae7ac39999d24242",
   "files": [
     {
       "guideId": "FG-01",
@@ -286,6 +286,51 @@
       "bytes": 59173,
       "pages": 5,
       "sha256": "495115ab9dc3b4026d480a68ac02cb4325e5dda98d6d1e20dd6377a457fdad1f"
+    },
+    {
+      "guideId": "FG-32",
+      "wing": "field-guides",
+      "title": "Perennial Food Crops, Orchards & Backyard Beekeeping",
+      "filename": "fg-32-perennial-food-crops-orchards-and-backyard-beekeeping.pdf",
+      "bytes": 65374,
+      "pages": 7,
+      "sha256": "35b463ad48d3d6538a629c6eca6f12b84373a7308be54d1854d40025efa28283"
+    },
+    {
+      "guideId": "FG-33",
+      "wing": "field-guides",
+      "title": "Water Pumps, Cistern Plumbing & Gravity-Fed Systems",
+      "filename": "fg-33-water-pumps-cistern-plumbing-and-gravity-systems.pdf",
+      "bytes": 62689,
+      "pages": 6,
+      "sha256": "f71286a527d80319202197e10f980befe8507d350648f4952b56dd22dd7a0ee1"
+    },
+    {
+      "guideId": "FG-34",
+      "wing": "field-guides",
+      "title": "Heat Illness, Hypothermia & Environmental Emergencies",
+      "filename": "fg-34-heat-illness-hypothermia-and-environmental-emergencies.pdf",
+      "bytes": 57515,
+      "pages": 5,
+      "sha256": "8a73cf53c93786449af71597cd06aebff3d4ccc325c4b08fb9c0a9e5fcd4e068"
+    },
+    {
+      "guideId": "FG-35",
+      "wing": "field-guides",
+      "title": "Waterborne Illness, Quarantine & Home Nursing",
+      "filename": "fg-35-waterborne-illness-quarantine-and-home-nursing.pdf",
+      "bytes": 59875,
+      "pages": 6,
+      "sha256": "e24d2ee4cfc55ba08439a20d7fbdbcae2d2b818d66694049812d9d1cb10466e2"
+    },
+    {
+      "guideId": "FG-36",
+      "wing": "field-guides",
+      "title": "Emergency Childbirth & Infant/Elder Care Basics",
+      "filename": "fg-36-emergency-childbirth-and-infant-elder-care.pdf",
+      "bytes": 59199,
+      "pages": 6,
+      "sha256": "f91d9b622c26065d95dd11859b27d4d9da3c67477039e30df5de4308fce3fce2"
     },
     {
       "guideId": "V-01",

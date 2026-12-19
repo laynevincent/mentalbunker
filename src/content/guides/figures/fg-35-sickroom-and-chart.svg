@@ -1,0 +1,113 @@
+<svg viewBox="0 0 720 548" xmlns="http://www.w3.org/2000/svg" font-family="IBM Plex Mono, monospace">
+  <title>Home sickroom isolation and airflow, with a bedside vitals and hydration log</title>
+  <defs>
+    <marker id="fg35-arrow" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse">
+      <path d="M0 0 L10 5 L0 10 z" fill="#245682"/>
+    </marker>
+    <marker id="fg35-air" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse">
+      <path d="M0 0 L10 5 L0 10 z" fill="#D97706"/>
+    </marker>
+  </defs>
+
+  <rect x="548" y="12" width="156" height="46" fill="#FFFFFF" stroke="#1C2329" stroke-width="1.5"/>
+  <path d="M548 34 H704 M636 34 V58" stroke="#1C2329" stroke-width="1"/>
+  <text x="558" y="28" font-size="11" fill="#1C2329">MB · SICKROOM</text>
+  <text x="558" y="50" font-size="10" fill="#4B5560">EDUCATIONAL</text>
+  <text x="646" y="50" font-size="10" fill="#4B5560">REV A</text>
+  <text x="16" y="28" font-size="12" fill="#245682">FIG. 1 · ONE ROOM, ONE CHART</text>
+
+  <rect x="16" y="64" width="360" height="400" fill="#FFFFFF" stroke="#1C2329" stroke-width="1.4"/>
+  <rect x="16" y="64" width="360" height="22" fill="#245682"/>
+  <text x="28" y="79" font-size="11" fill="#FFFFFF">SICKROOM · PLAN</text>
+
+  <rect x="40" y="104" width="312" height="250" fill="#FBFCFB" stroke="#1C2329" stroke-width="1.8"/>
+  <rect x="40" y="104" width="18" height="250" fill="#E4ECF3" stroke="#245682" stroke-width="1.2"/>
+  <text x="49" y="240" text-anchor="middle" font-size="9" fill="#245682" transform="rotate(-90 49 240)">WINDOW</text>
+
+  <path d="M70 140 H120" fill="none" stroke="#D97706" stroke-width="1.6" marker-end="url(#fg35-air)"/>
+  <path d="M70 168 H120" fill="none" stroke="#D97706" stroke-width="1.6" marker-end="url(#fg35-air)"/>
+  <text x="78" y="128" font-size="9" fill="#D97706">AIR IN</text>
+
+  <rect x="148" y="168" width="120" height="56" fill="#FFFFFF" stroke="#1C2329" stroke-width="1.5"/>
+  <rect x="156" y="176" width="36" height="20" fill="#E4ECF3" stroke="#245682" stroke-width="1"/>
+  <text x="208" y="200" text-anchor="middle" font-size="10" fill="#1C2329">BED</text>
+
+  <rect x="280" y="168" width="52" height="40" fill="#FFFFFF" stroke="#1C2329" stroke-width="1.3"/>
+  <text x="306" y="192" text-anchor="middle" font-size="9" fill="#1C2329">ORS</text>
+
+  <rect x="148" y="244" width="70" height="36" fill="#FEF3E0" stroke="#D97706" stroke-width="1.2"/>
+  <text x="183" y="266" text-anchor="middle" font-size="9" fill="#1C2329">DISHES</text>
+
+  <rect x="232" y="244" width="70" height="36" fill="#FEF3E0" stroke="#D97706" stroke-width="1.2"/>
+  <text x="267" y="266" text-anchor="middle" font-size="9" fill="#1C2329">LINENS</text>
+
+  <rect x="148" y="296" width="154" height="36" fill="#FFFFFF" stroke="#245682" stroke-width="1.3"/>
+  <text x="225" y="318" text-anchor="middle" font-size="10" fill="#245682">SOAP + WATER</text>
+
+  <rect x="300" y="300" width="36" height="54" fill="#FFFFFF" stroke="#1C2329" stroke-width="1.5"/>
+  <path d="M336 327 H360" fill="none" stroke="#245682" stroke-width="1.6" marker-end="url(#fg35-arrow)"/>
+  <text x="318" y="368" text-anchor="middle" font-size="9" fill="#1C2329">DOOR</text>
+  <text x="250" y="348" font-size="9" fill="#4B5560">OUT TO HALL</text>
+
+  <text x="40" y="380" font-size="10" fill="#1C2329">ONE PATIENT. ONE CAREGIVER WHEN YOU CAN.</text>
+  <text x="40" y="396" font-size="10" fill="#1C2329">DEDICATED CUP, SPOON, TOWEL, AND SHEETS.</text>
+  <text x="40" y="412" font-size="10" fill="#D97706">HANDS BEFORE THE DOOR. HANDS AFTER THE DOOR.</text>
+  <text x="40" y="432" font-size="10" fill="#4B5560">VENTILATE. DO NOT AIM A FAN AT THE HALL.</text>
+  <text x="40" y="448" font-size="10" fill="#4B5560">BLEACH IS THE SURFACE MIX ON FG-12, NOT A DRINK.</text>
+
+  <rect x="388" y="64" width="316" height="400" fill="#FFFFFF" stroke="#1C2329" stroke-width="1.4"/>
+  <rect x="388" y="64" width="316" height="22" fill="#245682"/>
+  <text x="400" y="79" font-size="11" fill="#FFFFFF">BEDSIDE CARD · PAPER</text>
+
+  <text x="400" y="108" font-size="11" fill="#1C2329">NAME ________  DATE ________</text>
+  <path d="M400 118 H688" stroke="#E4ECF3" stroke-width="1"/>
+
+  <text x="400" y="140" font-size="10" fill="#245682">TIME</text>
+  <text x="448" y="140" font-size="10" fill="#245682">TEMP</text>
+  <text x="500" y="140" font-size="10" fill="#245682">PULSE</text>
+  <text x="552" y="140" font-size="10" fill="#245682">BREATH</text>
+  <text x="616" y="140" font-size="10" fill="#245682">IN / OUT</text>
+  <path d="M400 148 H688" stroke="#1C2329" stroke-width="1"/>
+
+  <text x="400" y="170" font-size="10" fill="#4B5560">08:00</text>
+  <text x="448" y="170" font-size="10" fill="#4B5560">____</text>
+  <text x="500" y="170" font-size="10" fill="#4B5560">____</text>
+  <text x="552" y="170" font-size="10" fill="#4B5560">____</text>
+  <text x="616" y="170" font-size="10" fill="#4B5560">____ / ____</text>
+  <path d="M400 180 H688" stroke="#E4ECF3" stroke-width="1"/>
+
+  <text x="400" y="202" font-size="10" fill="#4B5560">12:00</text>
+  <text x="448" y="202" font-size="10" fill="#4B5560">____</text>
+  <text x="500" y="202" font-size="10" fill="#4B5560">____</text>
+  <text x="552" y="202" font-size="10" fill="#4B5560">____</text>
+  <text x="616" y="202" font-size="10" fill="#4B5560">____ / ____</text>
+  <path d="M400 212 H688" stroke="#E4ECF3" stroke-width="1"/>
+
+  <text x="400" y="234" font-size="10" fill="#4B5560">16:00</text>
+  <text x="448" y="234" font-size="10" fill="#4B5560">____</text>
+  <text x="500" y="234" font-size="10" fill="#4B5560">____</text>
+  <text x="552" y="234" font-size="10" fill="#4B5560">____</text>
+  <text x="616" y="234" font-size="10" fill="#4B5560">____ / ____</text>
+  <path d="M400 244 H688" stroke="#E4ECF3" stroke-width="1"/>
+
+  <text x="400" y="266" font-size="10" fill="#4B5560">20:00</text>
+  <text x="448" y="266" font-size="10" fill="#4B5560">____</text>
+  <text x="500" y="266" font-size="10" fill="#4B5560">____</text>
+  <text x="552" y="266" font-size="10" fill="#4B5560">____</text>
+  <text x="616" y="266" font-size="10" fill="#4B5560">____ / ____</text>
+  <path d="M400 276 H688" stroke="#E4ECF3" stroke-width="1"/>
+
+  <text x="400" y="300" font-size="10" fill="#1C2329">ORS SIPS: SMALL AND OFTEN.</text>
+  <text x="400" y="318" font-size="10" fill="#1C2329">URINE: COLOR AND COUNT.</text>
+  <text x="400" y="336" font-size="10" fill="#1C2329">VOMIT / STOOL: YES OR NO.</text>
+  <text x="400" y="358" font-size="10" fill="#D97706">SUNKEN EYES, NO URINE, CONFUSION:</text>
+  <text x="400" y="374" font-size="10" fill="#D97706">THIS CARD IS NOT THE CLINIC.</text>
+  <text x="400" y="398" font-size="10" fill="#4B5560">A BABY UNDER 3 MONTHS AT 100.4°F</text>
+  <text x="400" y="414" font-size="10" fill="#4B5560">IS AN EMERGENCY, NOT A LOG LINE.</text>
+  <text x="400" y="438" font-size="10" fill="#245682">WRITE IT DOWN. MEMORY LIES AT 3 A.M.</text>
+
+  <rect x="16" y="476" width="688" height="56" fill="#FFFFFF" stroke="#1C2329" stroke-width="1.4"/>
+  <path d="M16 504 H704" stroke="#1C2329" stroke-width="1"/>
+  <text x="28" y="496" font-size="12" fill="#1C2329">REHYDRATE FIRST. ISOLATE THE MESS. WASH THE HANDS. KEEP THE CHART.</text>
+  <text x="28" y="520" font-size="12" fill="#245682">SAFE WATER IS FG-01. BLEACH RATIOS ARE FG-12. THE ORS LITER IS FG-14.</text>
+</svg>
