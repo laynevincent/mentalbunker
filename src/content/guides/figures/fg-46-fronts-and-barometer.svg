@@ -1,0 +1,86 @@
+<svg viewBox="0 0 720 560" xmlns="http://www.w3.org/2000/svg" font-family="IBM Plex Mono, monospace">
+  <title>Warm-front and cold-front cloud progression, with a barometer trend chart</title>
+  <defs>
+    <marker id="fg46-arrow" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse">
+      <path d="M0 0 L10 5 L0 10 z" fill="#1C2329"/>
+    </marker>
+    <marker id="fg46-steel" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse">
+      <path d="M0 0 L10 5 L0 10 z" fill="#245682"/>
+    </marker>
+    <marker id="fg46-amber" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse">
+      <path d="M0 0 L10 5 L0 10 z" fill="#D97706"/>
+    </marker>
+  </defs>
+
+  <rect x="548" y="12" width="156" height="46" fill="#FFFFFF" stroke="#1C2329" stroke-width="1.5"/>
+  <path d="M548 34 H704 M636 34 V58" fill="none" stroke="#1C2329" stroke-width="1"/>
+  <text x="558" y="28" font-size="11" fill="#1C2329">MB · WX</text>
+  <text x="558" y="50" font-size="10" fill="#4B5560">SCALE NTS</text>
+  <text x="646" y="50" font-size="10" fill="#4B5560">REV A</text>
+  <text x="16" y="28" font-size="12" fill="#245682">FIG. 1 · FRONTS, CLOUDS, AND THE GLASS</text>
+
+  <rect x="16" y="64" width="688" height="168" fill="#FFFFFF" stroke="#1C2329" stroke-width="1.4"/>
+  <rect x="16" y="64" width="688" height="22" fill="#245682"/>
+  <text x="28" y="79" font-size="11" fill="#FFFFFF">WARM FRONT · HIGH CLOUDS FIRST, THEN A LONG WET</text>
+
+  <rect x="32" y="100" width="120" height="52" fill="#FFFFFF" stroke="#1C2329" stroke-width="1.4"/>
+  <text x="92" y="122" text-anchor="middle" font-size="10" fill="#1C2329">CIRRUS</text>
+  <text x="92" y="138" text-anchor="middle" font-size="8" fill="#4B5560">MARE'S TAILS</text>
+  <path d="M152 126 H176" fill="none" stroke="#1C2329" stroke-width="1.6" marker-end="url(#fg46-arrow)"/>
+  <rect x="176" y="100" width="120" height="52" fill="#E4ECF3" stroke="#245682" stroke-width="1.4"/>
+  <text x="236" y="122" text-anchor="middle" font-size="10" fill="#245682">CIRROSTRATUS</text>
+  <text x="236" y="138" text-anchor="middle" font-size="8" fill="#1C2329">HALO ON THE SUN</text>
+  <path d="M296 126 H320" fill="none" stroke="#1C2329" stroke-width="1.6" marker-end="url(#fg46-arrow)"/>
+  <rect x="320" y="100" width="120" height="52" fill="#E4ECF3" stroke="#245682" stroke-width="1.4"/>
+  <text x="380" y="122" text-anchor="middle" font-size="10" fill="#245682">ALTOSTRATUS</text>
+  <text x="380" y="138" text-anchor="middle" font-size="8" fill="#1C2329">SUN LIKE A BULB</text>
+  <path d="M440 126 H464" fill="none" stroke="#1C2329" stroke-width="1.6" marker-end="url(#fg46-arrow)"/>
+  <rect x="464" y="100" width="220" height="52" fill="#FEF3E0" stroke="#D97706" stroke-width="1.4"/>
+  <text x="574" y="122" text-anchor="middle" font-size="10" fill="#D97706">NIMBOSTRATUS</text>
+  <text x="574" y="138" text-anchor="middle" font-size="8" fill="#1C2329">STEADY RAIN, HOURS</text>
+
+  <text x="32" y="176" font-size="10" fill="#1C2329">A WARM FRONT ARRIVES SLOWLY. THE SKY THICKENS OVER A DAY. WIND OFTEN BACKS, THEN VEERS AFTER PASSAGE.</text>
+  <text x="32" y="194" font-size="10" fill="#1C2329">PRESSURE FALLS AHEAD OF IT. THE RAIN IS WIDE AND PATIENT. FOG IS COMMON IN THE WARM SECTOR AFTER.</text>
+  <text x="32" y="214" font-size="10" fill="#4B5560">CIRRUS ALONE IS NOT A FORECAST. CIRRUS THAT THICKENS INTO A HALO, THEN A GRAY SHEET, IS THE STORY.</text>
+
+  <rect x="16" y="244" width="420" height="196" fill="#FFFFFF" stroke="#1C2329" stroke-width="1.4"/>
+  <rect x="16" y="244" width="420" height="22" fill="#245682"/>
+  <text x="28" y="259" font-size="11" fill="#FFFFFF">COLD FRONT · TOWERS, THEN A SQUALL</text>
+
+  <rect x="36" y="282" width="88" height="48" fill="#FFFFFF" stroke="#1C2329" stroke-width="1.4"/>
+  <text x="80" y="302" text-anchor="middle" font-size="9" fill="#1C2329">CUMULUS</text>
+  <text x="80" y="318" text-anchor="middle" font-size="8" fill="#4B5560">FAIR PUFFS</text>
+  <path d="M124 306 H148" fill="none" stroke="#1C2329" stroke-width="1.6" marker-end="url(#fg46-arrow)"/>
+  <rect x="148" y="282" width="120" height="48" fill="#E4ECF3" stroke="#245682" stroke-width="1.4"/>
+  <text x="208" y="302" text-anchor="middle" font-size="9" fill="#245682">TOWERING CU</text>
+  <text x="208" y="318" text-anchor="middle" font-size="8" fill="#1C2329">GROWING FAST</text>
+  <path d="M268 306 H292" fill="none" stroke="#1C2329" stroke-width="1.6" marker-end="url(#fg46-arrow)"/>
+  <rect x="292" y="282" width="124" height="48" fill="#FEF3E0" stroke="#D97706" stroke-width="1.4"/>
+  <text x="354" y="302" text-anchor="middle" font-size="9" fill="#D97706">CB ANVIL</text>
+  <text x="354" y="318" text-anchor="middle" font-size="8" fill="#1C2329">SQUALL, HAIL</text>
+
+  <text x="36" y="356" font-size="10" fill="#1C2329">COLD AIR UNDERCUTS WARM AIR. CLOUDS BUILD UP, NOT IN SHEETS.</text>
+  <text x="36" y="374" font-size="10" fill="#1C2329">A LINE OF ANVILS IS A FRONT YOU CAN SEE. WIND SHIFTS HARD.</text>
+  <text x="36" y="392" font-size="10" fill="#D97706">AFTER: GUSTY, THEN CLEARING. PRESSURE OFTEN RISES SHARPLY.</text>
+  <text x="36" y="412" font-size="10" fill="#4B5560">SHELTER AND WARNINGS LIVE ON FG-27. THIS PAGE IS THE SKY.</text>
+  <text x="36" y="428" font-size="10" fill="#4B5560">BUYS BALLOT: BACK TO THE WIND, LOW IS ON YOUR LEFT (N.H.).</text>
+
+  <rect x="448" y="244" width="256" height="196" fill="#FFFFFF" stroke="#1C2329" stroke-width="1.4"/>
+  <rect x="448" y="244" width="256" height="22" fill="#245682"/>
+  <text x="460" y="259" font-size="11" fill="#FFFFFF">BAROMETER · THE TREND</text>
+
+  <path d="M472 372 H680" fill="none" stroke="#4B5560" stroke-width="1"/>
+  <path d="M472 286 V372" fill="none" stroke="#4B5560" stroke-width="1"/>
+  <path d="M480 340 L520 336 L560 328 L600 308 L640 292 L672 286" fill="none" stroke="#245682" stroke-width="2"/>
+  <path d="M480 320 L520 324 L560 332 L600 348 L640 360 L672 368" fill="none" stroke="#D97706" stroke-width="2"/>
+  <text x="476" y="282" font-size="8" fill="#245682">RISING</text>
+  <text x="628" y="384" font-size="8" fill="#D97706">FALLING</text>
+  <text x="460" y="404" font-size="9" fill="#1C2329">DROP &gt;4 hPa IN 3 H:</text>
+  <text x="460" y="420" font-size="9" fill="#D97706">A FRONT OR A STORM.</text>
+
+  <rect x="16" y="452" width="688" height="92" fill="#FFFFFF" stroke="#1C2329" stroke-width="1.4"/>
+  <text x="28" y="474" font-size="11" fill="#245682">SIGNS THAT EARN THEIR KEEP</text>
+  <text x="28" y="494" font-size="10" fill="#1C2329">RED SKY AT NIGHT: MID-LATITUDE WEATHER OFTEN MOVES WEST TO EAST. SUNSET LIGHTS CLOUDS ALREADY PAST.</text>
+  <text x="28" y="510" font-size="10" fill="#1C2329">DEW POINT NEAR AIR TEMP: HUMID. THEY MEET: FOG. CLEAR, CALM, COLD NIGHT: FROST IF THE DEW POINT IS LOW.</text>
+  <text x="28" y="526" font-size="10" fill="#4B5560">A COW LYING DOWN IS A COW. THE GLASS, THE WIND, AND THE CLOUD SEQUENCE ARE THE FORECAST.</text>
+</svg>

@@ -274,5 +274,35 @@
     "pages": 22,
     "guideId": "V-05",
     "title": "The Art of War"
+  },
+  "fg-42-multimeters-diagnostics-and-low-voltage-electronics.pdf": {
+    "bytes": 70866,
+    "pages": 6,
+    "guideId": "FG-42",
+    "title": "Multimeters, Diagnostics & Low-Voltage Electronics"
+  },
+  "fg-43-offline-computing-local-networks-and-digital-backups.pdf": {
+    "bytes": 70643,
+    "pages": 5,
+    "guideId": "FG-43",
+    "title": "Offline Computing, Local Networks & Digital Backups"
+  },
+  "fg-44-land-navigation-paper-maps-and-celestial-orientation.pdf": {
+    "bytes": 60255,
+    "pages": 6,
+    "guideId": "FG-44",
+    "title": "Land Navigation, Paper Maps & Celestial Orientation"
+  },
+  "fg-45-simple-machines-pulleys-levers-and-heavy-loads.pdf": {
+    "bytes": 60186,
+    "pages": 6,
+    "guideId": "FG-45",
+    "title": "Simple Machines, Pulleys & Moving Heavy Loads"
+  },
+  "fg-46-practical-meteorology-and-reading-the-weather.pdf": {
+    "bytes": 67958,
+    "pages": 6,
+    "guideId": "FG-46",
+    "title": "Practical Meteorology & Reading the Weather Without Radar"
   }
 }

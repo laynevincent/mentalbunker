@@ -1,0 +1,91 @@
+<svg viewBox="0 0 720 560" xmlns="http://www.w3.org/2000/svg" font-family="IBM Plex Mono, monospace">
+  <title>Low-wattage 12-volt local knowledge box on a LAN, and a lined Faraday enclosure cutaway</title>
+  <defs>
+    <marker id="fg43-arrow" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse">
+      <path d="M0 0 L10 5 L0 10 z" fill="#1C2329"/>
+    </marker>
+    <marker id="fg43-steel" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse">
+      <path d="M0 0 L10 5 L0 10 z" fill="#245682"/>
+    </marker>
+    <marker id="fg43-amber" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse">
+      <path d="M0 0 L10 5 L0 10 z" fill="#D97706"/>
+    </marker>
+  </defs>
+
+  <rect x="548" y="12" width="156" height="46" fill="#FFFFFF" stroke="#1C2329" stroke-width="1.5"/>
+  <path d="M548 34 H704 M636 34 V58" fill="none" stroke="#1C2329" stroke-width="1"/>
+  <text x="558" y="28" font-size="11" fill="#1C2329">MB · OFFLINE</text>
+  <text x="558" y="50" font-size="10" fill="#4B5560">SCALE NTS</text>
+  <text x="646" y="50" font-size="10" fill="#4B5560">REV A</text>
+  <text x="16" y="28" font-size="12" fill="#245682">FIG. 1 · KNOWLEDGE BOX AND FARADAY LID</text>
+
+  <rect x="16" y="64" width="420" height="300" fill="#FFFFFF" stroke="#1C2329" stroke-width="1.4"/>
+  <rect x="16" y="64" width="420" height="22" fill="#245682"/>
+  <text x="28" y="79" font-size="11" fill="#FFFFFF">LOCAL BOX · 12 V, NO ISP REQUIRED</text>
+
+  <rect x="32" y="100" width="88" height="44" fill="#FEF3E0" stroke="#D97706" stroke-width="1.4"/>
+  <text x="76" y="118" text-anchor="middle" font-size="9" fill="#D97706">PANEL</text>
+  <text x="76" y="132" text-anchor="middle" font-size="8" fill="#1C2329">OR BANK</text>
+  <path d="M120 122 H148" fill="none" stroke="#1C2329" stroke-width="1.6" marker-end="url(#fg43-arrow)"/>
+  <rect x="148" y="100" width="88" height="44" fill="#E4ECF3" stroke="#245682" stroke-width="1.4"/>
+  <text x="192" y="118" text-anchor="middle" font-size="9" fill="#245682">FUSE</text>
+  <text x="192" y="132" text-anchor="middle" font-size="8" fill="#1C2329">AT THE POST</text>
+  <path d="M236 122 H264" fill="none" stroke="#1C2329" stroke-width="1.6" marker-end="url(#fg43-arrow)"/>
+  <rect x="264" y="100" width="152" height="44" fill="#FFFFFF" stroke="#1C2329" stroke-width="1.4"/>
+  <text x="340" y="118" text-anchor="middle" font-size="9" fill="#1C2329">PI OR LAPTOP</text>
+  <text x="340" y="132" text-anchor="middle" font-size="8" fill="#4B5560">LOW WATTS</text>
+
+  <rect x="32" y="164" width="180" height="72" fill="#FFFFFF" stroke="#245682" stroke-width="1.4"/>
+  <text x="122" y="188" text-anchor="middle" font-size="10" fill="#245682">KIWIX + ZIMS</text>
+  <text x="122" y="206" text-anchor="middle" font-size="8" fill="#1C2329">WIKI · MEDICAL · SURVIVAL</text>
+  <text x="122" y="222" text-anchor="middle" font-size="8" fill="#4B5560">WHOLE BUNKER ZIP</text>
+
+  <rect x="228" y="164" width="188" height="72" fill="#FFFFFF" stroke="#1C2329" stroke-width="1.4"/>
+  <text x="322" y="188" text-anchor="middle" font-size="10" fill="#1C2329">LOCAL WI-FI / LAN</text>
+  <text x="322" y="206" text-anchor="middle" font-size="8" fill="#1C2329">HOTSPOT OR A ROUTER</text>
+  <text x="322" y="222" text-anchor="middle" font-size="8" fill="#4B5560">NO INTERNET NEEDED</text>
+
+  <text x="32" y="260" font-size="10" fill="#1C2329">PHONES AND LAPTOPS JOIN THE LOCAL NAME.</text>
+  <text x="32" y="278" font-size="10" fill="#1C2329">THEY READ PAGES. THEY DO NOT NEED A TOWER.</text>
+  <text x="32" y="300" font-size="10" fill="#245682">3-2-1: THREE COPIES, TWO MEDIA, ONE OFFSITE.</text>
+  <text x="32" y="318" font-size="10" fill="#1C2329">SSD AND FLASH FADE UNPOWERED. REFRESH.</text>
+  <text x="32" y="336" font-size="10" fill="#D97706">A DRIVE WITH NO READER IS A PAPERWEIGHT.</text>
+  <text x="32" y="352" font-size="10" fill="#4B5560">PLAIN TEXT, PDF, HTML. OPEN FORMATS LAST.</text>
+
+  <rect x="448" y="64" width="256" height="300" fill="#FFFFFF" stroke="#1C2329" stroke-width="1.4"/>
+  <rect x="448" y="64" width="256" height="22" fill="#245682"/>
+  <text x="460" y="79" font-size="11" fill="#FFFFFF">FARADAY · LINED AND SEALED</text>
+
+  <rect x="500" y="108" width="152" height="28" fill="#E4ECF3" stroke="#245682" stroke-width="1.6"/>
+  <text x="576" y="126" text-anchor="middle" font-size="9" fill="#245682">LID · METAL ON METAL</text>
+  <rect x="492" y="136" width="168" height="148" fill="#F2F3EF" stroke="#1C2329" stroke-width="2"/>
+  <rect x="508" y="152" width="136" height="116" fill="#FFFFFF" stroke="#D97706" stroke-width="1.6" stroke-dasharray="4 3"/>
+  <rect x="528" y="176" width="96" height="68" fill="#E4ECF3" stroke="#245682" stroke-width="1.4"/>
+  <text x="576" y="206" text-anchor="middle" font-size="9" fill="#245682">RADIO</text>
+  <text x="576" y="222" text-anchor="middle" font-size="8" fill="#1C2329">OR DRIVE</text>
+  <text x="576" y="300" text-anchor="middle" font-size="8" fill="#D97706">INSULATING LINER</text>
+
+  <text x="460" y="324" font-size="9" fill="#1C2329">STEEL CAN. CARDBOARD INSIDE.</text>
+  <text x="460" y="340" font-size="9" fill="#1C2329">LID SEATS ALL THE WAY AROUND.</text>
+  <text x="460" y="356" font-size="9" fill="#D97706">NO CABLE THROUGH THE WALL.</text>
+
+  <rect x="16" y="376" width="688" height="168" fill="#FFFFFF" stroke="#1C2329" stroke-width="1.4"/>
+  <rect x="16" y="376" width="688" height="22" fill="#245682"/>
+  <text x="28" y="391" font-size="11" fill="#FFFFFF">WHAT ACTUALLY HELPS · AND WHAT THE INTERNET INVENTED</text>
+
+  <rect x="32" y="412" width="200" height="56" fill="#FFFFFF" stroke="#1C2329" stroke-width="1.4"/>
+  <text x="132" y="434" text-anchor="middle" font-size="10" fill="#1C2329">SURGE STRIP</text>
+  <text x="132" y="452" text-anchor="middle" font-size="8" fill="#4B5560">JOULES, GROUNDED</text>
+
+  <rect x="248" y="412" width="216" height="56" fill="#E4ECF3" stroke="#245682" stroke-width="1.4"/>
+  <text x="356" y="434" text-anchor="middle" font-size="10" fill="#245682">UNPLUG LONG ANTENNAS</text>
+  <text x="356" y="452" text-anchor="middle" font-size="8" fill="#1C2329">AND MAINS WHEN YOU CAN</text>
+
+  <rect x="480" y="412" width="204" height="56" fill="#FEF3E0" stroke="#D97706" stroke-width="1.4"/>
+  <text x="582" y="434" text-anchor="middle" font-size="10" fill="#D97706">CME HITS THE GRID</text>
+  <text x="582" y="452" text-anchor="middle" font-size="8" fill="#1C2329">LONG WIRES, NOT POCKETS</text>
+
+  <text x="32" y="492" font-size="10" fill="#1C2329">A MICROWAVE DOOR AND A LOOSE FOIL WRAP ARE NOT A CAGE. GAPS LEAK. THE CONTENTS MUST NOT TOUCH THE METAL.</text>
+  <text x="32" y="510" font-size="10" fill="#1C2329">NUCLEAR EMP AND A SOLAR STORM ARE DIFFERENT EVENTS. A CME COUPLES INTO THE POWER GRID AND LONG LINES.</text>
+  <text x="32" y="528" font-size="10" fill="#4B5560">KEEP A PAPER COPY OF THE SHEETS YOU CANNOT AFFORD TO LOSE. DISKS ARE COPIES. PAPER IS THE LAST READER.</text>
+</svg>

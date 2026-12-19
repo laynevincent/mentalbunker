@@ -1,12 +1,12 @@
 {
   "version": "2026-12-19",
   "buildDate": "2026-12-19",
-  "fieldGuideCount": 41,
+  "fieldGuideCount": 46,
   "vaultCount": 5,
-  "pdfCount": 46,
-  "totalPdfBytes": 2875760,
-  "zipBytes": 2702780,
-  "zipSha256": "aad986e5b35dea00df3038244b36d5a956b96089a0f2213b7b627378c59d4bc1",
+  "pdfCount": 51,
+  "totalPdfBytes": 3205668,
+  "zipBytes": 3010685,
+  "zipSha256": "ec41084d2c8e6b1517c63b0b01f166a6843387b6aca56840a582464a7aed77b8",
   "files": [
     {
       "guideId": "FG-01",
@@ -376,6 +376,51 @@
       "bytes": 58504,
       "pages": 5,
       "sha256": "1179abc5ed3439018ccc73cdf655b4bb09dd4a5b2537dc8ec3a3c363664ef192"
+    },
+    {
+      "guideId": "FG-42",
+      "wing": "field-guides",
+      "title": "Multimeters, Diagnostics & Low-Voltage Electronics",
+      "filename": "fg-42-multimeters-diagnostics-and-low-voltage-electronics.pdf",
+      "bytes": 70866,
+      "pages": 6,
+      "sha256": "96b26d143ff62d29249ea6f1efeab65e1da4744a7ef694f7263c4ae2469e7bdd"
+    },
+    {
+      "guideId": "FG-43",
+      "wing": "field-guides",
+      "title": "Offline Computing, Local Networks & Digital Backups",
+      "filename": "fg-43-offline-computing-local-networks-and-digital-backups.pdf",
+      "bytes": 70643,
+      "pages": 5,
+      "sha256": "fbf0a97b8609f427d88efc249bec5bd301f13ae9e2abcbd676bcbc125b65d1c1"
+    },
+    {
+      "guideId": "FG-44",
+      "wing": "field-guides",
+      "title": "Land Navigation, Paper Maps & Celestial Orientation",
+      "filename": "fg-44-land-navigation-paper-maps-and-celestial-orientation.pdf",
+      "bytes": 60255,
+      "pages": 6,
+      "sha256": "9cb42841eb9e8ec30ed4e51fae4093a60bd77b90b8ff87e37fa94ba0d2e159a9"
+    },
+    {
+      "guideId": "FG-45",
+      "wing": "field-guides",
+      "title": "Simple Machines, Pulleys & Moving Heavy Loads",
+      "filename": "fg-45-simple-machines-pulleys-levers-and-heavy-loads.pdf",
+      "bytes": 60186,
+      "pages": 6,
+      "sha256": "055b25f0fef724ba020251f4e8f23e80785c2be852188e368862ed84f3908d4c"
+    },
+    {
+      "guideId": "FG-46",
+      "wing": "field-guides",
+      "title": "Practical Meteorology & Reading the Weather Without Radar",
+      "filename": "fg-46-practical-meteorology-and-reading-the-weather.pdf",
+      "bytes": 67958,
+      "pages": 6,
+      "sha256": "deece387bca0244221dc47acb2f47f734d8fe1692dca10db202e763ddf4b4d8a"
     },
     {
       "guideId": "V-01",

@@ -1,0 +1,161 @@
+---
+title: "Land Navigation, Paper Maps & Celestial Orientation"
+subtitle: Contours, a Declination You Actually Apply, and Polaris When the Phone Is a Brick
+crumb: Land Navigation
+printLabel: "FG-44  ·  Land Navigation"
+guideId: FG-44
+wing: field-guides
+category: rebuilding-civilization
+summary: Read a USGS topographic map, shoot a bearing with a baseplate compass, apply magnetic declination, find yourself by resection, pace a distance, and orient by sun and stars when satellites are gone.
+copyrightProvenance: original
+sourceNote: >
+  Original Mental Bunker field guide and schematic. USGS 7.5-minute topographic maps are commonly 1:24,000, where one inch is 2,000 feet; contour intervals are printed on each sheet. UTM and MGRS are meter grids; latitude and longitude are angles. Magnetic declination is the angle between true north and magnetic north and is printed on the map collar; NOAA publishes current values. The conversion mnemonic “east is least, west is best” is stated here for turning a map bearing into a compass bearing, and reversed for the other direction. Pace-count calibration is ordinary land-navigation practice. The shadow-stick east-west line, Polaris found from the Big Dipper pointers, Cassiopeia opposite the Dipper, and the Southern Cross long-axis extension of about four and a half times are traditional field methods. The analog-watch sun approximation is a rough mid-latitude aid, not a survey. This sheet is not a substitute for staying found, telling someone your route, or turning back.
+revision: A
+updatedDate: 2026-12-19
+tools:
+  - Topo map
+  - Compass
+  - Pace beads
+timeEstimate: An afternoon
+skill: Beginner
+people: "1"
+specs:
+  - label: Declination
+    value: East is least
+  - label: USGS inch
+    value: 2,000 ft
+pdfFilename: fg-44-land-navigation-paper-maps-and-celestial-orientation.pdf
+---
+
+import Procedure from '../../components/Procedure.astro';
+import Step from '../../components/Step.astro';
+import Warning from '../../components/Warning.astro';
+import Caution from '../../components/Caution.astro';
+import Tip from '../../components/Tip.astro';
+import QuickRef from '../../components/QuickRef.astro';
+import Checklist from '../../components/Checklist.astro';
+import Schematic from '../../components/Schematic.astro';
+
+<p class="intro">A satellite fix is a convenience. A map, a compass, and a sky that still has a north star are a skill. Practice on a Tuesday walk where being wrong costs a detour, not a night out. Severe weather and the decision to stay or leave live on <a href="/guides/fg-27-severe-weather-and-evacuation-prep">FG-27</a>. This page is how you know where you are when the blue dot is gone.</p>
+
+<Warning title="Tell someone the route, and turn back while you still know the way.">
+  Navigation fails quietly. Fog, night, and pride make a short error long. Leave a route and a return time. Carry water, a light, and a layer. If the terrain does not match the map, stop, sit, and reconcile. Walking faster in the wrong direction is not a plan. Cliffs, mines, and flood channels are not puzzles. Go around.
+</Warning>
+
+<Schematic src="fg-44-contours-and-polaris.svg" sheetId="FG-44-S1" title="Schematic · Fig. 1 · Contours, Polaris, declination" caption="Fig. 1 — Close contours are steep. A saddle sits between two hills. The Big Dipper pointer stars lead to Polaris, with Cassiopeia on the other side. East declination: magnetic north sits east of true. Map bearing to compass: east is least, west is best. A shadow stick’s first tip is west." />
+
+## The map, which is a small country
+
+A USGS topographic sheet draws the land as contour lines. Each line is a constant elevation. The **contour interval** is printed in the margin: often 10, 20, or 40 feet. **Index contours** are the darker lines, usually every fifth, and they carry the elevation number.
+
+Close lines mean steep ground. Wide lines mean gentle ground. Lines that nearly merge are a cliff. A **V** or a **U** that points uphill, toward higher numbers, is a draw or a valley: water runs down it. A V that points downhill is a ridge. A **saddle** is the low pass between two hills, often an hourglass of contours. A closed loop with ticks pointing inward is a depression.
+
+The scale bar is the honest ruler. On a common 7.5-minute USGS map the scale is 1:24,000, so one inch on the map is 2,000 feet on the ground. Measure with the bar, not with a guess about “that looks like a mile.”
+
+**Latitude and longitude** are angles. **UTM** is a meter grid: easting and northing. **MGRS** is the military letter-and-number form of that grid. Pick one system for the day and write it down. Mixing a lat/lon phone reading with a UTM map without converting is how people stand on the wrong hill and feel betrayed by paper.
+
+North on the map is **true north** unless the sheet says otherwise. Grid north is close and not always identical. The declination diagram in the collar is the one that matters for a compass.
+
+## The compass, held like you mean it
+
+A baseplate compass has a needle that seeks magnetic north, a rotating housing with degrees, a direction-of-travel arrow on the plate, and an orienting arrow inside the housing. Many have a sighting mirror. Keep it away from belt buckles, rifles, phones, and truck hoods. Steel lies.
+
+To **shoot a bearing** to a visible object: point the direction-of-travel arrow at the object, turn the housing until the orienting arrow boxes the red end of the needle, and read the degrees at the index line. That number is a magnetic bearing.
+
+To **follow a bearing**: set the housing to the magnetic number you want, hold the compass level with the travel arrow pointing ahead, and turn your body until the needle sits in the orienting arrow. Pick a landmark on that line. Walk to it. Repeat. Staring at the needle while walking is how ankles meet rocks.
+
+<Procedure id="PROC 01" title="Orient the map, then shoot a bearing">
+  <Step title="Read the collar.">Scale, contour interval, declination, and the year of that declination.</Step>
+  <Step title="Lay the map flat.">Find two features you can see. Confirm you are not holding the sheet upside down.</Step>
+  <Step title="Apply declination before you walk.">Convert the map bearing to a magnetic bearing. Write both numbers.</Step>
+  <Step title="Box the needle and pick a landmark.">Walk to the landmark, not to a hope. Recheck after every ridge.</Step>
+</Procedure>
+
+## Declination: east is least, west is best
+
+**True north** is the geographic pole. **Magnetic north** is where the needle points. The angle between them is **declination**. It changes with place and with year. The map collar prints a value and a date. NOAA’s calculator is the update if the sheet is old.
+
+If declination is **east**, magnetic north sits east of true north. If it is **west**, magnetic north sits west of true north. Much of the eastern United States is west declination. Much of the west is east. Look it up. Do not inherit a cousin’s number from another state.
+
+To turn a **map (true) bearing into a compass (magnetic) bearing**:
+
+- East declination: subtract. East is least.
+- West declination: add. West is best.
+
+Example: the map says 90°. Declination is 10° east. Walk 80° on the compass.
+
+To turn a compass bearing into a map bearing, reverse the arithmetic. Write the direction of conversion next to the number so tired brains do not invert it at dusk.
+
+<QuickRef title="Map, compass, and a 100-meter pace">
+
+<div class="table-scroll">
+<table class="data">
+  <caption>Calibrate your own pace. These are starting figures, not your legs.</caption>
+  <thead>
+    <tr><th>Item</th><th>Figure</th><th>Note</th></tr>
+  </thead>
+  <tbody>
+    <tr><td>USGS 1:24,000</td><td>1 inch = 2,000 ft</td><td>Use the printed scale bar</td></tr>
+    <tr><td>East declination</td><td>Map to compass: subtract</td><td>East is least</td></tr>
+    <tr><td>West declination</td><td>Map to compass: add</td><td>West is best</td></tr>
+    <tr><td>Pace, flat 100 m</td><td>Often ~60–70 double paces</td><td>Count every other step. Calibrate</td></tr>
+    <tr><td>Pace, uphill</td><td>More paces per 100 m</td><td>Stride shortens</td></tr>
+  </tbody>
+</table>
+</div>
+
+</QuickRef>
+
+## Resection: two bearings, one you
+
+If you can see two known features — a peak, a tower, a road junction — shoot a magnetic bearing to each, convert to map bearings, and draw the back-bearings on the map. Your position is where the lines cross. A third bearing makes a small triangle. You are in the triangle. A large triangle means a sloppy shot or a wrong peak. Do it again.
+
+If you can see only one linear feature, a road or a stream, a single bearing to a known point plus the line you are standing on can fix you. If you can see nothing, you are in dead reckoning: bearing plus pace, and humility.
+
+## Pace count, which is a calibrated stride
+
+A pace, for land navigation, is usually two steps: count every time the same foot hits. Walk a measured 100 meters on flat ground and count. That number is yours. Repeat uphill, downhill, and with a pack. Uphill shortens the stride, so 100 meters takes more paces. Brush and sand do the same.
+
+Tie a pace cord or move a bead every 100 meters. Distance plus bearing is how you leave a trail on purpose and find the camp again.
+
+<Caution title="A phone compass still needs declination, and a battery.">
+  A phone magnetometer can be a compass. It still points magnetic. It still fails near a truck. Download the map before you leave. A screenshot is not a map you can orient. Carry the paper.
+</Caution>
+
+## Sun and stars, when the compass is lost
+
+**Shadow-stick sun compass.** Push a stick into level ground. Mark the tip of the shadow. Wait 15 to 20 minutes. Mark the new tip. The first mark is west. The second is east. The line between them is east-west. North is perpendicular, toward the pole side of your hemisphere. This works because the sun moves west to east across the sky in the sense that shadows move the other way. It is a daytime method. It is not a survey.
+
+**Watch method, Northern Hemisphere, rough.** If you still have an analog watch set to local standard time, point the hour hand at the sun. Halfway between the hour hand and 12 is south. Daylight saving and longitude error make this a hint, not a bearing. In the Southern Hemisphere, point 12 at the sun; halfway to the hour hand is north. Prefer the shadow stick.
+
+**Polaris, Northern Hemisphere.** Find the Big Dipper. The two stars at the end of the bowl, opposite the handle, are the pointers. Follow them about five times the pointer spacing and you meet Polaris, the end of the Little Dipper’s handle. Polaris sits nearly on true north. Cassiopeia, a W or an M depending on the season, sits on the other side of Polaris. When the Dipper is low or hidden, Cassiopeia still brackets the pole.
+
+**Southern Cross, Southern Hemisphere.** There is no bright south pole star. The long axis of the Southern Cross points toward the south celestial pole. Extend that axis about four and a half times its length. The Pointers, Alpha and Beta Centauri, confirm you have the real Cross and not a decoy. Drop a line to the horizon for south.
+
+Stars tell direction. They do not tell the creek crossing. Keep the map.
+
+<Tip title="Box the needle on a known line before you need it.">
+  On a Tuesday, shoot a bearing down a straight road you can check on the map. If the numbers disagree by more than a couple of degrees, the compass is near steel, the declination is wrong, or the road is not the road you think. Learn that at home.
+</Tip>
+
+<Checklist title="The pouch that replaces the blue dot">
+
+- Paper topographic map of the area, in a bag, with the collar readable
+- Baseplate compass with a working needle, kept off the truck hood
+- Pencil, and the declination written on the map margin
+- Pace count written down, and a way to tally hundreds of meters
+- Watch or a known local noon, a light, water, and a layer
+- Route and return time left with someone who will notice
+
+</Checklist>
+
+## Ways people become a search
+
+- Walking a map bearing on a compass without applying declination.
+- Using last decade’s declination from a different state.
+- Counting single steps one day and double paces the next.
+- Trusting a phone with 4 percent battery and no downloaded map.
+- Following a valley because it was downhill, when camp was on the ridge.
+- Deciding the map was wrong because the hill was inconvenient.
+
+Contours, a converted bearing, a calibrated pace, and a sky that still has Polaris: that is how a paper map stays a tool. Satellites are welcome. They are not the only north.

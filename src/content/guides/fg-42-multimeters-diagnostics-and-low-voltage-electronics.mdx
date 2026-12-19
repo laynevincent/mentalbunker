@@ -1,0 +1,162 @@
+---
+title: "Multimeters, Diagnostics & Low-Voltage Electronics"
+subtitle: Dial First, Jacks Second, and a Fuse That Dies So the Meter Does Not
+crumb: Multimeters
+printLabel: "FG-42  ·  Multimeters"
+guideId: FG-42
+wing: field-guides
+category: power-comms
+summary: Turn a cheap digital multimeter into a diagnostic tool on 12- and 24-volt systems. Set the dial and the jacks correctly, use Ohm’s and Watt’s laws in plain English, chase voltage drop and bad grounds, test fuses, switches, and relays, and make a soldered, heat-shrunk splice that lasts.
+copyrightProvenance: original
+sourceNote: >
+  Original Mental Bunker field guide and schematic. Ohm’s law and Watt’s law are the standard relations V = I × R and P = V × I. Automotive ISO mini-relay pin numbers 30, 85, 86, 87, and 87a follow DIN 72552 numbering, rewritten here. The habit of proving a household circuit dead, and of treating 120-volt work as a different job, is FG-19. DC fusing at the battery and 12- or 24-volt bank practice are FG-21. Blade-fuse colors and the rule never to fit a higher amp rating already live on FG-37. This sheet is not a substitute for a meter’s own CAT rating, not mains electrical work, and not a hybrid or EV high-voltage procedure.
+revision: A
+updatedDate: 2026-12-19
+tools:
+  - Multimeter
+  - Soldering iron
+  - Heat-shrink
+timeEstimate: An evening
+skill: Beginner
+people: "1"
+specs:
+  - label: Ohm
+    value: V = I × R
+  - label: Red lead
+    value: VΩ jack
+pdfFilename: fg-42-multimeters-diagnostics-and-low-voltage-electronics.pdf
+---
+
+import Procedure from '../../components/Procedure.astro';
+import Step from '../../components/Step.astro';
+import Warning from '../../components/Warning.astro';
+import Caution from '../../components/Caution.astro';
+import Tip from '../../components/Tip.astro';
+import QuickRef from '../../components/QuickRef.astro';
+import Checklist from '../../components/Checklist.astro';
+import Schematic from '../../components/Schematic.astro';
+
+<p class="intro">A twenty-dollar digital multimeter is a flashlight for circuits. It tells you whether the volts arrived, whether the path is open, and whether a joint is wasting energy as heat. Household 120-volt work — kill the breaker, prove the box dead — lives on <a href="/guides/fg-19-basic-home-plumbing-and-electrical-repairs">FG-19</a>. Banks, fuses at the post, and 12- or 24-volt solar live on <a href="/guides/fg-21-diy-solar-and-off-grid-battery-banks">FG-21</a>. This page is the meter, the low-voltage circuit, and the splice.</p>
+
+<Warning title="The 10-amp jack is not a spare hole for the red lead.">
+  Current mode puts a low-resistance path through the meter. Leave the red lead in the 10 A jack and then probe a battery or a live circuit for voltage, and you have built a short. The meter’s fuse blows if you are lucky. The meter, the probe, or the battery terminal can arc if you are not. Black stays in COM. Red lives in the VΩ jack for volts, ohms, and the continuity beep. Move red to a current jack only when you mean to measure amps, in series, on a circuit whose current the meter can survive. Household mains want a meter with a CAT rating that matches the job, and they want FG-19’s live-dead-live habit. A 12-volt battery can still weld a ring.
+</Warning>
+
+<Schematic src="fg-42-meter-and-relay.svg" sheetId="FG-42-S1" title="Schematic · Fig. 1 · Dial, jacks, and a 12 V relay" caption="Fig. 1 — Set the dial, then the jacks. Red in the VΩ jack for volts, ohms, and continuity. Red left in the 10 A jack while probing voltage is a short that blows the meter fuse. An ISO mini relay: 85 and 86 are the coil, 30 is common, 87 is normally open, 87a is normally closed on a 5-pin. Voltage-drop testing happens with the load on. A fuse is replaced with the same amp rating." />
+
+## The dial, in the order you actually use it
+
+Most cheap meters share five jobs.
+
+**DC volts.** The everyday setting for batteries, vehicle systems, solar banks, and anything with a plus and a minus. Red on the more positive point, black on the more negative. A reversed pair usually just shows a minus sign.
+
+**AC volts.** Wall outlets, generators, inverter output. This page does not walk you into a panel. If you measure AC, the meter, the probes, and your habits have to match FG-19.
+
+**Resistance, ohms.** Circuit dead. Capacitors discharged. The meter pushes a tiny current and reports how hard the path is. An open reads OL or a lonely 1. A short reads near zero.
+
+**Continuity beep.** Resistance with a noise. Useful in a dark engine bay. Same rule: power off. A beep across a live circuit is how meters die.
+
+**DC amps.** The meter goes in series, so the current flows through it. Start on the high jack if you do not know the load. A meter fused at 10 A is not a starter-motor instrument. Clamp meters exist for that. If the display shows OL on amps, you asked for more than the fuse.
+
+<Procedure id="PROC 01" title="Wake the meter without killing it">
+  <Step title="Look at the jacks.">Black in COM. Red in VΩ unless you are measuring current on purpose.</Step>
+  <Step title="Set the dial before the probes touch.">DC volts for a battery. Ohms or beep only on a dead circuit. AC volts only if that is the job.</Step>
+  <Step title="Prove the meter on a known source.">A fresh AA is about 1.5 V. A rested 12-volt battery is near 12.6 V, the same numbers as FG-37.</Step>
+  <Step title="Put red back in VΩ when you finish amps.">The next person, often you, will probe voltage out of habit.</Step>
+</Procedure>
+
+## Two laws, in shop English
+
+**Ohm’s law:** voltage equals current times resistance. `V = I × R`. Push harder (more volts) through the same path and more current flows. Tighten the path (less resistance) and current rises. A corroded ground is extra resistance. Extra resistance steals voltage that the lamp wanted.
+
+**Watt’s law:** power equals voltage times current. `P = V × I`. A 12-volt lamp drawing 5 amps is 60 watts. A 120-watt inverter load on 12 volts is 10 amps before inefficiency, which is why FG-21 cares about copper.
+
+Rearranged, they answer the usual questions. Current is voltage divided by resistance. Resistance is voltage divided by current. A 12-volt circuit that should draw 2 amps and draws 8 is a short or a seized motor. A circuit that should draw 2 and draws nothing is an open: fuse, switch, broken wire, or a ground that is only a rumor.
+
+<QuickRef title="Numbers that fit on a meter lid">
+
+<div class="table-scroll">
+<table class="data">
+  <caption>Planning figures. The nameplate and the meter still win. House voltage is FG-19.</caption>
+  <thead>
+    <tr><th>Job</th><th>Setting</th><th>What good looks like</th></tr>
+  </thead>
+  <tbody>
+    <tr><td>Rested 12 V battery</td><td>DC volts</td><td>Near 12.6 V. See FG-37</td></tr>
+    <tr><td>Running charge</td><td>DC volts</td><td>About 13.8–14.4 V</td></tr>
+    <tr><td>Fuse, out of the holder</td><td>Beep or ohms</td><td>Beep, near 0 Ω. OL is blown</td></tr>
+    <tr><td>Switch closed</td><td>Beep, power off</td><td>Beep. Open switch: no beep</td></tr>
+    <tr><td>Relay coil, 12 V ISO</td><td>Ohms, relay out</td><td>Tens of ohms, often ~70–90</td></tr>
+    <tr><td>Joint under load</td><td>DC volts across it</td><td>Millivolts. Tenths of a volt is a problem</td></tr>
+  </tbody>
+</table>
+</div>
+
+</QuickRef>
+
+## Voltage drop, and the ground that is not a ground
+
+A circuit can show battery voltage at the fuse and still starve the load. The missing volts are sitting across a bad crimp, a green battery post, or a painted chassis bolt. Voltage-drop testing is done **with the load on**, because a tired joint can look fine with no current flowing.
+
+Put the meter on DC volts. One probe on the battery positive post, the other on the load’s positive terminal, load running. That number is the drop on the feed. Then battery negative to the load’s ground or case. That number is the drop on the return. A few hundredths of a volt is a healthy cable. Half a volt on a 12-volt lamp is a dim lamp and a warm connector. Clean, tighten, or remake the joint. Do not “fix” it with a thicker fuse.
+
+Bad grounds are the usual villain on vehicles and on anything bolted to painted metal. The meter from the battery negative post to the chassis should be nearly zero ohms with the power off, and nearly zero volts with a load on. If the radio works only when you rev the engine, look at grounds and charging before you buy a radio.
+
+## Fuses, switches, and the relay that clicks
+
+A fuse is a deliberate weak link. Power off, fuse out: continuity or near-zero ohms. Power on, fuse in: voltage on both blades if the feed is live and the fuse is good. Voltage on one blade only means the fuse is open. No voltage on either means the problem is upstream. Replace with the same amp rating. FG-37 already said a higher fuse is how a harness becomes a heater. A fuse that blows twice is a short or an overload. Find it.
+
+A switch is a controlled open. Power off: beep when it is on, no beep when it is off. Power on: voltage on the feed side always, voltage on the load side only when the switch is closed. A switch that beeps in both positions is welded shut. A switch that never beeps is open forever.
+
+A four-pin ISO relay is a coil and a normally open contact. Pins 85 and 86 are the coil. Pin 30 is common. Pin 87 is the normally open contact that closes when the coil is powered. A five-pin relay adds 87a, normally closed, which opens when the coil pulls in. Many coils have a diode or a resistor inside; polarity on 85 and 86 then matters. Read the diagram on the case.
+
+Out of the socket: coil resistance in the tens of ohms. OL means an open coil. Near zero means a shorted coil. In the socket, with the circuit commanded on: battery voltage across 85 and 86, and a click. Then voltage on 87 if the contacts actually closed. A click with no voltage on 87 is burned contacts. No click and no coil voltage is the control side, not the relay.
+
+<Caution title="Ohms on a live circuit is how meters retire.">
+  Resistance and continuity inject a small current from the meter’s own battery. A live circuit fights back. Turn it off. Unplug it. For a vehicle, key off and, if you are chasing a short, the negative cable off as well. Discharge large capacitors through a resistor, not through a screwdriver and a story.
+</Caution>
+
+## Resistors, capacitors, and the parts drawer
+
+A resistor is a deliberate restriction, marked in ohms. Color bands still work: on a four-band part, the first two bands are digits, the third is the multiplier, the fourth is tolerance. Gold is 5 percent. Measure it if the paint is cooked. Power rating is how much heat it can shed. A quarter-watt resistor on a job that wants two watts becomes a smell.
+
+A capacitor stores charge. Small ceramic discs are not polarized. Electrolytic cans are: the stripe marks negative, and reverse polarity can vent them. Capacitance meters exist; many cheap multimeters only beep or show a rough number. A capacitor that reads a short is dead. A large capacitor can hold a bite after the power is off. Treat it as live until a resistor has bled it.
+
+Do not salvage mystery parts from a mains board and land them on a 12-volt project without reading what they are. FG-19’s rule still holds: if the board came from the wall, the wall rules apply.
+
+## Solder, heat-shrink, and a splice that is not a twist
+
+A twist under tape is a field expedient. A soldered, heat-shrunk splice is a repair.
+
+Slide the heat-shrink onto one wire **before** you join them. Strip only as much insulation as the joint needs. Twist or use a proper splice. Heat the copper with the iron, then feed rosin-core solder to the joint, not to the iron’s tip as a drip. The joint should wet and look shiny, not like a cold gray blob. Let it cool without blowing on it like soup.
+
+Slide the heat-shrink over the joint and shrink it with the iron’s barrel or a heat gun, not with a lighter held like a torch. The tube should grip the insulation on both sides. Adhesive-lined shrink is the outdoor version.
+
+Use rosin-core solder for electronics and vehicle wiring. Acid-core plumbing solder eats copper and leaves a joint that fails next year. Vent the smoke. Wash your hands. Lead solder is still common in electronics; do not eat over the bench.
+
+<Tip title="Label the meter leads with tape if the colors fade.">
+  A black probe with a faded jacket is still COM. Write COM and VΩ on the meter’s face if the printing wears off. The 10 A jack can keep a small amber mark. Future-you will thank present-you at dusk.
+</Tip>
+
+<Checklist title="The pouch that lives with the meter">
+
+- Digital multimeter, spare 9-volt or AA cells, and probes with intact insulation
+- Spare meter fuses of the rating printed inside the case
+- Alligator clips or piercing probes for a two-handed voltage-drop test
+- Rosin-core solder, a small iron, and a damp sponge or brass wool
+- Heat-shrink assortment, including a few adhesive-lined pieces
+- Blade fuses that match the vehicle or the bank, and a fuse puller
+- FG-21’s rule: DC fuse at the battery on every positive lead you add
+
+</Checklist>
+
+## Ways a cheap meter becomes a dead meter
+
+- Red lead left in the 10 A jack, then a voltage measurement across a battery.
+- Continuity beep on a live fuse holder.
+- A 30-amp fuse because the 10 kept opening.
+- Soldering with plumbing flux, then wondering why the splice went green.
+- Heat-shrink remembered after the joint was already soldered.
+- Treating 120-volt house wiring as “just another DC circuit.”
+
+Dial, jacks, two laws, and a splice that is actually sealed: that is the superpower. The meter does not guess. You still have to put the probes on the right two points.
