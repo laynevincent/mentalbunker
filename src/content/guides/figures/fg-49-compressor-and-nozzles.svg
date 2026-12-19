@@ -1,0 +1,110 @@
+<svg viewBox="0 0 720 580" xmlns="http://www.w3.org/2000/svg" font-family="IBM Plex Mono, monospace">
+  <title>Air-compressor tank path with check valve, unloader, pressure switch, and drain, plus washer nozzle angles</title>
+  <defs>
+    <marker id="fg49-arrow" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse">
+      <path d="M0 0 L10 5 L0 10 z" fill="#1C2329"/>
+    </marker>
+    <marker id="fg49-steel" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse">
+      <path d="M0 0 L10 5 L0 10 z" fill="#245682"/>
+    </marker>
+    <marker id="fg49-amber" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse">
+      <path d="M0 0 L10 5 L0 10 z" fill="#D97706"/>
+    </marker>
+  </defs>
+
+  <rect x="548" y="12" width="156" height="46" fill="#FFFFFF" stroke="#1C2329" stroke-width="1.5"/>
+  <path d="M548 34 H704 M636 34 V58" fill="none" stroke="#1C2329" stroke-width="1"/>
+  <text x="558" y="28" font-size="11" fill="#1C2329">MB · AIR</text>
+  <text x="558" y="50" font-size="10" fill="#4B5560">SCALE NTS</text>
+  <text x="646" y="50" font-size="10" fill="#4B5560">REV A</text>
+  <text x="16" y="28" font-size="12" fill="#245682">FIG. 1 · COMPRESSOR PATH AND WASHER NOZZLES</text>
+
+  <rect x="16" y="64" width="688" height="268" fill="#FFFFFF" stroke="#1C2329" stroke-width="1.4"/>
+  <rect x="16" y="64" width="688" height="22" fill="#245682"/>
+  <text x="28" y="79" font-size="11" fill="#FFFFFF">COMPRESSOR · PUMP, CHECK VALVE, TANK, SWITCH, UNLOADER, DRAIN</text>
+
+  <rect x="32" y="108" width="88" height="56" fill="#E4ECF3" stroke="#245682" stroke-width="1.5"/>
+  <text x="76" y="132" text-anchor="middle" font-size="10" fill="#245682">PUMP</text>
+  <text x="76" y="148" text-anchor="middle" font-size="8" fill="#1C2329">OIL OR DRY</text>
+
+  <path d="M120 136 H148" fill="none" stroke="#245682" stroke-width="1.6" marker-end="url(#fg49-steel)"/>
+
+  <rect x="148" y="112" width="88" height="48" fill="#FFFFFF" stroke="#1C2329" stroke-width="1.5"/>
+  <text x="192" y="132" text-anchor="middle" font-size="10" fill="#1C2329">CHECK</text>
+  <text x="192" y="148" text-anchor="middle" font-size="8" fill="#4B5560">VALVE</text>
+
+  <path d="M236 136 H264" fill="none" stroke="#245682" stroke-width="1.6" marker-end="url(#fg49-steel)"/>
+
+  <rect x="264" y="100" width="150" height="120" fill="#FFFFFF" stroke="#1C2329" stroke-width="2"/>
+  <text x="339" y="128" text-anchor="middle" font-size="11" fill="#1C2329">TANK</text>
+  <text x="339" y="146" text-anchor="middle" font-size="9" fill="#4B5560">STORED AIR</text>
+  <rect x="300" y="186" width="78" height="22" fill="#FEF3E0" stroke="#D97706" stroke-width="1.2"/>
+  <text x="339" y="201" text-anchor="middle" font-size="9" fill="#D97706">DRAIN</text>
+  <text x="339" y="176" text-anchor="middle" font-size="8" fill="#D97706">WATER POOLS HERE</text>
+
+  <path d="M414 136 H442" fill="none" stroke="#245682" stroke-width="1.6" marker-end="url(#fg49-steel)"/>
+
+  <rect x="442" y="108" width="100" height="56" fill="#FFFFFF" stroke="#1C2329" stroke-width="1.5"/>
+  <text x="492" y="132" text-anchor="middle" font-size="10" fill="#1C2329">REGULATOR</text>
+  <text x="492" y="148" text-anchor="middle" font-size="8" fill="#4B5560">+ WATER TRAP</text>
+
+  <path d="M542 136 H570" fill="none" stroke="#245682" stroke-width="1.6" marker-end="url(#fg49-steel)"/>
+
+  <rect x="570" y="108" width="116" height="56" fill="#E4ECF3" stroke="#245682" stroke-width="1.5"/>
+  <text x="628" y="132" text-anchor="middle" font-size="10" fill="#245682">TOOL HOSE</text>
+  <text x="628" y="148" text-anchor="middle" font-size="8" fill="#1C2329">CFM AT PSI</text>
+
+  <path d="M300 220 V232" fill="none" stroke="#1C2329" stroke-width="1.3"/>
+  <path d="M339 220 V232" fill="none" stroke="#D97706" stroke-width="1.3"/>
+  <path d="M378 220 V232 H561 V232" fill="none" stroke="#D97706" stroke-width="1.3"/>
+  <rect x="264" y="232" width="110" height="36" fill="#FFFFFF" stroke="#1C2329" stroke-width="1.4"/>
+  <text x="319" y="254" text-anchor="middle" font-size="9" fill="#1C2329">PRESS. SWITCH</text>
+  <rect x="390" y="232" width="100" height="36" fill="#FEF3E0" stroke="#D97706" stroke-width="1.4"/>
+  <text x="440" y="254" text-anchor="middle" font-size="9" fill="#D97706">UNLOADER</text>
+  <rect x="506" y="232" width="110" height="36" fill="#FEF3E0" stroke="#D97706" stroke-width="1.4"/>
+  <text x="561" y="254" text-anchor="middle" font-size="9" fill="#D97706">SAFETY VALVE</text>
+
+  <text x="32" y="292" font-size="10" fill="#1C2329">DRAIN THE TANK AFTER EVERY USE. WATER RUSTS STEEL FROM THE INSIDE.</text>
+  <text x="32" y="310" font-size="10" fill="#D97706">A RUSTED PRESSURE TANK IS A BOMB. NEVER PLUG THE SAFETY VALVE.</text>
+  <text x="32" y="324" font-size="10" fill="#4B5560">CFM IS VOLUME. PSI IS PRESSURE. THE TOOL NAMEPLATE WANTS BOTH.</text>
+
+  <rect x="16" y="344" width="688" height="220" fill="#FFFFFF" stroke="#1C2329" stroke-width="1.4"/>
+  <rect x="16" y="344" width="688" height="22" fill="#245682"/>
+  <text x="28" y="359" font-size="11" fill="#FFFFFF">PRESSURE-WASHER NOZZLES · ANGLE IS A SAFETY DEVICE</text>
+
+  <g>
+    <rect x="36" y="380" width="110" height="88" fill="#FEF3E0" stroke="#D97706" stroke-width="1.5"/>
+    <text x="91" y="400" text-anchor="middle" font-size="10" fill="#D97706">RED 0°</text>
+    <path d="M91 412 V452" stroke="#D97706" stroke-width="3"/>
+    <text x="91" y="464" text-anchor="middle" font-size="8" fill="#1C2329">PENCIL JET</text>
+  </g>
+  <g>
+    <rect x="162" y="380" width="110" height="88" fill="#FFFFFF" stroke="#1C2329" stroke-width="1.4"/>
+    <text x="217" y="400" text-anchor="middle" font-size="10" fill="#1C2329">YELLOW 15°</text>
+    <path d="M217 412 L197 452 M217 412 L237 452" stroke="#245682" stroke-width="2"/>
+    <text x="217" y="464" text-anchor="middle" font-size="8" fill="#1C2329">STRIPPING</text>
+  </g>
+  <g>
+    <rect x="288" y="380" width="110" height="88" fill="#FFFFFF" stroke="#1C2329" stroke-width="1.4"/>
+    <text x="343" y="400" text-anchor="middle" font-size="10" fill="#1C2329">GREEN 25°</text>
+    <path d="M343 412 L313 452 M343 412 L373 452" stroke="#245682" stroke-width="2"/>
+    <text x="343" y="464" text-anchor="middle" font-size="8" fill="#1C2329">GENERAL</text>
+  </g>
+  <g>
+    <rect x="414" y="380" width="110" height="88" fill="#FFFFFF" stroke="#1C2329" stroke-width="1.4"/>
+    <text x="469" y="400" text-anchor="middle" font-size="10" fill="#1C2329">WHITE 40°</text>
+    <path d="M469 412 L429 452 M469 412 L509 452" stroke="#245682" stroke-width="2"/>
+    <text x="469" y="464" text-anchor="middle" font-size="8" fill="#1C2329">RINSE</text>
+  </g>
+  <g>
+    <rect x="540" y="380" width="144" height="88" fill="#E4ECF3" stroke="#245682" stroke-width="1.4"/>
+    <text x="612" y="400" text-anchor="middle" font-size="10" fill="#245682">BLACK SOAP</text>
+    <path d="M612 412 L572 452 M612 412 L652 452" stroke="#245682" stroke-width="2"/>
+    <text x="612" y="464" text-anchor="middle" font-size="8" fill="#1C2329">LOW PRESSURE</text>
+  </g>
+
+  <text x="36" y="492" font-size="10" fill="#D97706">0° RED CAN INJECT WATER UNDER SKIN. THAT IS A SURGICAL EMERGENCY.</text>
+  <text x="36" y="510" font-size="10" fill="#1C2329">NEVER RUN THE PUMP DRY. NEVER LEAVE THE TRIGGER UNPULLED FOR MINUTES.</text>
+  <text x="36" y="528" font-size="10" fill="#1C2329">UNLOADER BYPASSES WHEN THE TRIGGER CLOSES. THERMAL VALVE DUMPS HOT WATER.</text>
+  <text x="36" y="546" font-size="10" fill="#4B5560">WINTERIZE WITH PUMP SAVER OR RV ANTIFREEZE. WATER LEFT IN A PUMP FREEZES.</text>
+</svg>

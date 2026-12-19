@@ -1,12 +1,12 @@
 {
   "version": "2026-12-19",
   "buildDate": "2026-12-19",
-  "fieldGuideCount": 46,
+  "fieldGuideCount": 51,
   "vaultCount": 5,
-  "pdfCount": 51,
-  "totalPdfBytes": 3205668,
-  "zipBytes": 3010685,
-  "zipSha256": "ec41084d2c8e6b1517c63b0b01f166a6843387b6aca56840a582464a7aed77b8",
+  "pdfCount": 56,
+  "totalPdfBytes": 3509537,
+  "zipBytes": 3290143,
+  "zipSha256": "bfa8ab9f35448305259060d6248dcc2741b00685b240b7b6eae671ceebb389c5",
   "files": [
     {
       "guideId": "FG-01",
@@ -421,6 +421,51 @@
       "bytes": 67958,
       "pages": 6,
       "sha256": "deece387bca0244221dc47acb2f47f734d8fe1692dca10db202e763ddf4b4d8a"
+    },
+    {
+      "guideId": "FG-47",
+      "wing": "field-guides",
+      "title": "Small Diesel & Tractor Basics",
+      "filename": "fg-47-small-diesel-and-tractor-basics.pdf",
+      "bytes": 64742,
+      "pages": 5,
+      "sha256": "09bda17afea82a6aa0cfdabc520eb4c1a971ccc239ddfe88be8e2ac7422f7dcb"
+    },
+    {
+      "guideId": "FG-48",
+      "wing": "field-guides",
+      "title": "Electric Motors, Bearings & Belt Drives",
+      "filename": "fg-48-electric-motors-bearings-and-belt-drives.pdf",
+      "bytes": 62550,
+      "pages": 5,
+      "sha256": "d8c2f1e661416e0e79469aeab7ff2d748e655433cd52a62fafaefde423cdbdd1"
+    },
+    {
+      "guideId": "FG-49",
+      "wing": "field-guides",
+      "title": "Air Compressors, Pressure Washers & Shop Air",
+      "filename": "fg-49-air-compressors-pressure-washers-and-shop-air.pdf",
+      "bytes": 63303,
+      "pages": 5,
+      "sha256": "1efdf2dbee90daec56e7e159212accc9acaf0d7da92b7735bd7cde223b54c4e3"
+    },
+    {
+      "guideId": "FG-50",
+      "wing": "field-guides",
+      "title": "Masonry, Bricklaying & Earthen Building",
+      "filename": "fg-50-masonry-bricklaying-and-earthen-building.pdf",
+      "bytes": 56284,
+      "pages": 5,
+      "sha256": "806793766de370207a4dfec319246c483c9239d43ebd67ff627f2212d8cbe05f"
+    },
+    {
+      "guideId": "FG-51",
+      "wing": "field-guides",
+      "title": "Small Boats, Outboards & Watercraft Repair",
+      "filename": "fg-51-small-boats-outboards-and-watercraft-repair.pdf",
+      "bytes": 56990,
+      "pages": 5,
+      "sha256": "7a3b2509aa884765b91a5d87f2ee7e2102200c0af3e201460481943faf18ab68"
     },
     {
       "guideId": "V-01",

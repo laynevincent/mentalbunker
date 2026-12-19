@@ -1,0 +1,133 @@
+---
+title: "Small Diesel & Tractor Basics"
+subtitle: Clean Fuel, a Bled Line, and a PTO You Walk Around
+crumb: Diesel and Tractor
+printLabel: "FG-47  ·  Diesel and Tractor"
+guideId: FG-47
+wing: field-guides
+category: craft-trades
+summary: Keep a small diesel running by keeping fuel clean, bleeding air after a filter change, draining the water separator, and treating the PTO, hitch, hydraulics, and ROPS as the safety system they are.
+copyrightProvenance: original
+sourceNote: >
+  Original Mental Bunker shop manual and schematic. Compression ignition, glow-plug cold starts, and the ban on spraying ether into an intake with live glow plugs are ordinary diesel practice, rewritten here without a branded owner’s manual. Mechanical fuel-path order — tank, water separator or primary filter, lift pump, secondary filter, injection pump, injectors — and bleeding from the low-pressure side toward the injectors follow generic small-diesel service. Common-rail pressures that can exceed 20,000 psi are named so nobody treats those lines like a carburetor hose. Winter cloud-point, anti-gel added before the fuel gels, and #1 diesel in severe cold are ordinary fuel handling. PTO shielding, shear pins, slip clutches, and never stepping over a spinning shaft follow widely taught agricultural-safety practice from public extension and OSHA-style guarding rules. ROPS used with a seat belt, and the warning that a belt without a ROPS can trap a rider, follow NIOSH and extension rollover guidance. Spark, carburetors, and small gasoline engines remain on FG-15. This sheet is not a tractor certification and not permission to defeat a safety interlock.
+revision: A
+updatedDate: 2026-12-19
+tools:
+  - Filter wrench
+  - Drain pan
+  - Bleed wrench
+timeEstimate: A Saturday
+skill: Home shop
+people: "1"
+specs:
+  - label: Ignition
+    value: Compression
+  - label: PTO
+    value: 540 or 1000
+pdfFilename: fg-47-small-diesel-and-tractor-basics.pdf
+---
+
+import Procedure from '../../components/Procedure.astro';
+import Step from '../../components/Step.astro';
+import Warning from '../../components/Warning.astro';
+import Caution from '../../components/Caution.astro';
+import Tip from '../../components/Tip.astro';
+import QuickRef from '../../components/QuickRef.astro';
+import Checklist from '../../components/Checklist.astro';
+import Schematic from '../../components/Schematic.astro';
+
+<p class="intro">A small diesel will outlive the person who bought it if the fuel stays clean and the air stays out of the lines. Spark plugs, carburetors, and gasoline mix ratios already live on <a href="/guides/fg-15-small-2-stroke-and-4-stroke-engine-repair">FG-15</a>. This page is compression ignition, the fuel path that feeds it, and the tractor hardware that can hurt you faster than a dirty filter can.</p>
+
+<Warning title="Ether, a spinning PTO, and a tractor without a belt.">
+  Never spray starting fluid or ether into an intake while glow plugs are live. Ether can light early, hammer the pistons, and turn a cold start into a broken engine. Never step over a spinning PTO shaft. Cloth winds on in less time than a shout. Disengage, wait until the shaft has actually stopped, and walk around. A rollover protective structure only works if the belt is on and the ROPS is up. A seat belt on a tractor with no ROPS can hold you in the crush. Diesel exhaust is still carbon monoxide. Do not run the engine in a closed shop.
+</Warning>
+
+<Schematic src="fg-47-diesel-fuel-and-pto.svg" sheetId="FG-47-S1" title="Schematic · Fig. 1 · Fuel path, PTO, and ROPS" caption="Fig. 1 — Mechanical diesel fuel runs tank, water separator, lift pump, secondary filter, injection pump, then injectors. Drain the separator bowl. Bleed air from the low-pressure side toward the injectors. Never spray ether into an intake with live glow plugs. A PTO wants its shield, a shear pin or slip clutch, and a person who walks around a stopped shaft. ROPS up and belt on. Relieve hydraulic pressure before a quick coupler." />
+
+## Why a diesel does not need a spark plug
+
+A gasoline engine mixes fuel and air, then lights the mix with a spark. A diesel squeezes air until the air is hot enough, then injects fuel into that heat. Compression is the ignition system. That is why a diesel with clean fuel, a sealed intake, and honest compression tends to keep going after the gasoline cousin has fouled a plug.
+
+Glow plugs are not spark plugs. On many small diesels they warm the chamber so cold air and cold metal do not steal the heat of compression. Wait for the glow-plug lamp to go out, then crank. Cranking forever on a cold morning only flattens the battery. Some later engines use an intake heater instead of, or beside, glow plugs. The lamp and the plate on the machine win.
+
+Cold fuel can cloud and gel. Wax crystals plug a filter that was fine in October. Use winterized fuel or a diesel anti-gel additive **before** the tank gels. Additive poured onto wax that has already set is a wish. In severe cold, #1 diesel or a winter blend flows when #2 has become a candle. Keep water out. Water freezes, grows bugs in stored fuel, and rusts the expensive parts.
+
+## The fuel path, and the air that stops it
+
+Fig. 1 is the ordinary mechanical layout. Fuel leaves the tank, meets a water separator or primary filter, is pulled or pushed by a lift pump, passes a finer secondary filter, reaches the injection pump, and is fired through the injectors. Many systems send unused fuel back to the tank. A leak on the suction side may not drip much. It sucks air in, and air does not burn.
+
+Change filters on the interval the machine asks for, or sooner if the fuel was dirty. Fill a new filter with clean diesel when the design allows it, so you are not asking the lift pump to swallow a dry can. Catch the old fuel. Do not pour it on the ground or on a hot manifold.
+
+Water sits in the separator bowl because water is heavier than diesel. Drain it until the stream runs clean. A bowl that is always full of water is a tank problem, not a bowl problem.
+
+<Procedure id="PROC 01" title="Bleed air after a filter or a dry tank">
+  <Step title="Find the bleed points.">Separator, secondary filter, injection-pump inlet, then injector lines. The plate or a trusted sheet for that engine names them.</Step>
+  <Step title="Open the lowest bleed first.">Work a hand primer or the lift pump until fuel runs clear of bubbles. Close that bleed. Move downstream.</Step>
+  <Step title="Crack injector lines last, if the engine still will not fire.">Loosen the fittings at the injectors a fraction, crank in short bursts, and snug them when fuel spits without foam. High-pressure fuel can pierce skin. Keep hands and rags off the spray.</Step>
+  <Step title="Stop if this is common-rail.">Those rails can exceed 20,000 psi. Residual pressure stays after shutdown. That is a trained job with the right procedure, not a Saturday guess.</Step>
+  <Step title="Start, then look for leaks.">A weep at a filter seal becomes the next air leak. Wipe, run, look again.</Step>
+</Procedure>
+
+<Caution title="A suction leak hides.">
+  If the engine starts, runs, and dies after sitting, suspect air entering on the suction side: a cracked hose, a loose filter seal, a tank pickup sucking air because the fuel is low. Tightening the injector lines will not cure a straw that is drinking atmosphere.
+</Caution>
+
+## Three-point hitch, hydraulics, and the shaft in the middle
+
+A three-point hitch is two lower lift arms and a top link. The top link sets the implement’s pitch. Lift arms carry the weight. Match the hitch category to the pins. A sloppy pin is a surprise waiting for a bump. Lower the implement before you leave the seat. A raised blade is a stored load.
+
+The PTO is a shaft that leaves the tractor at 540 rpm, or 1,000 rpm on larger machines. The implement must match. A 540 implement on a 1,000 shaft is a grenade with a gearbox. The master shield on the tractor and the guard on the implement shaft are not decorations. A shear pin or a slip clutch is the fuse: it fails so the gearbox does not. Replace a shear pin with the pin the machine asks for, not with a harder bolt that turns the fuse into a weld.
+
+Hydraulics lift, tilt, and power remote cylinders through hoses and quick couplers. Wipe the couplers before they kiss. Dirt in a hydraulic system is sandpaper. Relieve pressure before you disconnect: engine off, cycle the lever, then uncouple. Use the fluid the tractor names. A pinhole leak can inject oil under skin the way a pressure-washer jet can inject water. That injury is a clinic visit, not a bandage. FG-49 covers the water version of the same physics.
+
+<QuickRef title="Numbers that keep a tractor dull">
+
+<div class="table-scroll">
+<table class="data">
+  <caption>Ordinary compact-tractor practice. The plate on the machine wins.</caption>
+  <thead>
+    <tr><th>Item</th><th>Usual figure</th><th>Do not</th></tr>
+  </thead>
+  <tbody>
+    <tr><td>PTO speed</td><td>540 or 1,000 rpm</td><td>Guess from the paint</td></tr>
+    <tr><td>Hitch</td><td>Two lift arms + top link</td><td>Leave an implement hanging</td></tr>
+    <tr><td>Glow plugs</td><td>Wait for the lamp</td><td>Add ether to a live intake</td></tr>
+    <tr><td>Separator</td><td>Drain water when it shows</td><td>Ignore a cloudy bowl</td></tr>
+    <tr><td>ROPS</td><td>Up, with the belt on</td><td>Belt a tractor that has no ROPS</td></tr>
+  </tbody>
+</table>
+</div>
+
+</QuickRef>
+
+## Rollover, ROPS, and the slope
+
+Most tractor deaths that make the news are rollovers. A narrow front, a high center of gravity, a raised loader, a stump, or a ditch is enough. Keep the loader low when you travel. Hitch loads that belong on the drawbar stay on the drawbar, not on the top link or the seat. Drive across a slope only when the machine and the job allow it, slowly, with the heavy end uphill if you must turn.
+
+If the tractor has a ROPS, put it up for work and wear the belt. A folding ROPS left down is a roll bar that is not rolling. If the tractor has no ROPS, a belt can trap you under the machine. Retrofit a proper ROPS when the tractor can take one. Until then, the slope and the speed are the safety equipment.
+
+<Tip title="Write the filter date on the can and on the housing.">
+  “Last fall” is not a service interval. A diesel that lives on stored fuel wants the date of the last separator drain as much as the date of the last oil change.
+</Tip>
+
+<Checklist title="Diesel and tractor kit">
+
+- Spare fuel filters, a filter wrench, and a pan
+- Clean diesel for priming, and rags that you will not leave on a manifold
+- Anti-gel for the season, added before the cold snap
+- Spare shear pins of the correct size, and a PTO shield that is actually installed
+- Hydraulic fluid the tractor names, and clean rags for the couplers
+- Eye protection, and the habit of walking around a stopped shaft
+
+</Checklist>
+
+## Ways a diesel afternoon becomes a long week
+
+- Ether in a glowing intake because the morning was cold.
+- A filter changed, and no one bled the air.
+- A separator bowl treated as a decoration.
+- A PTO used with the shield “somewhere in the barn.”
+- A step over a shaft that was “almost stopped.”
+- A loader carried high across a slope because the trip was short.
+
+Clean fuel, a bled line, a drained bowl, a guarded shaft, and a ROPS with the belt on. That is most of what a small diesel asks. The rest is FG-15’s patience: look before you buy parts.

@@ -1,0 +1,121 @@
+<svg viewBox="0 0 720 580" xmlns="http://www.w3.org/2000/svg" font-family="IBM Plex Mono, monospace">
+  <title>Mechanical diesel fuel path with bleed points, PTO shielding, and ROPS with a fastened belt</title>
+  <defs>
+    <marker id="fg47-arrow" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse">
+      <path d="M0 0 L10 5 L0 10 z" fill="#1C2329"/>
+    </marker>
+    <marker id="fg47-steel" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse">
+      <path d="M0 0 L10 5 L0 10 z" fill="#245682"/>
+    </marker>
+    <marker id="fg47-amber" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse">
+      <path d="M0 0 L10 5 L0 10 z" fill="#D97706"/>
+    </marker>
+  </defs>
+
+  <rect x="548" y="12" width="156" height="46" fill="#FFFFFF" stroke="#1C2329" stroke-width="1.5"/>
+  <path d="M548 34 H704 M636 34 V58" fill="none" stroke="#1C2329" stroke-width="1"/>
+  <text x="558" y="28" font-size="11" fill="#1C2329">MB · DIESEL</text>
+  <text x="558" y="50" font-size="10" fill="#4B5560">SCALE NTS</text>
+  <text x="646" y="50" font-size="10" fill="#4B5560">REV A</text>
+  <text x="16" y="28" font-size="12" fill="#245682">FIG. 1 · FUEL PATH, PTO, AND ROPS</text>
+
+  <rect x="16" y="64" width="688" height="248" fill="#FFFFFF" stroke="#1C2329" stroke-width="1.4"/>
+  <rect x="16" y="64" width="688" height="22" fill="#245682"/>
+  <text x="28" y="79" font-size="11" fill="#FFFFFF">MECHANICAL DIESEL FUEL · TANK TO INJECTORS · BLEED THE AIR OUT</text>
+
+  <rect x="28" y="108" width="88" height="52" fill="#FFFFFF" stroke="#1C2329" stroke-width="1.5"/>
+  <text x="72" y="130" text-anchor="middle" font-size="10" fill="#1C2329">TANK</text>
+  <text x="72" y="146" text-anchor="middle" font-size="8" fill="#4B5560">CLEAN FUEL</text>
+
+  <path d="M116 134 H136" fill="none" stroke="#245682" stroke-width="1.6" marker-end="url(#fg47-steel)"/>
+
+  <rect x="136" y="100" width="100" height="68" fill="#E4ECF3" stroke="#245682" stroke-width="1.5"/>
+  <text x="186" y="122" text-anchor="middle" font-size="10" fill="#245682">WATER SEP</text>
+  <text x="186" y="138" text-anchor="middle" font-size="8" fill="#1C2329">PRIMARY</text>
+  <rect x="156" y="146" width="60" height="14" fill="#FEF3E0" stroke="#D97706" stroke-width="1"/>
+  <text x="186" y="157" text-anchor="middle" font-size="8" fill="#D97706">DRAIN BOWL</text>
+
+  <path d="M236 134 H256" fill="none" stroke="#245682" stroke-width="1.6" marker-end="url(#fg47-steel)"/>
+
+  <rect x="256" y="108" width="88" height="52" fill="#FFFFFF" stroke="#1C2329" stroke-width="1.5"/>
+  <text x="300" y="130" text-anchor="middle" font-size="10" fill="#1C2329">LIFT PUMP</text>
+  <text x="300" y="146" text-anchor="middle" font-size="8" fill="#4B5560">LOW PRESS.</text>
+
+  <path d="M344 134 H364" fill="none" stroke="#245682" stroke-width="1.6" marker-end="url(#fg47-steel)"/>
+
+  <rect x="364" y="108" width="96" height="52" fill="#FFFFFF" stroke="#1C2329" stroke-width="1.5"/>
+  <text x="412" y="130" text-anchor="middle" font-size="10" fill="#1C2329">2ND FILTER</text>
+  <text x="412" y="146" text-anchor="middle" font-size="8" fill="#4B5560">FINE</text>
+
+  <path d="M460 134 H480" fill="none" stroke="#245682" stroke-width="1.6" marker-end="url(#fg47-steel)"/>
+
+  <rect x="480" y="108" width="96" height="52" fill="#FFFFFF" stroke="#1C2329" stroke-width="1.5"/>
+  <text x="528" y="130" text-anchor="middle" font-size="10" fill="#1C2329">INJ. PUMP</text>
+  <text x="528" y="146" text-anchor="middle" font-size="8" fill="#4B5560">HIGH PRESS.</text>
+
+  <path d="M576 134 H596" fill="none" stroke="#245682" stroke-width="1.6" marker-end="url(#fg47-steel)"/>
+
+  <rect x="596" y="100" width="92" height="68" fill="#FEF3E0" stroke="#D97706" stroke-width="1.5"/>
+  <text x="642" y="124" text-anchor="middle" font-size="10" fill="#D97706">INJECTORS</text>
+  <text x="642" y="140" text-anchor="middle" font-size="8" fill="#1C2329">CRACK LINES</text>
+  <text x="642" y="154" text-anchor="middle" font-size="8" fill="#1C2329">TO BLEED</text>
+
+  <circle cx="186" cy="92" r="5" fill="#D97706"/>
+  <text x="196" y="96" font-size="8" fill="#D97706">BLEED</text>
+  <circle cx="412" cy="92" r="5" fill="#D97706"/>
+  <text x="422" y="96" font-size="8" fill="#D97706">BLEED</text>
+  <circle cx="528" cy="92" r="5" fill="#D97706"/>
+  <text x="538" y="96" font-size="8" fill="#D97706">BLEED</text>
+
+  <text x="28" y="192" font-size="10" fill="#1C2329">AIR IN THE LINES IS A DIESEL THAT CRANKS AND WILL NOT FIRE. BLEED LOW TO HIGH.</text>
+  <text x="28" y="210" font-size="10" fill="#1C2329">DRAIN THE SEPARATOR BOWL. WATER AND DIRT ARE WHAT KILL INJECTORS.</text>
+  <text x="28" y="228" font-size="10" fill="#D97706">NEVER SPRAY ETHER INTO AN INTAKE THAT HAS LIVE GLOW PLUGS.</text>
+  <text x="28" y="246" font-size="10" fill="#1C2329">COMMON-RAIL LINES CAN EXCEED 20,000 PSI. THIS DRAWING IS A MECHANICAL PUMP.</text>
+  <text x="28" y="264" font-size="10" fill="#4B5560">RETURN FUEL GOES BACK TO THE TANK. A LEAK ON THE SUCTION SIDE SUCKS AIR IN.</text>
+  <text x="28" y="282" font-size="10" fill="#4B5560">FG-15 STILL OWNS SPARK, CARBURETORS, AND SMALL GAS ENGINES.</text>
+  <text x="28" y="300" font-size="10" fill="#4B5560">GLOW PLUGS WARM THE CHAMBER. THEY ARE NOT SPARK PLUGS.</text>
+
+  <rect x="16" y="324" width="340" height="240" fill="#FFFFFF" stroke="#1C2329" stroke-width="1.4"/>
+  <rect x="16" y="324" width="340" height="22" fill="#245682"/>
+  <text x="28" y="339" font-size="11" fill="#FFFFFF">PTO · SHIELD ON · NEVER STEP OVER</text>
+
+  <rect x="40" y="364" width="70" height="48" fill="#E4ECF3" stroke="#245682" stroke-width="1.4"/>
+  <text x="75" y="392" text-anchor="middle" font-size="9" fill="#245682">TRACTOR</text>
+  <rect x="118" y="376" width="120" height="24" fill="#FFFFFF" stroke="#1C2329" stroke-width="1.6"/>
+  <text x="178" y="392" text-anchor="middle" font-size="9" fill="#1C2329">PTO SHAFT</text>
+  <rect x="246" y="364" width="86" height="48" fill="#FFFFFF" stroke="#1C2329" stroke-width="1.4"/>
+  <text x="289" y="392" text-anchor="middle" font-size="9" fill="#1C2329">IMPLEMENT</text>
+
+  <path d="M118 368 H238" fill="none" stroke="#D97706" stroke-width="3"/>
+  <path d="M118 408 H238" fill="none" stroke="#D97706" stroke-width="3"/>
+  <text x="178" y="424" text-anchor="middle" font-size="8" fill="#D97706">MASTER SHIELD + SHAFT GUARD</text>
+
+  <text x="36" y="450" font-size="10" fill="#1C2329">540 OR 1000 RPM. MATCH THE IMPLEMENT.</text>
+  <text x="36" y="468" font-size="10" fill="#1C2329">SHEAR PIN OR SLIP CLUTCH IS THE FUSE.</text>
+  <text x="36" y="486" font-size="10" fill="#D97706">DISENGAGE. WAIT FOR THE SHAFT TO STOP.</text>
+  <text x="36" y="504" font-size="10" fill="#D97706">A SPINNING PTO WINDS CLOTH IN A HEARTBEAT.</text>
+  <text x="36" y="522" font-size="10" fill="#1C2329">WALK AROUND. NEVER STEP OVER A LIVE SHAFT.</text>
+  <text x="36" y="544" font-size="10" fill="#4B5560">NO GUARD, NO PTO. REPLACE A MISSING SHIELD.</text>
+
+  <rect x="368" y="324" width="336" height="240" fill="#FFFFFF" stroke="#1C2329" stroke-width="1.4"/>
+  <rect x="368" y="324" width="336" height="22" fill="#245682"/>
+  <text x="380" y="339" font-size="11" fill="#FFFFFF">ROPS UP · BELT ON · HITCH LOW</text>
+
+  <path d="M430 430 L430 372 L530 372 L530 430" fill="none" stroke="#1C2329" stroke-width="3"/>
+  <rect x="448" y="400" width="64" height="36" fill="#E4ECF3" stroke="#245682" stroke-width="1.4"/>
+  <text x="480" y="422" text-anchor="middle" font-size="9" fill="#245682">SEAT</text>
+  <path d="M456 408 H504" fill="none" stroke="#D97706" stroke-width="2.4"/>
+  <text x="480" y="392" text-anchor="middle" font-size="8" fill="#D97706">BELT</text>
+  <text x="480" y="364" text-anchor="middle" font-size="9" fill="#1C2329">ROPS</text>
+
+  <path d="M560 400 H640" fill="none" stroke="#245682" stroke-width="1.6"/>
+  <path d="M560 430 H620 L640 418" fill="none" stroke="#1C2329" stroke-width="1.6"/>
+  <path d="M560 448 H620 L640 436" fill="none" stroke="#1C2329" stroke-width="1.6"/>
+  <text x="600" y="392" text-anchor="middle" font-size="8" fill="#245682">TOP LINK</text>
+  <text x="600" y="468" text-anchor="middle" font-size="8" fill="#1C2329">LIFT ARMS</text>
+
+  <text x="384" y="492" font-size="10" fill="#1C2329">ROPS + BELT IS THE SURVIVAL PAIR.</text>
+  <text x="384" y="510" font-size="10" fill="#D97706">A BELT WITHOUT ROPS CAN HOLD YOU IN.</text>
+  <text x="384" y="528" font-size="10" fill="#1C2329">3-POINT: TWO LIFT ARMS AND A TOP LINK.</text>
+  <text x="384" y="546" font-size="10" fill="#4B5560">RELIEVE HYDRAULIC PRESSURE BEFORE A COUPLER.</text>
+</svg>

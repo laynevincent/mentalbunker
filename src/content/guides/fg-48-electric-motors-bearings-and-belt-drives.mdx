@@ -1,0 +1,134 @@
+---
+title: "Electric Motors, Bearings & Belt Drives"
+subtitle: The Nameplate, a Discharged Capacitor, and a Belt That Is Neither Violin nor Slack
+crumb: Motors and Belts
+printLabel: "FG-48  ·  Motors and Belts"
+guideId: FG-48
+wing: field-guides
+category: craft-trades
+summary: Read a motor nameplate, tell a start capacitor from a run capacitor and discharge either one with a bleed resistor, size and tension a V-belt, use D1 × N1 = D2 × N2, and press bearings without ruining the shaft.
+copyrightProvenance: original
+sourceNote: >
+  Original Mental Bunker shop manual and schematic. Nameplate fields — horsepower, rpm, frame, voltage, full-load amperes, and service factor — follow ordinary NEMA motor-plate practice, rewritten here. Single-phase induction starting with a start winding, a start capacitor, and a centrifugal switch, versus a permanent-split-capacitor run capacitor that stays in circuit, is standard motor theory. Discharging a capacitor through a resistor rather than a screwdriver short is ordinary electrical safety. V-belt families 3L, 4L/A, and 5L/B, pulley alignment with a straightedge, and a deflection rule of thumb near 1/64 inch per inch of span are generic power-transmission practice; the belt maker’s tension table wins. The speed relation D1 × N1 = D2 × N2 is the same pulley arithmetic used on FG-45, applied here to rpm rather than rope advantage. Household 120-volt lockout and proving a circuit dead remain FG-19. Low-voltage meter work is FG-42. This sheet is not a license for mains panel work and not a rewind shop.
+revision: A
+updatedDate: 2026-12-19
+tools:
+  - Multimeter
+  - Belt gauge
+  - Puller
+timeEstimate: A Saturday
+skill: Home shop
+people: "1"
+specs:
+  - label: Ratio
+    value: D×N equal
+  - label: Deflect
+    value: 1/64 in/in
+pdfFilename: fg-48-electric-motors-bearings-and-belt-drives.pdf
+---
+
+import Procedure from '../../components/Procedure.astro';
+import Step from '../../components/Step.astro';
+import Warning from '../../components/Warning.astro';
+import Caution from '../../components/Caution.astro';
+import Tip from '../../components/Tip.astro';
+import QuickRef from '../../components/QuickRef.astro';
+import Checklist from '../../components/Checklist.astro';
+import Schematic from '../../components/Schematic.astro';
+
+<p class="intro">A shop fan, a well pump, a drill press, and a grain auger are the same argument: a motor, a pair of bearings, and often a belt. Read the plate before you buy a twin. Discharge the capacitor before you touch it. Tension the belt so the bearings are not the fuse. Rope-and-pulley advantage for lifting lives on <a href="/guides/fg-45-simple-machines-pulleys-levers-and-heavy-loads">FG-45</a>. Household lockout lives on <a href="/guides/fg-19-basic-home-plumbing-and-electrical-repairs">FG-19</a>. This page is the motor that stays in the shop.</p>
+
+<Warning title="A capacitor stores a bite, and a shaft stores a wrap.">
+  Lock out the disconnect and prove the motor dead before covers come off. A start or run capacitor can hold a painful charge after the power is gone. Discharge it through a bleed resistor on insulated leads, then confirm with a meter. A screwdriver short can weld, spray metal, and crack the can. Keep hands, hair, and sleeves out of belts and couplings. A spinning shaft does not care that the job was “only a squeak.”
+</Warning>
+
+<Schematic src="fg-48-pulley-ratio-and-capacitor.svg" sheetId="FG-48-S1" title="Schematic · Fig. 1 · Pulleys, belt, and start capacitor" caption="Fig. 1 — Driver diameter times driver rpm equals driven diameter times driven rpm. A larger driven pulley slows the load. Belt deflection is about 1/64 inch per inch of span unless the belt maker prints a better number. Too tight kills bearings. Too loose slips. On a capacitor-start motor the start winding and start capacitor leave the circuit when the centrifugal switch opens. Discharge capacitors with a bleed resistor." />
+
+## The nameplate is the spec
+
+Horsepower is the work the motor can do. Rpm is the shaft speed at rated load, often near 1,725 or 3,450 on 60-hertz machines. Frame is the mounting geometry: bolt spacing, shaft height, shaft diameter. Voltage is not a suggestion. A 230-volt motor on 115 volts is a heater. Full-load amperes, FLA, is the current at rated load, and it sizes the wire, the starter, and the overload. Service factor is how far above nameplate horsepower the motor may run without immediately cooking, often 1.15. Living on the service factor is how insulation ages early.
+
+Write the plate into a notebook before the paint hides it. Match rotation, enclosure, and duty. An open drip-proof motor in a dusty barn is a vacuum cleaner for chaff. A totally enclosed fan-cooled motor is the usual outdoor and dusty-shop choice.
+
+## Single-phase induction, start versus run
+
+Most household shop motors are single-phase induction. The run winding alone cannot start the rotor. A start winding, shifted in phase, gives the kick. A **start capacitor** is a high-microfarad can used only for those seconds. A centrifugal switch opens near about three-quarters of running speed and drops the start circuit out. If the switch sticks open, the motor hums and will not start, or starts only if you spin it. If the switch sticks closed, the start winding stays in and cooks.
+
+A **run capacitor** is a lower-microfarad, continuous-duty can. Permanent-split-capacitor motors leave it in the circuit the whole time the motor runs. Some motors use both. The µF and voltage printed on the can are the replacement. A higher voltage rating is usually acceptable. A random µF from the junk drawer is not.
+
+<Procedure id="PROC 01" title="Discharge, then diagnose">
+  <Step title="Lock out and prove dead.">Unplug or open the disconnect. Meter the terminals. FG-19’s live-dead-live habit still applies.</Step>
+  <Step title="Bleed the capacitor.">Clip a resistor — commonly 20 kilohms, a few watts — across the terminals with insulated leads. Wait. Confirm near zero volts.</Step>
+  <Step title="Look at the cheap causes.">Seized load, failed start switch, open overload, dry bearings, a belt so tight the shaft cannot turn.</Step>
+  <Step title="Hum and no start.">Suspect start capacitor, start switch, or start winding. A good capacitor often shows a brief meter kick on resistance, then climbs. An open or shorted can does not.</Step>
+  <Step title="Replace like with like.">Same µF, equal or higher voltage, start-duty or run-duty as the old can. Remount the cover. Spin by hand before power.</Step>
+</Procedure>
+
+Universal motors live in drills, vacuums, and some mixers. They have brushes and a commutator. Short brushes, a grooved commutator, or carbon dust packed between bars means sparking, heat, and a motor that dies under load. Replace brushes as a pair. Seat them. Do not oil a commutator.
+
+## V-belts, alignment, and the speed ratio
+
+Match the belt to the groove. A 3L belt is about 3/8 inch across the top. A 4L or A belt is about 1/2 inch. A 5L or B belt is about 21/32 inch. Light-duty fractional-horsepower belts and classical A or B belts are cousins, not always twins. The number on the old belt, or the groove you can measure, wins.
+
+Lay a straightedge across the faces of both pulleys. Gaps at one edge mean the pulleys are cocked or offset. A belt that rides high, rolls, or wears one flank is an alignment problem wearing a belt costume.
+
+Tension is a measurement, not a guitar solo. A common rule of thumb is about 1/64 inch of deflection per inch of span, pressed at mid-span with a modest force. The belt maker’s table is better. Too tight and the motor and load bearings take the load. Too loose and the belt slips, glazes, squeals, and burns.
+
+Speed is Fig. 1’s arithmetic: **D1 × N1 = D2 × N2**. A 3-inch driver at 1,750 rpm turning a 5-inch driven pulley gives 1,050 rpm at the load. Swap the pulleys and the load speeds up, and so does the chance you overspeed a fan or a saw. Guard the belt. A missing guard is how a sleeve becomes a winding.
+
+<QuickRef title="Belt and capacitor, cold hands">
+
+<div class="table-scroll">
+<table class="data">
+  <caption>Generic shop figures. The plate, the can, and the belt maker win.</caption>
+  <thead>
+    <tr><th>Item</th><th>Figure</th><th>Note</th></tr>
+  </thead>
+  <tbody>
+    <tr><td>3L</td><td>~3/8 in</td><td>Light duty</td></tr>
+    <tr><td>4L / A</td><td>~1/2 in</td><td>Match the groove</td></tr>
+    <tr><td>5L / B</td><td>~21/32 in</td><td>Heavier drive</td></tr>
+    <tr><td>Deflection</td><td>~1/64 in per in of span</td><td>Then the maker’s table</td></tr>
+    <tr><td>Start cap</td><td>High µF, short duty</td><td>Leaves when the switch opens</td></tr>
+    <tr><td>Run cap</td><td>Lower µF, continuous</td><td>Stays in on PSC motors</td></tr>
+  </tbody>
+</table>
+</div>
+
+</QuickRef>
+
+## Bearings that talk, and a press that does not wreck the shaft
+
+A healthy bearing is quiet or has a smooth whir. A dry bearing chirps. A brinelled or dirty bearing rumbles. A failed bearing growls, heats the housing, and may throw grease. Pillow blocks want the grease the maker names, in the amount that does not blow the seal. Sealed ball bearings are replaced, not “topped up” with a hopeful squirt through a shield.
+
+To change a bearing, pull or press on the race that is being fitted. Onto a shaft, drive the inner race. Into a housing, drive the outer race. Force through the balls and you have installed a noisy bearing that was new this morning. Heat a housing gently if the fit is tight. Do not torch a sealed bearing. Support the shaft so the press does not bend it. A hammer and a punch on the outer race of a shaft-mounted bearing is how shafts get mushroomed.
+
+<Caution title="The overload tripped for a reason.">
+  Resetting a thermal overload without finding the jam, the low voltage, or the failed start circuit is how a winding becomes scrap. Let the motor cool. Fix the cause. Then reset.
+</Caution>
+
+<Tip title="Spin the shaft by hand before you give it power.">
+  A motor that will not turn by hand is a seized load, a rusted bearing, or a belt tensioned like a bowstring. Electricity will not negotiate with that.
+</Tip>
+
+<Checklist title="Motor and belt kit">
+
+- The nameplate copied into a notebook
+- A meter, and a bleed resistor with insulated clips
+- Replacement capacitors of the printed µF and voltage
+- Spare belts of the measured section and length
+- A straightedge, and a tension gauge if you have one
+- A puller, a press or driver that bears on the correct race, and eye protection
+
+</Checklist>
+
+## Ways a humming motor becomes a rewind
+
+- A screwdriver across a capacitor because it was faster.
+- A start capacitor left in a run-capacitor job, or the reverse.
+- Pulleys aligned by eye from across the shop.
+- A belt tightened until the motor labored.
+- A bearing hammered through the balls.
+- An overload reset until the smoke voted.
+
+Read the plate, discharge the can, align the pulleys, and press on the race that is moving. The fan will still be turning next summer, which is the whole point of a shop motor.
