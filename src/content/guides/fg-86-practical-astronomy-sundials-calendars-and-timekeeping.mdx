@@ -1,0 +1,158 @@
+---
+title: "Practical Astronomy, Sundials, Calendars & Timekeeping"
+subtitle: True North Under Polaris, a Gnomon Cut to Your Latitude, and a Date You Can Still Prove
+crumb: Sundials and Time
+printLabel: "FG-86  ·  Sundials and Time"
+guideId: FG-86
+wing: field-guides
+category: rebuilding-civilization
+summary: Find true north by Polaris or by bisecting a solar-noon shadow, read latitude from Polaris altitude or from equinox and solstice noon sun, lay out a horizontal sundial with gnomon angle equal to latitude, correct sundial time with the equation of time, and keep a civil calendar with leap-year rules when clocks stop.
+copyrightProvenance: original
+sourceNote: >
+  Original Mental Bunker field guide and schematic. Polaris sits within about a degree of the north celestial pole; its altitude above the horizon approximates latitude in the Northern Hemisphere. Finding Polaris from the Big Dipper pointers, with Cassiopeia opposite, and applying magnetic declination already live on FG-44. A shadow-stick east-west line is the same FG-44 method; solar noon is the shortest shadow, or the bisector of equal-length morning and afternoon shadows. A horizontal sundial uses a gnomon whose style angle equals local latitude and whose noon line points true north; hour-line angles follow tan H = sin(latitude) × tan(15° × hours from noon). An equatorial dial’s plate is parallel to the equator, with hour lines every 15 degrees. The equation of time — sundial versus mean clock time — ranges to about ±16 minutes across the year; longitude within a time zone and daylight saving add further offsets. Equinox noon sun altitude is about 90° minus latitude; solstice noon shifts by about 23.4°. Leap years in the Gregorian calendar are years divisible by 4, except centuries not divisible by 400. A lunar day is about 24 hours 50 minutes; spring tides cluster near new and full moon, neap tides near the quarters, and local tide tables win. Star rise times shift about four minutes earlier each civil day. This sheet is not a nautical almanac, not a survey of a property line, and not a substitute for a working clock when one exists.
+revision: A
+updatedDate: 2026-12-19
+tools:
+  - Straight stick
+  - Protractor
+  - Notebook
+timeEstimate: A sunny afternoon
+skill: Beginner
+people: "1"
+specs:
+  - label: Gnomon
+    value: Angle = latitude
+  - label: Eq. of time
+    value: About ±16 min
+pdfFilename: fg-86-practical-astronomy-sundials-calendars-and-timekeeping.pdf
+---
+
+import Procedure from '../../components/Procedure.astro';
+import Step from '../../components/Step.astro';
+import Warning from '../../components/Warning.astro';
+import Caution from '../../components/Caution.astro';
+import Tip from '../../components/Tip.astro';
+import QuickRef from '../../components/QuickRef.astro';
+import Checklist from '../../components/Checklist.astro';
+import Schematic from '../../components/Schematic.astro';
+
+<p class="intro">A clock is a convenience. The sky is a clock that does not need a battery, provided you know which north you mean and how far the sun is from the average day. Finding Polaris, applying declination, and reading a map live on <a href="/guides/fg-44-land-navigation-paper-maps-and-celestial-orientation">FG-44</a>. Weather that hides the sky lives on <a href="/guides/fg-46-practical-meteorology-and-reading-the-weather">FG-46</a>. Mechanical clocks live on <a href="/guides/fg-52-manual-typewriters-and-mechanical-clocks">FG-52</a>. Planting seasons live on <a href="/guides/fg-08-high-yield-backyard-gardening-and-seed-saving">FG-08</a>. This page is true north, latitude, a sundial you can lay out, the moon, and a calendar that still works when the phones are bricks.</p>
+
+<Warning title="Never look at the sun, and do not treat a sundial as a survey of someone else’s line.">
+  Solar observation is a shadow observation. Do not sight the sun through a tube, a lens, or binoculars. FG-53 already treated optics with respect. Night work is a trip hazard; use a dim red light if you must write. A homemade latitude is a household figure, not a legal boundary. Magnetic north is not true north; FG-44 already made you apply declination.
+</Warning>
+
+<Schematic src="fg-86-sundial-and-polaris-latitude.svg" sheetId="FG-86-S1" title="Schematic · Fig. 1 · Horizontal sundial gnomon and Polaris latitude" caption="Fig. 1 — On a horizontal sundial the gnomon’s style angle equals local latitude, and the noon line points true north. Hour-line angle H follows tan H = sin(latitude) × tan(15° × hours from noon). At 40° latitude, three hours from noon the line sits about 32.7° from noon. Polaris altitude above the horizon approximates latitude. Find Polaris from the Dipper pointers, with Cassiopeia opposite. The equation of time can put a sundial about 16 minutes off a mean clock. Leap years are divisible by 4, except centuries not divisible by 400." />
+
+## True north, magnetic north, and a shadow at noon
+
+**Magnetic north** is where a compass needle points. **True north** is the geographic pole. The difference is **declination**, printed on a topo collar and published by NOAA. FG-44 already said east is least and west is best when you convert. A sundial wants true north.
+
+**Polaris** sits within about a degree of true north in the Northern Hemisphere. Find the Big Dipper. The two stars at the end of the bowl, opposite the handle, are the pointers. Follow them about five times the pointer spacing. Cassiopeia, a W or an M, sits on the other side of Polaris. FG-44 already taught that find. Stand so Polaris is ahead of you. That heading is true north, close enough for a dial and a garden row.
+
+**Solar noon** is when the sun crosses your meridian. The shadow of a vertical stick is then shortest, and it points true north in the Northern Hemisphere mid-latitudes. A more careful method: mark the tip of a morning shadow, swing a circle of that radius, and mark the afternoon when the shadow tip touches the circle again. The **bisector** of those two marks is the noon line. Do this on a clear day. Clouds make a liar of a single glance.
+
+## Latitude from Polaris or from the noon sun
+
+In the Northern Hemisphere, **Polaris altitude** above the horizon is approximately your **latitude**. A simple clinometer is a protractor, a plumb line, and a sight along the straight edge. Read the angle. Within a degree is a good night’s work. The Southern Hemisphere has no Polaris; southern navigators use other stars, and this sheet stays with the northern find FG-44 already taught.
+
+The **noon sun** also gives latitude if you know the date. At an **equinox**, noon sun altitude is about **90° minus latitude**. At the June solstice, add about **23.4°**. At the December solstice, subtract about **23.4°**. Measure the shadow of a known vertical stick: altitude = arctangent of stick height over shadow length. A stick 12 inches tall with a 12-inch noon shadow sits at 45° altitude. On an equinox that is about 45° latitude. On a solstice you must apply the 23.4°.
+
+<Procedure id="PROC 01" title="Lay a true-north noon line">
+  <Step title="Set a vertical stick on level ground in the morning.">Plumb it. Mark the shadow tip.</Step>
+  <Step title="Swing the morning radius. Mark the afternoon tip on that circle.">Equal shadow lengths.</Step>
+  <Step title="Bisect the two marks. That line is true north–south.">The short noon shadow agrees on a clear day.</Step>
+  <Step title="Check at night with Polaris if the sky allows.">Compass north plus declination is the third witness.</Step>
+</Procedure>
+
+## A sundial that knows your latitude
+
+A **horizontal sundial** sits level. The **gnomon** is the shadow-caster. The **style** — the edge that throws the hour line — must point at the celestial pole. On a horizontal dial that means the style rises from the north end of the noon line at an angle equal to your **latitude**. A 40° latitude wants a 40° style. The noon line is true north.
+
+Hour lines are not 15° apart on a horizontal dial. The hour angle **H** from noon follows:
+
+**tan H = sin(latitude) × tan(15° × hours from noon)**
+
+At 40° latitude, one hour from noon is about 9.8°, two hours about 20.4°, three hours about 32.7°, six hours a right angle. At 30° those lines sit closer to noon. Compute for your latitude, or use a printed table you trust. Lay the lines from the dial center. Morning hours west of noon, afternoon hours east, because the shadow falls opposite the sun.
+
+An **equatorial sundial** is simpler geometry: the dial plate is parallel to the equator, tilted at **90° minus latitude**, and the gnomon is perpendicular to the plate, parallel to Earth’s axis. Hour lines sit every **15°**. It reads both halves of the year on opposite faces. It is fussier to mount and honest once mounted.
+
+A sundial reads **local apparent solar time**. A clock reads **mean time** in a time zone. Three corrections stand between them:
+
+- **Equation of time.** Earth’s orbit and tilt make the sun run fast or slow against a mean clock, up to about **16 minutes**. A printed table or almanac is the honest correction. February and November are the large months.
+- **Longitude.** A time zone is wide. Four minutes per degree of longitude away from the zone meridian.
+- **Daylight saving**, if your civil clocks still observe it. The sun does not.
+
+<Caution title="A sundial copied from a different latitude will lie every hour except noon.">
+  The style angle is your latitude, not the latitude of the town that sold the kit. Recompute the hour lines too.
+</Caution>
+
+## Moon, tides, and a planting sky
+
+The moon’s phases run new, waxing, full, waning, about **29.5 days** from new to new. A **lunar day** is about **24 hours 50 minutes**, which is why tides walk later each civil day. In many harbors, **spring tides** cluster near new and full moon, and **neap tides** near the quarters. Local geography wins. A printed tide table beats a proverb.
+
+Seasonal markers: **equinox** near 20 March and 22 September, **solstice** near 21 June and 21 December. Sunrise walks north and south between those dates. FG-08 already plants by season and soil temperature. The sky is the coarse calendar. The soil is the fine one.
+
+## A civil calendar when the clocks stop
+
+Write the date every morning. A missed day is how a household invents Thursday. The **Gregorian leap-year** rule:
+
+- A year divisible by **4** is a leap year,
+- **except** a century year, which is a leap year only if it is divisible by **400**.
+- 2000 was a leap year. 1900 was not. 2100 will not be.
+
+If clocks stop, start from the last written date and count sunrises. Cross-check with the moon phase. Star risings shift about **four minutes earlier** each civil day. An almanac, if you saved one, names the planets. None of this replaces a written day-count. FG-52 is the mechanical clock if you still have one. Wind it. Write the date beside it.
+
+<Procedure id="PROC 02" title="Keep time and date for a week without a phone">
+  <Step title="Write the civil date at sunrise.">One line. No poetry required.</Step>
+  <Step title="Note solar noon by the shortest shadow.">Compare with any clock you still trust.</Step>
+  <Step title="Note moon phase and moonrise if you can see them.">The 50-minute walk is the check.</Step>
+  <Step title="On a clear night, confirm Polaris north and, if you wish, latitude.">FG-44 is the find. This page is the angle.</Step>
+</Procedure>
+
+<QuickRef title="Sky and calendar figures">
+
+<div class="table-scroll">
+<table class="data">
+  <caption>Household figures. An almanac, a clear sky, and a written date still win.</caption>
+  <thead>
+    <tr><th>Item</th><th>Figure</th><th>Watch for</th></tr>
+  </thead>
+  <tbody>
+    <tr><td>Polaris altitude</td><td>About equal to latitude</td><td>A southern sky with no Polaris</td></tr>
+    <tr><td>Equinox noon sun</td><td>About 90° − latitude</td><td>Forgetting the solstice ± 23.4°</td></tr>
+    <tr><td>Horizontal gnomon</td><td>Style angle = latitude</td><td>A kit cut for another town</td></tr>
+    <tr><td>Hour spacing</td><td>15° of sun, not 15° on the plate</td><td>Even marks on a horizontal dial</td></tr>
+    <tr><td>Equation of time</td><td>Up to about ±16 min</td><td>A sundial treated as a wristwatch</td></tr>
+    <tr><td>Leap year</td><td>÷4, centuries ÷400</td><td>2100 treated as a leap year</td></tr>
+  </tbody>
+</table>
+</div>
+
+</QuickRef>
+
+<Tip title="Keep a one-page equation-of-time table and your latitude in the same notebook as the dial.">
+  The dial is geometry. The table is the apology the sun owes the clock.
+</Tip>
+
+<Checklist title="Sundial and calendar kit">
+
+- Vertical stick, string, chalk, and a level patch of ground
+- Protractor, plumb line, and a notebook with your latitude
+- Compass and the declination from FG-44
+- Card stock or wood for a horizontal or equatorial dial
+- Equation-of-time table, leap-year rule, and a written daily date
+- Optional saved almanac or tide table for your harbor
+
+</Checklist>
+
+## Ways a clever dial becomes a wrong lunch
+
+- Aiming the noon line at magnetic north.
+- Cutting the gnomon at 45° because the scrap was convenient.
+- Spacing horizontal hour lines every 15°.
+- Reading a sundial as civil time in February with no equation-of-time correction.
+- Looking at the sun to “see noon.”
+- Letting the date live only in someone’s memory.
+
+Find true north. Cut the style to your latitude. Lay hour lines with the tangent formula. Correct the sun to the clock. Write the date. FG-44 is the sky find and the compass. FG-52 is the clock that ticks. This page is the sky that still tells time when the tick stops.

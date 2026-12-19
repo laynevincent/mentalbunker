@@ -1,12 +1,12 @@
 {
   "version": "2026-12-19",
   "buildDate": "2026-12-19",
-  "fieldGuideCount": 81,
+  "fieldGuideCount": 86,
   "vaultCount": 5,
-  "pdfCount": 86,
-  "totalPdfBytes": 5495868,
-  "zipBytes": 5113494,
-  "zipSha256": "9700c4f5336c0c5efb1c0befd84b04d83a37b47ce568ba9a852aa7be1b3e697d",
+  "pdfCount": 91,
+  "totalPdfBytes": 5837175,
+  "zipBytes": 5431929,
+  "zipSha256": "3cedce6e43225f5ee7886f46e637a24474f966ea74de0ea5bb4c75c76bfb2855",
   "files": [
     {
       "guideId": "FG-01",
@@ -736,6 +736,51 @@
       "bytes": 67265,
       "pages": 6,
       "sha256": "a5a4cd19a2a2a78dfbdcf07524d0974f5871ca701c82056514893d2a4a1108e5"
+    },
+    {
+      "guideId": "FG-82",
+      "wing": "field-guides",
+      "title": "Micro-Hydro, Small Wind & Pedal Power Generators",
+      "filename": "fg-82-micro-hydro-small-wind-and-pedal-power-generators.pdf",
+      "bytes": 71908,
+      "pages": 6,
+      "sha256": "9a736a4d9a2d263029a3cd96a1063cf7c46e91dd4846f7fc86fad199682e6cbf"
+    },
+    {
+      "guideId": "FG-83",
+      "wing": "field-guides",
+      "title": "Inverters, Charge Controllers, Fusing & DC Electrical Safety",
+      "filename": "fg-83-inverters-charge-controllers-fusing-and-dc-electrical-safety.pdf",
+      "bytes": 70092,
+      "pages": 6,
+      "sha256": "21e8203e97fb20c2579f76d2889f8a36a087936bad2b6c4a57fff6b16273b7d1"
+    },
+    {
+      "guideId": "FG-84",
+      "wing": "field-guides",
+      "title": "Surveying, Water Levels, Grading & Site Drainage",
+      "filename": "fg-84-surveying-water-levels-grading-and-site-drainage.pdf",
+      "bytes": 65779,
+      "pages": 6,
+      "sha256": "dda18cf51ecc178ee6c0451b4145d365c7f525cdce78447621d28456405d160e"
+    },
+    {
+      "guideId": "FG-85",
+      "wing": "field-guides",
+      "title": "Wild Clay, Pottery, Brick Kilns & Lime Mortar",
+      "filename": "fg-85-wild-clay-pottery-brick-kilns-and-lime-mortar.pdf",
+      "bytes": 68853,
+      "pages": 6,
+      "sha256": "5f2d174868caf58ad649d91ed8535dc2db8c162537c9ef93150e8f540fd79aea"
+    },
+    {
+      "guideId": "FG-86",
+      "wing": "field-guides",
+      "title": "Practical Astronomy, Sundials, Calendars & Timekeeping",
+      "filename": "fg-86-practical-astronomy-sundials-calendars-and-timekeeping.pdf",
+      "bytes": 64675,
+      "pages": 6,
+      "sha256": "b9d8ac933b122e0ea751066445318140fbe479bd5e94637876ca2319a178fc3d"
     },
     {
       "guideId": "V-01",

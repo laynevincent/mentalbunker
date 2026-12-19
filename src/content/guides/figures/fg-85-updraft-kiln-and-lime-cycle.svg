@@ -1,0 +1,122 @@
+<svg viewBox="0 0 720 640" xmlns="http://www.w3.org/2000/svg" font-family="IBM Plex Mono, monospace">
+  <title>Backyard updraft brick kiln airflow and stacking, plus the limestone to quicklime to lime-putty cycle</title>
+  <defs>
+    <marker id="fg85-arrow" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse">
+      <path d="M0 0 L10 5 L0 10 z" fill="#1C2329"/>
+    </marker>
+    <marker id="fg85-steel" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse">
+      <path d="M0 0 L10 5 L0 10 z" fill="#245682"/>
+    </marker>
+    <marker id="fg85-amber" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse">
+      <path d="M0 0 L10 5 L0 10 z" fill="#D97706"/>
+    </marker>
+  </defs>
+
+  <rect x="548" y="12" width="156" height="46" fill="#FFFFFF" stroke="#1C2329" stroke-width="1.5"/>
+  <path d="M548 34 H704 M636 34 V58" fill="none" stroke="#1C2329" stroke-width="1"/>
+  <text x="558" y="28" font-size="11" fill="#1C2329">MB · CLAY</text>
+  <text x="558" y="50" font-size="10" fill="#4B5560">SCALE NTS</text>
+  <text x="646" y="50" font-size="10" fill="#4B5560">REV A</text>
+  <text x="16" y="28" font-size="12" fill="#245682">FIG. 1 · UPDRAFT KILN AND THE LIME CYCLE</text>
+
+  <rect x="16" y="64" width="400" height="560" fill="#FFFFFF" stroke="#1C2329" stroke-width="1.4"/>
+  <rect x="16" y="64" width="400" height="22" fill="#245682"/>
+  <text x="28" y="79" font-size="11" fill="#FFFFFF">UPDRAFT BRICK KILN · FIRE BELOW · WARE ABOVE · STACK DRAFTS</text>
+
+  <rect x="88" y="108" width="36" height="72" fill="#E4ECF3" stroke="#245682" stroke-width="1.4"/>
+  <text x="106" y="100" text-anchor="middle" font-size="8" fill="#245682">STACK</text>
+  <path d="M106 180 V196" fill="none" stroke="#245682" stroke-width="1.4" marker-end="url(#fg85-steel)"/>
+
+  <rect x="56" y="196" width="220" height="200" fill="#FEF3E0" stroke="#D97706" stroke-width="1.5"/>
+  <text x="166" y="216" text-anchor="middle" font-size="8" fill="#D97706">WARE CHAMBER</text>
+  <rect x="76" y="228" width="40" height="28" fill="#FFFFFF" stroke="#1C2329" stroke-width="1.1"/>
+  <rect x="124" y="228" width="40" height="28" fill="#FFFFFF" stroke="#1C2329" stroke-width="1.1"/>
+  <rect x="172" y="228" width="40" height="28" fill="#FFFFFF" stroke="#1C2329" stroke-width="1.1"/>
+  <rect x="220" y="228" width="36" height="28" fill="#FFFFFF" stroke="#1C2329" stroke-width="1.1"/>
+  <rect x="76" y="268" width="40" height="28" fill="#FFFFFF" stroke="#1C2329" stroke-width="1.1"/>
+  <rect x="124" y="268" width="40" height="28" fill="#FFFFFF" stroke="#1C2329" stroke-width="1.1"/>
+  <rect x="172" y="268" width="40" height="28" fill="#FFFFFF" stroke="#1C2329" stroke-width="1.1"/>
+  <rect x="220" y="268" width="36" height="28" fill="#FFFFFF" stroke="#1C2329" stroke-width="1.1"/>
+  <text x="166" y="320" text-anchor="middle" font-size="8" fill="#1C2329">STACK WITH GAPS FOR FLAME</text>
+  <text x="166" y="334" text-anchor="middle" font-size="8" fill="#1C2329">CONES ON A SHELF YOU CAN SEE</text>
+  <path d="M96 360 V340" fill="none" stroke="#D97706" stroke-width="1.3" marker-end="url(#fg85-amber)"/>
+  <path d="M166 360 V340" fill="none" stroke="#D97706" stroke-width="1.3" marker-end="url(#fg85-amber)"/>
+  <path d="M236 360 V340" fill="none" stroke="#D97706" stroke-width="1.3" marker-end="url(#fg85-amber)"/>
+
+  <rect x="56" y="396" width="220" height="16" fill="#FFFFFF" stroke="#1C2329" stroke-width="1.3"/>
+  <text x="166" y="408" text-anchor="middle" font-size="8" fill="#1C2329">BAG WALL / FLUE GAPS</text>
+
+  <rect x="56" y="412" width="220" height="72" fill="#E4ECF3" stroke="#245682" stroke-width="1.4"/>
+  <text x="166" y="444" text-anchor="middle" font-size="9" fill="#245682">FIREBOX</text>
+  <text x="166" y="460" text-anchor="middle" font-size="8" fill="#1C2329">WOOD OR CHARCOAL</text>
+  <rect x="40" y="436" width="16" height="28" fill="#FFFFFF" stroke="#245682" stroke-width="1.2"/>
+  <text x="48" y="476" text-anchor="middle" font-size="7" fill="#245682">AIR</text>
+  <path d="M48 450 H56" fill="none" stroke="#245682" stroke-width="1.3" marker-end="url(#fg85-steel)"/>
+
+  <text x="32" y="508" font-size="8" fill="#1C2329">WATER-SMOKING FIRST: SLOW HEAT</text>
+  <text x="32" y="522" font-size="8" fill="#1C2329">DRIVES OFF REMAINING WATER.</text>
+  <text x="32" y="540" font-size="8" fill="#D97706">THEN CLIMB. WATCH CONES AND COLOR.</text>
+  <text x="32" y="554" font-size="8" fill="#4B5560">DULL RED ~ 1,000°F. ORANGE ~ 1,650°F.</text>
+  <text x="32" y="572" font-size="8" fill="#4B5560">PIT FIRE IS LOWER AND UNEVEN.</text>
+  <text x="32" y="586" font-size="8" fill="#4B5560">A BOTTLE OR BRICK UPDRAFT IS THE</text>
+  <text x="32" y="600" font-size="8" fill="#4B5560">BACKYARD STEP UP FROM A PIT.</text>
+
+  <rect x="296" y="108" width="104" height="376" fill="#FFFFFF" stroke="#1C2329" stroke-width="1.2"/>
+  <text x="308" y="128" font-size="9" fill="#245682">CLAY PREP</text>
+  <text x="308" y="150" font-size="8" fill="#1C2329">RIBBON TEST</text>
+  <text x="308" y="164" font-size="8" fill="#1C2329">COIL TEST</text>
+  <text x="308" y="178" font-size="8" fill="#1C2329">SHRINK BAR</text>
+  <text x="308" y="200" font-size="8" fill="#1C2329">WET-SIEVE</text>
+  <text x="308" y="214" font-size="8" fill="#1C2329">LEVIGATE</text>
+  <text x="308" y="228" font-size="8" fill="#1C2329">WEDGE</text>
+  <text x="308" y="250" font-size="8" fill="#D97706">GROG / TEMPER</text>
+  <text x="308" y="264" font-size="8" fill="#D97706">STOPS CRACKS</text>
+  <text x="308" y="288" font-size="8" fill="#1C2329">COILS / SLABS</text>
+  <text x="308" y="302" font-size="8" fill="#1C2329">SUN-DRIED BRICK</text>
+  <text x="308" y="326" font-size="8" fill="#1C2329">BONE DRY</text>
+  <text x="308" y="340" font-size="8" fill="#1C2329">BEFORE FIRE</text>
+  <text x="308" y="364" font-size="8" fill="#D97706">STEAM EXPLODES</text>
+  <text x="308" y="378" font-size="8" fill="#D97706">A DAMP POT</text>
+  <text x="308" y="402" font-size="8" fill="#4B5560">FG-50 IS THE WALL</text>
+  <text x="308" y="416" font-size="8" fill="#4B5560">FG-73 IS THE OVEN</text>
+  <text x="308" y="448" font-size="8" fill="#1C2329">EYE PROTECTION</text>
+  <text x="308" y="462" font-size="8" fill="#1C2329">AT THE KILN PEEP</text>
+
+  <rect x="428" y="64" width="276" height="560" fill="#FFFFFF" stroke="#1C2329" stroke-width="1.4"/>
+  <rect x="428" y="64" width="276" height="22" fill="#245682"/>
+  <text x="440" y="79" font-size="11" fill="#FFFFFF">LIME CYCLE</text>
+
+  <rect x="456" y="108" width="220" height="56" fill="#E4ECF3" stroke="#245682" stroke-width="1.3"/>
+  <text x="566" y="130" text-anchor="middle" font-size="9" fill="#245682">LIMESTONE / SHELL</text>
+  <text x="566" y="146" text-anchor="middle" font-size="8" fill="#1C2329">CaCO3</text>
+  <path d="M566 164 V188" fill="none" stroke="#D97706" stroke-width="1.5" marker-end="url(#fg85-amber)"/>
+  <text x="576" y="182" font-size="8" fill="#D97706">BURN ~ 1,650°F</text>
+
+  <rect x="456" y="192" width="220" height="56" fill="#FEF3E0" stroke="#D97706" stroke-width="1.3"/>
+  <text x="566" y="214" text-anchor="middle" font-size="9" fill="#D97706">QUICKLIME</text>
+  <text x="566" y="230" text-anchor="middle" font-size="8" fill="#1C2329">CaO · CAUSTIC</text>
+  <path d="M566 248 V272" fill="none" stroke="#D97706" stroke-width="1.5" marker-end="url(#fg85-amber)"/>
+  <text x="576" y="266" font-size="8" fill="#D97706">SLAKE WITH WATER</text>
+
+  <rect x="456" y="276" width="220" height="56" fill="#FFFFFF" stroke="#1C2329" stroke-width="1.3"/>
+  <text x="566" y="298" text-anchor="middle" font-size="9" fill="#1C2329">LIME PUTTY</text>
+  <text x="566" y="314" text-anchor="middle" font-size="8" fill="#1C2329">Ca(OH)2 · STILL CAUSTIC</text>
+  <path d="M566 332 V356" fill="none" stroke="#245682" stroke-width="1.5" marker-end="url(#fg85-steel)"/>
+  <text x="576" y="350" font-size="8" fill="#245682">+ SAND · CO2 FROM AIR</text>
+
+  <rect x="456" y="360" width="220" height="56" fill="#E4ECF3" stroke="#245682" stroke-width="1.3"/>
+  <text x="566" y="382" text-anchor="middle" font-size="9" fill="#245682">LIME MORTAR</text>
+  <text x="566" y="398" text-anchor="middle" font-size="8" fill="#1C2329">SETS BACK TO CaCO3</text>
+
+  <text x="448" y="444" font-size="8" fill="#D97706">QUICKLIME BURNS SKIN AND EYES.</text>
+  <text x="448" y="458" font-size="8" fill="#D97706">GOGGLES, GLOVES, LONG SLEEVES.</text>
+  <text x="448" y="472" font-size="8" fill="#D97706">FLUSH EYES WITH WATER. GET HELP.</text>
+  <text x="448" y="494" font-size="8" fill="#1C2329">SLAKING THROWS HEAT. ADD LIME</text>
+  <text x="448" y="508" font-size="8" fill="#1C2329">TO WATER IN A STURDY TUB,</text>
+  <text x="448" y="522" font-size="8" fill="#1C2329">NEVER WATER INTO A DRY HEAP</text>
+  <text x="448" y="536" font-size="8" fill="#1C2329">THAT CAN ERUPT.</text>
+  <text x="448" y="558" font-size="8" fill="#4B5560">LIME MORTAR BREATHES.</text>
+  <text x="448" y="572" font-size="8" fill="#4B5560">PORTLAND IS A DIFFERENT BINDER.</text>
+  <text x="448" y="594" font-size="8" fill="#4B5560">FG-50: SOFT BRICK WANTS LIME.</text>
+  <text x="448" y="608" font-size="8" fill="#4B5560">KEEP LIME OFF ALUMINUM AND SKIN.</text>
+</svg>

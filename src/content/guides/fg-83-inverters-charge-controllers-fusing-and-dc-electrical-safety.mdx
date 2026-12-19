@@ -1,0 +1,157 @@
+---
+title: "Inverters, Charge Controllers, Fusing & DC Electrical Safety"
+subtitle: Cold Voc That Fits the Controller, a DC Fuse That Can Interrupt, and One Neutral-Ground Bond
+crumb: DC Electrical Safety
+printLabel: "FG-83  ·  DC Electrical Safety"
+guideId: FG-83
+wing: field-guides
+category: power-comms
+summary: Size an MPPT string so cold open-circuit voltage stays under the controller limit, match charge profiles to battery chemistry, choose pure sine for motors and electronics, fuse with Class T, ANL, or MRBF gear that is actually DC-rated, and pull wire for voltage drop on 12, 24, and 48 volts.
+copyrightProvenance: original
+sourceNote: >
+  Original Mental Bunker field guide and schematic. PWM controllers pull a panel down to battery voltage; MPPT controllers convert excess panel voltage into charge current — ordinary solar practice already introduced on FG-21. Cold open-circuit voltage rises as cell temperature falls; a typical crystalline Voc temperature coefficient near −0.3 percent per °C is a planning figure, and the panel card wins. Charge bands for flooded, AGM, and LiFePO4, and the 32°F lithium charge limit, stay consistent with FG-21. Pure sine versus modified sine, inverter idle draw, and surge follow ordinary inverter practice. Neutral-ground bonding at a single point on a separately derived inverter system is ordinary electrical practice; a second bond makes parallel paths. Class T fuses have high interrupt ratings suited to large battery fault current; ANL and MRBF are common DC battery fuses with lower interrupt ratings; the fuse must be DC-rated and sized to the wire. AC breakers rely on current zero-crossings to quench an arc; DC has none, so AC-only breakers can fail on DC. Copper voltage-drop figures use standard resistance for a 3 percent drop, matching the 12-volt table on FG-21 and extending it to 24 and 48 volts. Ampacity still wins. Crimping with the matching die, busbars, and a disconnect order — battery first on connect, PV first on disconnect, unless the controller prints otherwise — are ordinary DC shop practice. Meters stay on FG-42. Generators and backfeed stay on FG-02. This sheet is not a permit, not an NEC reprint, and not a branded inverter manual.
+revision: A
+updatedDate: 2026-12-19
+tools:
+  - Meter
+  - DC fuses
+  - Crimper
+timeEstimate: Plan, then a day
+skill: Intermediate
+people: Household
+specs:
+  - label: Cold Voc
+    value: Must fit MPPT
+  - label: Fuse
+    value: DC-rated, at source
+pdfFilename: fg-83-inverters-charge-controllers-fusing-and-dc-electrical-safety.pdf
+---
+
+import Procedure from '../../components/Procedure.astro';
+import Step from '../../components/Step.astro';
+import Warning from '../../components/Warning.astro';
+import Caution from '../../components/Caution.astro';
+import Tip from '../../components/Tip.astro';
+import QuickRef from '../../components/QuickRef.astro';
+import Checklist from '../../components/Checklist.astro';
+import Schematic from '../../components/Schematic.astro';
+
+<p class="intro">A battery bank is a stored short circuit with ambitions. The controller, the inverter, and the fuse are how those ambitions stay inside the wire. Watt-hours, chemistry, and the first fuse-at-the-post rule live on <a href="/guides/fg-21-diy-solar-and-off-grid-battery-banks">FG-21</a>. Meters and honest polarity live on <a href="/guides/fg-42-multimeters-diagnostics-and-low-voltage-electronics">FG-42</a>. Generators, cords, and the ban on backfeeding a dead grid live on <a href="/guides/fg-02-power-outages-and-backup-power">FG-02</a>. Hydro, wind, and pedal sources live on <a href="/guides/fg-82-micro-hydro-small-wind-and-pedal-power-generators">FG-82</a>. This page is the controller, the inverter, the fuse that can actually interrupt DC, and the copper in between.</p>
+
+<Warning title="DC arcs do not politely go out, and a battery does not care that the breaker said AC.">
+  Open a DC circuit under load and the arc can hang there. Use fuses and breakers marked for DC at the voltage you built. An AC-only breaker can weld shut or burn. Fuse every positive conductor at the source, sized to the wire. One wrench at a time. No jewelry. Disconnect in order. A lithium bank can dump thousands of amps into a fault; the interrupt rating on the fuse is not decoration. If the inverter feeds a house panel, that is electrician work and a transfer switch, not a suicide cord. FG-02 already drew that line.
+</Warning>
+
+<Schematic src="fg-83-fused-dc-ac-distribution.svg" sheetId="FG-83-S1" title="Schematic · Fig. 1 · Fused DC/AC distribution, cold Voc, and 3 percent drop" caption="Fig. 1 — PV through a disconnect into an MPPT whose voltage limit clears cold Voc, then a fuse, then the positive bus. The battery positive leaves through a Class T or MRBF fuse at the post. DC loads and the pure-sine inverter each take a fused feed. Connect the battery before the panels unless the controller says otherwise. AC breakers quench at the zero crossing; DC has none. On 12 volts, 3 percent is only 0.36 volt, so inverter cables stay short and fat." />
+
+## PWM, MPPT, and a cold morning
+
+A **PWM** controller is a switch. It connects the panel to the battery and drags the panel down to battery voltage. Extra panel voltage becomes heat in the panel, not amps in the bank. PWM is honest when the module is a “12-volt” panel whose working voltage sits a little above a 12-volt battery. It is the wrong tool on a series string.
+
+An **MPPT** controller tracks the panel’s maximum-power point and converts extra voltage into extra charge current. Series strings make sense. The number that kills controllers is **cold open-circuit voltage**. Panels make more voltage when they are cold. A crystalline module with a Voc temperature coefficient near **−0.3 percent per °C** will show about 10 percent more Voc at −10°C than at 25°C. A string whose STC Voc is 120 volts can sit near 132 volts on a bitter morning. If the controller’s maximum PV voltage is 150 volts, you still have a margin. If it is 125 volts, you do not. Add the string Voc at the coldest morning you actually get, using the panel card, and stay under the controller limit with room.
+
+Connect the **battery to the controller first**, then the panels, unless the controller’s own sheet prints the other order. Disconnect panels first. A controller that sees PV with no battery is a controller having a bad day.
+
+## Charge profiles, not a hopeful default
+
+FG-21 already printed the room-temperature bands. Repeat them here because the controller screen is where they get ignored.
+
+- **Flooded:** absorb about 14.4–14.8 V on 12 volts, float about 13.2–13.6 V, equalize only if the maker asks, and vent hydrogen.
+- **AGM:** similar absorb, float about 13.5–13.8 V, no flooded equalize.
+- **LiFePO4:** absorb about 14.2–14.6 V, often no float, no equalize, and **no charge at or below 32°F**.
+
+Double those voltages for 24 volts, quadruple for 48. The battery card wins. A lithium profile on a flooded bank undercharges. A flooded equalize on lithium is damage with a menu. Temperature compensation belongs on lead-acid if the maker asks; lithium wants a cold cutoff, not a warmer absorb.
+
+## Pure sine, surge, idle, and the bond
+
+**Pure sine** is the household inverter for motors, chargers, radios, and anything with a power supply that expected the grid. **Modified sine** is a stepped approximation. Heaters and some universal motors may tolerate it. Compressors, many pumps, CPAP machines, and audio gear often buzz, run hot, or refuse. Buy pure sine unless the load is a known brute.
+
+Size **continuous watts** above the running load and **surge** above the biggest motor start. Do not start two motors together. A large inverter **idling** all night can eat more than the lamp you saved. Turn it off, or use a search mode if the inverter has one and the load can wake it.
+
+**Ground-neutral bonding** is where tidy systems get noisy. An inverter is often a separately derived source. Neutral and equipment ground meet at **one** point. Many inverters bond them internally. If you also bond neutral to ground in a downstream panel, or if a generator with a bonded neutral feeds the same system, current rides the ground wire, GFCIs misbehave, and a fault has two paths. Read the inverter sheet. One bond. Equipment grounds still land on the case and the ground bus. The fuse is still on the DC positive.
+
+## Fuses that can interrupt, and breakers that belong on DC
+
+The fuse protects the **wire**. Size it to the conductor, not to a hopeful load. Put it on the positive, as close to the battery post as the hardware allows.
+
+- **ANL** fuses are common, compact enough, and fine on many 12-volt banks whose fault current they can interrupt.
+- **MRBF** (marine-rated battery) fuses mount at the terminal, keep the unprotected stub short, and are a tidy battery fuse.
+- **Class T** fuses have a high interrupt rating. Lithium banks and large paralleled lead-acid banks can dump fault current that an ANL cannot safely open. If the battery can deliver more amps than the fuse can interrupt, the fuse is a decoration that explodes.
+
+**DC-rated breakers** use longer gaps, magnetic blowouts, or other tricks to stretch and cool a DC arc. An **AC-rated** breaker relies on the current passing through zero, 100 or 120 times a second. DC never crosses zero. The arc hangs, the contacts burn, and the breaker can fail closed. Read the DC voltage and interrupt rating on the device. Automotive blade fuses are for the car they were drawn for, not for a 48-volt inverter feed.
+
+Busbars beat a daisy chain of lugs. Parallel battery cables want equal length. Crimp with the **die that matches the lug and the cable**, then tug. A solder-only lug on a vibrating inverter cable is a future heater. Heat-shrink the barrel. Label both ends.
+
+## Copper for 12, 24, and 48 volts
+
+Two limits apply: **ampacity** so the wire does not cook, and **voltage drop** so the load still sees voltage. On DC, drop is round trip. Three percent of 12 volts is **0.36 V**. Three percent of 24 volts is **0.72 V**. Three percent of 48 volts is **1.44 V**. Higher voltage is why the same watts need less copper.
+
+<QuickRef title="Copper for about a 3 percent drop, one-way length">
+
+<div class="table-scroll">
+<table class="data">
+  <caption>Planning sizes from standard copper resistance. Ampacity can force a thicker wire. A short run is not permission to fuse 14 AWG at 80 amps. FG-21 printed the 12-volt core of this table.</caption>
+  <thead>
+    <tr><th>Bank</th><th>Load and run</th><th>About</th></tr>
+  </thead>
+  <tbody>
+    <tr><td>12 V</td><td>20 A, 10 ft / 40 A, 10 ft</td><td>8 AWG / 6 AWG</td></tr>
+    <tr><td>12 V</td><td>80 A, 10 ft</td><td>2 AWG</td></tr>
+    <tr><td>24 V</td><td>20 A, 10 ft / 40 A, 10 ft</td><td>12 AWG / 8 AWG</td></tr>
+    <tr><td>24 V</td><td>80 A, 10 ft</td><td>6 AWG</td></tr>
+    <tr><td>48 V</td><td>40 A, 20 ft / 80 A, 20 ft</td><td>8 AWG / 6 AWG</td></tr>
+  </tbody>
+</table>
+</div>
+
+</QuickRef>
+
+A 1,000-watt inverter on 12 volts is already about 100 amps before inefficiency and surge. That cable is short, fat, and fused at the post. The same inverter on 48 volts is about 25 amps and a different afternoon.
+
+<Procedure id="PROC 01" title="Bring a DC board up in order">
+  <Step title="Fuse the battery positive first.">Class T, MRBF, or ANL as the fault current and the card require. Short stub.</Step>
+  <Step title="Land negatives on a bus. Meter polarity.">Plus to plus. Label both ends.</Step>
+  <Step title="Connect the battery to the controller, then the panels.">Unless the controller prints the other order.</Step>
+  <Step title="Set chemistry, voltage, and cold-charge limits.">Equalize off for AGM and LiFePO4.</Step>
+  <Step title="Prove a DC lamp, then the inverter with one known load.">Learn surge on purpose. Confirm one N-G bond.</Step>
+</Procedure>
+
+<Procedure id="PROC 02" title="Take it down without an arc show">
+  <Step title="Turn off AC loads, then the inverter.">Idle draw stops. Surge cannot start.</Step>
+  <Step title="Open the PV disconnect.">The controller sees battery only.</Step>
+  <Step title="Open the battery disconnect or pull the battery fuse last among sources.">The bank is isolated.</Step>
+  <Step title="Wait, then meter before touching lugs.">Capacitors in an inverter hold a charge.</Step>
+</Procedure>
+
+<Caution title="An AC breaker in a DC combiner is a fire with a handle.">
+  If the device does not print a DC voltage and a DC interrupt rating, it does not belong on the battery side. Buy the boring DC part.
+</Caution>
+
+<Tip title="Write cold Voc, fuse type, and the N-G bond location on the cabinet door.">
+  The next person, including future-you, will otherwise “improve” the bond or add a panel in series on a cold morning.
+</Tip>
+
+<Checklist title="DC board kit">
+
+- Meter, insulated tools, and a written one-line of the system
+- MPPT or PWM matched to the array, with cold Voc calculated
+- Charge profile set to chemistry and bank voltage
+- DC-rated Class T, MRBF, or ANL fuses at each source, sized to the wire
+- DC-rated disconnects and breakers, not AC-only hardware
+- Copper from the drop table, crimped with the matching die, on busbars
+- Pure-sine inverter if motors, chargers, or electronics are on the list
+- One neutral-ground bond, equipment grounds landed, FG-02 transfer rules if a generator is in the plan
+
+</Checklist>
+
+## Ways a tidy board becomes a melted lug
+
+- Series panels whose cold Voc exceeds the controller.
+- PWM on a high-voltage string.
+- An ANL fuse on a lithium bank that can outrun its interrupt rating.
+- An AC breaker on the inverter feed.
+- 12-volt inverter current stuffed through lamp cord.
+- Neutral bonded at the inverter and again at a subpanel.
+- Connecting panels before the battery because the sun was already up.
+
+Fit cold Voc. Match the profile. Fuse at the source with DC gear that can interrupt. Pull copper for drop and for ampacity. Bond neutral to ground once. FG-21 is the bank. FG-42 is the meter. FG-02 is the generator. This page is the board that keeps those watts from becoming heat in the wrong place.

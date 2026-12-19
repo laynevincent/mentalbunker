@@ -1,0 +1,122 @@
+<svg viewBox="0 0 720 640" xmlns="http://www.w3.org/2000/svg" font-family="IBM Plex Mono, monospace">
+  <title>Micro-hydro intake, penstock, Pelton nozzle, and dump-load layout, with a small-power budget comparison</title>
+  <defs>
+    <marker id="fg82-arrow" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse">
+      <path d="M0 0 L10 5 L0 10 z" fill="#1C2329"/>
+    </marker>
+    <marker id="fg82-steel" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse">
+      <path d="M0 0 L10 5 L0 10 z" fill="#245682"/>
+    </marker>
+    <marker id="fg82-amber" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse">
+      <path d="M0 0 L10 5 L0 10 z" fill="#D97706"/>
+    </marker>
+    <pattern id="fg82-water" width="8" height="8" patternUnits="userSpaceOnUse">
+      <path d="M0 4 Q2 2 4 4 T8 4" fill="none" stroke="#245682" stroke-width="0.8"/>
+    </pattern>
+  </defs>
+
+  <rect x="548" y="12" width="156" height="46" fill="#FFFFFF" stroke="#1C2329" stroke-width="1.5"/>
+  <path d="M548 34 H704 M636 34 V58" fill="none" stroke="#1C2329" stroke-width="1"/>
+  <text x="558" y="28" font-size="11" fill="#1C2329">MB · HYDRO</text>
+  <text x="558" y="50" font-size="10" fill="#4B5560">SCALE NTS</text>
+  <text x="646" y="50" font-size="10" fill="#4B5560">REV A</text>
+  <text x="16" y="28" font-size="12" fill="#245682">FIG. 1 · PENSTOCK, PELTON NOZZLE, AND DUMP LOAD</text>
+
+  <rect x="16" y="64" width="688" height="332" fill="#FFFFFF" stroke="#1C2329" stroke-width="1.4"/>
+  <rect x="16" y="64" width="688" height="22" fill="#245682"/>
+  <text x="28" y="79" font-size="11" fill="#FFFFFF">INTAKE · SETTLING · PENSTOCK · NOZZLE · PELTON · TAILRACE · DUMP LOAD WHEN THE BANK IS FULL</text>
+
+  <rect x="32" y="108" width="92" height="52" fill="url(#fg82-water)" stroke="#245682" stroke-width="1.3"/>
+  <text x="78" y="130" text-anchor="middle" font-size="8" fill="#245682">STREAM</text>
+  <text x="78" y="144" text-anchor="middle" font-size="8" fill="#245682">INTAKE</text>
+  <rect x="32" y="160" width="92" height="16" fill="#FEF3E0" stroke="#D97706" stroke-width="1.1"/>
+  <text x="78" y="172" text-anchor="middle" font-size="7" fill="#D97706">SCREEN</text>
+
+  <path d="M124 134 H156" fill="none" stroke="#245682" stroke-width="1.6" marker-end="url(#fg82-steel)"/>
+  <rect x="156" y="108" width="88" height="68" fill="#E4ECF3" stroke="#245682" stroke-width="1.3"/>
+  <text x="200" y="136" text-anchor="middle" font-size="8" fill="#245682">SETTLING</text>
+  <text x="200" y="150" text-anchor="middle" font-size="8" fill="#245682">BASIN</text>
+  <text x="200" y="166" text-anchor="middle" font-size="7" fill="#4B5560">SILT DROPS</text>
+
+  <path d="M244 142 H276" fill="none" stroke="#245682" stroke-width="1.6" marker-end="url(#fg82-steel)"/>
+  <path d="M276 142 L430 214" fill="none" stroke="#245682" stroke-width="3"/>
+  <text x="318" y="164" font-size="8" fill="#245682">PENSTOCK</text>
+  <text x="318" y="176" font-size="7" fill="#4B5560">FAT PIPE, LOW FRICTION</text>
+  <path d="M276 128 V156" fill="none" stroke="#1C2329" stroke-width="1"/>
+  <text x="248" y="108" font-size="7" fill="#1C2329">GROSS HEAD</text>
+  <path d="M430 128 V214" fill="none" stroke="#D97706" stroke-width="1.2"/>
+  <path d="M426 128 H434 M426 214 H434" fill="none" stroke="#D97706" stroke-width="1.2"/>
+  <text x="438" y="168" font-size="7" fill="#D97706">NET HEAD</text>
+  <text x="438" y="180" font-size="7" fill="#D97706">AFTER LOSS</text>
+
+  <rect x="430" y="200" width="36" height="28" fill="#FEF3E0" stroke="#D97706" stroke-width="1.3"/>
+  <text x="448" y="218" text-anchor="middle" font-size="7" fill="#D97706">NOZZLE</text>
+  <circle cx="500" cy="214" r="28" fill="#FFFFFF" stroke="#1C2329" stroke-width="1.5"/>
+  <circle cx="500" cy="214" r="8" fill="#E4ECF3" stroke="#245682"/>
+  <path d="M500 186 V194 M500 234 V242 M472 214 H480 M520 214 H528" fill="none" stroke="#1C2329" stroke-width="1.2"/>
+  <text x="500" y="256" text-anchor="middle" font-size="8" fill="#1C2329">PELTON</text>
+  <path d="M466 214 H472" fill="none" stroke="#D97706" stroke-width="1.6" marker-end="url(#fg82-amber)"/>
+
+  <rect x="548" y="196" width="72" height="36" fill="#FFFFFF" stroke="#1C2329" stroke-width="1.3"/>
+  <text x="584" y="212" text-anchor="middle" font-size="8" fill="#1C2329">PM</text>
+  <text x="584" y="224" text-anchor="middle" font-size="8" fill="#1C2329">GEN</text>
+  <path d="M528 214 H548" fill="none" stroke="#1C2329" stroke-width="1.6"/>
+
+  <path d="M500 242 V278 H560" fill="none" stroke="#245682" stroke-width="1.6" marker-end="url(#fg82-steel)"/>
+  <text x="508" y="274" font-size="7" fill="#245682">TAILRACE</text>
+
+  <rect x="548" y="248" width="72" height="28" fill="#E4ECF3" stroke="#245682" stroke-width="1.2"/>
+  <text x="584" y="266" text-anchor="middle" font-size="8" fill="#245682">RECTIFIER</text>
+  <path d="M584 232 V248" fill="none" stroke="#1C2329" stroke-width="1.4"/>
+
+  <rect x="636" y="196" width="52" height="36" fill="#FFFFFF" stroke="#1C2329" stroke-width="1.3"/>
+  <text x="662" y="212" text-anchor="middle" font-size="8" fill="#1C2329">BATT</text>
+  <text x="662" y="224" text-anchor="middle" font-size="7" fill="#4B5560">BANK</text>
+  <path d="M620 214 H636" fill="none" stroke="#1C2329" stroke-width="1.6" marker-end="url(#fg82-arrow)"/>
+
+  <rect x="636" y="248" width="52" height="36" fill="#FEF3E0" stroke="#D97706" stroke-width="1.3"/>
+  <text x="662" y="264" text-anchor="middle" font-size="8" fill="#D97706">DUMP</text>
+  <text x="662" y="276" text-anchor="middle" font-size="7" fill="#D97706">LOAD</text>
+  <path d="M620 262 H636" fill="none" stroke="#D97706" stroke-width="1.6" marker-end="url(#fg82-amber)"/>
+
+  <text x="32" y="300" font-size="8" fill="#1C2329">GROSS HEAD IS THE DROP FROM WATER SURFACE AT THE INTAKE TO THE NOZZLE.</text>
+  <text x="32" y="314" font-size="8" fill="#1C2329">NET HEAD IS WHAT REMAINS AFTER PIPE FRICTION. THE TURBINE ONLY SEES NET HEAD.</text>
+  <text x="32" y="328" font-size="8" fill="#D97706">A HYDRO RUNNER WANTS A LOAD. WHEN THE BANK IS FULL, DIVERT TO A DUMP LOAD.</text>
+  <text x="32" y="342" font-size="8" fill="#4B5560">SCREEN THE INTAKE. SETTLE THE SILT. KEEP THE PENSTOCK FULL. RETURN WATER TO THE STREAM.</text>
+  <text x="32" y="356" font-size="8" fill="#4B5560">WATTS ≈ GPM × NET HEAD FT × 0.188 × EFFICIENCY. AT 50%, ABOUT GPM × HEAD / 10.</text>
+  <text x="32" y="380" font-size="8" fill="#1C2329">PELTON: HIGH HEAD, LOW FLOW. TURGO: MORE FLOW ON A SMALL RUNNER. CROSSFLOW: MEDIUM HEAD, WIDE FLOW RANGE.</text>
+
+  <rect x="16" y="408" width="688" height="216" fill="#FFFFFF" stroke="#1C2329" stroke-width="1.4"/>
+  <rect x="16" y="408" width="688" height="22" fill="#245682"/>
+  <text x="28" y="423" font-size="11" fill="#FFFFFF">POWER BUDGET · HYDRO IS STEADY · WIND IS CUBED · A PERSON IS ABOUT 100 WATTS</text>
+
+  <rect x="36" y="448" width="200" height="156" fill="#FFFFFF" stroke="#1C2329" stroke-width="1.2"/>
+  <text x="48" y="468" font-size="10" fill="#245682">MICRO-HYDRO</text>
+  <text x="48" y="490" font-size="8" fill="#1C2329">50 GPM × 40 FT NET</text>
+  <text x="48" y="504" font-size="8" fill="#1C2329">THEORETICAL ~ 377 W</text>
+  <text x="48" y="518" font-size="8" fill="#1C2329">AT 50% ~ 188 W</text>
+  <text x="48" y="540" font-size="8" fill="#D97706">RUNS DAY AND NIGHT</text>
+  <text x="48" y="554" font-size="8" fill="#D97706">IF THE CREEK DOES</text>
+  <text x="48" y="576" font-size="8" fill="#4B5560">MEASURE FLOW AND HEAD.</text>
+  <text x="48" y="590" font-size="8" fill="#4B5560">DO NOT GUESS AUGUST.</text>
+
+  <rect x="260" y="448" width="200" height="156" fill="#FFFFFF" stroke="#1C2329" stroke-width="1.2"/>
+  <text x="272" y="468" font-size="10" fill="#245682">SMALL WIND</text>
+  <text x="272" y="490" font-size="8" fill="#1C2329">1.2 m ROTOR, Cp 0.30</text>
+  <text x="272" y="504" font-size="8" fill="#1C2329">5 m/s ~ 26 W</text>
+  <text x="272" y="518" font-size="8" fill="#1C2329">8 m/s ~ 106 W</text>
+  <text x="272" y="540" font-size="8" fill="#D97706">POWER FOLLOWS v³</text>
+  <text x="272" y="554" font-size="8" fill="#D97706">HEIGHT BEATS A ROOF</text>
+  <text x="272" y="576" font-size="8" fill="#4B5560">30 FT ABOVE OBSTACLES</text>
+  <text x="272" y="590" font-size="8" fill="#4B5560">WITHIN 500 FT.</text>
+
+  <rect x="484" y="448" width="200" height="156" fill="#FEF3E0" stroke="#D97706" stroke-width="1.3"/>
+  <text x="496" y="468" font-size="10" fill="#D97706">PEDAL POWER</text>
+  <text x="496" y="490" font-size="8" fill="#1C2329">FIT ADULT, STEADY</text>
+  <text x="496" y="504" font-size="8" fill="#1C2329">75–120 W CONTINUOUS</text>
+  <text x="496" y="518" font-size="8" fill="#1C2329">ONE HOUR ~ 75–120 Wh</text>
+  <text x="496" y="540" font-size="8" fill="#D97706">A LAMP AND A RADIO</text>
+  <text x="496" y="554" font-size="8" fill="#D97706">NOT A SPACE HEATER</text>
+  <text x="496" y="576" font-size="8" fill="#4B5560">BLOCKING DIODE ON</text>
+  <text x="496" y="590" font-size="8" fill="#4B5560">THE CHARGE LEAD.</text>
+</svg>

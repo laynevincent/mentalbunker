@@ -1,0 +1,113 @@
+<svg viewBox="0 0 720 640" xmlns="http://www.w3.org/2000/svg" font-family="IBM Plex Mono, monospace">
+  <title>Horizontal sundial gnomon geometry and Polaris latitude sighting</title>
+  <defs>
+    <marker id="fg86-arrow" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse">
+      <path d="M0 0 L10 5 L0 10 z" fill="#1C2329"/>
+    </marker>
+    <marker id="fg86-steel" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse">
+      <path d="M0 0 L10 5 L0 10 z" fill="#245682"/>
+    </marker>
+    <marker id="fg86-amber" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse">
+      <path d="M0 0 L10 5 L0 10 z" fill="#D97706"/>
+    </marker>
+  </defs>
+
+  <rect x="548" y="12" width="156" height="46" fill="#FFFFFF" stroke="#1C2329" stroke-width="1.5"/>
+  <path d="M548 34 H704 M636 34 V58" fill="none" stroke="#1C2329" stroke-width="1"/>
+  <text x="558" y="28" font-size="11" fill="#1C2329">MB · TIME</text>
+  <text x="558" y="50" font-size="10" fill="#4B5560">SCALE NTS</text>
+  <text x="646" y="50" font-size="10" fill="#4B5560">REV A</text>
+  <text x="16" y="28" font-size="12" fill="#245682">FIG. 1 · HORIZONTAL SUNDIAL AND POLARIS LATITUDE</text>
+
+  <rect x="16" y="64" width="400" height="332" fill="#FFFFFF" stroke="#1C2329" stroke-width="1.4"/>
+  <rect x="16" y="64" width="400" height="22" fill="#245682"/>
+  <text x="28" y="79" font-size="11" fill="#FFFFFF">HORIZONTAL DIAL · GNOMON ANGLE = LATITUDE · NOON LINE TRUE NORTH</text>
+
+  <ellipse cx="200" cy="250" rx="140" ry="70" fill="#E4ECF3" stroke="#245682" stroke-width="1.4"/>
+  <path d="M200 250 V180" fill="none" stroke="#1C2329" stroke-width="1.2"/>
+  <text x="208" y="176" font-size="8" fill="#1C2329">12</text>
+  <path d="M200 250 L248 214" fill="none" stroke="#4B5560" stroke-width="1"/>
+  <text x="252" y="210" font-size="8" fill="#4B5560">1</text>
+  <path d="M200 250 L286 236" fill="none" stroke="#4B5560" stroke-width="1"/>
+  <text x="290" y="236" font-size="8" fill="#4B5560">3</text>
+  <path d="M200 250 L248 286" fill="none" stroke="#4B5560" stroke-width="1"/>
+  <text x="252" y="298" font-size="8" fill="#4B5560">5</text>
+  <path d="M200 250 L152 214" fill="none" stroke="#4B5560" stroke-width="1"/>
+  <text x="132" y="210" font-size="8" fill="#4B5560">11</text>
+  <path d="M200 250 L114 236" fill="none" stroke="#4B5560" stroke-width="1"/>
+  <text x="92" y="236" font-size="8" fill="#4B5560">9</text>
+  <path d="M200 250 L152 286" fill="none" stroke="#4B5560" stroke-width="1"/>
+  <text x="132" y="298" font-size="8" fill="#4B5560">7</text>
+  <path d="M200 250 L268 250" fill="none" stroke="#D97706" stroke-width="1.3"/>
+  <text x="272" y="254" font-size="8" fill="#D97706">6</text>
+  <path d="M200 250 L132 250" fill="none" stroke="#D97706" stroke-width="1.3"/>
+  <text x="112" y="254" font-size="8" fill="#D97706">6</text>
+
+  <path d="M200 250 L200 168 L248 250 Z" fill="#FEF3E0" stroke="#D97706" stroke-width="1.4"/>
+  <path d="M200 250 L248 250" fill="none" stroke="#D97706" stroke-width="1.2"/>
+  <text x="214" y="214" font-size="8" fill="#D97706">LAT</text>
+  <text x="200" y="336" text-anchor="middle" font-size="8" fill="#1C2329">STYLE POINTS TO THE CELESTIAL POLE</text>
+  <text x="36" y="360" font-size="8" fill="#1C2329">tan H = sin(lat) × tan(15° × hours from noon)</text>
+  <text x="36" y="376" font-size="8" fill="#4B5560">AT 40° LAT, 3 H FROM NOON THE LINE IS ABOUT 32.7°.</text>
+  <text x="36" y="390" font-size="8" fill="#D97706">SET THE NOON LINE ON TRUE NORTH, NOT MAGNETIC.</text>
+
+  <rect x="428" y="64" width="276" height="332" fill="#FFFFFF" stroke="#1C2329" stroke-width="1.4"/>
+  <rect x="428" y="64" width="276" height="22" fill="#245682"/>
+  <text x="440" y="79" font-size="11" fill="#FFFFFF">POLARIS ALTITUDE ≈ LATITUDE</text>
+
+  <path d="M456 340 H680" fill="none" stroke="#4B5560" stroke-width="1.2"/>
+  <text x="456" y="356" font-size="8" fill="#4B5560">HORIZON</text>
+  <circle cx="500" cy="340" r="4" fill="#1C2329"/>
+  <text x="500" y="332" text-anchor="middle" font-size="8" fill="#1C2329">YOU</text>
+  <path d="M500 340 L640 160" fill="none" stroke="#245682" stroke-width="1.5" marker-end="url(#fg86-steel)"/>
+  <circle cx="640" cy="160" r="5" fill="#FEF3E0" stroke="#D97706" stroke-width="1.3"/>
+  <text x="648" y="156" font-size="8" fill="#D97706">POLARIS</text>
+  <path d="M560 340 A60 60 0 0 0 548 292" fill="none" stroke="#D97706" stroke-width="1.3"/>
+  <text x="568" y="312" font-size="8" fill="#D97706">ALT ≈ LAT</text>
+  <text x="448" y="120" font-size="8" fill="#1C2329">DIPPER POINTERS → POLARIS</text>
+  <text x="448" y="136" font-size="8" fill="#1C2329">CASSIOPEIA ON THE OTHER SIDE</text>
+  <text x="448" y="160" font-size="8" fill="#1C2329">A CLINOMETER, A PROTRACTOR</text>
+  <text x="448" y="174" font-size="8" fill="#1C2329">AND A PLUMB LINE READ ALTITUDE.</text>
+  <text x="448" y="198" font-size="8" fill="#D97706">TRUE NORTH IS UNDER POLARIS.</text>
+  <text x="448" y="212" font-size="8" fill="#D97706">MAGNETIC NORTH IS THE COMPASS.</text>
+  <text x="448" y="236" font-size="8" fill="#4B5560">FG-44 ALREADY FINDS POLARIS</text>
+  <text x="448" y="250" font-size="8" fill="#4B5560">AND APPLIES DECLINATION.</text>
+  <text x="448" y="274" font-size="8" fill="#1C2329">EQUINOX NOON SUN ALTITUDE</text>
+  <text x="448" y="288" font-size="8" fill="#1C2329">≈ 90° − LATITUDE.</text>
+  <text x="448" y="312" font-size="8" fill="#1C2329">SOLSTICE NOON ± 23.4°.</text>
+  <text x="448" y="372" font-size="8" fill="#4B5560">SOUTHERN SKY: NO POLARIS.</text>
+
+  <rect x="16" y="408" width="688" height="216" fill="#FFFFFF" stroke="#1C2329" stroke-width="1.4"/>
+  <rect x="16" y="408" width="688" height="22" fill="#245682"/>
+  <text x="28" y="423" font-size="11" fill="#FFFFFF">SOLAR NOON · EQUATION OF TIME · MOON · A CALENDAR THAT STILL WORKS WHEN CLOCKS STOP</text>
+
+  <rect x="36" y="448" width="200" height="156" fill="#FFFFFF" stroke="#1C2329" stroke-width="1.2"/>
+  <text x="48" y="468" font-size="10" fill="#245682">TRUE NORTH</text>
+  <text x="48" y="490" font-size="8" fill="#1C2329">SHADOW STICK AT NOON</text>
+  <text x="48" y="504" font-size="8" fill="#1C2329">OR BISECT EQUAL SHADOWS</text>
+  <text x="48" y="526" font-size="8" fill="#D97706">SHORTEST SHADOW = NOON</text>
+  <text x="48" y="548" font-size="8" fill="#1C2329">EQUATION OF TIME</text>
+  <text x="48" y="562" font-size="8" fill="#1C2329">SUNDIAL VS CLOCK</text>
+  <text x="48" y="576" font-size="8" fill="#1C2329">UP TO ABOUT ±16 MIN</text>
+  <text x="48" y="592" font-size="8" fill="#4B5560">LONGITUDE AND ZONE TOO</text>
+
+  <rect x="260" y="448" width="200" height="156" fill="#FFFFFF" stroke="#1C2329" stroke-width="1.2"/>
+  <text x="272" y="468" font-size="10" fill="#245682">MOON AND TIDE</text>
+  <text x="272" y="490" font-size="8" fill="#1C2329">NEW · QUARTER · FULL</text>
+  <text x="272" y="504" font-size="8" fill="#1C2329">LUNAR DAY ~ 24 H 50 MIN</text>
+  <text x="272" y="526" font-size="8" fill="#D97706">SPRING TIDES: NEW / FULL</text>
+  <text x="272" y="540" font-size="8" fill="#D97706">NEAP TIDES: QUARTERS</text>
+  <text x="272" y="562" font-size="8" fill="#1C2329">LOCAL TIDE TABLES WIN</text>
+  <text x="272" y="584" font-size="8" fill="#4B5560">PLANTING MARKERS:</text>
+  <text x="272" y="598" font-size="8" fill="#4B5560">SOLSTICE AND EQUINOX</text>
+
+  <rect x="484" y="448" width="200" height="156" fill="#FEF3E0" stroke="#D97706" stroke-width="1.3"/>
+  <text x="496" y="468" font-size="10" fill="#D97706">LEAP YEAR</text>
+  <text x="496" y="490" font-size="8" fill="#1C2329">DIVISIBLE BY 4</text>
+  <text x="496" y="504" font-size="8" fill="#1C2329">EXCEPT CENTURIES</text>
+  <text x="496" y="518" font-size="8" fill="#1C2329">UNLESS DIVISIBLE BY 400</text>
+  <text x="496" y="540" font-size="8" fill="#D97706">2000 YES · 1900 NO</text>
+  <text x="496" y="554" font-size="8" fill="#D97706">2100 NO</text>
+  <text x="496" y="576" font-size="8" fill="#1C2329">WRITE THE DATE DAILY</text>
+  <text x="496" y="592" font-size="8" fill="#4B5560">STARS SHIFT ~ 4 MIN / DAY</text>
+</svg>

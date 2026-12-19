@@ -1,0 +1,133 @@
+<svg viewBox="0 0 720 640" xmlns="http://www.w3.org/2000/svg" font-family="IBM Plex Mono, monospace">
+  <title>Fused off-grid DC and AC distribution: PV, MPPT, battery fuse, busbars, inverter, and a single neutral-ground bond</title>
+  <defs>
+    <marker id="fg83-arrow" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse">
+      <path d="M0 0 L10 5 L0 10 z" fill="#1C2329"/>
+    </marker>
+    <marker id="fg83-steel" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse">
+      <path d="M0 0 L10 5 L0 10 z" fill="#245682"/>
+    </marker>
+    <marker id="fg83-amber" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse">
+      <path d="M0 0 L10 5 L0 10 z" fill="#D97706"/>
+    </marker>
+  </defs>
+
+  <rect x="548" y="12" width="156" height="46" fill="#FFFFFF" stroke="#1C2329" stroke-width="1.5"/>
+  <path d="M548 34 H704 M636 34 V58" fill="none" stroke="#1C2329" stroke-width="1"/>
+  <text x="558" y="28" font-size="11" fill="#1C2329">MB · DC</text>
+  <text x="558" y="50" font-size="10" fill="#4B5560">SCALE NTS</text>
+  <text x="646" y="50" font-size="10" fill="#4B5560">REV A</text>
+  <text x="16" y="28" font-size="12" fill="#245682">FIG. 1 · FUSED OFF-GRID DC / AC DISTRIBUTION</text>
+
+  <rect x="16" y="64" width="688" height="360" fill="#FFFFFF" stroke="#1C2329" stroke-width="1.4"/>
+  <rect x="16" y="64" width="688" height="22" fill="#245682"/>
+  <text x="28" y="79" font-size="11" fill="#FFFFFF">PV DISCONNECT · MPPT · FUSE AT THE BATTERY · BUSBARS · PURE SINE · ONE N-G BOND</text>
+
+  <rect x="32" y="108" width="68" height="44" fill="#FFFFFF" stroke="#1C2329" stroke-width="1.4"/>
+  <text x="66" y="126" text-anchor="middle" font-size="10" fill="#1C2329">PV</text>
+  <text x="66" y="140" text-anchor="middle" font-size="8" fill="#4B5560">STRING</text>
+  <path d="M100 130 H124" fill="none" stroke="#1C2329" stroke-width="1.6" marker-end="url(#fg83-arrow)"/>
+
+  <rect x="124" y="112" width="72" height="36" fill="#FFFFFF" stroke="#245682" stroke-width="1.4"/>
+  <text x="160" y="134" text-anchor="middle" font-size="8" fill="#245682">PV DISC.</text>
+  <path d="M196 130 H220" fill="none" stroke="#1C2329" stroke-width="1.6" marker-end="url(#fg83-arrow)"/>
+
+  <rect x="220" y="104" width="88" height="52" fill="#E4ECF3" stroke="#245682" stroke-width="1.5"/>
+  <text x="264" y="126" text-anchor="middle" font-size="11" fill="#245682">MPPT</text>
+  <text x="264" y="142" text-anchor="middle" font-size="8" fill="#1C2329">COLD Voc FIT</text>
+
+  <path d="M308 118 H332" fill="none" stroke="#1C2329" stroke-width="1.8"/>
+  <rect x="332" y="110" width="22" height="16" fill="#FEF3E0" stroke="#D97706" stroke-width="1.3"/>
+  <text x="343" y="122" text-anchor="middle" font-size="9" fill="#D97706">F</text>
+  <path d="M354 118 H384" fill="none" stroke="#1C2329" stroke-width="1.8"/>
+  <path d="M308 142 H384" fill="none" stroke="#245682" stroke-width="1.8"/>
+
+  <rect x="384" y="104" width="108" height="20" fill="#FEF3E0" stroke="#D97706" stroke-width="1.3"/>
+  <text x="438" y="118" text-anchor="middle" font-size="8" fill="#D97706">POSITIVE BUS</text>
+  <rect x="384" y="132" width="108" height="20" fill="#E4ECF3" stroke="#245682" stroke-width="1.3"/>
+  <text x="438" y="146" text-anchor="middle" font-size="8" fill="#245682">NEGATIVE BUS</text>
+
+  <path d="M492 114 H516" fill="none" stroke="#1C2329" stroke-width="1.8"/>
+  <rect x="516" y="106" width="24" height="16" fill="#FEF3E0" stroke="#D97706" stroke-width="1.3"/>
+  <text x="528" y="118" text-anchor="middle" font-size="9" fill="#D97706">F</text>
+  <path d="M540 114 H564" fill="none" stroke="#1C2329" stroke-width="1.8"/>
+  <rect x="564" y="100" width="120" height="52" fill="#FFFFFF" stroke="#1C2329" stroke-width="1.5"/>
+  <text x="624" y="122" text-anchor="middle" font-size="10" fill="#1C2329">BATTERY</text>
+  <text x="624" y="138" text-anchor="middle" font-size="8" fill="#4B5560">CLASS T / MRBF</text>
+  <path d="M624 152 V168 H492" fill="none" stroke="#245682" stroke-width="1.6"/>
+  <path d="M492 152 V168" fill="none" stroke="#245682" stroke-width="1.6"/>
+
+  <path d="M438 152 V184" fill="none" stroke="#1C2329" stroke-width="1.6"/>
+  <rect x="416" y="184" width="44" height="16" fill="#FEF3E0" stroke="#D97706" stroke-width="1.2"/>
+  <text x="438" y="196" text-anchor="middle" font-size="8" fill="#D97706">FUSE</text>
+  <path d="M438 200 V216" fill="none" stroke="#1C2329" stroke-width="1.6"/>
+  <rect x="392" y="216" width="92" height="40" fill="#FFFFFF" stroke="#1C2329" stroke-width="1.4"/>
+  <text x="438" y="234" text-anchor="middle" font-size="9" fill="#1C2329">DC LOADS</text>
+  <text x="438" y="248" text-anchor="middle" font-size="8" fill="#4B5560">EACH FUSED</text>
+
+  <path d="M492 114 H500 V196 H516" fill="none" stroke="#1C2329" stroke-width="1.6"/>
+  <rect x="516" y="188" width="24" height="16" fill="#FEF3E0" stroke="#D97706" stroke-width="1.2"/>
+  <text x="528" y="200" text-anchor="middle" font-size="8" fill="#D97706">F</text>
+  <path d="M540 196 H564" fill="none" stroke="#1C2329" stroke-width="1.6"/>
+  <rect x="564" y="172" width="120" height="52" fill="#E4ECF3" stroke="#245682" stroke-width="1.5"/>
+  <text x="624" y="194" text-anchor="middle" font-size="10" fill="#245682">PURE SINE</text>
+  <text x="624" y="210" text-anchor="middle" font-size="8" fill="#1C2329">INVERTER</text>
+  <path d="M624 224 V244" fill="none" stroke="#1C2329" stroke-width="1.6" marker-end="url(#fg83-arrow)"/>
+  <rect x="564" y="244" width="120" height="36" fill="#FFFFFF" stroke="#1C2329" stroke-width="1.3"/>
+  <text x="624" y="260" text-anchor="middle" font-size="8" fill="#1C2329">AC PANEL</text>
+  <text x="624" y="272" text-anchor="middle" font-size="7" fill="#4B5560">BREAKERS / GFCI</text>
+
+  <rect x="32" y="176" width="196" height="128" fill="#FFFFFF" stroke="#1C2329" stroke-width="1.2"/>
+  <text x="44" y="196" font-size="10" fill="#245682">DISCONNECT ORDER</text>
+  <text x="44" y="216" font-size="8" fill="#1C2329">OFF: LOADS, INVERTER,</text>
+  <text x="44" y="230" font-size="8" fill="#1C2329">THEN PV, THEN BATTERY</text>
+  <text x="44" y="250" font-size="8" fill="#1C2329">ON: BATTERY FIRST,</text>
+  <text x="44" y="264" font-size="8" fill="#1C2329">THEN PV, THEN LOADS</text>
+  <text x="44" y="284" font-size="8" fill="#D97706">UNLESS THE CONTROLLER</text>
+  <text x="44" y="298" font-size="8" fill="#D97706">PRINTS THE OTHER ORDER</text>
+
+  <rect x="244" y="276" width="300" height="128" fill="#FEF3E0" stroke="#D97706" stroke-width="1.2"/>
+  <text x="256" y="296" font-size="10" fill="#D97706">DC ARC · WHY AC BREAKERS FAIL</text>
+  <text x="256" y="316" font-size="8" fill="#1C2329">AC BREAKERS QUENCH AT THE ZERO CROSSING.</text>
+  <text x="256" y="332" font-size="8" fill="#D97706">DC HAS NO ZERO. USE DC-RATED GEAR.</text>
+  <text x="256" y="352" font-size="8" fill="#1C2329">CLASS T FOR HIGH AIC LITHIUM FAULT CURRENT.</text>
+  <text x="256" y="368" font-size="8" fill="#1C2329">ANL / MRBF WHERE THE INTERRUPT RATING FITS.</text>
+  <text x="256" y="388" font-size="8" fill="#4B5560">FUSE THE WIRE AT THE SOURCE. CRIMP WITH THE DIE.</text>
+
+  <text x="32" y="324" font-size="8" fill="#1C2329">ONE NEUTRAL-GROUND BOND.</text>
+  <text x="32" y="340" font-size="8" fill="#1C2329">METER POLARITY FIRST.</text>
+  <text x="32" y="356" font-size="8" fill="#4B5560">FG-21 IS THE BANK.</text>
+  <text x="32" y="372" font-size="8" fill="#4B5560">THIS PAGE IS THE BOARD.</text>
+  <text x="32" y="396" font-size="8" fill="#D97706">NO AC-ONLY BREAKER ON DC.</text>
+
+  <rect x="16" y="436" width="688" height="188" fill="#FFFFFF" stroke="#1C2329" stroke-width="1.4"/>
+  <rect x="16" y="436" width="688" height="22" fill="#245682"/>
+  <text x="28" y="451" font-size="11" fill="#FFFFFF">3% DROP · ONE-WAY LENGTH · AMPACITY STILL WINS · 12 V IS THE STRICT BANK</text>
+
+  <text x="36" y="478" font-size="9" fill="#245682">12 V</text>
+  <text x="36" y="496" font-size="8" fill="#1C2329">20 A · 10 FT → 8 AWG</text>
+  <text x="36" y="510" font-size="8" fill="#1C2329">40 A · 10 FT → 6 AWG</text>
+  <text x="36" y="524" font-size="8" fill="#1C2329">80 A · 10 FT → 2 AWG</text>
+  <text x="36" y="546" font-size="8" fill="#D97706">3% OF 12 V IS 0.36 V</text>
+  <text x="36" y="560" font-size="8" fill="#4B5560">INVERTER CABLES ARE SHORT AND FAT</text>
+  <text x="36" y="582" font-size="8" fill="#4B5560">A 1,000 W INVERTER IS ~100 A</text>
+  <text x="36" y="596" font-size="8" fill="#4B5560">BEFORE SURGE AND LOSS</text>
+
+  <text x="268" y="478" font-size="9" fill="#245682">24 V</text>
+  <text x="268" y="496" font-size="8" fill="#1C2329">20 A · 10 FT → 12 AWG</text>
+  <text x="268" y="510" font-size="8" fill="#1C2329">40 A · 10 FT → 8 AWG</text>
+  <text x="268" y="524" font-size="8" fill="#1C2329">80 A · 10 FT → 6 AWG</text>
+  <text x="268" y="546" font-size="8" fill="#D97706">HALF THE CURRENT OF 12 V</text>
+  <text x="268" y="560" font-size="8" fill="#4B5560">SAME WATTS, KINDER COPPER</text>
+  <text x="268" y="582" font-size="8" fill="#4B5560">EVERY DEVICE MUST MATCH</text>
+  <text x="268" y="596" font-size="8" fill="#4B5560">THE BANK VOLTAGE</text>
+
+  <text x="500" y="478" font-size="9" fill="#245682">48 V</text>
+  <text x="500" y="496" font-size="8" fill="#1C2329">20 A · 20 FT → 12 AWG</text>
+  <text x="500" y="510" font-size="8" fill="#1C2329">40 A · 20 FT → 8 AWG</text>
+  <text x="500" y="524" font-size="8" fill="#1C2329">80 A · 20 FT → 6 AWG</text>
+  <text x="500" y="546" font-size="8" fill="#D97706">3% OF 48 V IS 1.44 V</text>
+  <text x="500" y="560" font-size="8" fill="#4B5560">STILL FUSE AT THE POST</text>
+  <text x="500" y="582" font-size="8" fill="#4B5560">COLD Voc MUST FIT MPPT</text>
+  <text x="500" y="596" font-size="8" fill="#4B5560">PWM IS A 12 V PANEL TOOL</text>
+</svg>
