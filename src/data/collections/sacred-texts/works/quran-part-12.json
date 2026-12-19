@@ -1,0 +1,185 @@
+{
+  "slug": "quran-part-12",
+  "title": "Quran Part 12",
+  "fullTitle": "The Meaning of the Glorious Koran, Pickthall 1930, Surahs 105–114",
+  "kind": "document",
+  "shelf": "quran",
+  "order": 12,
+  "author": "Marmaduke Pickthall",
+  "date": "1930",
+  "byline": "Marmaduke Pickthall · 1930 · Public domain",
+  "why": [
+    "Part 12 of the Quran holds surahs 105 through 114 in Marmaduke Pickthall’s 1930 English. Pickthall called the book The Meaning of the Glorious Koran, because he did not claim that English could replace the Arabic. The English is still a complete reading text.",
+    "Each surah keeps its number, its traditional name, and its verses. The twelve parts are a reading convenience. The omnibus is the whole book."
+  ],
+  "sourceNote": "Marmaduke Pickthall, The Meaning of the Glorious Koran (1930). English taken only from the Pickthall lines in Project Gutenberg eBook #16955. Yusuf Ali (1934) and Shakir are not used. Public domain in the United States.",
+  "provenance": "us-public-domain-pre-1931",
+  "searchAliases": [
+    "Quran",
+    "Koran",
+    "Pickthall",
+    "Surah 105",
+    "Glorious Koran"
+  ],
+  "sections": [
+    {
+      "id": "surah-105",
+      "label": "105. Al-Fil (The Elephant)",
+      "blocks": [
+        {
+          "type": "verse",
+          "lines": [
+            "1 Hast thou not seen how thy Lord dealt with the owners of the Elephant?",
+            "2 Did He not bring their stratagem to naught,",
+            "3 And send against them swarms of flying creatures,",
+            "4 Which pelted them with stones of baked clay,",
+            "5 And made them like green crops devoured (by cattle)?"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "surah-106",
+      "label": "106. Quraish (Winter, Quraysh)",
+      "blocks": [
+        {
+          "type": "verse",
+          "lines": [
+            "1 For the taming of Qureysh.",
+            "2 For their taming (We cause) the caravans to set forth in winter and summer.",
+            "3 So let them worship the Lord of this House,",
+            "4 Who hath fed them against hunger and hath made them safe from fear."
+          ]
+        }
+      ]
+    },
+    {
+      "id": "surah-107",
+      "label": "107. Al-Maun (Small Kindnesses, Almsgiving, Have You Seen)",
+      "blocks": [
+        {
+          "type": "verse",
+          "lines": [
+            "1 Hast thou observed him who belieth religion?",
+            "2 That is he who repelleth the orphan,",
+            "3 And urgeth not the feeding of the needy.",
+            "4 Ah, woe unto worshippers",
+            "5 Who are heedless of their prayer;",
+            "6 Who would be seen (at worship)",
+            "7 Yet refuse small kindnesses!"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "surah-108",
+      "label": "108. Al-Kauther (Abundance, Plenty)",
+      "blocks": [
+        {
+          "type": "verse",
+          "lines": [
+            "1 Lo! We have given thee Abundance;",
+            "2 So pray unto thy Lord, and sacrifice.",
+            "3 Lo! it is thy insulter (and not thou) who is without posterity."
+          ]
+        }
+      ]
+    },
+    {
+      "id": "surah-109",
+      "label": "109. Al-Kafiroon (The Disbelievers, Atheists)",
+      "blocks": [
+        {
+          "type": "verse",
+          "lines": [
+            "1 Say: O disbelievers!",
+            "2 I worship not that which ye worship;",
+            "3 Nor worship ye that which I worship.",
+            "4 And I shall not worship that which ye worship.",
+            "5 Nor will ye worship that which I worship.",
+            "6 Unto you your religion, and unto me my religion."
+          ]
+        }
+      ]
+    },
+    {
+      "id": "surah-110",
+      "label": "110. An-Nasr (Succour, Divine Support)",
+      "blocks": [
+        {
+          "type": "verse",
+          "lines": [
+            "1 When Allah's succour and the triumph cometh",
+            "2 And thou seest mankind entering the religion of Allah in troops,",
+            "3 Then hymn the praises of thy Lord, and seek forgiveness of Him. Lo! He is ever ready to show mercy."
+          ]
+        }
+      ]
+    },
+    {
+      "id": "surah-111",
+      "label": "111. Al-Masadd (Palm Fibre, The Flame)",
+      "blocks": [
+        {
+          "type": "verse",
+          "lines": [
+            "1 The power of Abu Lahab will perish, and he will perish.",
+            "2 His wealth and gains will not exempt him.",
+            "3 He will be plunged in flaming Fire,",
+            "4 And his wife, the wood-carrier,",
+            "5 Will have upon her neck a halter of palm-fibre."
+          ]
+        }
+      ]
+    },
+    {
+      "id": "surah-112",
+      "label": "112. Al-Ikhlas (Sincerity)",
+      "blocks": [
+        {
+          "type": "verse",
+          "lines": [
+            "1 Say: He is Allah, the One!",
+            "2 Allah, the eternally Besought of all!",
+            "3 He begetteth not nor was begotten.",
+            "4 And there is none comparable unto Him."
+          ]
+        }
+      ]
+    },
+    {
+      "id": "surah-113",
+      "label": "113. Al-Falaq (The Daybreak, Dawn)",
+      "blocks": [
+        {
+          "type": "verse",
+          "lines": [
+            "1 Say: I seek refuge in the Lord of the Daybreak",
+            "2 From the evil of that which He created;",
+            "3 From the evil of the darkness when it is intense,",
+            "4 And from the evil of malignant witchcraft,",
+            "5 And from the evil of the envier when he envieth."
+          ]
+        }
+      ]
+    },
+    {
+      "id": "surah-114",
+      "label": "114. An-Nas (Mankind)",
+      "blocks": [
+        {
+          "type": "verse",
+          "lines": [
+            "1 Say: I seek refuge in the Lord of mankind,",
+            "2 The King of mankind,",
+            "3 The God of mankind,",
+            "4 From the evil of the sneaking whisperer,",
+            "5 Who whispereth in the hearts of mankind,",
+            "6 Of the jinn and of mankind."
+          ]
+        }
+      ]
+    }
+  ],
+  "words": 431
+}

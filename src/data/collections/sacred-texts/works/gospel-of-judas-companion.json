@@ -1,0 +1,108 @@
+{
+  "slug": "gospel-of-judas-companion",
+  "title": "Gospel of Judas & Nag Hammadi",
+  "fullTitle": "Modern Manuscript Discoveries: an original Mental Bunker companion",
+  "kind": "essay",
+  "shelf": "companion",
+  "order": 1,
+  "author": "Mental Bunker",
+  "date": "2026",
+  "byline": "Original Mental Bunker writing · 2026",
+  "why": [
+    "The Gospel of Judas and the Nag Hammadi books are famous because they were lost, found, and then argued over. The popular translations people buy are modern and copyrighted. This page is an original Mental Bunker companion: dates, contents, and why the shelf stays copyright-clean.",
+    "No modern translation is copied here. If you want the Coptic wording in English, you will need a licensed edition. If you want the history, start here."
+  ],
+  "sourceNote": "Original Mental Bunker writing. Historical dates and book titles are public facts. No modern copyrighted translation of the Gospel of Judas or the Nag Hammadi library is copied or paraphrased here.",
+  "provenance": "original",
+  "searchAliases": [
+    "Gospel of Judas",
+    "Nag Hammadi",
+    "Gospel of Thomas",
+    "Gospel of Philip",
+    "Gospel of Truth",
+    "Codex Tchacos"
+  ],
+  "sections": [
+    {
+      "id": "why-a-guide",
+      "label": "Why this is a guide",
+      "blocks": [
+        {
+          "type": "prose",
+          "paragraphs": [
+            "Mental Bunker hosts complete public-domain texts when the English is old enough to be free in the United States. The Gospel of Judas, as the world met it in 2006, is not in that lane. The National Geographic translation and the scholarly editions around Codex Tchacos are modern copyrighted work. The same is true of the standard English versions of the Nag Hammadi library. Copying those pages would make this shelf unclean. So this work is a companion: original writing about the finds, the contents, and the early arguments, with no borrowed modern translation.",
+            "That choice is practical. A reader can still learn what was found, when, and why Irenaeus spent ink on books he wanted rejected. A reader who needs the Coptic wording in English can buy or borrow a licensed edition. The Vault keeps the history without pretending a 2006 translation is a 1611 Bible."
+          ]
+        }
+      ]
+    },
+    {
+      "id": "nag-hammadi",
+      "label": "Nag Hammadi, 1945",
+      "blocks": [
+        {
+          "type": "prose",
+          "paragraphs": [
+            "In December 1945, near the town of Nag Hammadi in Upper Egypt, farmers looking for fertilizer uncovered a sealed jar. Inside were thirteen papyrus books, bound as codices, written in Coptic. The pages had been copied in the fourth century. The works themselves are older, many of them second- and third-century writings that circulated among Christians who did not all share one canon.",
+            "The find mattered because it was a library, not a single lucky scrap. Before 1945, several of these titles were known mainly because opponents quoted them. After 1945, readers could see whole books. The codices moved through dealers, museums, and scholarly projects. A complete English edition of the library appeared in the later twentieth century. That edition, and the translations that followed, remain copyrighted. The discovery date and the list of titles do not."
+          ]
+        }
+      ]
+    },
+    {
+      "id": "thomas-philip-truth",
+      "label": "Thomas, Philip, and Truth",
+      "blocks": [
+        {
+          "type": "prose",
+          "paragraphs": [
+            "The Coptic Gospel of Thomas is a sayings book, not a birth-to-resurrection narrative. It opens by claiming secret sayings of the living Jesus, then strings logia: short teachings, riddles, and kingdom sayings. Some lines sit close to the canonical Gospels. Others do not. It is a different book from the Infancy Gospel of Thomas on the apocrypha shelf, which is a childhood narrative in Greek and Latin.",
+            "The Gospel of Philip is a Valentinian teaching text. It talks about sacraments, names, bridal imagery, and the difference between appearance and reality. It is not a continuous life of Jesus. Readers who come looking for a lost biography usually leave with a theology notebook instead.",
+            "The Gospel of Truth is a sermon or meditation, often linked with the school of Valentinus. It speaks of ignorance as a fog, of the Father as the one who makes that fog lift, and of joy when a person recognizes where they belong. Irenaeus knew a Gospel of Truth by name. The Nag Hammadi copy gave later readers a full text to set beside that notice."
+          ]
+        }
+      ]
+    },
+    {
+      "id": "judas",
+      "label": "The Gospel of Judas",
+      "blocks": [
+        {
+          "type": "prose",
+          "paragraphs": [
+            "The Gospel of Judas is a second-century dialogue in which Judas Iscariot is treated as the disciple who understands a private teaching. Irenaeus, writing around A.D. 180 in Against Heresies, already knew a Gospel of Judas and rejected it. For most of later history that notice was almost all anyone had.",
+            "The modern story begins with Codex Tchacos, a Coptic papyrus codex that surfaced on the antiquities market in the late twentieth century. The manuscript was damaged by handling, humidity, and years in a safe-deposit box. Conservators and scholars reconstructed pages. In 2006 the National Geographic Society published an English translation and a documentary account of the recovery. That 2006 English is copyrighted. Mental Bunker does not host it.",
+            "What a careful reader can say without copying that translation is still useful. The book presents conversations between Jesus and the disciples, with Judas as the figure who receives a cosmological teaching. It is not a fifth canonical Gospel. It is a window on one second-century Christian group’s reading of Judas, the stars, and salvation. The papyrus is a physical object with a chain of custody. The 2006 book is a modern edition of that object."
+          ]
+        }
+      ]
+    },
+    {
+      "id": "irenaeus",
+      "label": "How Irenaeus answered",
+      "blocks": [
+        {
+          "type": "prose",
+          "paragraphs": [
+            "Irenaeus of Lyons wrote Against Heresies because he believed some teachers were using secret books to redraw the Christian story. He listed titles, summarized teachings, and argued that the church’s public rule of faith was older and safer than a private revelation. He named a Gospel of Judas. He also discussed groups he called Gnostic, and he treated their cosmologies as inventions.",
+            "His tone is not gentle. He was a bishop arguing for a canon and a creed in a century when both were still being settled in practice. Later readers can dislike his heat and still use his book as evidence: these other gospels existed, they had readers, and they were contested in real time. The Nag Hammadi jar did not invent that argument. It supplied the missing books."
+          ]
+        }
+      ]
+    },
+    {
+      "id": "how-to-read",
+      "label": "How to use this shelf",
+      "blocks": [
+        {
+          "type": "prose",
+          "paragraphs": [
+            "Read the King James Bible, the JPS Torah, and Pickthall’s Quran as complete texts. Read the Apocrypha and the early Christian writings as books that real communities kept, even when later lists closed. Read this companion when a headline says a lost gospel has rewritten history. Headlines like that sentence. Manuscripts are slower, and more interesting.",
+            "If a page on this site ever offers you a modern copyrighted scripture translation, it does not belong here. The rule is simple because the shelf is public. Pre-1931 English, or original Mental Bunker writing. Nothing in between."
+          ]
+        }
+      ]
+    }
+  ],
+  "words": 883
+}
