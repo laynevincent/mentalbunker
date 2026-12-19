@@ -1,0 +1,149 @@
+---
+title: "Micro-Hydro, Small Wind & Pedal Power Generators"
+subtitle: Net Head Times Flow, a Tower Above the Turbulence, and a Person Worth About 100 Watts
+crumb: Hydro, Wind, Pedal
+printLabel: "FG-82  ·  Hydro, Wind, Pedal"
+guideId: FG-82
+wing: field-guides
+category: power-comms
+summary: Estimate micro-hydro watts from net head and flow, size a penstock so friction does not steal the drop, choose Pelton, Turgo, or crossflow by head and flow, site a small wind turbine above turbulence with furling, and treat a pedal generator as a honest 75–120 watt machine.
+copyrightProvenance: original
+sourceNote: >
+  Original Mental Bunker field guide and schematic. Hydraulic power in watts is about 9.81 × flow in liters per second × head in meters, or about 0.188 × gallons per minute × head in feet, before turbine and generator losses; a household planning figure near 50 percent efficiency, or watts ≈ gpm × net head in feet / 10, is ordinary micro-hydro arithmetic, rewritten here. Gross head is the elevation drop; net head subtracts penstock friction. Hazen-Williams friction for smooth plastic pipe is a standard water-works estimate. Pelton wheels suit high head and modest flow; Turgo runners take more flow on a compact wheel; crossflow turbines suit medium head and a wider flow range. Small-wind siting — a tower about 30 feet above obstacles within about 500 feet — and the cube-law of wind power follow widely published DOE and NREL-style small-wind guidance, rewritten without a branded manual. Roof-mounted micro-turbines sit in building turbulence. A fit adult can hold roughly 75–120 watts of continuous pedal output; sprint peaks are higher and brief. Permanent-magnet DC motors used as generators, chain or belt step-up, and a blocking diode on the charge lead are ordinary human-power practice. Water diversion may need a local right or permit. Battery banks and fusing stay on FG-21 and FG-83. Head pressure for pumps stays on FG-33. This sheet is not a FERC license, not a tower-climbing certification, and not permission to dam a stream you do not control.
+revision: A
+updatedDate: 2026-12-19
+tools:
+  - Flow bucket
+  - Level
+  - Meter
+timeEstimate: A weekend survey
+skill: Intermediate
+people: "1–2"
+specs:
+  - label: Hydro rule
+    value: gpm × ft / 10
+  - label: Pedal
+    value: 75–120 W
+pdfFilename: fg-82-micro-hydro-small-wind-and-pedal-power-generators.pdf
+---
+
+import Procedure from '../../components/Procedure.astro';
+import Step from '../../components/Step.astro';
+import Warning from '../../components/Warning.astro';
+import Caution from '../../components/Caution.astro';
+import Tip from '../../components/Tip.astro';
+import QuickRef from '../../components/QuickRef.astro';
+import Checklist from '../../components/Checklist.astro';
+import Schematic from '../../components/Schematic.astro';
+
+<p class="intro">A creek that drops, a ridge that actually blows, and a pair of legs are three different power plants. One of them runs all night. One of them is a rumor on a roof. One of them is you, and you have a dinner appointment. Battery watt-hours and a fuse at the post live on <a href="/guides/fg-21-diy-solar-and-off-grid-battery-banks">FG-21</a>. Charge controllers, DC fuses, and inverter manners live on <a href="/guides/fg-83-inverters-charge-controllers-fusing-and-dc-electrical-safety">FG-83</a>. Pump head in psi lives on <a href="/guides/fg-33-water-pumps-cistern-plumbing-and-gravity-systems">FG-33</a>. This page is hydro, small wind, and pedal power.</p>
+
+<Warning title="A penstock is stored water, a wind tower is a fall, and a spinning pedal rig is a chain.">
+  Diverting a stream can need a water right, a fish screen, and a neighbor who still wants the creek. Do not dam a channel you do not control. A full penstock holds pressure; open a valve slowly and keep people off a bursting coupling. Stay off a wind tower in ice and wind. Furling and a brake exist because a runaway rotor throws blades. On a pedal generator, guard the chain, keep hair and sleeves clear, and fuse the battery lead. FG-21 already said a battery will weld a wrench.
+</Warning>
+
+<Schematic src="fg-82-penstock-pelton-and-dump-load.svg" sheetId="FG-82-S1" title="Schematic · Fig. 1 · Penstock, Pelton nozzle, dump load, and power budget" caption="Fig. 1 — Screen the intake, settle the silt, and run a fat penstock so friction does not eat the drop. Gross head is the elevation from intake water surface to the nozzle. Net head is what remains after pipe loss. A Pelton jet hits buckets; the tailrace returns water to the stream. When the battery is full, a hydro plant still needs a dump load. Hydro is steady. Wind power follows the cube of speed. A fit adult on pedals is about 75–120 watts continuous." />
+
+## Head times flow, then honesty
+
+Water power is head times flow. Theoretical watts are about **9.81 × liters per second × meters of head**, or about **0.188 × gallons per minute × feet of head**. A small turbine and generator rarely keep more than about half to two-thirds of that. The household planning figure is:
+
+- **Watts ≈ gpm × net head in feet / 10** at about 50 percent efficiency
+- Metric: **watts ≈ 5 × liters per second × meters of net head**
+
+Fifty gallons a minute on 40 feet of **net** head is about 377 watts theoretical and about 190 watts on the battery if the plant is honest. Ten gallons a minute on 100 feet is about 100 watts. A pretty waterfall with a trickle is a photograph.
+
+**Gross head** is the vertical drop from the water surface at the intake to the nozzle or the turbine. **Net head** is gross head minus friction in the penstock and fittings. The turbine only sees net head. Measure gross head with a hose level, a survey, or a pressure gauge at the bottom of a full pipe: about **0.433 psi per foot**, the same figure FG-33 uses. Measure flow with a weir, a bucket and a watch on a small pipe, or a timed fill of a known tank. August flow is the design flow. April is a boast.
+
+## Penstock, screen, and the pipe that steals head
+
+The **penstock** is the pressure pipe. Friction rises fast as the pipe shrinks and as velocity climbs. Keep velocity modest, often a few feet per second. A smooth plastic pipe is kinder than a rusty one. As a worked neighborhood, using ordinary Hazen-Williams estimates for PVC: 50 gpm in 2-inch pipe loses about 4.7 feet of head per 100 feet of pipe; the same 50 gpm in 3-inch pipe loses about 0.7 feet per 100 feet. On a 200-foot run that is the difference between a plant and a disappointment. Fittings, a half-closed valve, and a clogged screen add more.
+
+**Intake screening** keeps leaves, fish, and gravel out of the nozzle. A coarse rack, then a finer screen, then a **settling basin** so silt drops before the pipe. An overflow returns flood water to the stream. Bury or support the penstock so it cannot walk. An air vent at a high point stops a vacuum collapse. At the bottom, a cleanout and a valve you can actually close.
+
+<Procedure id="PROC 01" title="Survey a micro-hydro site before you buy a runner">
+  <Step title="Measure gross head from intake surface to the planned nozzle.">Hose level, survey, or psi × 2.31 feet.</Step>
+  <Step title="Measure the low-season flow you can legally divert.">August, not the photogenic flood.</Step>
+  <Step title="Pick a penstock diameter that keeps friction small.">Fat pipe is cheaper than lost head.</Step>
+  <Step title="Subtract friction. Use net head in the watt formula.">If net head collapsed, the pipe is the project.</Step>
+  <Step title="Match the runner to head and flow. Plan a dump load.">A hydro plant wants to stay loaded.</Step>
+</Procedure>
+
+## Pelton, Turgo, crossflow
+
+An **impulse** turbine takes a jet. A **Pelton** wheel is the high-head, modest-flow tool: one or more nozzles, cups that split the jet, a runner that likes to spin fast. A **Turgo** is a cousin that lets the jet strike at an angle, so a smaller runner can swallow more flow at medium-high head. A **crossflow** (Banki-style) turbine suits **medium head** and a wider flow range; water crosses the runner twice, and a simple machine can be built in a shop that already owns a welder. Reaction machines such as Francis and propeller turbines want more civil works and a draft tube; they belong on a designed site, not a hopeful culvert.
+
+Match nozzle size to the flow you actually have. Too large a nozzle on a dry week drops pressure and the jet goes slack. Too small a nozzle wastes water over the overflow. Keep the runner above the tailwater so a Pelton does not churn in its own splash.
+
+<Caution title="Gross head in the brochure is not the head at the nozzle.">
+  A 60-foot hill with a skinny, 400-foot garden hose is a 20-foot plant wearing a 60-foot story. Compute friction. Then believe the wattmeter.
+</Caution>
+
+## Small wind: height, cube law, furling
+
+Wind power follows the **cube** of speed. Double the wind and you get eight times the power, until the machine furls or brakes. Air density, rotor area, and a power coefficient well below the Betz limit decide the rest. A 1.2-meter rotor at a power coefficient of 0.30 makes on the order of **25 watts at 5 m/s** and about **100 watts at 8 m/s**. Catalog “rated watts” usually live at a wind speed your yard may see on a storm day, not on a Tuesday.
+
+**Siting** is the whole job. A widely used small-wind rule is to put the rotor about **30 feet above anything within about 500 feet**. Trees, barns, and the house make turbulence. Turbulence is lost energy and a short bearing life. A **roof-mounted micro-turbine** sits in that dirty air, shakes the building, and often disappoints. Put the machine on a tower, guyed or freestanding, with a gin pole or a tilt-up you can lower. Stay clear of power lines.
+
+**Furling** turns the rotor out of high wind, usually by a hinged tail or a tilt. A brake, a dump load, and a controller that can survive an open battery lead belong on the same sheet as the tower. A wind turbine with nowhere to put power overspeeds. Ice throws. Lightning wants the tallest metal that volunteered; FG-81 already bonded a station ground.
+
+## Pedal power: 75 to 120 watts, not a gym myth
+
+A fit adult can hold about **75 to 120 watts** of continuous electrical output after generator losses. A trained rider can do more for a while. A sprint is a spike, not a plan. One hour of honest pedaling is about **75 to 120 watt-hours**: a lamp, a radio, a phone, a laptop if you are feeling athletic. It is not a well pump and not a space heater. FG-21’s watt-hour list still applies.
+
+A **permanent-magnet DC motor** run backward is the simple generator: voltage rises with rpm, and a blocking diode keeps the battery from motoring the bike when you stop. A car **alternator** wants field current, a regulator, and enough rpm; it is a poorer match unless you already understand the field. Step the bicycle crank, often 60–90 rpm, up to the generator’s happy speed with a **chain or belt**. Too little step-up and you grind. Too much and the rider stalls. Rectify AC if the machine makes AC. Fuse the charge lead. A stand that holds the rear wheel is kinder than a bicycle wandering across the shop.
+
+<Procedure id="PROC 02" title="Put a pedal generator on a stand">
+  <Step title="Mount the bike or a dedicated crank on a stable stand.">The rear wheel or a chainwheel drives the generator.</Step>
+  <Step title="Set the belt or chain ratio so a comfortable cadence makes charging voltage.">Measure rpm and volts. Do not guess.</Step>
+  <Step title="Fit a blocking diode and a fuse on the battery lead.">The battery must not spin the machine when you stop.</Step>
+  <Step title="Pedal a known load. Read watts.">75–120 W continuous is a good day. Plan the loads from that.</Step>
+</Procedure>
+
+<QuickRef title="Hydro, wind, and pedal figures">
+
+<div class="table-scroll">
+<table class="data">
+  <caption>Planning figures. Measured head, low-season flow, and a wattmeter still win.</caption>
+  <thead>
+    <tr><th>Item</th><th>Figure</th><th>Watch for</th></tr>
+  </thead>
+  <tbody>
+    <tr><td>Hydro watts</td><td>About gpm × net ft / 10</td><td>Gross head in a skinny pipe</td></tr>
+    <tr><td>Head from psi</td><td>0.433 psi per foot</td><td>A gauge on an empty pipe</td></tr>
+    <tr><td>Pelton</td><td>High head, modest flow</td><td>A Pelton asked to eat a river</td></tr>
+    <tr><td>Crossflow</td><td>Medium head, wider flow</td><td>A runner drowned in tailwater</td></tr>
+    <tr><td>Wind siting</td><td>30 ft above obstacles in 500 ft</td><td>A roof-mounted micro-turbine</td></tr>
+    <tr><td>Pedal output</td><td>75–120 W continuous</td><td>A sprint quoted as a day</td></tr>
+  </tbody>
+</table>
+</div>
+
+</QuickRef>
+
+<Tip title="Log a week of creek flow and a week of wind before you order hardware.">
+  The catalog assumes a resource. Your site is the resource. A notebook beats a hopeful invoice.
+</Tip>
+
+<Checklist title="Hydro, wind, and pedal kit">
+
+- Tape, hose level or gauge, and a bucket or weir for flow
+- Intake rack, fine screen, settling basin, and overflow back to the stream
+- Penstock sized for low friction, air vent, cleanout, and a slow-closing valve
+- Runner matched to net head and flow, plus a dump load
+- Wind tower that clears turbulence, furling or brake, and a lowering plan
+- Pedal stand, PMDC generator or understood alternator, belt or chain, diode, and fuse
+- FG-21 bank and FG-83 fusing still in force
+
+</Checklist>
+
+## Ways a backyard power plant becomes a hobby of leaks
+
+- Sizing hydro from gross head and a garden hose.
+- Diverting the creek in August without measuring August.
+- Hanging a micro-turbine on the ridge because the tower looked like work.
+- Quoting a pedal sprint as if it were a shift at the mill.
+- Leaving a hydro or wind machine with no dump load when the bank is full.
+- Standing under a furling rotor to see why it is noisy.
+
+Measure head and flow. Spend money on pipe before you spend it on a runner. Put the wind machine above the trees. Pedal for watt-hours you can count. FG-21 is the bank. FG-83 is the fuse. This page is the resource that fills them.

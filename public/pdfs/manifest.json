@@ -514,5 +514,35 @@
     "pages": 6,
     "guideId": "FG-81",
     "title": "DIY Antennas, Coax, Grounding & Signal Propagation"
+  },
+  "fg-82-micro-hydro-small-wind-and-pedal-power-generators.pdf": {
+    "bytes": 71908,
+    "pages": 6,
+    "guideId": "FG-82",
+    "title": "Micro-Hydro, Small Wind & Pedal Power Generators"
+  },
+  "fg-83-inverters-charge-controllers-fusing-and-dc-electrical-safety.pdf": {
+    "bytes": 70092,
+    "pages": 6,
+    "guideId": "FG-83",
+    "title": "Inverters, Charge Controllers, Fusing & DC Electrical Safety"
+  },
+  "fg-84-surveying-water-levels-grading-and-site-drainage.pdf": {
+    "bytes": 65779,
+    "pages": 6,
+    "guideId": "FG-84",
+    "title": "Surveying, Water Levels, Grading & Site Drainage"
+  },
+  "fg-85-wild-clay-pottery-brick-kilns-and-lime-mortar.pdf": {
+    "bytes": 68853,
+    "pages": 6,
+    "guideId": "FG-85",
+    "title": "Wild Clay, Pottery, Brick Kilns & Lime Mortar"
+  },
+  "fg-86-practical-astronomy-sundials-calendars-and-timekeeping.pdf": {
+    "bytes": 64675,
+    "pages": 6,
+    "guideId": "FG-86",
+    "title": "Practical Astronomy, Sundials, Calendars & Timekeeping"
   }
 }
