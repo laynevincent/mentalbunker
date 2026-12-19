@@ -1,0 +1,115 @@
+<svg viewBox="0 0 720 580" xmlns="http://www.w3.org/2000/svg" font-family="IBM Plex Mono, monospace">
+  <title>Milk-to-yogurt, butter, ghee, acid cheese, and rennet cheese temperature and process workflow</title>
+  <defs>
+    <marker id="fg54-arrow" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse">
+      <path d="M0 0 L10 5 L0 10 z" fill="#1C2329"/>
+    </marker>
+    <marker id="fg54-steel" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse">
+      <path d="M0 0 L10 5 L0 10 z" fill="#245682"/>
+    </marker>
+    <marker id="fg54-amber" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse">
+      <path d="M0 0 L10 5 L0 10 z" fill="#D97706"/>
+    </marker>
+  </defs>
+
+  <rect x="548" y="12" width="156" height="46" fill="#FFFFFF" stroke="#1C2329" stroke-width="1.5"/>
+  <path d="M548 34 H704 M636 34 V58" fill="none" stroke="#1C2329" stroke-width="1"/>
+  <text x="558" y="28" font-size="11" fill="#1C2329">MB · DAIRY</text>
+  <text x="558" y="50" font-size="10" fill="#4B5560">SCALE NTS</text>
+  <text x="646" y="50" font-size="10" fill="#4B5560">REV A</text>
+  <text x="16" y="28" font-size="12" fill="#245682">FIG. 1 · MILK TO YOGURT, BUTTER, GHEE, AND CHEESE</text>
+
+  <rect x="16" y="64" width="688" height="88" fill="#FFFFFF" stroke="#1C2329" stroke-width="1.4"/>
+  <rect x="16" y="64" width="688" height="22" fill="#245682"/>
+  <text x="28" y="79" font-size="11" fill="#FFFFFF">START · CLEAN MILK, THEN PASTEURIZE UNLESS YOU ACCEPT RAW-MILK RISK</text>
+
+  <rect x="32" y="98" width="120" height="40" fill="#E4ECF3" stroke="#245682" stroke-width="1.4"/>
+  <text x="92" y="114" text-anchor="middle" font-size="9" fill="#245682">FRESH MILK</text>
+  <text x="92" y="128" text-anchor="middle" font-size="8" fill="#1C2329">CLEAN PAIL</text>
+  <path d="M152 118 H176" fill="none" stroke="#245682" stroke-width="1.6" marker-end="url(#fg54-steel)"/>
+  <rect x="176" y="98" width="168" height="40" fill="#FEF3E0" stroke="#D97706" stroke-width="1.4"/>
+  <text x="260" y="114" text-anchor="middle" font-size="9" fill="#D97706">PASTEURIZE</text>
+  <text x="260" y="128" text-anchor="middle" font-size="8" fill="#1C2329">145°F / 30 MIN</text>
+  <path d="M344 118 H368" fill="none" stroke="#245682" stroke-width="1.6" marker-end="url(#fg54-steel)"/>
+  <rect x="368" y="98" width="150" height="40" fill="#FFFFFF" stroke="#1C2329" stroke-width="1.4"/>
+  <text x="443" y="114" text-anchor="middle" font-size="9" fill="#1C2329">OR 161°F</text>
+  <text x="443" y="128" text-anchor="middle" font-size="8" fill="#1C2329">FOR 15 SECONDS</text>
+  <path d="M518 118 H542" fill="none" stroke="#245682" stroke-width="1.6" marker-end="url(#fg54-steel)"/>
+  <rect x="542" y="98" width="144" height="40" fill="#FFFFFF" stroke="#1C2329" stroke-width="1.4"/>
+  <text x="614" y="114" text-anchor="middle" font-size="9" fill="#1C2329">COOL FAST</text>
+  <text x="614" y="128" text-anchor="middle" font-size="8" fill="#1C2329">THEN CULTURE</text>
+
+  <rect x="16" y="164" width="688" height="196" fill="#FFFFFF" stroke="#1C2329" stroke-width="1.4"/>
+  <rect x="16" y="164" width="688" height="22" fill="#245682"/>
+  <text x="28" y="179" font-size="11" fill="#FFFFFF">FOUR PATHS · TEMPERATURE IS THE RECIPE</text>
+
+  <rect x="32" y="198" width="156" height="146" fill="#FFFFFF" stroke="#1C2329" stroke-width="1.2"/>
+  <text x="110" y="218" text-anchor="middle" font-size="10" fill="#245682">YOGURT</text>
+  <text x="44" y="238" font-size="8" fill="#1C2329">HEAT TO 180°F</text>
+  <text x="44" y="254" font-size="8" fill="#1C2329">COOL TO 110–115°F</text>
+  <text x="44" y="270" font-size="8" fill="#1C2329">ADD CULTURE</text>
+  <text x="44" y="286" font-size="8" fill="#1C2329">HOLD 4–8 HOURS</text>
+  <text x="44" y="302" font-size="8" fill="#1C2329">THEN CHILL</text>
+  <text x="44" y="326" font-size="8" fill="#D97706">THERMOPHILIC</text>
+
+  <rect x="200" y="198" width="156" height="146" fill="#FFFFFF" stroke="#1C2329" stroke-width="1.2"/>
+  <text x="278" y="218" text-anchor="middle" font-size="10" fill="#245682">KEFIR / BUTTERMILK</text>
+  <text x="212" y="238" font-size="8" fill="#1C2329">MESOPHILIC</text>
+  <text x="212" y="254" font-size="8" fill="#1C2329">ROOM TEMP</text>
+  <text x="212" y="270" font-size="8" fill="#1C2329">ABOUT 70–77°F</text>
+  <text x="212" y="286" font-size="8" fill="#1C2329">SAVE A CLEAN</text>
+  <text x="212" y="302" font-size="8" fill="#1C2329">SPOON OF CULTURE</text>
+  <text x="212" y="326" font-size="8" fill="#D97706">DO NOT COOK IT</text>
+
+  <rect x="368" y="198" width="156" height="146" fill="#FFFFFF" stroke="#1C2329" stroke-width="1.2"/>
+  <text x="446" y="218" text-anchor="middle" font-size="10" fill="#245682">BUTTER / GHEE</text>
+  <text x="380" y="238" font-size="8" fill="#1C2329">CHURN CREAM</text>
+  <text x="380" y="254" font-size="8" fill="#1C2329">WASH BUTTERMILK</text>
+  <text x="380" y="270" font-size="8" fill="#1C2329">SALT TO KEEP</text>
+  <text x="380" y="286" font-size="8" fill="#1C2329">GHEE: SIMMER OFF</text>
+  <text x="380" y="302" font-size="8" fill="#1C2329">WATER, SKIM SOLIDS</text>
+  <text x="380" y="326" font-size="8" fill="#D97706">CLEAR FAT KEEPS</text>
+
+  <rect x="536" y="198" width="152" height="146" fill="#FFFFFF" stroke="#1C2329" stroke-width="1.2"/>
+  <text x="612" y="218" text-anchor="middle" font-size="10" fill="#245682">ACID CHEESE</text>
+  <text x="548" y="238" font-size="8" fill="#1C2329">RICOTTA, PANEER</text>
+  <text x="548" y="254" font-size="8" fill="#1C2329">QUESO FRESCO</text>
+  <text x="548" y="270" font-size="8" fill="#1C2329">HEAT, THEN ACID</text>
+  <text x="548" y="286" font-size="8" fill="#1C2329">VINEGAR OR CITRIC</text>
+  <text x="548" y="302" font-size="8" fill="#1C2329">NO RENNET</text>
+  <text x="548" y="326" font-size="8" fill="#D97706">EAT FRESH</text>
+
+  <rect x="16" y="372" width="688" height="192" fill="#FFFFFF" stroke="#1C2329" stroke-width="1.4"/>
+  <rect x="16" y="372" width="688" height="22" fill="#245682"/>
+  <text x="28" y="387" font-size="11" fill="#FFFFFF">RENNET CHEESE · SET, CUT, DRAIN, PRESS, SALT, AGE</text>
+
+  <rect x="32" y="408" width="88" height="44" fill="#E4ECF3" stroke="#245682" stroke-width="1.3"/>
+  <text x="76" y="426" text-anchor="middle" font-size="8" fill="#245682">WARM MILK</text>
+  <text x="76" y="440" text-anchor="middle" font-size="8" fill="#1C2329">~86–90°F</text>
+  <path d="M120 430 H136" fill="none" stroke="#245682" stroke-width="1.4" marker-end="url(#fg54-steel)"/>
+  <rect x="136" y="408" width="80" height="44" fill="#FFFFFF" stroke="#1C2329" stroke-width="1.3"/>
+  <text x="176" y="426" text-anchor="middle" font-size="8" fill="#1C2329">CULTURE</text>
+  <text x="176" y="440" text-anchor="middle" font-size="8" fill="#4B5560">THEN RENNET</text>
+  <path d="M216 430 H232" fill="none" stroke="#245682" stroke-width="1.4" marker-end="url(#fg54-steel)"/>
+  <rect x="232" y="408" width="80" height="44" fill="#FFFFFF" stroke="#1C2329" stroke-width="1.3"/>
+  <text x="272" y="426" text-anchor="middle" font-size="8" fill="#1C2329">CLEAN SET</text>
+  <text x="272" y="440" text-anchor="middle" font-size="8" fill="#4B5560">CUT CURD</text>
+  <path d="M312 430 H328" fill="none" stroke="#245682" stroke-width="1.4" marker-end="url(#fg54-steel)"/>
+  <rect x="328" y="408" width="80" height="44" fill="#FFFFFF" stroke="#1C2329" stroke-width="1.3"/>
+  <text x="368" y="426" text-anchor="middle" font-size="8" fill="#1C2329">DRAIN</text>
+  <text x="368" y="440" text-anchor="middle" font-size="8" fill="#4B5560">WHEY OFF</text>
+  <path d="M408 430 H424" fill="none" stroke="#245682" stroke-width="1.4" marker-end="url(#fg54-steel)"/>
+  <rect x="424" y="408" width="80" height="44" fill="#FEF3E0" stroke="#D97706" stroke-width="1.3"/>
+  <text x="464" y="426" text-anchor="middle" font-size="8" fill="#D97706">PRESS</text>
+  <text x="464" y="440" text-anchor="middle" font-size="8" fill="#1C2329">THEN SALT</text>
+  <path d="M504 430 H520" fill="none" stroke="#245682" stroke-width="1.4" marker-end="url(#fg54-steel)"/>
+  <rect x="520" y="408" width="164" height="44" fill="#FFFFFF" stroke="#1C2329" stroke-width="1.3"/>
+  <text x="602" y="426" text-anchor="middle" font-size="8" fill="#1C2329">WAX OR RIND</text>
+  <text x="602" y="440" text-anchor="middle" font-size="8" fill="#4B5560">COOL CELLAR AGE</text>
+
+  <text x="32" y="476" font-size="9" fill="#1C2329">DANGER ZONE 40–140°F. MILK AND FRESH CHEESE DO NOT SIT ON THE COUNTER FOR A SPEECH.</text>
+  <text x="32" y="494" font-size="9" fill="#D97706">RAW MILK CAN CARRY PATHOGENS. PASTEURIZE FOR CHILDREN, PREGNANCY, OLDER ADULTS, AND WEAK IMMUNITY.</text>
+  <text x="32" y="512" font-size="9" fill="#1C2329">WHEY IS FOOD. FEED IT, DRINK IT, OR MAKE RICOTTA. DO NOT POUR A PAIL INTO A SEPTIC TANK.</text>
+  <text x="32" y="530" font-size="9" fill="#4B5560">FG-09 HOLDS SALT, DRYING, AND THE CELLAR. THIS PAGE IS THE DAIRY THAT GETS YOU THERE.</text>
+  <text x="32" y="548" font-size="9" fill="#4B5560">A THERMOMETER BEATS A FINGER. 110°F CULTURE DIES IF YOU GUESS 140°F.</text>
+</svg>

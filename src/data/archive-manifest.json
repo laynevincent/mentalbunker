@@ -1,12 +1,12 @@
 {
   "version": "2026-12-19",
   "buildDate": "2026-12-19",
-  "fieldGuideCount": 51,
+  "fieldGuideCount": 56,
   "vaultCount": 5,
-  "pdfCount": 56,
-  "totalPdfBytes": 3509537,
-  "zipBytes": 3290143,
-  "zipSha256": "bfa8ab9f35448305259060d6248dcc2741b00685b240b7b6eae671ceebb389c5",
+  "pdfCount": 61,
+  "totalPdfBytes": 3826483,
+  "zipBytes": 3584748,
+  "zipSha256": "aab525b767e1aa3b28441fb5d0c4188c87b3d343d444f1e4740ed61135d8bca2",
   "files": [
     {
       "guideId": "FG-01",
@@ -466,6 +466,51 @@
       "bytes": 56990,
       "pages": 5,
       "sha256": "7a3b2509aa884765b91a5d87f2ee7e2102200c0af3e201460481943faf18ab68"
+    },
+    {
+      "guideId": "FG-52",
+      "wing": "field-guides",
+      "title": "Manual Typewriters & Mechanical Clocks",
+      "filename": "fg-52-manual-typewriters-and-mechanical-clocks.pdf",
+      "bytes": 62482,
+      "pages": 6,
+      "sha256": "0ebaf600baa37a04619934b26926c1579c76724c3a23ec55659bc83b11684421"
+    },
+    {
+      "guideId": "FG-53",
+      "wing": "field-guides",
+      "title": "Optics, Binoculars & Simple Lenses",
+      "filename": "fg-53-optics-binoculars-and-simple-lenses.pdf",
+      "bytes": 65003,
+      "pages": 6,
+      "sha256": "9aceb541b2b8248e55a102f3b4847a811abc4525d7af86a557b4c42fb463d836"
+    },
+    {
+      "guideId": "FG-54",
+      "wing": "field-guides",
+      "title": "Dairy, Cheesemaking & Cultured Foods",
+      "filename": "fg-54-dairy-cheesemaking-and-cultured-foods.pdf",
+      "bytes": 68543,
+      "pages": 5,
+      "sha256": "420daca1e905e32da9a7c6a150e7ad2168ea73ed4ed224cc7727d1d1d1c91eff"
+    },
+    {
+      "guideId": "FG-55",
+      "wing": "field-guides",
+      "title": "Greenhouses, Cold Frames & Season Extension",
+      "filename": "fg-55-greenhouses-cold-frames-and-season-extension.pdf",
+      "bytes": 56227,
+      "pages": 5,
+      "sha256": "9784a7b5863b97d479fdc6ec9e3bd6e0d6a9ef2bbd63e0593f141df9f6d40ad2"
+    },
+    {
+      "guideId": "FG-56",
+      "wing": "field-guides",
+      "title": "Soap, Candles, Tallow & Rendering",
+      "filename": "fg-56-soap-candles-tallow-and-rendering.pdf",
+      "bytes": 64691,
+      "pages": 5,
+      "sha256": "66873afd9a2b26bd97e36846630d692460b5db8a5cc41cbcee286102da4eb11a"
     },
     {
       "guideId": "V-01",

@@ -1,0 +1,102 @@
+<svg viewBox="0 0 720 580" xmlns="http://www.w3.org/2000/svg" font-family="IBM Plex Mono, monospace">
+  <title>Wet-rendering fat separation layers, plus a cold-process soap workflow and a lye safety card</title>
+  <defs>
+    <marker id="fg56-arrow" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse">
+      <path d="M0 0 L10 5 L0 10 z" fill="#1C2329"/>
+    </marker>
+    <marker id="fg56-steel" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse">
+      <path d="M0 0 L10 5 L0 10 z" fill="#245682"/>
+    </marker>
+    <marker id="fg56-amber" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse">
+      <path d="M0 0 L10 5 L0 10 z" fill="#D97706"/>
+    </marker>
+  </defs>
+
+  <rect x="548" y="12" width="156" height="46" fill="#FFFFFF" stroke="#1C2329" stroke-width="1.5"/>
+  <path d="M548 34 H704 M636 34 V58" fill="none" stroke="#1C2329" stroke-width="1"/>
+  <text x="558" y="28" font-size="11" fill="#1C2329">MB · FATS</text>
+  <text x="558" y="50" font-size="10" fill="#4B5560">SCALE NTS</text>
+  <text x="646" y="50" font-size="10" fill="#4B5560">REV A</text>
+  <text x="16" y="28" font-size="12" fill="#245682">FIG. 1 · WET RENDERING AND COLD-PROCESS LYE SOAP</text>
+
+  <rect x="16" y="64" width="688" height="248" fill="#FFFFFF" stroke="#1C2329" stroke-width="1.4"/>
+  <rect x="16" y="64" width="688" height="22" fill="#245682"/>
+  <text x="28" y="79" font-size="11" fill="#FFFFFF">WET RENDERING · LOW HEAT · FAT RISES · WATER AND SOLIDS STAY BELOW</text>
+
+  <rect x="48" y="108" width="160" height="168" fill="#FFFFFF" stroke="#1C2329" stroke-width="1.8"/>
+  <rect x="50" y="110" width="156" height="52" fill="#FEF3E0" stroke="none"/>
+  <text x="128" y="140" text-anchor="middle" font-size="10" fill="#D97706">CLEAN FAT</text>
+  <rect x="50" y="162" width="156" height="56" fill="#E4ECF3" stroke="none"/>
+  <text x="128" y="194" text-anchor="middle" font-size="10" fill="#245682">WATER</text>
+  <rect x="50" y="218" width="156" height="56" fill="#FFFFFF" stroke="none"/>
+  <text x="128" y="248" text-anchor="middle" font-size="10" fill="#1C2329">CRACKLINGS</text>
+  <path d="M48 162 H208" fill="none" stroke="#1C2329" stroke-width="1"/>
+  <path d="M48 218 H208" fill="none" stroke="#1C2329" stroke-width="1"/>
+  <text x="128" y="292" text-anchor="middle" font-size="8" fill="#4B5560">COOL, THEN LIFT THE FAT CAKE</text>
+
+  <path d="M220 160 H252" fill="none" stroke="#245682" stroke-width="1.6" marker-end="url(#fg56-steel)"/>
+
+  <rect x="252" y="108" width="200" height="168" fill="#FFFFFF" stroke="#1C2329" stroke-width="1.2"/>
+  <text x="268" y="130" font-size="10" fill="#245682">WET VS DRY</text>
+  <text x="268" y="152" font-size="9" fill="#1C2329">WET: FAT + WATER.</text>
+  <text x="268" y="168" font-size="9" fill="#1C2329">GENTLE SIMMER.</text>
+  <text x="268" y="184" font-size="9" fill="#1C2329">WATER TAKES IMPURITIES.</text>
+  <text x="268" y="204" font-size="9" fill="#1C2329">DRY: FAT ALONE, LOW HEAT.</text>
+  <text x="268" y="220" font-size="9" fill="#1C2329">WATCH FOR SCORCH.</text>
+  <text x="268" y="240" font-size="9" fill="#1C2329">SKIM CRACKLINGS.</text>
+  <text x="268" y="260" font-size="9" fill="#D97706">LOW HEAT. NEVER WALK AWAY.</text>
+
+  <rect x="468" y="108" width="216" height="168" fill="#FFFFFF" stroke="#1C2329" stroke-width="1.2"/>
+  <text x="484" y="130" font-size="10" fill="#245682">KEEP THE FAT</text>
+  <text x="484" y="152" font-size="9" fill="#1C2329">BEEF / VENISON SUET</text>
+  <text x="484" y="168" font-size="9" fill="#1C2329">BECOMES TALLOW.</text>
+  <text x="484" y="188" font-size="9" fill="#1C2329">PORK FAT BECOMES LARD.</text>
+  <text x="484" y="208" font-size="9" fill="#1C2329">STRAIN. COOL. COVER.</text>
+  <text x="484" y="228" font-size="9" fill="#1C2329">DARK, COOL SHELF.</text>
+  <text x="484" y="252" font-size="9" fill="#D97706">WATER LEFT IN FAT</text>
+  <text x="484" y="268" font-size="9" fill="#D97706">IS HOW A JAR GOES RANCID.</text>
+
+  <rect x="16" y="324" width="688" height="240" fill="#FFFFFF" stroke="#1C2329" stroke-width="1.4"/>
+  <rect x="16" y="324" width="688" height="22" fill="#245682"/>
+  <text x="28" y="339" font-size="11" fill="#FFFFFF">COLD PROCESS · WEIGH OILS AND LYE · ADD LYE TO WATER · CURE 4–6 WEEKS</text>
+
+  <rect x="32" y="360" width="100" height="40" fill="#E4ECF3" stroke="#245682" stroke-width="1.3"/>
+  <text x="82" y="376" text-anchor="middle" font-size="8" fill="#245682">WEIGH OILS</text>
+  <text x="82" y="390" text-anchor="middle" font-size="8" fill="#1C2329">AND NaOH</text>
+  <path d="M132 380 H148" fill="none" stroke="#245682" stroke-width="1.4" marker-end="url(#fg56-steel)"/>
+  <rect x="148" y="360" width="108" height="40" fill="#FEF3E0" stroke="#D97706" stroke-width="1.3"/>
+  <text x="202" y="376" text-anchor="middle" font-size="8" fill="#D97706">LYE INTO WATER</text>
+  <text x="202" y="390" text-anchor="middle" font-size="8" fill="#1C2329">NEVER REVERSE</text>
+  <path d="M256 380 H272" fill="none" stroke="#245682" stroke-width="1.4" marker-end="url(#fg56-steel)"/>
+  <rect x="272" y="360" width="88" height="40" fill="#FFFFFF" stroke="#1C2329" stroke-width="1.3"/>
+  <text x="316" y="376" text-anchor="middle" font-size="8" fill="#1C2329">COOL BOTH</text>
+  <text x="316" y="390" text-anchor="middle" font-size="8" fill="#4B5560">TO SIMILAR</text>
+  <path d="M360 380 H376" fill="none" stroke="#245682" stroke-width="1.4" marker-end="url(#fg56-steel)"/>
+  <rect x="376" y="360" width="80" height="40" fill="#FFFFFF" stroke="#1C2329" stroke-width="1.3"/>
+  <text x="416" y="376" text-anchor="middle" font-size="8" fill="#1C2329">STIR TO</text>
+  <text x="416" y="390" text-anchor="middle" font-size="8" fill="#4B5560">TRACE</text>
+  <path d="M456 380 H472" fill="none" stroke="#245682" stroke-width="1.4" marker-end="url(#fg56-steel)"/>
+  <rect x="472" y="360" width="88" height="40" fill="#FFFFFF" stroke="#1C2329" stroke-width="1.3"/>
+  <text x="516" y="376" text-anchor="middle" font-size="8" fill="#1C2329">MOLD</text>
+  <text x="516" y="390" text-anchor="middle" font-size="8" fill="#4B5560">INSULATE</text>
+  <path d="M560 380 H576" fill="none" stroke="#245682" stroke-width="1.4" marker-end="url(#fg56-steel)"/>
+  <rect x="576" y="360" width="108" height="40" fill="#FFFFFF" stroke="#1C2329" stroke-width="1.3"/>
+  <text x="630" y="376" text-anchor="middle" font-size="8" fill="#1C2329">CURE</text>
+  <text x="630" y="390" text-anchor="middle" font-size="8" fill="#4B5560">4–6 WEEKS</text>
+
+  <rect x="32" y="416" width="320" height="128" fill="#FFFFFF" stroke="#D97706" stroke-width="1.6"/>
+  <text x="48" y="438" font-size="10" fill="#D97706">LYE SAFETY CARD</text>
+  <text x="48" y="458" font-size="9" fill="#1C2329">SPLASH GOGGLES. ALKALI GLOVES.</text>
+  <text x="48" y="476" font-size="9" fill="#1C2329">ADD LYE TO WATER. NEVER WATER TO LYE.</text>
+  <text x="48" y="494" font-size="9" fill="#1C2329">NO ALUMINUM. HYDROGEN GAS.</text>
+  <text x="48" y="512" font-size="9" fill="#1C2329">BURN: FLOOD WITH WATER 15–20 MIN.</text>
+  <text x="48" y="530" font-size="9" fill="#D97706">NO VINEGAR IN AN EYE OR ON SKIN.</text>
+
+  <rect x="368" y="416" width="316" height="128" fill="#FFFFFF" stroke="#1C2329" stroke-width="1.2"/>
+  <text x="384" y="438" font-size="10" fill="#245682">CANDLES AND LAMPS</text>
+  <text x="384" y="458" font-size="9" fill="#1C2329">COTTON WICK, SIZED TO THE JAR.</text>
+  <text x="384" y="476" font-size="9" fill="#1C2329">DIPPED TAPERS OR TIN-CAN POUR.</text>
+  <text x="384" y="494" font-size="9" fill="#1C2329">BEESWAX OR TALLOW. TRIM THE WICK.</text>
+  <text x="384" y="512" font-size="9" fill="#1C2329">OIL LAMP: OLIVE OR VEGETABLE OIL,</text>
+  <text x="384" y="530" font-size="9" fill="#1C2329">FLOATING WICK. NEVER LEAVE LIT.</text>
+</svg>

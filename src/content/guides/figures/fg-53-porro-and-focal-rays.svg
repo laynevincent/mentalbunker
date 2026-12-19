@@ -1,0 +1,107 @@
+<svg viewBox="0 0 720 580" xmlns="http://www.w3.org/2000/svg" font-family="IBM Plex Mono, monospace">
+  <title>Porro-prism binocular optical path with exit pupil, plus a convex-lens focal-length ray diagram for a magnifier</title>
+  <defs>
+    <marker id="fg53-arrow" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse">
+      <path d="M0 0 L10 5 L0 10 z" fill="#1C2329"/>
+    </marker>
+    <marker id="fg53-steel" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse">
+      <path d="M0 0 L10 5 L0 10 z" fill="#245682"/>
+    </marker>
+    <marker id="fg53-amber" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse">
+      <path d="M0 0 L10 5 L0 10 z" fill="#D97706"/>
+    </marker>
+  </defs>
+
+  <rect x="548" y="12" width="156" height="46" fill="#FFFFFF" stroke="#1C2329" stroke-width="1.5"/>
+  <path d="M548 34 H704 M636 34 V58" fill="none" stroke="#1C2329" stroke-width="1"/>
+  <text x="558" y="28" font-size="11" fill="#1C2329">MB · OPTICS</text>
+  <text x="558" y="50" font-size="10" fill="#4B5560">SCALE NTS</text>
+  <text x="646" y="50" font-size="10" fill="#4B5560">REV A</text>
+  <text x="16" y="28" font-size="12" fill="#245682">FIG. 1 · PORRO PATH, EXIT PUPIL, AND A CONVEX LENS</text>
+
+  <rect x="16" y="64" width="688" height="268" fill="#FFFFFF" stroke="#1C2329" stroke-width="1.4"/>
+  <rect x="16" y="64" width="688" height="22" fill="#245682"/>
+  <text x="28" y="79" font-size="11" fill="#FFFFFF">BINOCULAR · 8×42 · PORRO PRISMS FOLD THE PATH AND ERECT THE IMAGE</text>
+
+  <circle cx="70" cy="168" r="28" fill="#E4ECF3" stroke="#245682" stroke-width="1.8"/>
+  <text x="70" y="164" text-anchor="middle" font-size="8" fill="#245682">OBJ.</text>
+  <text x="70" y="176" text-anchor="middle" font-size="8" fill="#245682">42 mm</text>
+  <text x="70" y="214" text-anchor="middle" font-size="8" fill="#4B5560">OBJECTIVE</text>
+
+  <path d="M98 168 H148" fill="none" stroke="#D97706" stroke-width="1.8" marker-end="url(#fg53-amber)"/>
+  <polygon points="148,140 196,140 196,196 148,196" fill="#FFFFFF" stroke="#1C2329" stroke-width="1.6"/>
+  <path d="M148 140 L196 196" fill="none" stroke="#1C2329" stroke-width="1"/>
+  <text x="172" y="172" text-anchor="middle" font-size="8" fill="#1C2329">PORRO</text>
+  <text x="172" y="214" text-anchor="middle" font-size="8" fill="#4B5560">PRISM 1</text>
+
+  <path d="M196 168 H236" fill="none" stroke="#D97706" stroke-width="1.8"/>
+  <polygon points="236,140 284,140 284,196 236,196" fill="#FFFFFF" stroke="#1C2329" stroke-width="1.6"/>
+  <path d="M236 196 L284 140" fill="none" stroke="#1C2329" stroke-width="1"/>
+  <text x="260" y="172" text-anchor="middle" font-size="8" fill="#1C2329">PORRO</text>
+  <text x="260" y="214" text-anchor="middle" font-size="8" fill="#4B5560">PRISM 2</text>
+
+  <path d="M284 168 H324" fill="none" stroke="#D97706" stroke-width="1.8" marker-end="url(#fg53-amber)"/>
+  <circle cx="352" cy="168" r="22" fill="#E4ECF3" stroke="#245682" stroke-width="1.8"/>
+  <text x="352" y="172" text-anchor="middle" font-size="8" fill="#245682">EYE</text>
+  <text x="352" y="214" text-anchor="middle" font-size="8" fill="#4B5560">EYEPIECE</text>
+
+  <path d="M374 168 H410" fill="none" stroke="#245682" stroke-width="1.6" marker-end="url(#fg53-steel)"/>
+  <circle cx="430" cy="168" r="10" fill="#FEF3E0" stroke="#D97706" stroke-width="1.6"/>
+  <text x="430" y="198" text-anchor="middle" font-size="8" fill="#D97706">EXIT PUPIL</text>
+  <text x="430" y="212" text-anchor="middle" font-size="8" fill="#1C2329">42 ÷ 8 = 5.25 mm</text>
+
+  <rect x="470" y="100" width="214" height="148" fill="#FFFFFF" stroke="#1C2329" stroke-width="1.2"/>
+  <text x="486" y="122" font-size="10" fill="#245682">READ THE BARREL</text>
+  <text x="486" y="142" font-size="9" fill="#1C2329">8×  MAGNIFICATION</text>
+  <text x="486" y="158" font-size="9" fill="#1C2329">42   OBJECTIVE, mm</text>
+  <text x="486" y="178" font-size="9" fill="#1C2329">EXIT PUPIL = OBJ ÷ MAG</text>
+  <text x="486" y="198" font-size="9" fill="#1C2329">TWILIGHT = SQRT(8 x 42)</text>
+  <text x="486" y="218" font-size="9" fill="#4B5560">= 18.3  ·  A ROUGH INDEX</text>
+  <text x="486" y="236" font-size="9" fill="#D97706">SET IPD, THEN DIOPTER</text>
+
+  <text x="36" y="268" font-size="9" fill="#1C2329">PORRO: OFFSET BARRELS, BRIGHT IMAGE, EASIER COLLIMATION TO KEEP. ROOF: STRAIGHT BARRELS, PHASE COATINGS MATTER.</text>
+  <text x="36" y="286" font-size="9" fill="#D97706">DOUBLE IMAGE, A HEADACHE, OR EYES THAT WILL NOT FUSE: COLLIMATION IS OUT. STOP USING THEM FOR LONG GLASSING.</text>
+  <text x="36" y="304" font-size="9" fill="#4B5560">NEVER LOOK AT THE SUN THROUGH BINOCULARS. THE EXIT PUPIL IS A LENS FOR YOUR RETINA.</text>
+  <text x="36" y="322" font-size="9" fill="#4B5560">CLEAN: BLOWER AND BRUSH FIRST. NEVER DRY-WIPE GRIT ACROSS A COATED LENS.</text>
+
+  <rect x="16" y="344" width="688" height="220" fill="#FFFFFF" stroke="#1C2329" stroke-width="1.4"/>
+  <rect x="16" y="344" width="688" height="22" fill="#245682"/>
+  <text x="28" y="359" font-size="11" fill="#FFFFFF">CONVEX LENS · PARALLEL RAYS MEET AT THE FOCAL POINT · CONCAVE SPREADS THEM</text>
+
+  <path d="M40 430 H220" fill="none" stroke="#4B5560" stroke-width="1" stroke-dasharray="4 3"/>
+  <path d="M118 388 Q96 430 118 472 Q140 430 118 388" fill="#E4ECF3" stroke="#245682" stroke-width="1.8"/>
+  <text x="108" y="380" font-size="8" fill="#245682">CONVEX</text>
+  <path d="M40 404 H108" fill="none" stroke="#D97706" stroke-width="1.5"/>
+  <path d="M40 430 H104" fill="none" stroke="#D97706" stroke-width="1.5"/>
+  <path d="M40 456 H108" fill="none" stroke="#D97706" stroke-width="1.5"/>
+  <path d="M128 404 L200 430" fill="none" stroke="#D97706" stroke-width="1.5"/>
+  <path d="M132 430 H200" fill="none" stroke="#D97706" stroke-width="1.5"/>
+  <path d="M128 456 L200 430" fill="none" stroke="#D97706" stroke-width="1.5"/>
+  <circle cx="200" cy="430" r="4" fill="#D97706"/>
+  <text x="208" y="434" font-size="8" fill="#D97706">FOCAL POINT</text>
+  <path d="M118 488 H200" fill="none" stroke="#1C2329" stroke-width="1.2" marker-end="url(#fg53-arrow)"/>
+  <path d="M200 488 H118" fill="none" stroke="#1C2329" stroke-width="1.2" marker-end="url(#fg53-arrow)"/>
+  <text x="159" y="506" text-anchor="middle" font-size="8" fill="#1C2329">FOCAL LENGTH f</text>
+  <text x="40" y="530" font-size="8" fill="#4B5560">SUN RAYS ARE NEARLY PARALLEL.</text>
+  <text x="40" y="544" font-size="8" fill="#D97706">A MAGNIFIER CAN START A FIRE.</text>
+
+  <path d="M340 430 H510" fill="none" stroke="#4B5560" stroke-width="1" stroke-dasharray="4 3"/>
+  <path d="M388 388 Q408 430 388 472 L412 472 Q392 430 412 388 Z" fill="#E4ECF3" stroke="#245682" stroke-width="1.8"/>
+  <text x="372" y="380" font-size="8" fill="#245682">CONCAVE</text>
+  <path d="M340 404 H392" fill="none" stroke="#245682" stroke-width="1.5"/>
+  <path d="M340 430 H400" fill="none" stroke="#245682" stroke-width="1.5"/>
+  <path d="M340 456 H392" fill="none" stroke="#245682" stroke-width="1.5"/>
+  <path d="M408 404 L500 384" fill="none" stroke="#245682" stroke-width="1.5" marker-end="url(#fg53-steel)"/>
+  <path d="M404 430 H500" fill="none" stroke="#245682" stroke-width="1.5" marker-end="url(#fg53-steel)"/>
+  <path d="M408 456 L500 476" fill="none" stroke="#245682" stroke-width="1.5" marker-end="url(#fg53-steel)"/>
+  <text x="340" y="506" font-size="8" fill="#1C2329">RAYS DIVERGE. NO REAL FIRE POINT.</text>
+
+  <rect x="530" y="384" width="154" height="148" fill="#FFFFFF" stroke="#1C2329" stroke-width="1.2"/>
+  <text x="544" y="406" font-size="10" fill="#245682">PINHOLE</text>
+  <text x="544" y="426" font-size="9" fill="#1C2329">A TINY HOLE CUTS</text>
+  <text x="544" y="442" font-size="9" fill="#1C2329">THE BLUR CIRCLE.</text>
+  <text x="544" y="462" font-size="9" fill="#1C2329">NEAR SIGHT SHARPENS</text>
+  <text x="544" y="478" font-size="9" fill="#1C2329">IN A PINCH.</text>
+  <text x="544" y="498" font-size="9" fill="#4B5560">DIM IMAGE.</text>
+  <text x="544" y="514" font-size="9" fill="#D97706">NOT A PRESCRIPTION.</text>
+</svg>

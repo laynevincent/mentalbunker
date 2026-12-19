@@ -1,0 +1,90 @@
+<svg viewBox="0 0 720 580" xmlns="http://www.w3.org/2000/svg" font-family="IBM Plex Mono, monospace">
+  <title>Passive solar cold-frame and hoop-house cross-section with winter sun angle, thermal-mass water barrels, and ridge and eave vents</title>
+  <defs>
+    <marker id="fg55-arrow" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse">
+      <path d="M0 0 L10 5 L0 10 z" fill="#1C2329"/>
+    </marker>
+    <marker id="fg55-steel" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse">
+      <path d="M0 0 L10 5 L0 10 z" fill="#245682"/>
+    </marker>
+    <marker id="fg55-amber" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse">
+      <path d="M0 0 L10 5 L0 10 z" fill="#D97706"/>
+    </marker>
+  </defs>
+
+  <rect x="548" y="12" width="156" height="46" fill="#FFFFFF" stroke="#1C2329" stroke-width="1.5"/>
+  <path d="M548 34 H704 M636 34 V58" fill="none" stroke="#1C2329" stroke-width="1"/>
+  <text x="558" y="28" font-size="11" fill="#1C2329">MB · SEASON</text>
+  <text x="558" y="50" font-size="10" fill="#4B5560">SCALE NTS</text>
+  <text x="646" y="50" font-size="10" fill="#4B5560">REV A</text>
+  <text x="16" y="28" font-size="12" fill="#245682">FIG. 1 · COLD FRAME AND HOOP HOUSE IN WINTER SUN</text>
+
+  <rect x="16" y="64" width="688" height="268" fill="#FFFFFF" stroke="#1C2329" stroke-width="1.4"/>
+  <rect x="16" y="64" width="688" height="22" fill="#245682"/>
+  <text x="28" y="79" font-size="11" fill="#FFFFFF">COLD FRAME · SOUTH GLAZING · HINGED VENT · WATER BARRELS AS THERMAL MASS</text>
+
+  <circle cx="86" cy="128" r="16" fill="#FEF3E0" stroke="#D97706" stroke-width="1.6"/>
+  <path d="M102 140 L168 188" fill="none" stroke="#D97706" stroke-width="1.6" marker-end="url(#fg55-amber)"/>
+  <text x="48" y="160" font-size="8" fill="#D97706">WINTER SUN</text>
+  <text x="48" y="174" font-size="8" fill="#4B5560">LOW ANGLE</text>
+
+  <path d="M168 248 L168 188 L340 148 L340 248 Z" fill="#E4ECF3" stroke="#1C2329" stroke-width="1.8"/>
+  <path d="M168 188 L340 148" fill="none" stroke="#245682" stroke-width="3"/>
+  <text x="250" y="168" text-anchor="middle" font-size="8" fill="#245682">GLAZING</text>
+  <text x="250" y="182" text-anchor="middle" font-size="8" fill="#1C2329">LATITUDE + 15°</text>
+
+  <path d="M340 148 L368 128" fill="none" stroke="#D97706" stroke-width="2.2"/>
+  <text x="372" y="126" font-size="8" fill="#D97706">HINGED LID</text>
+  <text x="372" y="140" font-size="8" fill="#D97706">PROP OPEN</text>
+
+  <rect x="188" y="208" width="36" height="40" fill="#1C2329" stroke="#1C2329" stroke-width="1"/>
+  <rect x="232" y="208" width="36" height="40" fill="#1C2329" stroke="#1C2329" stroke-width="1"/>
+  <text x="188" y="268" font-size="8" fill="#1C2329">BLACK 55-GAL BARRELS</text>
+  <text x="188" y="282" font-size="8" fill="#4B5560">DAY HEAT, NIGHT RADIATION</text>
+
+  <path d="M168 248 H340" fill="none" stroke="#1C2329" stroke-width="2"/>
+  <text x="168" y="304" font-size="8" fill="#4B5560">SOUTH FACE. HIGH BACK WALL. LOW FRONT WALL.</text>
+  <text x="168" y="318" font-size="8" fill="#D97706">A SUNNY 50°F DAY COOKS SEEDLINGS IF THE LID STAYS SHUT.</text>
+
+  <rect x="430" y="100" width="254" height="208" fill="#FFFFFF" stroke="#1C2329" stroke-width="1.2"/>
+  <text x="446" y="122" font-size="10" fill="#245682">COLD-FRAME RULES</text>
+  <text x="446" y="144" font-size="9" fill="#1C2329">FACE THE GLAZING SOUTH.</text>
+  <text x="446" y="162" font-size="9" fill="#1C2329">ANGLE ≈ LATITUDE + 15°.</text>
+  <text x="446" y="180" font-size="9" fill="#1C2329">HINGE THE LID. PROP IT.</text>
+  <text x="446" y="198" font-size="9" fill="#1C2329">BARRELS HOLD DAY HEAT.</text>
+  <text x="446" y="216" font-size="9" fill="#1C2329">FROST CLOTH: +4 TO +8°F.</text>
+  <text x="446" y="238" font-size="9" fill="#D97706">VENT BEFORE THE PLANTS</text>
+  <text x="446" y="254" font-size="9" fill="#D97706">WILT, NOT AFTER.</text>
+  <text x="446" y="276" font-size="9" fill="#4B5560">CLOSE BEFORE SUNSET.</text>
+  <text x="446" y="294" font-size="9" fill="#4B5560">FG-08 STILL OWNS THE BEDS.</text>
+
+  <rect x="16" y="344" width="688" height="220" fill="#FFFFFF" stroke="#1C2329" stroke-width="1.4"/>
+  <rect x="16" y="344" width="688" height="22" fill="#245682"/>
+  <text x="28" y="359" font-size="11" fill="#FFFFFF">HOOP HOUSE · PVC OR EMT RIBS · RIDGE AND EAVE VENTS · SHADE FOR SOUTHERN SUMMER</text>
+
+  <path d="M48 508 Q180 392 312 508" fill="none" stroke="#1C2329" stroke-width="2.2"/>
+  <path d="M56 508 Q180 404 304 508" fill="none" stroke="#245682" stroke-width="1.6"/>
+  <path d="M48 508 H312" fill="none" stroke="#1C2329" stroke-width="2"/>
+  <text x="248" y="448" font-size="8" fill="#245682">POLY FILM</text>
+  <text x="248" y="460" font-size="8" fill="#1C2329">OR ROW COVER</text>
+
+  <path d="M180 392 V376" fill="none" stroke="#D97706" stroke-width="1.6" marker-end="url(#fg55-amber)"/>
+  <text x="188" y="378" font-size="8" fill="#D97706">RIDGE VENT</text>
+  <path d="M48 508 V486" fill="none" stroke="#D97706" stroke-width="1.6"/>
+  <path d="M312 508 V486" fill="none" stroke="#D97706" stroke-width="1.6"/>
+  <text x="36" y="528" font-size="8" fill="#D97706">EAVE / SIDE VENT</text>
+  <text x="248" y="528" font-size="8" fill="#D97706">EAVE / SIDE VENT</text>
+
+  <rect x="156" y="476" width="48" height="32" fill="#1C2329"/>
+  <text x="180" y="496" text-anchor="middle" font-size="7" fill="#FFFFFF">BARREL</text>
+
+  <rect x="360" y="384" width="324" height="156" fill="#FFFFFF" stroke="#1C2329" stroke-width="1.2"/>
+  <text x="376" y="406" font-size="10" fill="#245682">HOOP AND COVER</text>
+  <text x="376" y="426" font-size="9" fill="#1C2329">PVC OR EMT RIBS, STAKED.</text>
+  <text x="376" y="444" font-size="9" fill="#1C2329">FILM TAUT. WIND LIFTS SLACK.</text>
+  <text x="376" y="462" font-size="9" fill="#1C2329">HOT AIR LEAVES AT THE RIDGE.</text>
+  <text x="376" y="480" font-size="9" fill="#1C2329">COOL AIR ENTERS AT THE EAVES.</text>
+  <text x="376" y="498" font-size="9" fill="#1C2329">SHADE CLOTH FOR TEXAS HEAT.</text>
+  <text x="376" y="520" font-size="9" fill="#4B5560">WINTER CROPS: SPINACH, MACHE,</text>
+  <text x="376" y="536" font-size="9" fill="#4B5560">KALE, CARROTS, GARLIC.</text>
+</svg>
