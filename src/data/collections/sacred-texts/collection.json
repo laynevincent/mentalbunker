@@ -1,0 +1,59 @@
+{
+  "id": "v-08",
+  "slug": "v-08-sacred-texts",
+  "guideId": "V-08",
+  "title": "Sacred Texts & Non-Canonical Scriptures",
+  "wing": "vault",
+  "category": "literature-classics",
+  "dataDir": "sacred-texts",
+  "summary": "King James Bible, JPS 1917 Torah, Pickthall 1930 Quran, the 1611 Apocrypha, Enoch, Jubilees, and an original companion on the Gospel of Judas and Nag Hammadi.",
+  "why": [
+    "A sacred text is a book people still open when the lights fail and when they do not. The King James Bible, the 1917 Jewish Publication Society Torah, a pre-1931 English Quran, and the older books that sat beside those canons are still the sentences a household reaches for at a birth, a funeral, a Sabbath, a fast, or a long evening. Useful when the power is out, because none of this needs a login. Fine to read on a normal Tuesday, which is the better test.",
+    "This shelf is counted plainly. Sixty-six King James books. Five books of the Torah in the 1917 JPS English. The Quran in Marmaduke Pickthall’s 1930 English, The Meaning of the Glorious Koran, gathered into twelve reading parts. Then the 1611 King James Apocrypha, 1 Enoch, Jubilees, 2 Enoch, and six early Christian writings that never entered the later canon. Last, an original Mental Bunker companion on the Gospel of Judas and the Nag Hammadi library, because those modern manuscript finds are still under copyright in the translations people usually meet."
+  ],
+  "canonNote": "Work count: 66 King James books + 5 JPS 1917 Torah books + 12 Quran parts + 12 King James Apocrypha works + 1 Enoch + Jubilees + 2 Enoch + 6 early Christian writings + 1 original companion guide = 105. The Quran is complete, all 114 surahs, printed as twelve parts so the shelf stays readable and the PDF build stays practical. Nearby books left out: 3 and 4 Maccabees, Psalm 151, the Testaments of the Twelve Patriarchs, 3 Enoch, and the rest of the Nag Hammadi library as hosted translations. Modern copyrighted Bibles and the 2006 National Geographic Gospel of Judas translation are not here.",
+  "sourceNote": "King James Bible and 1611 Apocrypha: Project Gutenberg eBooks #10 and #124, U.S. public-domain transcriptions of the 1611/1769 English Bible, with Gutenberg headers, footers, licenses, and trademarks removed. Torah: Jewish Publication Society, The Holy Scriptures According to the Masoretic Text (Philadelphia, 1917), from the Wikisource transcription of that edition. Quran: Marmaduke Pickthall, The Meaning of the Glorious Koran (1930), taken only from the Pickthall lines in Project Gutenberg eBook #16955; the Yusuf Ali (1934) and Shakir lines in that file are not used. 1 Enoch: R. H. Charles, The Book of Enoch (SPCK, 1917), Project Gutenberg eBook #77935, translation only. Jubilees: R. H. Charles, The Book of Jubilees, from the 1913 Oxford Apocrypha and Pseudepigrapha as transcribed by CCEL. 2 Enoch: the complete English Secrets of Enoch as printed in The Forgotten Books of Eden (1928), a pre-1931 public-domain text in the Morfill tradition; Charles edited the 1896 and 1913 scholarly editions. Didache: Ante-Nicene Fathers, Volume VII (1886), M. B. Riddle’s translation. Epistle of Barnabas and Shepherd of Hermas: Roberts, Donaldson, and Crombie, Ante-Nicene Christian Library, Volume I (1870), Project Gutenberg eBook #77576. Gospel of Peter, Protevangelium of James, and Infancy Gospel of Thomas: M. R. James, The Apocryphal New Testament (Oxford, 1924), Wikisource transcription. The Gospel of Judas and Nag Hammadi companion is original Mental Bunker writing. No NIV, ESV, or other modern copyrighted translation is hosted. Shelf notes, page design, and this footer are original Mental Bunker writing.",
+  "provenance": "us-public-domain-pre-1931",
+  "updated": "2026-12-19",
+  "hubSubtitle": "Five shelves · Web + print-ready PDF",
+  "zipLabel": "Download Sacred Texts (ZIP)",
+  "zipNote": "105 individual PDFs, a README, and a manifest. The five omnibus volumes are separate files, so the ZIP stays one copy of each work.",
+  "files": {
+    "prefix": "sacred-texts",
+    "zip": "sacred-texts-complete.zip",
+    "omnibus": {
+      "kjv-ot": "sacred-texts-kjv-old-testament.pdf",
+      "kjv-nt": "sacred-texts-kjv-new-testament.pdf",
+      "torah": "sacred-texts-torah-jps-1917.pdf",
+      "quran": "sacred-texts-quran-pickthall-1930.pdf",
+      "apocrypha": "sacred-texts-noncanonical-apocrypha.pdf"
+    }
+  },
+  "shelves": [
+    {
+      "id": "kjv",
+      "title": "The Holy Bible — King James Version",
+      "blurb": "All 66 canonical books, 1611/1769 King James English. One page and one PDF per book, plus Old Testament and New Testament omnibus volumes."
+    },
+    {
+      "id": "torah",
+      "title": "The Torah — JPS 1917",
+      "blurb": "Genesis through Deuteronomy in the 1917 Jewish Publication Society English, with the Hebrew book names. Torah omnibus included."
+    },
+    {
+      "id": "quran",
+      "title": "The Quran — Pickthall 1930",
+      "blurb": "All 114 surahs in Marmaduke Pickthall’s 1930 English, The Meaning of the Glorious Koran, in twelve reading parts plus a complete omnibus."
+    },
+    {
+      "id": "apocrypha",
+      "title": "Non-Canonical & Apocryphal Scriptures",
+      "blurb": "The 1611 King James Apocrypha, 1 Enoch, Jubilees, 2 Enoch, and six early Christian writings in pre-1931 English."
+    },
+    {
+      "id": "companion",
+      "title": "Modern Manuscript Discoveries",
+      "blurb": "An original Mental Bunker companion on the Gospel of Judas and the Nag Hammadi library. History and contents, not a copyrighted translation."
+    }
+  ]
+}

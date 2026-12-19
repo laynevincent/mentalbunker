@@ -1,0 +1,36 @@
+{
+  "slug": "prayer-of-manasseh",
+  "title": "Prayer of Manasseh",
+  "fullTitle": "The Prayer of Manasses King of Judah",
+  "kind": "document",
+  "shelf": "apocrypha",
+  "order": 9,
+  "author": "King James Version Apocrypha",
+  "date": "1611",
+  "byline": "King James Version · 1611 Apocrypha · Public domain",
+  "why": [
+    "The Prayer of Manasseh is a short penitential prayer put in the mouth of a king remembered for other things. It is one page if you print small, and worth the page.",
+    "This is the complete King James Apocrypha text."
+  ],
+  "sourceNote": "1611 King James Version Apocrypha, as transcribed in Project Gutenberg eBook #124. Gutenberg header, footer, license, and trademark removed. Public domain in the United States.",
+  "provenance": "us-public-domain-pre-1931",
+  "searchAliases": [
+    "Prayer of Manasseh",
+    "Apocrypha"
+  ],
+  "sections": [
+    {
+      "id": "text",
+      "label": "Prayer",
+      "blocks": [
+        {
+          "type": "prose",
+          "paragraphs": [
+            "O Lord, Almighty God of our fathers, Abraham, Isaac, and Jacob, and of\ntheir righteous seed; who hast made heaven and earth, with all the\nornament thereof; who hast bound the sea by the word of thy\ncommandment; who hast shut up the deep, and sealed it by thy terrible\nand glorious name; whom all men fear, and tremble before thy power; for\nthe majesty of thy glory cannot be borne, and thine angry threatening\ntoward sinners is importable: but thy merciful promise is unmeasurable\nand unsearchable; for thou art the most high Lord, of great compassion,\nlongsuffering, very merciful, and repentest of the evils of men. Thou,\nO Lord, according to thy great goodness hast promised repentance and\nforgiveness to them that have sinned against thee: and of thine\ninfinite mercies hast appointed repentance unto sinners, that they may\nbe saved. Thou therefore, O Lord, that art the God of the just, hast\nnot appointed repentance to the just, as to Abraham, and Isaac, and\nJacob, which have not sinned against thee; but thou hast appointed\nrepentance unto me that am a sinner: for I have sinned above the number\nof the sands of the sea. My transgressions, O Lord, are multiplied: my\ntransgressions are multiplied, and I am not worthy to behold and see\nthe height of heaven for the multitude of mine iniquities. I am bowed\ndown with many iron bands, that I cannot life up mine head, neither\nhave any release: for I have provoked thy wrath, and done evil before\nthee: I did not thy will, neither kept I thy commandments: I have set\nup abominations, and have multiplied offences. Now therefore I bow the\nknee of mine heart, beseeching thee of grace. I have sinned, O Lord, I\nhave sinned, and I acknowledge mine iniquities: wherefore, I humbly\nbeseech thee, forgive me, O Lord, forgive me, and destroy me not with\nmine iniquites. Be not angry with me for ever, by reserving evil for\nme; neither condemn me to the lower parts of the earth. For thou art\nthe God, even the God of them that repent; and in me thou wilt shew all\nthy goodness: for thou wilt save me, that am unworthy, according to thy\ngreat mercy. Therefore I will praise thee for ever all the days of my\nlife: for all the powers of the heavens do praise thee, and thine is\nthe glory for ever and ever. Amen."
+          ]
+        }
+      ]
+    }
+  ],
+  "words": 408
+}

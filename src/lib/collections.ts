@@ -6,6 +6,9 @@ import collectionManifest from '../data/collections/shakespeare-manifest.json';
 import foundationalMeta from '../data/collections/us-foundational-documents/collection.json';
 import foundationalIndex from '../data/collections/us-foundational-documents/index.json';
 import foundationalManifest from '../data/collections/us-foundational-documents-manifest.json';
+import sacredMeta from '../data/collections/sacred-texts/collection.json';
+import sacredIndex from '../data/collections/sacred-texts/index.json';
+import sacredManifest from '../data/collections/sacred-texts-manifest.json';
 
 export interface ShelfMeta {
   id: string;
@@ -185,8 +188,16 @@ const foundational: CollectionRecord = {
   workCount: foundationalIndex.workCount,
 };
 
+const sacredTexts: CollectionRecord = {
+  ...(sacredMeta as Omit<CollectionRecord, 'works' | 'manifest' | 'workCount'>),
+  wing: 'vault',
+  works: sacredIndex.works as IndexWork[],
+  manifest: sacredManifest as CollectionManifest,
+  workCount: sacredIndex.workCount,
+};
+
 /** Add the next multi-volume Vault work here. Pages and the archive read this list. */
-const COLLECTIONS: CollectionRecord[] = [shakespeare, foundational];
+const COLLECTIONS: CollectionRecord[] = [shakespeare, foundational, sacredTexts];
 
 export function allCollections(): CollectionRecord[] {
   return COLLECTIONS;

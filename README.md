@@ -98,6 +98,7 @@ Sheets on the shelf so far:
 - **V-05** — Sun Tzŭ, *The Art of War*, the 1910 Lionel Giles translation (U.S. public domain, pre-1931).
 - **V-06** — The Complete Works of William Shakespeare, a Vault collection: 37 plays (the First Folio plus Pericles), the 154 Sonnets, and the narrative poems. Text from Project Gutenberg eBook #100 with the Gutenberg header, footer, license, and trademark removed. Web pages are generated from per-work JSON. The PDFs and ZIP are built locally and are not committed.
 - **V-07** — U.S. Foundational Documents, a Vault collection: the Declaration, the Constitution with the Bill of Rights and Amendments XI–XXVII, the Articles of Confederation, the Mayflower Compact, Magna Carta, all 85 Federalist Papers, three Anti-Federalist counterpoints, Washington’s Farewell Address, the Emancipation Proclamation, and the Gettysburg Address (Bliss copy). Web pages are generated from per-work JSON. The PDFs and ZIP are built locally and are not committed.
+- **V-08** — Sacred Texts & Non-Canonical Scriptures, a Vault collection: the complete King James Bible (66 books), the JPS 1917 Torah, Pickthall’s 1930 Quran in twelve parts, the 1611 King James Apocrypha, 1 Enoch, Jubilees, 2 Enoch, six early Christian writings, and an original companion on the Gospel of Judas and the Nag Hammadi library. Web pages are generated from per-work JSON. The PDFs and ZIP are built locally and are not committed.
 - **Maps & Atlases** — Vault shelf at `/vault/maps`. Texas is the live prototype at `/vault/maps/texas`: a printable atlas PDF, a statewide PMTiles street archive, and an Ellis County USGS 1:24,000 topo pack, hosted on R2 under `https://downloads.mentalbunker.com/maps/texas/`.
 
 Shop manuals will be original generic sheets. Branded owner’s manuals are not hosted. See [About & copyright](src/pages/about.astro).
@@ -148,6 +149,7 @@ scripts/build-pdfs.py   WeasyPrint pipeline
 scripts/build-archive.py  offline ZIP and manifests
 scripts/build-shakespeare.py  collection PDFs, omnibus volumes, ZIP
 scripts/build-foundational.py  V-07 collection PDFs, omnibus volumes, ZIP
+scripts/build-sacred-texts.py  V-08 collection PDFs, omnibus volumes, ZIP
 scripts/print.css       paper stylesheet
 dist-collections/       gitignored collection PDFs and ZIPs
 ```

@@ -1,0 +1,18 @@
+---
+import Base from '../../../layouts/Base.astro';
+import CollectionHub from '../../../components/CollectionHub.astro';
+import { collectionBySlug } from '../../../lib/collections';
+
+const collection = collectionBySlug('v-08-sacred-texts');
+if (!collection) {
+  throw new Error('V-08 collection is not registered');
+}
+---
+
+<Base
+  title={`${collection.guideId} ${collection.title}`}
+  description={collection.summary}
+  footerNote={`${collection.guideId} · ${collection.workCount} works · Public domain`}
+>
+  <CollectionHub collection={collection} />
+</Base>

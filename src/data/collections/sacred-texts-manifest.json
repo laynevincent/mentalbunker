@@ -1,0 +1,1007 @@
+{
+  "collectionId": "v-08",
+  "slug": "v-08-sacred-texts",
+  "title": "Sacred Texts & Non-Canonical Scriptures",
+  "generated": "2026-12-19",
+  "workCount": 105,
+  "zip": {
+    "filename": "sacred-texts-complete.zip",
+    "bytes": 9774783,
+    "sha256": "dfb80ecac1df81d6bbf8cb10f287af0942fbab5995012619a3fa9fadd11657a2",
+    "contents": "README.txt, manifest.json, and pdfs/ \u2014 one US Letter PDF for every work. The five omnibus volumes are separate downloads, not inside this ZIP."
+  },
+  "omnibus": [
+    {
+      "id": "kjv-ot",
+      "title": "King James Old Testament",
+      "filename": "sacred-texts-kjv-old-testament.pdf",
+      "bytes": 3466235,
+      "pages": 1118,
+      "sha256": "c759a50e00ec0fa007aed7b16aa3f2f9d4a7b2243691d82bfaa3e0678238634f",
+      "works": 39
+    },
+    {
+      "id": "kjv-nt",
+      "title": "King James New Testament",
+      "filename": "sacred-texts-kjv-new-testament.pdf",
+      "bytes": 1157910,
+      "pages": 369,
+      "sha256": "387b585183e605f0d0a8469b5a3699d24f0ac26d640780e994ffabdd81ddea63",
+      "works": 27
+    },
+    {
+      "id": "torah",
+      "title": "Torah, JPS 1917",
+      "filename": "sacred-texts-torah-jps-1917.pdf",
+      "bytes": 865991,
+      "pages": 285,
+      "sha256": "bbd118b25cf26a2630520a9cbbed34dbe5b480696464982e71abde87d555c4fd",
+      "works": 5
+    },
+    {
+      "id": "quran",
+      "title": "Quran, Pickthall 1930",
+      "filename": "sacred-texts-quran-pickthall-1930.pdf",
+      "bytes": 1010836,
+      "pages": 300,
+      "sha256": "a0ad1080122977a5d6d113b116124e496f00a1945f5492fba39dfcf20f865e01",
+      "works": 12
+    },
+    {
+      "id": "apocrypha",
+      "title": "Non-Canonical & Apocrypha",
+      "filename": "sacred-texts-noncanonical-apocrypha.pdf",
+      "bytes": 1896644,
+      "pages": 553,
+      "sha256": "792ec68476d0623b2d32784c1795c13818b6ba90b2be54262cf8b094f9a8fe26",
+      "works": 22
+    }
+  ],
+  "works": [
+    {
+      "slug": "genesis",
+      "title": "Genesis",
+      "shelf": "kjv",
+      "filename": "genesis.pdf",
+      "bytes": 225935,
+      "pages": 70,
+      "sha256": "80ae873207ed625e74bd9dbe2abc054148c7718a24306608885a27a76526d457"
+    },
+    {
+      "slug": "exodus",
+      "title": "Exodus",
+      "shelf": "kjv",
+      "filename": "exodus.pdf",
+      "bytes": 188222,
+      "pages": 58,
+      "sha256": "e9c24f46c8f60eb3293411b5aca5a0556a19ff3a5d2380b376a89f7b72a250c3"
+    },
+    {
+      "slug": "leviticus",
+      "title": "Leviticus",
+      "shelf": "kjv",
+      "filename": "leviticus.pdf",
+      "bytes": 136816,
+      "pages": 42,
+      "sha256": "fe48bce9c3dcd3f9976fdea800c91d4300d3b9e51d28ae13439e1fdc69d5e9a1"
+    },
+    {
+      "slug": "numbers",
+      "title": "Numbers",
+      "shelf": "kjv",
+      "filename": "numbers.pdf",
+      "bytes": 186213,
+      "pages": 60,
+      "sha256": "2f949a4a91a72c90bbf7ce5d1fc765e438cf30457baa702fcff71fb8b4a960e9"
+    },
+    {
+      "slug": "deuteronomy",
+      "title": "Deuteronomy",
+      "shelf": "kjv",
+      "filename": "deuteronomy.pdf",
+      "bytes": 169047,
+      "pages": 49,
+      "sha256": "2c566071e22f664a7c63ed48648ac6ee23a46626b939c4d53f8f15faf51eedd8"
+    },
+    {
+      "slug": "joshua",
+      "title": "Joshua",
+      "shelf": "kjv",
+      "filename": "joshua.pdf",
+      "bytes": 117599,
+      "pages": 34,
+      "sha256": "702e36f45ecc18810f4d63cdc206d77967c6543ff328c842c00fc245ce60c6d3"
+    },
+    {
+      "slug": "judges",
+      "title": "Judges",
+      "shelf": "kjv",
+      "filename": "judges.pdf",
+      "bytes": 119978,
+      "pages": 34,
+      "sha256": "f4a844e817c207255a07ee7c98f862655c19274ecee17257125f30a508b19d9c"
+    },
+    {
+      "slug": "ruth",
+      "title": "Ruth",
+      "shelf": "kjv",
+      "filename": "ruth.pdf",
+      "bytes": 31652,
+      "pages": 5,
+      "sha256": "7afcb3c35c940cd612de0ba22b3ac2a8852924964d0d7afa8e046cd547140448"
+    },
+    {
+      "slug": "1-samuel",
+      "title": "1 Samuel",
+      "shelf": "kjv",
+      "filename": "1-samuel.pdf",
+      "bytes": 153474,
+      "pages": 44,
+      "sha256": "77363803b839641d01bc169c53c8d468d8dc1a129d348368cb9f42f8cc7d629c"
+    },
+    {
+      "slug": "2-samuel",
+      "title": "2 Samuel",
+      "shelf": "kjv",
+      "filename": "2-samuel.pdf",
+      "bytes": 130654,
+      "pages": 36,
+      "sha256": "620f766448780d198a9ff2ce2b4d029bd7f9d6655e547f50eff5bd0d8a9e1885"
+    },
+    {
+      "slug": "1-kings",
+      "title": "1 Kings",
+      "shelf": "kjv",
+      "filename": "1-kings.pdf",
+      "bytes": 146769,
+      "pages": 42,
+      "sha256": "c9ff58d164d899f7d9008a70d89f07d1a44570a181e848cf7dbcdf51b5e00931"
+    },
+    {
+      "slug": "2-kings",
+      "title": "2 Kings",
+      "shelf": "kjv",
+      "filename": "2-kings.pdf",
+      "bytes": 141366,
+      "pages": 40,
+      "sha256": "abeb818871f50a7f82ef9e8ba1c66d904f908d5ad9d16ab4bfa3a01e45a59be7"
+    },
+    {
+      "slug": "1-chronicles",
+      "title": "1 Chronicles",
+      "shelf": "kjv",
+      "filename": "1-chronicles.pdf",
+      "bytes": 137149,
+      "pages": 41,
+      "sha256": "03c5eda8237041a18f59fb24cb911b5df4861db6169523079aea5199112122d5"
+    },
+    {
+      "slug": "2-chronicles",
+      "title": "2 Chronicles",
+      "shelf": "kjv",
+      "filename": "2-chronicles.pdf",
+      "bytes": 161408,
+      "pages": 46,
+      "sha256": "d60f121182f2ccf9373d9ee8a21958b2f73028f266b35b111260a281185202c4"
+    },
+    {
+      "slug": "ezra",
+      "title": "Ezra",
+      "shelf": "kjv",
+      "filename": "ezra.pdf",
+      "bytes": 58448,
+      "pages": 14,
+      "sha256": "c5396036ea7f1df6ca42835406ed4fcdca9f16a3ad8d74aae8517b631de3fc6d"
+    },
+    {
+      "slug": "nehemiah",
+      "title": "Nehemiah",
+      "shelf": "kjv",
+      "filename": "nehemiah.pdf",
+      "bytes": 77505,
+      "pages": 20,
+      "sha256": "f24c42f401fbed8cf376095e0a8f48e27c188bf05326d1d4990efded3598edd1"
+    },
+    {
+      "slug": "esther",
+      "title": "Esther",
+      "shelf": "kjv",
+      "filename": "esther.pdf",
+      "bytes": 49840,
+      "pages": 11,
+      "sha256": "60a44c4bea872dc52a10492ead6deaed13c7f90bade69f1a8f54da635ade5064"
+    },
+    {
+      "slug": "job",
+      "title": "Job",
+      "shelf": "kjv",
+      "filename": "job.pdf",
+      "bytes": 131285,
+      "pages": 36,
+      "sha256": "d547d20000540bc3987c9460e3a5eaf21a9be932de05ea08b1a669f9b80ff658"
+    },
+    {
+      "slug": "psalms",
+      "title": "Psalms",
+      "shelf": "kjv",
+      "filename": "psalms.pdf",
+      "bytes": 286741,
+      "pages": 89,
+      "sha256": "2d36a3a22b2262e0f76121d48c3c4f2824d5b1b77f1ed72a7031ce6aec1ab5b4"
+    },
+    {
+      "slug": "proverbs",
+      "title": "Proverbs",
+      "shelf": "kjv",
+      "filename": "proverbs.pdf",
+      "bytes": 111184,
+      "pages": 30,
+      "sha256": "140fa6a911de0cbc0aa093cdc6ff9da47d200fbad71ea08430349f11c91671b9"
+    },
+    {
+      "slug": "ecclesiastes",
+      "title": "Ecclesiastes",
+      "shelf": "kjv",
+      "filename": "ecclesiastes.pdf",
+      "bytes": 49295,
+      "pages": 11,
+      "sha256": "47eecec130cb22e0609779fdb1a1a8375463e440b748a5f99173911633432044"
+    },
+    {
+      "slug": "song-of-solomon",
+      "title": "Song of Solomon",
+      "shelf": "kjv",
+      "filename": "song-of-solomon.pdf",
+      "bytes": 34416,
+      "pages": 6,
+      "sha256": "6ecfa9641c6488d7a138c7667d5d12cd1ea9f11c8305da48c15cea3bf39274e7"
+    },
+    {
+      "slug": "isaiah",
+      "title": "Isaiah",
+      "shelf": "kjv",
+      "filename": "isaiah.pdf",
+      "bytes": 230047,
+      "pages": 66,
+      "sha256": "72d300d914ad0c03e80eb97e6163c691379fc68bf3ab6a3d0e578c58ae478be1"
+    },
+    {
+      "slug": "jeremiah",
+      "title": "Jeremiah",
+      "shelf": "kjv",
+      "filename": "jeremiah.pdf",
+      "bytes": 250263,
+      "pages": 73,
+      "sha256": "057ad73b69152d3017a20dea39da05abe6265f5ce4f0c6616b9324b731ce1e5e"
+    },
+    {
+      "slug": "lamentations",
+      "title": "Lamentations",
+      "shelf": "kjv",
+      "filename": "lamentations.pdf",
+      "bytes": 38488,
+      "pages": 7,
+      "sha256": "7b26917c1b1a6443a8da29ad9e5dd7736bc2bf333c7ddf2bffcdb3c422c790f6"
+    },
+    {
+      "slug": "ezekiel",
+      "title": "Ezekiel",
+      "shelf": "kjv",
+      "filename": "ezekiel.pdf",
+      "bytes": 220722,
+      "pages": 68,
+      "sha256": "6d15f8dd692f65cc8fa1e952336e8d9d00d3a24be78ca2b979a175de6157b0c9"
+    },
+    {
+      "slug": "daniel",
+      "title": "Daniel",
+      "shelf": "kjv",
+      "filename": "daniel.pdf",
+      "bytes": 79493,
+      "pages": 20,
+      "sha256": "d097f02681e95c4506a48adf0f35e1bcedd3d7b72f4ce669b51bc9507de3a26d"
+    },
+    {
+      "slug": "hosea",
+      "title": "Hosea",
+      "shelf": "kjv",
+      "filename": "hosea.pdf",
+      "bytes": 47981,
+      "pages": 10,
+      "sha256": "d43cd0c866dda7434b500830518481062596af9b837a1b2fe1aaf3f8a83f7771"
+    },
+    {
+      "slug": "joel",
+      "title": "Joel",
+      "shelf": "kjv",
+      "filename": "joel.pdf",
+      "bytes": 28177,
+      "pages": 4,
+      "sha256": "d3a84122f8dac25739e7a294e5caa9eb31287b9c75a873f6507f68bc4222681f"
+    },
+    {
+      "slug": "amos",
+      "title": "Amos",
+      "shelf": "kjv",
+      "filename": "amos.pdf",
+      "bytes": 41028,
+      "pages": 8,
+      "sha256": "23d8592c49ad6cf2de50451faee58fcc0ba3c96f607cdbb39775b23c8abeb70a"
+    },
+    {
+      "slug": "obadiah",
+      "title": "Obadiah",
+      "shelf": "kjv",
+      "filename": "obadiah.pdf",
+      "bytes": 20550,
+      "pages": 2,
+      "sha256": "93f9ee22c758d068b288552082cdf750f2241d96be960eaf5d35b7d7fc22dc08"
+    },
+    {
+      "slug": "jonah",
+      "title": "Jonah",
+      "shelf": "kjv",
+      "filename": "jonah.pdf",
+      "bytes": 24309,
+      "pages": 3,
+      "sha256": "c323590a5f35c14cb2a7344292fbd075eb2d38717c4a09fe08a5e9a0d9456ddb"
+    },
+    {
+      "slug": "micah",
+      "title": "Micah",
+      "shelf": "kjv",
+      "filename": "micah.pdf",
+      "bytes": 34882,
+      "pages": 6,
+      "sha256": "f6a571311f2c1d6fbf09ed4aafe81fdabb510a70389e3348d2b878efcfaddbee"
+    },
+    {
+      "slug": "nahum",
+      "title": "Nahum",
+      "shelf": "kjv",
+      "filename": "nahum.pdf",
+      "bytes": 24692,
+      "pages": 3,
+      "sha256": "3967dbe9d729ede88b55c497987b51acd4d5e0edd8d7e9e1cccda470d7704134"
+    },
+    {
+      "slug": "habakkuk",
+      "title": "Habakkuk",
+      "shelf": "kjv",
+      "filename": "habakkuk.pdf",
+      "bytes": 26163,
+      "pages": 4,
+      "sha256": "ba79908415ba5fde6e73d0edee9050b51f72051f6b3d7973ad46578bb70590c2"
+    },
+    {
+      "slug": "zephaniah",
+      "title": "Zephaniah",
+      "shelf": "kjv",
+      "filename": "zephaniah.pdf",
+      "bytes": 26472,
+      "pages": 4,
+      "sha256": "433101eb0e89024cf275b05fb565328b598418e7ea55c95f3840932f8df70eda"
+    },
+    {
+      "slug": "haggai",
+      "title": "Haggai",
+      "shelf": "kjv",
+      "filename": "haggai.pdf",
+      "bytes": 23033,
+      "pages": 3,
+      "sha256": "f8ae577deea1403f4fcb3d76e57229594037007f079d94e2f41c0bc60a6f057e"
+    },
+    {
+      "slug": "zechariah",
+      "title": "Zechariah",
+      "shelf": "kjv",
+      "filename": "zechariah.pdf",
+      "bytes": 52113,
+      "pages": 12,
+      "sha256": "40633b0bebd86095e316372b1f168582d23c9d44b3a8bbb99895b753703b817b"
+    },
+    {
+      "slug": "malachi",
+      "title": "Malachi",
+      "shelf": "kjv",
+      "filename": "malachi.pdf",
+      "bytes": 27008,
+      "pages": 4,
+      "sha256": "84ad9da1b84e3e889a03387fa24db8e395ec088a7fcb5265c7172e9a740200ce"
+    },
+    {
+      "slug": "matthew",
+      "title": "Matthew",
+      "shelf": "kjv",
+      "filename": "matthew.pdf",
+      "bytes": 156282,
+      "pages": 45,
+      "sha256": "0578f3d9193eb8d7e94dd7b8dad14ebc2fe000f82541b3da36ccfaa4c27aefeb"
+    },
+    {
+      "slug": "mark",
+      "title": "Mark",
+      "shelf": "kjv",
+      "filename": "mark.pdf",
+      "bytes": 106761,
+      "pages": 29,
+      "sha256": "dd2a760e2cebf7ae8895fc493f63d0a7584f5a40f453f65b8aa04c2669e56181"
+    },
+    {
+      "slug": "luke",
+      "title": "Luke",
+      "shelf": "kjv",
+      "filename": "luke.pdf",
+      "bytes": 170057,
+      "pages": 50,
+      "sha256": "075a99ecad335d78ec6524226c81a09250f782cb2e5da0de820453a8cda3cc42"
+    },
+    {
+      "slug": "john",
+      "title": "John",
+      "shelf": "kjv",
+      "filename": "john.pdf",
+      "bytes": 126776,
+      "pages": 37,
+      "sha256": "bc28749c906203e71bb36a969348d908464af5a4aeac1ea9bbe2799001d3d5a9"
+    },
+    {
+      "slug": "acts",
+      "title": "Acts",
+      "shelf": "kjv",
+      "filename": "acts.pdf",
+      "bytes": 164711,
+      "pages": 46,
+      "sha256": "6ae14f66506215fe19546996b0d63d739f2dd95fb349000c184ab0bbec6ed05d"
+    },
+    {
+      "slug": "romans",
+      "title": "Romans",
+      "shelf": "kjv",
+      "filename": "romans.pdf",
+      "bytes": 75251,
+      "pages": 19,
+      "sha256": "676a8a47fe6522de404d77e644ac30dfd1c9dcde304f74658be0bff397045a27"
+    },
+    {
+      "slug": "1-corinthians",
+      "title": "1 Corinthians",
+      "shelf": "kjv",
+      "filename": "1-corinthians.pdf",
+      "bytes": 73883,
+      "pages": 19,
+      "sha256": "81f6fbc1cf358812f46210f5f934d394551ab77ed5eedc005941e98fc9634395"
+    },
+    {
+      "slug": "2-corinthians",
+      "title": "2 Corinthians",
+      "shelf": "kjv",
+      "filename": "2-corinthians.pdf",
+      "bytes": 55746,
+      "pages": 12,
+      "sha256": "5234088d8c7a7940bc1a4066d88a467ca477abea40fbe6314b8f48da1c77a8df"
+    },
+    {
+      "slug": "galatians",
+      "title": "Galatians",
+      "shelf": "kjv",
+      "filename": "galatians.pdf",
+      "bytes": 37523,
+      "pages": 7,
+      "sha256": "e7edf84e034a7bdab2ffd0b0b8919de8913e216692d56019f1835e4805b46e61"
+    },
+    {
+      "slug": "ephesians",
+      "title": "Ephesians",
+      "shelf": "kjv",
+      "filename": "ephesians.pdf",
+      "bytes": 37751,
+      "pages": 7,
+      "sha256": "856bbf2f6f2a31c385c1c99c211de9a695405af4f035b782bb5297095e764b59"
+    },
+    {
+      "slug": "philippians",
+      "title": "Philippians",
+      "shelf": "kjv",
+      "filename": "philippians.pdf",
+      "bytes": 31983,
+      "pages": 5,
+      "sha256": "163acf54ef9dc0dbf57f0abb173489e4211e229ee504a1d9b7c201e2b99e9c62"
+    },
+    {
+      "slug": "colossians",
+      "title": "Colossians",
+      "shelf": "kjv",
+      "filename": "colossians.pdf",
+      "bytes": 31008,
+      "pages": 5,
+      "sha256": "06a102e2e8464f72e4c85abefded1d32f63983c25d3ac6784bdeb69c585b7f36"
+    },
+    {
+      "slug": "1-thessalonians",
+      "title": "1 Thessalonians",
+      "shelf": "kjv",
+      "filename": "1-thessalonians.pdf",
+      "bytes": 30308,
+      "pages": 5,
+      "sha256": "4de0d993cd424ee596f9a2d8b2f2c9d42f501360511e39604e25095a7c4e5c58"
+    },
+    {
+      "slug": "2-thessalonians",
+      "title": "2 Thessalonians",
+      "shelf": "kjv",
+      "filename": "2-thessalonians.pdf",
+      "bytes": 24635,
+      "pages": 3,
+      "sha256": "a94feda828ade48ba55a259d1b58fb51b8359748a1dcff7007d66e986c27873d"
+    },
+    {
+      "slug": "1-timothy",
+      "title": "1 Timothy",
+      "shelf": "kjv",
+      "filename": "1-timothy.pdf",
+      "bytes": 34439,
+      "pages": 6,
+      "sha256": "7b7b5256f24ba6e5a1d8db9ba5d70b7512385af2b62166ddd19b832c2275b348"
+    },
+    {
+      "slug": "2-timothy",
+      "title": "2 Timothy",
+      "shelf": "kjv",
+      "filename": "2-timothy.pdf",
+      "bytes": 29380,
+      "pages": 4,
+      "sha256": "f893c116e8a8348841c59745a7f2a182fac7ca88ea02dec5219079cb3116872b"
+    },
+    {
+      "slug": "titus",
+      "title": "Titus",
+      "shelf": "kjv",
+      "filename": "titus.pdf",
+      "bytes": 24354,
+      "pages": 3,
+      "sha256": "33e2ef1385a23a616a1bddd3072067a4f230a4a997a18262d2ca49e85e3a54de"
+    },
+    {
+      "slug": "philemon",
+      "title": "Philemon",
+      "shelf": "kjv",
+      "filename": "philemon.pdf",
+      "bytes": 20766,
+      "pages": 2,
+      "sha256": "9913ed3a7ba7004e82602356086b85fa7ef630a96d11a95f77c6852a3508c07b"
+    },
+    {
+      "slug": "hebrews",
+      "title": "Hebrews",
+      "shelf": "kjv",
+      "filename": "hebrews.pdf",
+      "bytes": 61893,
+      "pages": 14,
+      "sha256": "602133105b423fcf26b31b783411336fc06da6463f10a194307bddb0633ed94f"
+    },
+    {
+      "slug": "james",
+      "title": "James",
+      "shelf": "kjv",
+      "filename": "james.pdf",
+      "bytes": 32568,
+      "pages": 5,
+      "sha256": "bcfe7f93808defc0f749a596581d17900a4a1029a3f1d9910a94063c6f9368fe"
+    },
+    {
+      "slug": "1-peter",
+      "title": "1 Peter",
+      "shelf": "kjv",
+      "filename": "1-peter.pdf",
+      "bytes": 34405,
+      "pages": 6,
+      "sha256": "c4edc5a6b6dad8c8e75d746d69fd03110ea2b85fbcdbef22cde1edb1b412f011"
+    },
+    {
+      "slug": "2-peter",
+      "title": "2 Peter",
+      "shelf": "kjv",
+      "filename": "2-peter.pdf",
+      "bytes": 28234,
+      "pages": 4,
+      "sha256": "ff7f206a162d8fe3e7a85a240b95074fa1de960eb5da731fcc32d8d4f8f401e4"
+    },
+    {
+      "slug": "1-john",
+      "title": "1 John",
+      "shelf": "kjv",
+      "filename": "1-john.pdf",
+      "bytes": 31501,
+      "pages": 6,
+      "sha256": "c4572ffd3490793d34cd58c3f04e09cf4661229253d9c11d1b9953e88c4ae515"
+    },
+    {
+      "slug": "2-john",
+      "title": "2 John",
+      "shelf": "kjv",
+      "filename": "2-john.pdf",
+      "bytes": 19845,
+      "pages": 2,
+      "sha256": "6ccf94f0a2a07d405d419124fbb1b0e110ed8b31fdb1dee7a6a2fcc60b55fdf8"
+    },
+    {
+      "slug": "3-john",
+      "title": "3 John",
+      "shelf": "kjv",
+      "filename": "3-john.pdf",
+      "bytes": 19914,
+      "pages": 2,
+      "sha256": "808365fdfdc55714bc63d9cbf84987fa8449dcf7cd65061eb6fce8098337f3df"
+    },
+    {
+      "slug": "jude",
+      "title": "Jude",
+      "shelf": "kjv",
+      "filename": "jude.pdf",
+      "bytes": 22220,
+      "pages": 2,
+      "sha256": "334aaaedf6f6f113608e2aa75750da768c63f3d26c8c6a589fc83540f9572b20"
+    },
+    {
+      "slug": "revelation",
+      "title": "Revelation",
+      "shelf": "kjv",
+      "filename": "revelation.pdf",
+      "bytes": 83527,
+      "pages": 22,
+      "sha256": "e4ddc1cb0d396721731908be2a587425bd36ed305f98278f26447c34c477cc02"
+    },
+    {
+      "slug": "torah-genesis",
+      "title": "Genesis / Bereshit",
+      "shelf": "torah",
+      "filename": "torah-genesis.pdf",
+      "bytes": 235159,
+      "pages": 71,
+      "sha256": "6da628281f4dcc5c5ad79a25e3e0c73a1b7af64da6dbf917ef56b0c56ca53480"
+    },
+    {
+      "slug": "torah-exodus",
+      "title": "Exodus / Shemot",
+      "shelf": "torah",
+      "filename": "torah-exodus.pdf",
+      "bytes": 196162,
+      "pages": 59,
+      "sha256": "6c1107ef71db389ab600bd5d9fdeb23fb0ec41525783328fc864e419765a1c9f"
+    },
+    {
+      "slug": "torah-leviticus",
+      "title": "Leviticus / Vayikra",
+      "shelf": "torah",
+      "filename": "torah-leviticus.pdf",
+      "bytes": 142158,
+      "pages": 43,
+      "sha256": "96a2646b44b2121d95204e5d3a19bde07799aca344c349d9a5ad5665c1b99d0b"
+    },
+    {
+      "slug": "torah-numbers",
+      "title": "Numbers / Bamidbar",
+      "shelf": "torah",
+      "filename": "torah-numbers.pdf",
+      "bytes": 193553,
+      "pages": 61,
+      "sha256": "fa86777890c8f88a3a3803947a7e682914b224f2da4af7d7374059651aad23a9"
+    },
+    {
+      "slug": "torah-deuteronomy",
+      "title": "Deuteronomy / Devarim",
+      "shelf": "torah",
+      "filename": "torah-deuteronomy.pdf",
+      "bytes": 174651,
+      "pages": 49,
+      "sha256": "475feabde0f6302091ef8cc3a26c91a2d416e7b306bae75c4b7161bef7bb52e1"
+    },
+    {
+      "slug": "quran-part-01",
+      "title": "Quran Part 1",
+      "shelf": "quran",
+      "filename": "quran-part-01.pdf",
+      "bytes": 198851,
+      "pages": 52,
+      "sha256": "2fe8e100a61b17735fbf7ad752e325500fdee1c33daf6c4569bb505f84b49218"
+    },
+    {
+      "slug": "quran-part-02",
+      "title": "Quran Part 2",
+      "shelf": "quran",
+      "filename": "quran-part-02.pdf",
+      "bytes": 156116,
+      "pages": 40,
+      "sha256": "8b64399512e6b1e9a2e53af5e11a40bac66051ee75ccc3a006af35c60afd56d9"
+    },
+    {
+      "slug": "quran-part-03",
+      "title": "Quran Part 3",
+      "shelf": "quran",
+      "filename": "quran-part-03.pdf",
+      "bytes": 112050,
+      "pages": 28,
+      "sha256": "71defe7403760ed6c5026296f30a00dc37cff6df7936dcc3285a13d317a72b19"
+    },
+    {
+      "slug": "quran-part-04",
+      "title": "Quran Part 4",
+      "shelf": "quran",
+      "filename": "quran-part-04.pdf",
+      "bytes": 102095,
+      "pages": 25,
+      "sha256": "bf4cdab516534072596a79a5349a54d3ac330e2be25f783d6675f5a4db704352"
+    },
+    {
+      "slug": "quran-part-05",
+      "title": "Quran Part 5",
+      "shelf": "quran",
+      "filename": "quran-part-05.pdf",
+      "bytes": 106218,
+      "pages": 28,
+      "sha256": "e785e851f34f17abc8fb3b3a7a1998d65df4670a3e639637ff78180108884aa3"
+    },
+    {
+      "slug": "quran-part-06",
+      "title": "Quran Part 6",
+      "shelf": "quran",
+      "filename": "quran-part-06.pdf",
+      "bytes": 101730,
+      "pages": 24,
+      "sha256": "5843b874d2c51756bbec1a94d73540a313f2f1adb8135c0a01c61fafa30aa445"
+    },
+    {
+      "slug": "quran-part-07",
+      "title": "Quran Part 7",
+      "shelf": "quran",
+      "filename": "quran-part-07.pdf",
+      "bytes": 123581,
+      "pages": 33,
+      "sha256": "61707f4ee2dd70baba8a1f55b43cf000bc5686be4598357d0788738e5a1cc55f"
+    },
+    {
+      "slug": "quran-part-08",
+      "title": "Quran Part 8",
+      "shelf": "quran",
+      "filename": "quran-part-08.pdf",
+      "bytes": 89683,
+      "pages": 23,
+      "sha256": "a0634962da86a04897ed443fc40dc692c1b5de69c0eb1a2dfe26bf313892093c"
+    },
+    {
+      "slug": "quran-part-09",
+      "title": "Quran Part 9",
+      "shelf": "quran",
+      "filename": "quran-part-09.pdf",
+      "bytes": 71906,
+      "pages": 17,
+      "sha256": "e75f73c6674ac1bf19cc6646f491270d957ea2d8ce4598d42d3d0f6d8152d301"
+    },
+    {
+      "slug": "quran-part-10",
+      "title": "Quran Part 10",
+      "shelf": "quran",
+      "filename": "quran-part-10.pdf",
+      "bytes": 67330,
+      "pages": 18,
+      "sha256": "55607f48cd4c119891c85af5acdb615be9a84f2962dde09c09caf07d80ecafa1"
+    },
+    {
+      "slug": "quran-part-11",
+      "title": "Quran Part 11",
+      "shelf": "quran",
+      "filename": "quran-part-11.pdf",
+      "bytes": 37084,
+      "pages": 7,
+      "sha256": "e1a922fd252f7ded0bb5dd941fb380ea23fe187e0d6792151d14e48accc3bf24"
+    },
+    {
+      "slug": "quran-part-12",
+      "title": "Quran Part 12",
+      "shelf": "quran",
+      "filename": "quran-part-12.pdf",
+      "bytes": 24885,
+      "pages": 3,
+      "sha256": "d5adcaaa4fd4a4f4e595e68228c17e54bda2f0d1ea0b5fd761338d1f1359bd5c"
+    },
+    {
+      "slug": "1-esdras",
+      "title": "1 Esdras",
+      "shelf": "apocrypha",
+      "filename": "1-esdras.pdf",
+      "bytes": 85522,
+      "pages": 22,
+      "sha256": "98795d97eacc538c02591026a43534b63a0b72e2842fdd9a53b47adb571e77ed"
+    },
+    {
+      "slug": "2-esdras",
+      "title": "2 Esdras",
+      "shelf": "apocrypha",
+      "filename": "2-esdras.pdf",
+      "bytes": 137725,
+      "pages": 39,
+      "sha256": "9d52b3ad7f3e45bd61c0f71f590ec3bd4118f6bab67d81b03ef0396032248473"
+    },
+    {
+      "slug": "tobit",
+      "title": "Tobit",
+      "shelf": "apocrypha",
+      "filename": "tobit.pdf",
+      "bytes": 58427,
+      "pages": 13,
+      "sha256": "ad81c2b4541a23f81a41e7aaef0a45715789d90d00c6b220af67c13d75d18f55"
+    },
+    {
+      "slug": "judith",
+      "title": "Judith",
+      "shelf": "apocrypha",
+      "filename": "judith.pdf",
+      "bytes": 81690,
+      "pages": 20,
+      "sha256": "db2b3376fe1cc4ea457417859cc15a64a1f4e1d2bbae5d09e128f49bcec846e1"
+    },
+    {
+      "slug": "rest-of-esther",
+      "title": "Rest of Esther",
+      "shelf": "apocrypha",
+      "filename": "rest-of-esther.pdf",
+      "bytes": 35272,
+      "pages": 6,
+      "sha256": "206953a3c70e8587cd12beeff23d6f045c1cb7e0de3c077b1b711d54c9f18e18"
+    },
+    {
+      "slug": "wisdom-of-solomon",
+      "title": "Wisdom of Solomon",
+      "shelf": "apocrypha",
+      "filename": "wisdom-of-solomon.pdf",
+      "bytes": 86687,
+      "pages": 22,
+      "sha256": "70b23a7b4a026f4367531cb539e358a99b5b0e8a28ab1f4f3ca69272b057ae88"
+    },
+    {
+      "slug": "sirach",
+      "title": "Sirach",
+      "shelf": "apocrypha",
+      "filename": "sirach.pdf",
+      "bytes": 189100,
+      "pages": 53,
+      "sha256": "812d626adf63d4524e116da694b17417ea0b3cf8ac2de9717a416472bb898686"
+    },
+    {
+      "slug": "baruch",
+      "title": "Baruch",
+      "shelf": "apocrypha",
+      "filename": "baruch.pdf",
+      "bytes": 47477,
+      "pages": 10,
+      "sha256": "36064168beb4a926ef375c8d32e6e3c1c464f85deb2d3d366698f60cf5c87768"
+    },
+    {
+      "slug": "prayer-of-manasseh",
+      "title": "Prayer of Manasseh",
+      "shelf": "apocrypha",
+      "filename": "prayer-of-manasseh.pdf",
+      "bytes": 18427,
+      "pages": 1,
+      "sha256": "7b08f7675d78d06019bb3912b723ddf69f15cf37d5f8f3fcc4db2cfb3580820a"
+    },
+    {
+      "slug": "additions-to-daniel",
+      "title": "Additions to Daniel",
+      "shelf": "apocrypha",
+      "filename": "additions-to-daniel.pdf",
+      "bytes": 40420,
+      "pages": 8,
+      "sha256": "e778d3a5f4ff3df7e4363caa89ac1ee683ee5f90c743b2e3e0c26e2ea64e86c2"
+    },
+    {
+      "slug": "1-maccabees",
+      "title": "1 Maccabees",
+      "shelf": "apocrypha",
+      "filename": "1-maccabees.pdf",
+      "bytes": 157353,
+      "pages": 44,
+      "sha256": "8b6a1f6e0e5f383cede4120a0e7a8f57a4cc4502e00d92b3a0876228cc94105e"
+    },
+    {
+      "slug": "2-maccabees",
+      "title": "2 Maccabees",
+      "shelf": "apocrypha",
+      "filename": "2-maccabees.pdf",
+      "bytes": 118245,
+      "pages": 30,
+      "sha256": "45670af0d113b7800036b8ef2cb8e35fd90a323cb63be11512f07ae45bc8c0db"
+    },
+    {
+      "slug": "1-enoch",
+      "title": "1 Enoch",
+      "shelf": "apocrypha",
+      "filename": "1-enoch.pdf",
+      "bytes": 203720,
+      "pages": 52,
+      "sha256": "5d6c53b36e3fe446a7df1f7968415a4c80beb65afc7c0f13f6f1abccc23a3d66"
+    },
+    {
+      "slug": "jubilees",
+      "title": "Jubilees",
+      "shelf": "apocrypha",
+      "filename": "jubilees.pdf",
+      "bytes": 280920,
+      "pages": 68,
+      "sha256": "3ee5826dae67114dc5f8c028629460d5be083378906f86753a21d19aa9fcf536"
+    },
+    {
+      "slug": "2-enoch",
+      "title": "2 Enoch",
+      "shelf": "apocrypha",
+      "filename": "2-enoch.pdf",
+      "bytes": 85838,
+      "pages": 22,
+      "sha256": "9a5a8893e42724985ec475ba213d1ba0ffd1a236f019093c1943011c9450ad92"
+    },
+    {
+      "slug": "didache",
+      "title": "Didache",
+      "shelf": "apocrypha",
+      "filename": "didache.pdf",
+      "bytes": 34771,
+      "pages": 5,
+      "sha256": "76bb061028264292ba3cbef77574433cdfd135cb5a2be702b997af97d983585d"
+    },
+    {
+      "slug": "gospel-of-peter",
+      "title": "Gospel of Peter",
+      "shelf": "apocrypha",
+      "filename": "gospel-of-peter.pdf",
+      "bytes": 26711,
+      "pages": 3,
+      "sha256": "8c3f0423e92c41d4b6fab5200dfc2b57beb903b18174fe84c9aa194882256f7d"
+    },
+    {
+      "slug": "protevangelium-of-james",
+      "title": "Protevangelium of James",
+      "shelf": "apocrypha",
+      "filename": "protevangelium-of-james.pdf",
+      "bytes": 47757,
+      "pages": 8,
+      "sha256": "ef366466f5ddf6a945ffae333dfbbed4087f610656aa8b65d35ba188aba01c47"
+    },
+    {
+      "slug": "infancy-gospel-of-thomas",
+      "title": "Infancy Gospel of Thomas",
+      "shelf": "apocrypha",
+      "filename": "infancy-gospel-of-thomas.pdf",
+      "bytes": 33448,
+      "pages": 5,
+      "sha256": "1c83b47c5ff0a74e865ae41509ceeb766757cfccf42b413f182fbf54ce8a77fe"
+    },
+    {
+      "slug": "epistle-of-barnabas",
+      "title": "Epistle of Barnabas",
+      "shelf": "apocrypha",
+      "filename": "epistle-of-barnabas.pdf",
+      "bytes": 98857,
+      "pages": 24,
+      "sha256": "86ba80e0d000a4546c8eb12abe9a8815b2420af4459807143a6e43399015fac9"
+    },
+    {
+      "slug": "shepherd-of-hermas",
+      "title": "Shepherd of Hermas",
+      "shelf": "apocrypha",
+      "filename": "shepherd-of-hermas.pdf",
+      "bytes": 332781,
+      "pages": 93,
+      "sha256": "6422f33b7cdc67ead8b94dbbd92d1fd82e1afc9a177c29f67431401ca56669da"
+    },
+    {
+      "slug": "gospel-of-judas-companion",
+      "title": "Gospel of Judas & Nag Hammadi",
+      "shelf": "companion",
+      "filename": "gospel-of-judas-companion.pdf",
+      "bytes": 25637,
+      "pages": 3,
+      "sha256": "f295a805395d1f1aa63bc591d63c6b634899935f4e2321207e7ab2676ae2bbfe"
+    }
+  ]
+}
