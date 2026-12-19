@@ -1,0 +1,83 @@
+<svg viewBox="0 0 720 580" xmlns="http://www.w3.org/2000/svg" font-family="IBM Plex Mono, monospace">
+  <title>Three-tier pantry pyramid, a five-gallon bucket with Mylar and oxygen absorber cross-section, and FIFO shelf rotation</title>
+  <defs>
+    <marker id="fg65-arrow" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse">
+      <path d="M0 0 L10 5 L0 10 z" fill="#1C2329"/>
+    </marker>
+    <marker id="fg65-steel" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse">
+      <path d="M0 0 L10 5 L0 10 z" fill="#245682"/>
+    </marker>
+    <marker id="fg65-amber" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse">
+      <path d="M0 0 L10 5 L0 10 z" fill="#D97706"/>
+    </marker>
+  </defs>
+
+  <rect x="548" y="12" width="156" height="46" fill="#FFFFFF" stroke="#1C2329" stroke-width="1.5"/>
+  <path d="M548 34 H704 M636 34 V58" fill="none" stroke="#1C2329" stroke-width="1"/>
+  <text x="558" y="28" font-size="11" fill="#1C2329">MB · PANTRY</text>
+  <text x="558" y="50" font-size="10" fill="#4B5560">SCALE NTS</text>
+  <text x="646" y="50" font-size="10" fill="#4B5560">REV A</text>
+  <text x="16" y="28" font-size="12" fill="#245682">FIG. 1 · THREE-TIER PANTRY, BUCKET SEAL, AND FIFO SHELF</text>
+
+  <rect x="16" y="64" width="688" height="248" fill="#FFFFFF" stroke="#1C2329" stroke-width="1.4"/>
+  <rect x="16" y="64" width="688" height="22" fill="#245682"/>
+  <text x="28" y="79" font-size="11" fill="#FFFFFF">THREE TIERS · EAT THE WORKING SHELF · DEEP PANTRY YOU COOK · LONG STAPLES YOU ROTATE</text>
+
+  <polygon points="196,108 268,108 292,148 172,148" fill="#FEF3E0" stroke="#D97706" stroke-width="1.4"/>
+  <text x="232" y="134" text-anchor="middle" font-size="8" fill="#D97706">TIER 3</text>
+  <polygon points="172,148 292,148 324,196 140,196" fill="#E4ECF3" stroke="#245682" stroke-width="1.4"/>
+  <text x="232" y="178" text-anchor="middle" font-size="8" fill="#245682">TIER 2</text>
+  <polygon points="140,196 324,196 356,252 108,252" fill="#FFFFFF" stroke="#1C2329" stroke-width="1.4"/>
+  <text x="232" y="230" text-anchor="middle" font-size="8" fill="#1C2329">TIER 1 · 2 WEEKS</text>
+
+  <rect x="380" y="104" width="304" height="188" fill="#FFFFFF" stroke="#1C2329" stroke-width="1.2"/>
+  <text x="396" y="126" font-size="10" fill="#245682">WHAT EACH TIER HOLDS</text>
+  <text x="396" y="148" font-size="9" fill="#1C2329">TIER 1: EVERYDAY MEALS YOU ALREADY EAT.</text>
+  <text x="396" y="166" font-size="9" fill="#1C2329">TIER 2: 1–3 MONTHS OF CANS AND JARS.</text>
+  <text x="396" y="184" font-size="9" fill="#1C2329">TIER 3: RICE, WHEAT, OATS, BEANS,</text>
+  <text x="396" y="200" font-size="9" fill="#1C2329">PASTA, SALT, SUGAR, HONEY.</text>
+  <text x="396" y="224" font-size="9" fill="#D97706">ENEMIES: OXYGEN, MOISTURE, HEAT,</text>
+  <text x="396" y="240" font-size="9" fill="#D97706">LIGHT, PESTS. +18°F HALVES LIFE.</text>
+  <text x="396" y="264" font-size="9" fill="#1C2329">BROWN RICE AND OILS GO RANCID.</text>
+  <text x="396" y="280" font-size="9" fill="#1C2329">WHITE RICE AND WHEAT KEEP LONGER.</text>
+
+  <rect x="16" y="324" width="688" height="240" fill="#FFFFFF" stroke="#1C2329" stroke-width="1.4"/>
+  <rect x="16" y="324" width="688" height="22" fill="#245682"/>
+  <text x="28" y="339" font-size="11" fill="#FFFFFF">BUCKET · MYLAR LINER · OXYGEN ABSORBER · LID · FIFO: OLDEST IN FRONT, NEWEST AT THE BACK</text>
+
+  <rect x="48" y="368" width="120" height="156" fill="#FFFFFF" stroke="#1C2329" stroke-width="1.8"/>
+  <rect x="56" y="384" width="104" height="124" fill="#E4ECF3" stroke="#245682" stroke-width="1.3"/>
+  <rect x="64" y="400" width="88" height="92" fill="#FEF3E0" stroke="#D97706" stroke-width="1.2"/>
+  <text x="108" y="444" text-anchor="middle" font-size="8" fill="#D97706">DRY GRAIN</text>
+  <rect x="84" y="456" width="48" height="20" fill="#FFFFFF" stroke="#1C2329"/>
+  <text x="108" y="470" text-anchor="middle" font-size="7" fill="#1C2329">O2 PACK</text>
+  <rect x="44" y="356" width="128" height="16" fill="#1C2329"/>
+  <text x="108" y="368" text-anchor="middle" font-size="8" fill="#FFFFFF">GASKET LID</text>
+  <text x="108" y="540" text-anchor="middle" font-size="8" fill="#245682">5 GAL FOOD-GRADE</text>
+
+  <rect x="196" y="360" width="220" height="180" fill="#FFFFFF" stroke="#1C2329" stroke-width="1.2"/>
+  <text x="212" y="382" font-size="10" fill="#245682">SEAL NOTES</text>
+  <text x="212" y="404" font-size="8" fill="#1C2329">MYLAR BAG INSIDE BUCKET.</text>
+  <text x="212" y="420" font-size="8" fill="#1C2329">IRON-SEAL THE MYLAR.</text>
+  <text x="212" y="436" font-size="8" fill="#1C2329">5 GAL GRAIN: ~2000 CC.</text>
+  <text x="212" y="452" font-size="8" fill="#1C2329">WORK FAST. AIR IS THE ENEMY.</text>
+  <text x="212" y="476" font-size="8" fill="#D97706">NEVER O2 PACKS IN SUGAR</text>
+  <text x="212" y="492" font-size="8" fill="#D97706">OR SALT. THEY TURN TO BRICK.</text>
+  <text x="212" y="516" font-size="8" fill="#1C2329">BUCKET KEEPS RODENTS OUT.</text>
+  <text x="212" y="532" font-size="8" fill="#1C2329">MYLAR KEEPS OXYGEN OUT.</text>
+
+  <rect x="436" y="360" width="248" height="180" fill="#FFFFFF" stroke="#1C2329" stroke-width="1.2"/>
+  <text x="452" y="382" font-size="10" fill="#245682">FIFO SHELF</text>
+  <rect x="452" y="396" width="52" height="72" fill="#FEF3E0" stroke="#D97706"/>
+  <text x="478" y="428" text-anchor="middle" font-size="8" fill="#D97706">EAT</text>
+  <text x="478" y="442" text-anchor="middle" font-size="7" fill="#1C2329">03/26</text>
+  <rect x="512" y="396" width="52" height="72" fill="#E4ECF3" stroke="#245682"/>
+  <text x="538" y="428" text-anchor="middle" font-size="8" fill="#245682">NEXT</text>
+  <text x="538" y="442" text-anchor="middle" font-size="7" fill="#1C2329">08/26</text>
+  <rect x="572" y="396" width="52" height="72" fill="#FFFFFF" stroke="#1C2329"/>
+  <text x="598" y="428" text-anchor="middle" font-size="8" fill="#1C2329">NEW</text>
+  <text x="598" y="442" text-anchor="middle" font-size="7" fill="#1C2329">12/26</text>
+  <path d="M452 484 H624" fill="none" stroke="#245682" stroke-width="1.4" marker-end="url(#fg65-steel)"/>
+  <text x="538" y="504" text-anchor="middle" font-size="8" fill="#245682">FRONT → BACK</text>
+  <text x="538" y="524" text-anchor="middle" font-size="8" fill="#1C2329">LABEL MONTH / YEAR</text>
+</svg>

@@ -1,0 +1,112 @@
+<svg viewBox="0 0 720 580" xmlns="http://www.w3.org/2000/svg" font-family="IBM Plex Mono, monospace">
+  <title>Mould and deckle papermaking with a couching stack, plus signature folding and three-hole pamphlet sewing</title>
+  <defs>
+    <marker id="fg62-arrow" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse">
+      <path d="M0 0 L10 5 L0 10 z" fill="#1C2329"/>
+    </marker>
+    <marker id="fg62-steel" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse">
+      <path d="M0 0 L10 5 L0 10 z" fill="#245682"/>
+    </marker>
+    <marker id="fg62-amber" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse">
+      <path d="M0 0 L10 5 L0 10 z" fill="#D97706"/>
+    </marker>
+  </defs>
+
+  <rect x="548" y="12" width="156" height="46" fill="#FFFFFF" stroke="#1C2329" stroke-width="1.5"/>
+  <path d="M548 34 H704 M636 34 V58" fill="none" stroke="#1C2329" stroke-width="1"/>
+  <text x="558" y="28" font-size="11" fill="#1C2329">MB · PAPER</text>
+  <text x="558" y="50" font-size="10" fill="#4B5560">SCALE NTS</text>
+  <text x="646" y="50" font-size="10" fill="#4B5560">REV A</text>
+  <text x="16" y="28" font-size="12" fill="#245682">FIG. 1 · MOULD, DECKLE, COUCH, AND A SEWN PAMPHLET</text>
+
+  <rect x="16" y="64" width="688" height="248" fill="#FFFFFF" stroke="#1C2329" stroke-width="1.4"/>
+  <rect x="16" y="64" width="688" height="22" fill="#245682"/>
+  <text x="28" y="79" font-size="11" fill="#FFFFFF">HAND SHEET · MOULD HOLDS THE PULP · DECKLE SETS THE EDGE · COUCH ONTO FELT</text>
+
+  <rect x="36" y="104" width="148" height="92" fill="#E4ECF3" stroke="#245682" stroke-width="1.6"/>
+  <rect x="48" y="116" width="124" height="68" fill="#FFFFFF" stroke="#1C2329" stroke-width="1.2"/>
+  <path d="M56 128 H164 M56 140 H164 M56 152 H164 M56 164 H164" fill="none" stroke="#245682" stroke-width="0.8"/>
+  <path d="M68 124 V176 M84 124 V176 M100 124 V176 M116 124 V176 M132 124 V176 M148 124 V176" fill="none" stroke="#245682" stroke-width="0.8"/>
+  <text x="110" y="214" text-anchor="middle" font-size="9" fill="#245682">MOULD + SCREEN</text>
+  <text x="110" y="228" text-anchor="middle" font-size="8" fill="#4B5560">DECKLE IS THE FRAME</text>
+
+  <path d="M192 150 H220" fill="none" stroke="#245682" stroke-width="1.6" marker-end="url(#fg62-steel)"/>
+
+  <rect x="228" y="104" width="132" height="92" fill="#FFFFFF" stroke="#1C2329" stroke-width="1.4"/>
+  <rect x="244" y="128" width="100" height="44" fill="#FEF3E0" stroke="#D97706" stroke-width="1.2"/>
+  <text x="294" y="154" text-anchor="middle" font-size="9" fill="#D97706">WET SHEET</text>
+  <text x="294" y="214" text-anchor="middle" font-size="9" fill="#1C2329">LIFT AND DRAIN</text>
+  <text x="294" y="228" text-anchor="middle" font-size="8" fill="#4B5560">SHAKE TO LOCK FIBERS</text>
+
+  <path d="M368 150 H396" fill="none" stroke="#245682" stroke-width="1.6" marker-end="url(#fg62-steel)"/>
+
+  <rect x="404" y="104" width="132" height="92" fill="#FFFFFF" stroke="#1C2329" stroke-width="1.4"/>
+  <rect x="420" y="118" width="100" height="14" fill="#E4ECF3" stroke="#245682"/>
+  <rect x="420" y="134" width="100" height="12" fill="#FEF3E0" stroke="#D97706"/>
+  <rect x="420" y="148" width="100" height="14" fill="#E4ECF3" stroke="#245682"/>
+  <rect x="420" y="164" width="100" height="12" fill="#FEF3E0" stroke="#D97706"/>
+  <rect x="420" y="178" width="100" height="10" fill="#FFFFFF" stroke="#1C2329"/>
+  <text x="470" y="214" text-anchor="middle" font-size="9" fill="#1C2329">COUCHING STACK</text>
+  <text x="470" y="228" text-anchor="middle" font-size="8" fill="#4B5560">FELT · SHEET · FELT</text>
+
+  <path d="M544 150 H572" fill="none" stroke="#245682" stroke-width="1.6" marker-end="url(#fg62-steel)"/>
+
+  <rect x="580" y="104" width="108" height="92" fill="#FFFFFF" stroke="#1C2329" stroke-width="1.4"/>
+  <rect x="596" y="118" width="76" height="10" fill="#1C2329"/>
+  <rect x="600" y="132" width="68" height="36" fill="#E4ECF3" stroke="#245682"/>
+  <rect x="596" y="172" width="76" height="10" fill="#1C2329"/>
+  <text x="634" y="214" text-anchor="middle" font-size="9" fill="#1C2329">PRESS</text>
+  <text x="634" y="228" text-anchor="middle" font-size="8" fill="#4B5560">THEN SIZE AND DRY</text>
+
+  <rect x="36" y="244" width="648" height="52" fill="#FFFFFF" stroke="#1C2329" stroke-width="1.1"/>
+  <text x="52" y="264" font-size="9" fill="#245682">RAG COTTON OR LINEN LASTS CENTURIES. ACID WOOD PULP YELLOWS AND CRUMBLES.</text>
+  <text x="52" y="282" font-size="9" fill="#1C2329">BEAT THE PULP. DIP. COUCH. PRESS. SIZE WITH GELATIN OR STARCH SO INK DOES NOT FEATHER.</text>
+
+  <rect x="16" y="324" width="688" height="240" fill="#FFFFFF" stroke="#1C2329" stroke-width="1.4"/>
+  <rect x="16" y="324" width="688" height="22" fill="#245682"/>
+  <text x="28" y="339" font-size="11" fill="#FFFFFF">PAMPHLET · FOLD A SIGNATURE · THREE HOLES ON THE FOLD · SEW, DO NOT JUST STAPLE AIR</text>
+
+  <rect x="40" y="364" width="88" height="120" fill="#FFFFFF" stroke="#1C2329" stroke-width="1.4"/>
+  <path d="M84 364 V484" fill="none" stroke="#D97706" stroke-width="1.4" stroke-dasharray="4 3"/>
+  <text x="84" y="430" text-anchor="middle" font-size="8" fill="#4B5560">SHEET</text>
+  <text x="84" y="504" text-anchor="middle" font-size="8" fill="#245682">1 · FLAT SHEET</text>
+
+  <path d="M136 424 H164" fill="none" stroke="#245682" stroke-width="1.6" marker-end="url(#fg62-steel)"/>
+
+  <rect x="172" y="364" width="72" height="120" fill="#E4ECF3" stroke="#245682" stroke-width="1.4"/>
+  <path d="M172 364 V484" fill="none" stroke="#1C2329" stroke-width="2"/>
+  <text x="208" y="430" text-anchor="middle" font-size="8" fill="#245682">FOLD</text>
+  <text x="208" y="504" text-anchor="middle" font-size="8" fill="#245682">2 · SIGNATURE</text>
+
+  <path d="M252 424 H280" fill="none" stroke="#245682" stroke-width="1.6" marker-end="url(#fg62-steel)"/>
+
+  <rect x="288" y="364" width="72" height="120" fill="#FFFFFF" stroke="#1C2329" stroke-width="1.4"/>
+  <path d="M288 364 V484" fill="none" stroke="#1C2329" stroke-width="2"/>
+  <circle cx="288" cy="388" r="4" fill="#D97706"/>
+  <circle cx="288" cy="424" r="4" fill="#D97706"/>
+  <circle cx="288" cy="460" r="4" fill="#D97706"/>
+  <text x="324" y="430" text-anchor="middle" font-size="8" fill="#1C2329">3 HOLES</text>
+  <text x="324" y="504" text-anchor="middle" font-size="8" fill="#245682">3 · PIERCE FOLD</text>
+
+  <path d="M368 424 H396" fill="none" stroke="#245682" stroke-width="1.6" marker-end="url(#fg62-steel)"/>
+
+  <rect x="404" y="364" width="140" height="120" fill="#FFFFFF" stroke="#1C2329" stroke-width="1.4"/>
+  <path d="M420 364 V484" fill="none" stroke="#1C2329" stroke-width="2"/>
+  <path d="M420 388 H456 V424 H420 V460 H456" fill="none" stroke="#D97706" stroke-width="1.8"/>
+  <circle cx="420" cy="388" r="3.5" fill="#D97706"/>
+  <circle cx="420" cy="424" r="3.5" fill="#D97706"/>
+  <circle cx="420" cy="460" r="3.5" fill="#D97706"/>
+  <text x="490" y="418" text-anchor="middle" font-size="8" fill="#1C2329">THREAD IN</text>
+  <text x="490" y="434" text-anchor="middle" font-size="8" fill="#1C2329">AND OUT</text>
+  <text x="474" y="504" text-anchor="middle" font-size="8" fill="#245682">4 · PAMPHLET STITCH</text>
+
+  <rect x="560" y="364" width="128" height="140" fill="#FFFFFF" stroke="#D97706" stroke-width="1.5"/>
+  <text x="576" y="386" font-size="9" fill="#D97706">ARCHIVE CARD</text>
+  <text x="576" y="406" font-size="8" fill="#1C2329">DRY. 35–50% RH.</text>
+  <text x="576" y="422" font-size="8" fill="#1C2329">ACID-FREE BOX.</text>
+  <text x="576" y="438" font-size="8" fill="#1C2329">NO ATTIC. NO DAMP.</text>
+  <text x="576" y="454" font-size="8" fill="#1C2329">WATCH MOLD AND</text>
+  <text x="576" y="470" font-size="8" fill="#1C2329">SILVERFISH.</text>
+  <text x="576" y="490" font-size="8" fill="#D97706">PAPER OUTLASTS</text>
+  <text x="576" y="504" font-size="8" fill="#D97706">A THUMB DRIVE.</text>
+</svg>

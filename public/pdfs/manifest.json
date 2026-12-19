@@ -394,5 +394,35 @@
     "pages": 5,
     "guideId": "FG-61",
     "title": "Foundational Biology, Genetics & Soil Microbiology"
+  },
+  "fg-62-printing-paper-ink-and-archiving-knowledge.pdf": {
+    "bytes": 65196,
+    "pages": 5,
+    "guideId": "FG-62",
+    "title": "Printing, Paper, Ink & Archiving Knowledge"
+  },
+  "fg-63-teaching-kids-without-school.pdf": {
+    "bytes": 61560,
+    "pages": 5,
+    "guideId": "FG-63",
+    "title": "Teaching Kids Without School"
+  },
+  "fg-64-home-security-locks-and-perimeter-awareness.pdf": {
+    "bytes": 59443,
+    "pages": 5,
+    "guideId": "FG-64",
+    "title": "Home Security, Locks & Perimeter Awareness"
+  },
+  "fg-65-long-term-food-storage-and-pantry-rotation.pdf": {
+    "bytes": 65249,
+    "pages": 5,
+    "guideId": "FG-65",
+    "title": "Long-Term Food Storage & Pantry Rotation"
+  },
+  "fg-66-salvaging-scavenging-and-rebuilding-from-scrap.pdf": {
+    "bytes": 63733,
+    "pages": 5,
+    "guideId": "FG-66",
+    "title": "Salvaging, Scavenging & Rebuilding From Scrap"
   }
 }
