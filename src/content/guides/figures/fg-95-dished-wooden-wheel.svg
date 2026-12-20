@@ -1,0 +1,45 @@
+<svg viewBox="0 0 720 640" xmlns="http://www.w3.org/2000/svg" font-family="IBM Plex Mono, monospace">
+  <title>Dished wooden wagon wheel with hub, mortised spokes, felloes, and a shrunk iron tire</title>
+  <defs>
+    <marker id="fg95-arrow" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse">
+      <path d="M0 0 L10 5 L0 10 z" fill="#1C2329"/>
+    </marker>
+  </defs>
+  <rect x="548" y="12" width="156" height="46" fill="#FFFFFF" stroke="#1C2329" stroke-width="1.5"/>
+  <path d="M548 34 H704 M636 34 V58" fill="none" stroke="#1C2329" stroke-width="1"/>
+  <text x="558" y="28" font-size="11" fill="#1C2329">MB · WAGON</text>
+  <text x="558" y="50" font-size="10" fill="#4B5560">SCALE NTS</text>
+  <text x="646" y="50" font-size="10" fill="#4B5560">REV A</text>
+  <text x="16" y="28" font-size="12" fill="#245682">FIG. 1 · DISHED WOODEN WHEEL · HUB, SPOKES, FELLOES, TIRE</text>
+
+  <rect x="16" y="64" width="340" height="360" fill="#FFFFFF" stroke="#1C2329" stroke-width="1.4"/>
+  <rect x="16" y="64" width="340" height="22" fill="#245682"/>
+  <text x="28" y="79" font-size="11" fill="#FFFFFF">FACE · SPOKES MORTISED INTO HUB AND FELLOE</text>
+  <circle cx="186" cy="250" r="120" fill="none" stroke="#D97706" stroke-width="10"/>
+  <circle cx="186" cy="250" r="28" fill="#FEF3E0" stroke="#D97706" stroke-width="1.5"/>
+  <path d="M186 222 V130 M186 278 V370 M158 250 H66 M214 250 H306 M166 230 L110 174 M206 230 L262 174 M166 270 L110 326 M206 270 L262 326" fill="none" stroke="#245682" stroke-width="3"/>
+  <text x="168" y="254" font-size="8" fill="#D97706">HUB</text>
+  <text x="250" y="160" font-size="8" fill="#245682">SPOKE</text>
+  <text x="250" y="360" font-size="8" fill="#D97706">FELLOE</text>
+  <text x="40" y="400" font-size="8" fill="#4B5560">Iron tire shrinks on. FG-25 is the heat.</text>
+
+  <rect x="372" y="64" width="332" height="360" fill="#FFFFFF" stroke="#1C2329" stroke-width="1.4"/>
+  <rect x="372" y="64" width="332" height="22" fill="#245682"/>
+  <text x="384" y="79" font-size="11" fill="#FFFFFF">SECTION · DISH LEANS SPOKES OUT AT THE HUB</text>
+  <path d="M430 340 L500 140 L530 140 L470 340 Z" fill="#FEF3E0" stroke="#D97706"/>
+  <rect x="500" y="120" width="40" height="40" fill="#E4ECF3" stroke="#245682"/>
+  <text x="548" y="144" font-size="8" fill="#245682">HUB</text>
+  <text x="548" y="250" font-size="8" fill="#D97706">DISH</text>
+  <path d="M470 340 H560" fill="none" stroke="#1C2329" stroke-width="1.3"/>
+  <text x="500" y="358" font-size="8" fill="#1C2329">GROUND</text>
+  <text x="384" y="390" font-size="8" fill="#4B5560">Dish takes side load. A flat wheel folds.</text>
+  <text x="384" y="408" font-size="8" fill="#D97706">Too much dish runs the tire on the edge.</text>
+
+  <text x="16" y="452" font-size="9" fill="#1C2329">Hub or nave: elm or similar tough wood, bored true. Box the hub with iron if you have it.</text>
+  <text x="16" y="472" font-size="9" fill="#4B5560">Spokes: riven oak, tenoned, driven with a slight stagger. Dry wood. A green spoke shrinks and the wheel goes drunk.</text>
+  <text x="16" y="500" font-size="9" fill="#D97706">Shrinking a tire is hot work. Heat the iron, drop it on, quench. Stand clear of steam and of the tire that decides to jump.</text>
+  <text x="16" y="528" font-size="9" fill="#245682">Salvaged car wheels skip the wheelwright year. They still need a straight axle, bearings, and a frame that does not rack.</text>
+  <text x="16" y="556" font-size="9" fill="#1C2329">A wheel is a circle that must stay a circle under load. Out of round is a cart that hops.</text>
+  <text x="16" y="584" font-size="9" fill="#4B5560">This figure is the wooden wheel. Fig. 2 is the wagon that steers.</text>
+  <text x="16" y="612" font-size="9" fill="#1C2329">Do not invent a highway speed for a farm wagon. Walking pace is the design speed that keeps everyone friends.</text>
+</svg>

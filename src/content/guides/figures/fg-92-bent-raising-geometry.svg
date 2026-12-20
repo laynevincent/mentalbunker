@@ -1,0 +1,44 @@
+<svg viewBox="0 0 720 640" xmlns="http://www.w3.org/2000/svg" font-family="IBM Plex Mono, monospace">
+  <title>Timber bent raising with pike poles, a gin pole or tackle, and temporary guys</title>
+  <defs>
+    <marker id="fg92-arrow" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse">
+      <path d="M0 0 L10 5 L0 10 z" fill="#1C2329"/>
+    </marker>
+    <marker id="fg92-steel" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse">
+      <path d="M0 0 L10 5 L0 10 z" fill="#245682"/>
+    </marker>
+  </defs>
+  <rect x="548" y="12" width="156" height="46" fill="#FFFFFF" stroke="#1C2329" stroke-width="1.5"/>
+  <path d="M548 34 H704 M636 34 V58" fill="none" stroke="#1C2329" stroke-width="1"/>
+  <text x="558" y="28" font-size="11" fill="#1C2329">MB · BARN</text>
+  <text x="558" y="50" font-size="10" fill="#4B5560">SCALE NTS</text>
+  <text x="646" y="50" font-size="10" fill="#4B5560">REV A</text>
+  <text x="16" y="28" font-size="12" fill="#245682">FIG. 1 · RAISING A BENT WITH PIKE POLES AND TACKLE</text>
+
+  <rect x="16" y="64" width="688" height="400" fill="#FFFFFF" stroke="#1C2329" stroke-width="1.4"/>
+  <rect x="16" y="64" width="688" height="22" fill="#245682"/>
+  <text x="28" y="79" font-size="11" fill="#FFFFFF">ELEVATION · FOOT ON THE SILL · HEAD RISING · NOBODY UNDER THE SWING</text>
+
+  <rect x="80" y="400" width="520" height="18" fill="#E4ECF3" stroke="#245682"/>
+  <text x="310" y="414" font-size="8" fill="#245682">SILL / DECK</text>
+  <path d="M140 400 L420 180" fill="none" stroke="#D97706" stroke-width="10"/>
+  <path d="M140 400 L200 400" fill="none" stroke="#D97706" stroke-width="10"/>
+  <text x="250" y="250" font-size="8" fill="#D97706">BENT, PART RAISED</text>
+  <path d="M420 180 L560 120" fill="none" stroke="#245682" stroke-width="1.6"/>
+  <text x="500" y="112" font-size="8" fill="#245682">TACKLE TO GIN POLE</text>
+  <rect x="548" y="120" width="12" height="280" fill="#FEF3E0" stroke="#D97706"/>
+  <text x="568" y="260" font-size="8" fill="#D97706">GIN POLE</text>
+  <path d="M250 330 L180 400" fill="none" stroke="#1C2329" stroke-width="2"/>
+  <path d="M300 290 L230 400" fill="none" stroke="#1C2329" stroke-width="2"/>
+  <text x="150" y="388" font-size="8" fill="#1C2329">PIKE POLES</text>
+  <path d="M420 180 L480 400" fill="none" stroke="#245682" stroke-width="1.2" stroke-dasharray="4 3"/>
+  <text x="430" y="300" font-size="8" fill="#245682">GUY</text>
+  <text x="40" y="440" font-size="8" fill="#D97706">KEEP THE CREW OUT OF THE FALL ZONE. A BENT THAT GETS AWAY DOES NOT APOLOGIZE.</text>
+
+  <text x="16" y="492" font-size="9" fill="#1C2329">Assemble flat. Peg every joint. Spike the feet so they cannot kick out. Then raise.</text>
+  <text x="16" y="512" font-size="9" fill="#4B5560">Pike poles walk the head up. Tackle takes the last of the weight. Guys hold the bent plumb until the next bent and plates lock it.</text>
+  <text x="16" y="540" font-size="9" fill="#D97706">One caller. Everyone else lifts, pikes, or holds a line. A raising with five bosses is a bent on the ground and a story in the clinic.</text>
+  <text x="16" y="568" font-size="9" fill="#245682">FG-18 knots. FG-45 tackle. FG-78 pegs. This figure is the community raise.</text>
+  <text x="16" y="596" font-size="9" fill="#1C2329">A gin pole is guyed. An unguyed pole is a falling tree you built on purpose.</text>
+  <text x="16" y="620" font-size="9" fill="#4B5560">Stop if the wind comes up. Timber is patient. Weather is not.</text>
+</svg>

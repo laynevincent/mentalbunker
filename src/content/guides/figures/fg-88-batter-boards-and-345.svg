@@ -1,0 +1,62 @@
+<svg viewBox="0 0 720 640" xmlns="http://www.w3.org/2000/svg" font-family="IBM Plex Mono, monospace">
+  <title>Batter boards, building lines, and a 3-4-5 right triangle for squaring a foundation</title>
+  <defs>
+    <marker id="fg88-arrow" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse">
+      <path d="M0 0 L10 5 L0 10 z" fill="#1C2329"/>
+    </marker>
+    <marker id="fg88-steel" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse">
+      <path d="M0 0 L10 5 L0 10 z" fill="#245682"/>
+    </marker>
+  </defs>
+  <rect x="548" y="12" width="156" height="46" fill="#FFFFFF" stroke="#1C2329" stroke-width="1.5"/>
+  <path d="M548 34 H704 M636 34 V58" fill="none" stroke="#1C2329" stroke-width="1"/>
+  <text x="558" y="28" font-size="11" fill="#1C2329">MB · SITE</text>
+  <text x="558" y="50" font-size="10" fill="#4B5560">SCALE NTS</text>
+  <text x="646" y="50" font-size="10" fill="#4B5560">REV A</text>
+  <text x="16" y="28" font-size="12" fill="#245682">FIG. 1 · BATTER BOARDS AND A 3-4-5 CORNER</text>
+
+  <rect x="16" y="64" width="688" height="360" fill="#FFFFFF" stroke="#1C2329" stroke-width="1.4"/>
+  <rect x="16" y="64" width="688" height="22" fill="#245682"/>
+  <text x="28" y="79" font-size="11" fill="#FFFFFF">PLAN · LINES LIVE ON THE BATTERS, NOT ON STAKES YOU WILL DIG OUT</text>
+
+  <rect x="70" y="110" width="70" height="10" fill="#FEF3E0" stroke="#D97706"/>
+  <rect x="70" y="110" width="10" height="50" fill="#FEF3E0" stroke="#D97706"/>
+  <rect x="560" y="110" width="70" height="10" fill="#FEF3E0" stroke="#D97706"/>
+  <rect x="620" y="110" width="10" height="50" fill="#FEF3E0" stroke="#D97706"/>
+  <rect x="70" y="360" width="70" height="10" fill="#FEF3E0" stroke="#D97706"/>
+  <rect x="70" y="320" width="10" height="50" fill="#FEF3E0" stroke="#D97706"/>
+  <rect x="560" y="360" width="70" height="10" fill="#FEF3E0" stroke="#D97706"/>
+  <rect x="620" y="320" width="10" height="50" fill="#FEF3E0" stroke="#D97706"/>
+  <text x="78" y="104" font-size="8" fill="#D97706">BATTER</text>
+  <text x="568" y="104" font-size="8" fill="#D97706">BATTER</text>
+
+  <path d="M90 140 H610" fill="none" stroke="#245682" stroke-width="1.4"/>
+  <path d="M90 340 H610" fill="none" stroke="#245682" stroke-width="1.4"/>
+  <path d="M110 130 V350" fill="none" stroke="#245682" stroke-width="1.4"/>
+  <path d="M590 130 V350" fill="none" stroke="#245682" stroke-width="1.4"/>
+  <rect x="110" y="140" width="480" height="200" fill="none" stroke="#1C2329" stroke-width="1.6" stroke-dasharray="6 4"/>
+  <text x="300" y="248" font-size="10" fill="#1C2329">BUILDING FOOTPRINT</text>
+
+  <path d="M110 340 H230" fill="none" stroke="#D97706" stroke-width="2"/>
+  <path d="M110 340 V250" fill="none" stroke="#D97706" stroke-width="2"/>
+  <path d="M230 340 L110 250" fill="none" stroke="#D97706" stroke-width="2"/>
+  <text x="150" y="356" font-size="8" fill="#D97706">3</text>
+  <text x="88" y="300" font-size="8" fill="#D97706">4</text>
+  <text x="168" y="292" font-size="8" fill="#D97706">5</text>
+  <text x="250" y="300" font-size="8" fill="#245682">3-4-5 OR 6-8-10</text>
+  <text x="250" y="316" font-size="8" fill="#4B5560">THEN CHECK DIAGONALS</text>
+
+  <text x="36" y="400" font-size="8" fill="#4B5560">Set batters outside the dig. Stretch mason’s lines. Drop a plumb to mark corners. Equal diagonals prove the rectangle.</text>
+
+  <rect x="16" y="440" width="688" height="180" fill="#FFFFFF" stroke="#1C2329" stroke-width="1.4"/>
+  <rect x="16" y="440" width="688" height="22" fill="#245682"/>
+  <text x="28" y="455" font-size="11" fill="#FFFFFF">HOSE LEVEL · WATER FINDS LEVEL EVEN WHEN THE GROUND DOES NOT</text>
+  <path d="M60 540 H200" fill="none" stroke="#245682" stroke-width="8" stroke-linecap="round"/>
+  <path d="M200 540 Q280 500 360 540 T520 540" fill="none" stroke="#245682" stroke-width="3"/>
+  <path d="M520 540 H660" fill="none" stroke="#245682" stroke-width="8" stroke-linecap="round"/>
+  <path d="M80 500 V560 M640 500 V560" fill="none" stroke="#1C2329" stroke-width="1.4"/>
+  <text x="70" y="492" font-size="8" fill="#1C2329">MENISCUS A</text>
+  <text x="600" y="492" font-size="8" fill="#1C2329">MENISCUS B</text>
+  <text x="250" y="580" font-size="8" fill="#4B5560">Clear hose, no bubbles. Mark both water lines. Those two marks are the same elevation. FG-84 already taught the hose.</text>
+  <text x="250" y="598" font-size="8" fill="#D97706">A bubble in the hose is a lie with a meniscus. Bleed it before you trust the mark.</text>
+</svg>

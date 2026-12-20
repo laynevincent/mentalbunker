@@ -1,0 +1,45 @@
+<svg viewBox="0 0 720 640" xmlns="http://www.w3.org/2000/svg" font-family="IBM Plex Mono, monospace">
+  <title>Timber palisade set in a drained trench with inward batter, walers, and a braced corner</title>
+  <defs>
+    <pattern id="fg93b-soil" width="6" height="6" patternUnits="userSpaceOnUse">
+      <circle cx="2" cy="2" r="0.9" fill="#4B5560"/>
+    </pattern>
+    <marker id="fg93b-arrow" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse">
+      <path d="M0 0 L10 5 L0 10 z" fill="#1C2329"/>
+    </marker>
+  </defs>
+  <rect x="548" y="12" width="156" height="46" fill="#FFFFFF" stroke="#1C2329" stroke-width="1.5"/>
+  <path d="M548 34 H704 M636 34 V58" fill="none" stroke="#1C2329" stroke-width="1"/>
+  <text x="558" y="28" font-size="11" fill="#1C2329">MB · FENCE</text>
+  <text x="558" y="50" font-size="10" fill="#4B5560">SCALE NTS</text>
+  <text x="646" y="50" font-size="10" fill="#4B5560">REV A</text>
+  <text x="16" y="28" font-size="12" fill="#245682">FIG. 2 · PALISADE TRENCH, DRAIN, AND BATTER</text>
+
+  <rect x="16" y="64" width="688" height="400" fill="#FFFFFF" stroke="#1C2329" stroke-width="1.4"/>
+  <rect x="16" y="64" width="688" height="22" fill="#245682"/>
+  <text x="28" y="79" font-size="11" fill="#FFFFFF">SECTION · POSTS IN A TRENCH, TAMPED, DRAINED, LEANING SLIGHTLY IN</text>
+
+  <rect x="40" y="280" width="640" height="160" fill="url(#fg93b-soil)" opacity="0.3"/>
+  <path d="M40 280 H680" fill="none" stroke="#1C2329" stroke-width="1.5"/>
+  <path d="M250 280 L270 430 H430 L450 280 Z" fill="#FFFFFF" stroke="#1C2329"/>
+  <rect x="300" y="120" width="28" height="280" fill="#FEF3E0" stroke="#D97706" transform="rotate(-4 314 260)"/>
+  <rect x="336" y="120" width="28" height="280" fill="#FEF3E0" stroke="#D97706" transform="rotate(-4 350 260)"/>
+  <rect x="372" y="120" width="28" height="280" fill="#FEF3E0" stroke="#D97706" transform="rotate(-4 386 260)"/>
+  <rect x="280" y="200" width="150" height="14" fill="#E4ECF3" stroke="#245682"/>
+  <text x="440" y="210" font-size="8" fill="#245682">WALER</text>
+  <text x="440" y="160" font-size="8" fill="#D97706">BATTER IN</text>
+  <circle cx="360" cy="418" r="10" fill="#E4ECF3" stroke="#245682"/>
+  <text x="376" y="422" font-size="8" fill="#245682">DRAIN</text>
+  <text x="48" y="268" font-size="8" fill="#4B5560">GRADE, SHED OUTWARD</text>
+  <text x="48" y="400" font-size="8" fill="#4B5560">TAMP IN LIFTS</text>
+  <text x="500" y="320" font-size="8" fill="#1C2329">CHAR OR SET HEARTWOOD</text>
+  <text x="500" y="336" font-size="8" fill="#4B5560">OF A ROT-RESISTANT SPECIES</text>
+  <text x="40" y="448" font-size="8" fill="#D97706">A PALISADE IN A MUD PUDDLE ROTS FROM THE FEET. DRAIN THE TRENCH.</text>
+
+  <text x="16" y="492" font-size="9" fill="#1C2329">Set posts tight. Walers tie the wall. Corners and bastions get diagonal braces, same idea as a barn bent.</text>
+  <text x="16" y="512" font-size="9" fill="#4B5560">A watch platform is a small deck on posts, with a rail. It is carpentry, not a reason to skip a rail.</text>
+  <text x="16" y="540" font-size="9" fill="#D97706">Do not build a palisade on a property line you do not own. FG-80 already said a fence is not a survey.</text>
+  <text x="16" y="568" font-size="9" fill="#245682">Split-rail and post-and-rail fences are lighter cousins. Same rot rule: keep end grain out of standing water.</text>
+  <text x="16" y="596" font-size="9" fill="#1C2329">Livestock corrals want crowding, not decoration. FG-11 is the animals. This sheet is the wood that holds them.</text>
+  <text x="16" y="620" font-size="9" fill="#4B5560">Local rules on height, setback, and livestock still apply when the catalog is gone.</text>
+</svg>

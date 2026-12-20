@@ -1,0 +1,45 @@
+<svg viewBox="0 0 720 640" xmlns="http://www.w3.org/2000/svg" font-family="IBM Plex Mono, monospace">
+  <title>Earth-bermed root cellar with low intake, high exhaust, and drainage away from the door</title>
+  <defs>
+    <pattern id="fg92b-earth" width="6" height="6" patternUnits="userSpaceOnUse">
+      <circle cx="2" cy="2" r="0.9" fill="#4B5560"/>
+    </pattern>
+    <marker id="fg92b-steel" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse">
+      <path d="M0 0 L10 5 L0 10 z" fill="#245682"/>
+    </marker>
+    <marker id="fg92b-amber" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse">
+      <path d="M0 0 L10 5 L0 10 z" fill="#D97706"/>
+    </marker>
+  </defs>
+  <rect x="548" y="12" width="156" height="46" fill="#FFFFFF" stroke="#1C2329" stroke-width="1.5"/>
+  <path d="M548 34 H704 M636 34 V58" fill="none" stroke="#1C2329" stroke-width="1"/>
+  <text x="558" y="28" font-size="11" fill="#1C2329">MB · BARN</text>
+  <text x="558" y="50" font-size="10" fill="#4B5560">SCALE NTS</text>
+  <text x="646" y="50" font-size="10" fill="#4B5560">REV A</text>
+  <text x="16" y="28" font-size="12" fill="#245682">FIG. 2 · ROOT CELLAR INTAKE LOW, EXHAUST HIGH</text>
+
+  <rect x="16" y="64" width="688" height="430" fill="#FFFFFF" stroke="#1C2329" stroke-width="1.4"/>
+  <rect x="16" y="64" width="688" height="22" fill="#245682"/>
+  <text x="28" y="79" font-size="11" fill="#FFFFFF">SECTION · EARTH BERM, DRAINED FLOOR, TWO VENTS</text>
+
+  <path d="M40 420 H680" fill="none" stroke="#1C2329" stroke-width="1.4"/>
+  <path d="M80 420 L180 220 H520 L640 420 Z" fill="url(#fg92b-earth)" opacity="0.35" stroke="#4B5560"/>
+  <rect x="220" y="250" width="260" height="170" fill="#FFFFFF" stroke="#1C2329" stroke-width="1.5"/>
+  <text x="300" y="340" font-size="9" fill="#1C2329">CELLAR</text>
+  <rect x="330" y="360" width="40" height="60" fill="#E4ECF3" stroke="#245682"/>
+  <text x="318" y="400" font-size="8" fill="#245682">DOOR</text>
+  <path d="M220 390 H160 V300" fill="none" stroke="#245682" stroke-width="3"/>
+  <path d="M160 300 V250" fill="none" stroke="#245682" stroke-width="3" marker-end="url(#fg92b-steel)"/>
+  <text x="70" y="290" font-size="8" fill="#245682">INTAKE LOW</text>
+  <path d="M480 270 V180" fill="none" stroke="#D97706" stroke-width="3" marker-end="url(#fg92b-amber)"/>
+  <text x="490" y="190" font-size="8" fill="#D97706">EXHAUST HIGH</text>
+  <path d="M220 420 L180 450" fill="none" stroke="#1C2329" stroke-width="1.2"/>
+  <text x="70" y="460" font-size="8" fill="#4B5560">DRAIN AWAY FROM DOOR</text>
+  <text x="40" y="400" font-size="8" fill="#4B5560">GRADE</text>
+
+  <text x="16" y="520" font-size="9" fill="#1C2329">Cool air in low, stale air out high. Screen both ends. A cellar without vents is a damp cave with ambitions.</text>
+  <text x="16" y="540" font-size="9" fill="#D97706">Never store fuel, paint, or a running engine in a root cellar. Food wants earth temperature, not fumes.</text>
+  <text x="16" y="568" font-size="9" fill="#4B5560">Berm the roof with earth, but keep a waterproof hat and a drain. FG-09 already mapped cellar zones for jars.</text>
+  <text x="16" y="596" font-size="9" fill="#245682">A spring house wants moving water and shade. FG-71 is the spring box. This figure is the vegetable cave.</text>
+  <text x="16" y="620" font-size="9" fill="#1C2329">Door on the downhill or shaded side if you can. Sun on the door is a heater you did not ask for.</text>
+</svg>

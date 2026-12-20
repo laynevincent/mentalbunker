@@ -544,5 +544,59 @@
     "pages": 6,
     "guideId": "FG-86",
     "title": "Practical Astronomy, Sundials, Calendars & Timekeeping"
+  },
+  "fg-87-felling-bucking-and-milling-timber-without-a-sawmill.pdf": {
+    "bytes": 69651,
+    "pages": 7,
+    "guideId": "FG-87",
+    "title": "Felling, Bucking & Milling Timber Without a Sawmill"
+  },
+  "fg-88-site-selection-layout-and-no-supply-chain-foundations.pdf": {
+    "bytes": 63485,
+    "pages": 6,
+    "guideId": "FG-88",
+    "title": "Site Selection, Layout & No-Supply-Chain Foundations"
+  },
+  "fg-89-building-a-timber-frame-log-and-stick-house.pdf": {
+    "bytes": 64614,
+    "pages": 6,
+    "guideId": "FG-89",
+    "title": "Building a Timber-Frame, Log & Stick House"
+  },
+  "fg-90-roof-framing-riven-shakes-metal-roofing-and-drying-in.pdf": {
+    "bytes": 62608,
+    "pages": 6,
+    "guideId": "FG-90",
+    "title": "Roof Framing, Riven Shakes, Metal Roofing & Drying In"
+  },
+  "fg-91-heat-chimneys-plaster-siding-and-off-grid-house-systems.pdf": {
+    "bytes": 55793,
+    "pages": 5,
+    "guideId": "FG-91",
+    "title": "Heat, Chimneys, Plaster, Siding & Off-Grid House Systems"
+  },
+  "fg-92-amish-style-barns-outbuildings-and-farm-structures.pdf": {
+    "bytes": 61193,
+    "pages": 6,
+    "guideId": "FG-92",
+    "title": "Amish-Style Barns, Outbuildings & Farm Structures"
+  },
+  "fg-93-stockades-palisades-corrals-fencing-and-heavy-gates.pdf": {
+    "bytes": 62259,
+    "pages": 6,
+    "guideId": "FG-93",
+    "title": "Stockades, Palisades, Corrals, Fencing & Heavy Gates"
+  },
+  "fg-94-handcarts-wheelbarrows-stone-boats-and-sledges.pdf": {
+    "bytes": 62104,
+    "pages": 6,
+    "guideId": "FG-94",
+    "title": "Handcarts, Wheelbarrows, Stone Boats & Sledges"
+  },
+  "fg-95-farm-wagons-two-wheel-carts-and-basic-wheelwrighting.pdf": {
+    "bytes": 62383,
+    "pages": 5,
+    "guideId": "FG-95",
+    "title": "Farm Wagons, Two-Wheel Carts & Basic Wheelwrighting"
   }
 }

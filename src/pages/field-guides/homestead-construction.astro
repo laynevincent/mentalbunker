@@ -1,0 +1,174 @@
+---
+import Base from '../../layouts/Base.astro';
+
+const steps = [
+  {
+    n: '01',
+    id: 'FG-78',
+    href: '/guides/fg-78-timber-framing-joinery-and-hand-cut-carpentry',
+    title: 'Timber Framing & Joinery',
+    body: 'Drawbored pegs, 3-4-5 layout, and joints that hold without a bin of structural screws. The joint language every later sheet assumes.',
+  },
+  {
+    n: '02',
+    id: 'FG-87',
+    href: '/guides/fg-87-felling-bucking-and-milling-timber-without-a-sawmill',
+    title: 'Timber from the Stump',
+    body: 'Choose the tree, fell with a notch and a hinge, mill or hew, sticker the lumber, and grade out defects before anything becomes a sill.',
+  },
+  {
+    n: '03',
+    id: 'FG-88',
+    href: '/guides/fg-88-site-selection-layout-and-no-supply-chain-foundations',
+    title: 'Site & Foundation',
+    body: 'High dry ground, batter boards, a hose level, dry-laid piers or a drained rubble trench, and a sill that never sits in splash.',
+  },
+  {
+    n: '04',
+    id: 'FG-89',
+    href: '/guides/fg-89-building-a-timber-frame-log-and-stick-house',
+    title: 'House Frame',
+    body: 'Sills, joists, pegged bents, log walls, or stick framing with salvaged lumber. Load path: roof to plate to post to sill to pier.',
+  },
+  {
+    n: '05',
+    id: 'FG-90',
+    href: '/guides/fg-90-roof-framing-riven-shakes-metal-roofing-and-drying-in',
+    title: 'Roof & Dry-In',
+    body: 'Common rafters, birdsmouth seats, riven shakes or salvaged metal, flashing, plank doors, and salvaged windows. The day rain stays outside.',
+  },
+  {
+    n: '06',
+    id: 'FG-91',
+    href: '/guides/fg-91-heat-chimneys-plaster-siding-and-off-grid-house-systems',
+    title: 'Heat & House Systems',
+    body: 'Siding, lime plaster, a chimney and stove clearances, ventilation, gravity water, greywater, and fused low-voltage circuits.',
+  },
+  {
+    n: '07',
+    id: 'FG-92',
+    href: '/guides/fg-92-amish-style-barns-outbuildings-and-farm-structures',
+    title: 'Barns & Outbuildings',
+    body: 'Bent raisings, haylofts, root cellars, smokehouses, spring houses, shops, coops, and stalls.',
+  },
+  {
+    n: '08',
+    id: 'FG-93',
+    href: '/guides/fg-93-stockades-palisades-corrals-fencing-and-heavy-gates',
+    title: 'Fencing & Palisades',
+    body: 'Heartwood posts, split-rail and mortised fences, gates that do not sag, corrals, and drained timber palisades.',
+  },
+  {
+    n: '09',
+    id: 'FG-94',
+    href: '/guides/fg-94-handcarts-wheelbarrows-stone-boats-and-sledges',
+    title: 'Handcarts & Sleds',
+    body: 'Stone boats, log sledges, wheelbarrows, and balanced two-wheel handcarts, including salvaged wheels.',
+  },
+  {
+    n: '10',
+    id: 'FG-95',
+    href: '/guides/fg-95-farm-wagons-two-wheel-carts-and-basic-wheelwrighting',
+    title: 'Wagons & Wheels',
+    body: 'Two-wheel carts, four-wheel wagons, dished wooden wheels, salvaged axles, shafts, tongues, and eveners.',
+  },
+];
+
+const companions = [
+  { href: '/guides/fg-17-chainsaws-axes-and-hand-tool-woodcraft', label: 'FG-17 Woodcraft' },
+  { href: '/guides/fg-40-roofing-framing-and-emergency-structural-repairs', label: 'FG-40 Roof and Frame' },
+  { href: '/guides/fg-45-simple-machines-pulleys-levers-and-heavy-loads', label: 'FG-45 Heavy Loads' },
+  { href: '/guides/fg-50-masonry-bricklaying-and-earthen-building', label: 'FG-50 Masonry' },
+  { href: '/guides/fg-80-fencing-h-braces-wire-stretchers-and-heavy-gates', label: 'FG-80 Wire Fencing' },
+  { href: '/guides/fg-84-surveying-water-levels-grading-and-site-drainage', label: 'FG-84 Site Drainage' },
+  { href: '/guides/fg-85-wild-clay-pottery-brick-kilns-and-lime-mortar', label: 'FG-85 Lime Mortar' },
+];
+---
+
+<Base
+  title="Tree to House & Homestead Build"
+  description="Master roadmap for the homestead construction batch: timber, foundation, house, roof, systems, barns, fencing, carts, and wagons, with hand-tool and local-materials methods."
+  footerNote="Homestead construction roadmap · 100% copyright-clean"
+>
+  <div class="wrap page-intro" data-pagefind-body>
+    <span class="visually-hidden" data-pagefind-filter="wing:Field Guides"></span>
+    <div class="crumbs">
+      <a href="/field-guides">Wing 1 / The Field Guides</a>
+      {' / '}
+      <a href="/field-guides/craft-trades">Craft, Trades &amp; “Vanishing Tech”</a>
+      {' / '}
+      <b>Tree to House</b>
+    </div>
+    <div class="spec-strip">
+      <span class="hl">W1-CT</span>
+      <span>Master roadmap</span>
+      <span>FG-78 · FG-87–FG-95</span>
+      <span>Hand tools &amp; local materials</span>
+    </div>
+    <h1>Tree to House &amp; Homestead Build</h1>
+    <p>
+      Start with a standing tree and finish with a wagon that can haul the harvest. Every sheet on this
+      path uses methods, materials, and tools that still work when the supply catalog is a rumor: axes,
+      pitsaws, pegs, stone, lime, salvage, and neighbors who know which end of a pike pole is up.
+    </p>
+  </div>
+
+  <div class="wrap catalog homestead-roadmap" data-pagefind-body>
+    <span class="visually-hidden" data-pagefind-filter="wing:Field Guides"></span>
+
+    <section class="why">
+      <div class="blk-h">
+        <span class="n">Build rule</span>
+        <h3>Like the work still has to happen without a lumberyard</h3>
+      </div>
+      <div class="why-body">
+        <p>
+          These sheets teach load paths, joinery geometry, span rules of thumb, and water-shedding —
+          then show the hand-tool baseline and the salvage path beside it. Chainsaw mills, straightened
+          nails, and car axles are welcome when you have them. OSB, proprietary hangers, and a framing
+          nailer are not the plan.
+        </p>
+      </div>
+    </section>
+
+    <ol class="roadmap-steps">
+      {
+        steps.map((step) => (
+          <li>
+            <a class="roadmap-step" href={step.href}>
+              <span class="roadmap-n">{step.n}</span>
+              <span class="roadmap-id">{step.id}</span>
+              <span class="roadmap-copy">
+                <strong>{step.title}</strong>
+                <em>{step.body}</em>
+              </span>
+            </a>
+          </li>
+        ))
+      }
+    </ol>
+
+    <h2 class="wh" style="margin-top:28px">
+      <span class="tag">Beside the path</span>
+      <span style="font-family:var(--font-display);text-transform:uppercase">Companion sheets</span>
+      <span class="rule"></span>
+    </h2>
+    <p class="roadmap-companions">
+      {
+        companions.map((item, index) => (
+          <>
+            {index > 0 && ' · '}
+            <a href={item.href}>{item.label}</a>
+          </>
+        ))
+      }
+    </p>
+    <p class="roadmap-companions">
+      <a href="/field-guides/craft-trades">Open the W1-CT track →</a>
+      {' · '}
+      <a href="/shop-manuals">Shop manuals →</a>
+      {' · '}
+      <a href="/field-guides">All field guides →</a>
+    </p>
+  </div>
+</Base>
