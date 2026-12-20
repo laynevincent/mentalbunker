@@ -1,15 +1,11 @@
 ---
 import Base from '../../../layouts/Base.astro';
-import { texasPacks } from '../../../lib/maps';
-
-const atlas = texasPacks[0];
-const streets = texasPacks[1];
-const topos = texasPacks[2];
+import { liveStateMaps, regionalStateMaps, subdivisionLabel, texasShelfCard } from '../../../data/state-maps';
 ---
 
 <Base
   title="Maps & Atlases"
-  description="Offline map packs for the Vault: a printable atlas, a full-state street archive, and USGS topographic sheets. Texas is the live prototype."
+  description="Offline map packs for the Vault: a printable atlas, a full-state street archive, and USGS topographic sheets. Texas, Oklahoma, Arkansas, Louisiana, New Mexico, and Colorado are live."
   footerNote="Maps & Atlases · 100% copyright-clean"
 >
   <div class="wrap page-intro" data-pagefind-body>
@@ -42,7 +38,7 @@ const topos = texasPacks[2];
       </div>
       <div class="why-body">
         <p>
-          Each state is meant to ship as the same three downloads. Take the small PDF even if you skip the
+          Each state ships as the same three downloads. Take the small PDF even if you skip the
           rest. Add the street archive if you want to pan a whole state with the radios off. Add the topo
           pack when contour lines matter more than coffee shops.
         </p>
@@ -68,34 +64,77 @@ const topos = texasPacks[2];
     </div>
 
     <h2 class="wh" style="margin-top:28px">
-      <span class="tag">Prototype</span>
+      <span class="tag">6 states live</span>
       <span style="font-family:var(--font-display);text-transform:uppercase">On the shelf</span>
       <span class="rule"></span>
     </h2>
 
-    <a class="map-state-card" href="/vault/maps/texas">
-      <div class="map-state-hd">
-        <span class="badge">Prototype — Live</span>
-        <span class="mono">Texas · 254 counties</span>
-      </div>
-      <h2>Texas 3-Tier Map Showcase</h2>
-      <p>
-        Live MapLibre preview of the statewide street archive, a viewable printable atlas, and eight
-        Ellis County USGS 1:24,000 topos you can pan and zoom on the page. Downloads stay available:
-        atlas {atlas.sizeLabel}, streets {streets.sizeLabel}, Ellis County topos {topos.sizeLabel}.
-        Waxahachie is the local example because a map of everywhere is less useful than a map of the roads you actually drive.
-      </p>
-      <div class="map-state-meta">
-        <span>Atlas PDF · {atlas.sizeLabel}</span>
-        <span>PMTiles · {streets.sizeLabel}</span>
-        <span>USGS ZIP · {topos.sizeLabel}</span>
-      </div>
-    </a>
+    <div class="map-state-grid">
+      <a class="map-state-card" href={texasShelfCard.href}>
+        <div class="map-state-hd">
+          <span class="badge">{texasShelfCard.badge}</span>
+          <span class="mono">Texas · {texasShelfCard.subdivisionCount} counties</span>
+        </div>
+        <h2>Texas 3-Tier Map Showcase</h2>
+        <p>{texasShelfCard.shelfBlurb}</p>
+        <div class="map-state-meta">
+          <span>Atlas PDF · {texasShelfCard.atlasSizeLabel}</span>
+          <span>PMTiles · {texasShelfCard.streetsSizeLabel}</span>
+          <span>USGS ZIP · {texasShelfCard.toposSizeLabel}</span>
+          <span>Total · {texasShelfCard.totalSizeLabel}</span>
+        </div>
+      </a>
+
+      {
+        regionalStateMaps.map((state) => (
+            <a class="map-state-card" href={state.href}>
+              <div class="map-state-hd">
+                <span class="badge">{state.badge}</span>
+                <span class="mono">
+                  {state.name} · {subdivisionLabel(state)}
+                </span>
+              </div>
+              <h2>{state.name} 3-Tier Map Showcase</h2>
+              <p>{state.shelfBlurb}</p>
+              <div class="map-state-meta">
+                <span>Atlas PDF · {state.atlas.sizeLabel}</span>
+                <span>PMTiles · {state.streets.sizeLabel}</span>
+                <span>USGS ZIP · {state.topos.sizeLabel}</span>
+                <span>Total · {state.totalSizeLabel}</span>
+              </div>
+            </a>
+          ))
+      }
+    </div>
+
+    <h2 class="wh" style="margin-top:28px">
+      <span class="tag">Neighbors</span>
+      <span style="font-family:var(--font-display);text-transform:uppercase">Cross the state line</span>
+      <span class="rule"></span>
+    </h2>
+    <p class="shelf-blurb">
+      These six packs share borders. Open the adjacent state before a trip that does not care about the line on the atlas.
+    </p>
+    <ul class="map-neighbor-list">
+      {
+        liveStateMaps.map((state) => (
+          <li>
+            <a href={state.href}>{state.name}</a>
+            {' · '}
+            {state.adjacent.map((neighbor, index) => (
+              <>
+                {index > 0 ? ', ' : ''}
+                <a href={`/vault/maps/${neighbor.slug}`}>{neighbor.name}</a>
+              </>
+            ))}
+          </li>
+        ))
+      }
+    </ul>
 
     <p class="shelf-blurb" style="margin-top:18px">
-      Additional states and regional packs will roll out next, using the same three-tier layout.
-      Until then, Texas is the working pattern: public-domain Census and USGS sources for print and topo,
-      OpenStreetMap via Protomaps for streets.
+      Public-domain Census and USGS sources cover print and topo. OpenStreetMap via Protomaps covers streets.
+      Additional states will keep the same three-tier layout.
     </p>
   </div>
 </Base>

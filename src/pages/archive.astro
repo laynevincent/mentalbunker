@@ -3,6 +3,7 @@ import Base from '../layouts/Base.astro';
 import BunkerCallout from '../components/BunkerCallout.astro';
 import { allCollections, collectionHref, omnibusHref } from '../lib/collections';
 import { archiveManifest, archiveUrl } from '../lib/archive';
+import { regionalStateMaps, stateAssetUrl } from '../data/state-maps';
 import { texasPacks } from '../lib/maps';
 import { formatBytes, pdfHref } from '../lib/pdf';
 import { wings } from '../data/taxonomy';
@@ -68,15 +69,46 @@ const groups = [
     <section class="archive-block">
       <h2>Maps &amp; Atlases (Optional Large Packs)</h2>
       <p>
-        These files are not inside the core bunker ZIP. The Texas prototype is the first state pack:
-        a printable atlas, a full-state street archive, and an Ellis County USGS topo ZIP.
-        Open the <a href="/vault/maps/texas">Texas showcase</a> for the live map, print tips, and checksums.
+        These files are not inside the core bunker ZIP. Six live state packs each ship a printable atlas,
+        a full-state street archive, and a starter USGS topo ZIP: Texas, Oklahoma, Arkansas, Louisiana,
+        New Mexico, and Colorado. Open <a href="/vault/maps">Maps &amp; Atlases</a> for the live maps, print tips, and checksums.
       </p>
       <div class="omnibus-row maps-archive-row">
         {
           texasPacks.map((pack) => (
             <a class="omnibus-card" href={pack.href}>
               <span class="k">Tier {pack.tier} · Texas</span>
+              <strong>{pack.title}</strong>
+              <em>{pack.sizeLabel} · {pack.filename}</em>
+            </a>
+          ))
+        }
+        {
+          regionalStateMaps.flatMap((state) => [
+            {
+              href: stateAssetUrl(state.slug, state.atlas.filename),
+              k: `Tier 1 · ${state.name}`,
+              title: `Printable ${state.name} State & Regional Atlas`,
+              sizeLabel: state.atlas.sizeLabel,
+              filename: state.atlas.filename,
+            },
+            {
+              href: stateAssetUrl(state.slug, state.streets.filename),
+              k: `Tier 2 · ${state.name}`,
+              title: `Full-State Offline Street-Level Vector Map`,
+              sizeLabel: state.streets.sizeLabel,
+              filename: state.streets.filename,
+            },
+            {
+              href: stateAssetUrl(state.slug, state.topos.filename),
+              k: `Tier 3 · ${state.name}`,
+              title: `${state.localFocusCounty} USGS 1:24,000 Topographic Pack`,
+              sizeLabel: state.topos.sizeLabel,
+              filename: state.topos.filename,
+            },
+          ]).map((pack) => (
+            <a class="omnibus-card" href={pack.href}>
+              <span class="k">{pack.k}</span>
               <strong>{pack.title}</strong>
               <em>{pack.sizeLabel} · {pack.filename}</em>
             </a>

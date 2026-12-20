@@ -1,0 +1,330 @@
+---
+import TopoQuadViewer from './TopoQuadViewer.astro';
+import {
+  stateAssetUrl,
+  stateManifestUrl,
+  stateToposManifestUrl,
+  stateUsgsIndexUrl,
+  subdivisionLabel,
+  type StateMapPack,
+} from '../data/state-maps';
+import type { TopoManifest } from '../lib/maps';
+
+interface Props {
+  state: StateMapPack;
+  topoManifest: TopoManifest;
+}
+
+const { state, topoManifest } = Astro.props;
+const atlasHref = stateAssetUrl(state.slug, state.atlas.filename);
+const streetsHref = stateAssetUrl(state.slug, state.streets.filename);
+const toposHref = stateAssetUrl(state.slug, state.topos.filename);
+const manifestUrl = stateManifestUrl(state.slug);
+const usgsIndexUrl = stateUsgsIndexUrl(state.slug);
+const toposManifestUrl = stateToposManifestUrl(state.slug);
+const bboxLabel = `[${state.bounds.join(', ')}]`;
+const pageWord = state.atlasPagesCount === 1 ? 'page' : 'pages';
+const subdivision = subdivisionLabel(state);
+const mapConfig = JSON.stringify({
+  stateName: state.name,
+  pmtilesUrl: streetsHref,
+  pmtilesFilename: state.streets.filename,
+  bounds: state.bounds,
+  minZoom: state.minZoom,
+  jumps: state.jumps,
+}).replace(/</g, '\\u003c');
+---
+
+<section class="guide-wrap">
+  <div class="wrap">
+    <article class="sheet maps-sheet" data-pagefind-body>
+      <span class="visually-hidden" data-pagefind-filter="wing:The Vault"></span>
+      <span class="visually-hidden" data-pagefind-meta={`guide:${state.guideId}`}></span>
+      <header class="sheet-hd">
+        <div>
+          <div class="crumbs">
+            <a href="/vault">The Vault</a>
+            {' → '}
+            <a href="/vault/maps">Maps &amp; Atlases</a>
+            {' → '}
+            <b>{state.name}</b>
+          </div>
+          <div class="tags">
+            <span class="tag fg">{state.guideId}</span>
+            <span class="tag">Public domain + ODbL</span>
+            <span class="badge">{state.badge}</span>
+          </div>
+          <h1>{state.name} 3-Tier Map Showcase</h1>
+          <p class="subtitle">Printable atlas · statewide streets · {state.localFocusCounty} topos</p>
+        </div>
+      </header>
+
+      <div class="specbar" style="--spec-cols:6">
+        <div><div class="k">Atlas</div><div class="v">{state.atlas.sizeLabel} PDF</div></div>
+        <div><div class="k">Streets</div><div class="v">{state.streets.sizeLabel}</div></div>
+        <div><div class="k">Topos</div><div class="v">{state.topos.sizeLabel} ZIP</div></div>
+        <div>
+          <div class="k">{state.subdivisionKind === 'parishes' ? 'Parishes' : 'Counties'}</div>
+          <div class="v">{state.subdivisionCount}</div>
+        </div>
+        <div><div class="k">Street zoom</div><div class="v">0–14</div></div>
+        <div><div class="k">Local focus</div><div class="v">{state.localFocus}</div></div>
+      </div>
+
+      <div class="sheet-body prose">
+        <section class="why">
+          <div class="blk-h">
+            <span class="n">Why maps</span>
+            <h3>Why maps matter when the bars disappear</h3>
+          </div>
+          <div class="why-body">
+            <p>
+              A phone map is a convenience until the tower is busy, the battery is honest about its remaining
+              life, or the only “signal” is a rumor. Paper and a local file do not care. You can still find
+              the county road, the creek crossing, and the town that is not on the billboard.
+            </p>
+            <p>{state.whyLocal}</p>
+          </div>
+        </section>
+
+        <div class="texas-map" data-state-map>
+          <div class="map-jump" role="group" aria-label={`Jump to a ${state.name} location`}>
+            {
+              state.jumps.map((jump, index) => (
+                <button type="button" data-map-jump={jump.id} aria-pressed={index === 0 ? 'true' : 'false'}>
+                  {jump.label}
+                </button>
+              ))
+            }
+          </div>
+          <div class="map-frame">
+            <div
+              class="map-canvas"
+              data-map-canvas
+              role="application"
+              aria-label={`Interactive ${state.name} street map`}
+            ></div>
+            <p class="map-status" data-map-status data-state="loading">Loading the {state.name} street map…</p>
+          </div>
+          <div class="map-readout" aria-live="polite">
+            <span>Zoom <b data-map-zoom>{state.statewideZoom.toFixed(1)}</b></span>
+            <span data-map-cursor>Move the pointer over the map</span>
+            <span>Tiles from the statewide PMTiles archive · no API key</span>
+          </div>
+          <script type="application/json" data-state-map-config set:html={mapConfig} />
+        </div>
+
+        <h2>Three downloads</h2>
+        <p>
+          These packs are optional and heavier than the core bunker ZIP. Take what you will actually use.
+          Sizes below are decimal megabytes.
+        </p>
+
+        <div class="map-download-stack">
+          <section class="map-download" id="tier-1">
+            <div class="map-download-hd">
+              <span class="k">Tier 1</span>
+              <h3>Printable State &amp; Regional Atlas</h3>
+              <span class="sz">{state.atlas.sizeLabel}</span>
+            </div>
+            <p>{state.atlas.summary} Sources: U.S. Census TIGER/Line 2023 and Natural Earth 10m, both public domain.</p>
+            <div class="map-action-row">
+              <a class="pdf-btn" href={atlasHref}>
+                <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" aria-hidden="true">
+                  <path d="M12 3v12m0 0-4.5-4.5M12 15l4.5-4.5M4 21h16"></path>
+                </svg>
+                <span>Download atlas PDF</span>
+                <span class="sz">{state.atlas.sizeLabel}</span>
+              </a>
+              <a class="pdf-btn pdf-btn-steel" href={atlasHref} target="_blank" rel="noopener noreferrer">
+                <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" aria-hidden="true">
+                  <path d="M2 12s4-7 10-7 10 7 10 7-4 7-10 7S2 12 2 12z"></path>
+                  <circle cx="12" cy="12" r="3"></circle>
+                </svg>
+                <span>View Atlas PDF</span>
+                <span class="sz">{state.atlas.sizeLabel}</span>
+              </a>
+              <button class="pdf-btn pdf-btn-steel" type="button" data-atlas-toggle aria-expanded="false" aria-controls="atlas-inline">
+                <span>Show atlas on this page</span>
+              </button>
+            </div>
+            <div class="atlas-inline" id="atlas-inline" data-atlas-inline data-atlas-src={atlasHref} hidden>
+              <iframe data-atlas-frame title={`${state.name} printable atlas PDF`} loading="lazy"></iframe>
+            </div>
+            <ol class="atlas-pages">
+              {state.atlasPages.map((page) => <li>{page}</li>)}
+            </ol>
+            <aside class="callout tip">
+              <div class="callout-label">Print tips</div>
+              <div class="callout-body">
+                <p>
+                  Print US Letter landscape, color if you have the ink, grayscale if you do not. Highways stay
+                  readable either way. Put the {state.atlasPagesCount} {pageWord} in a waterproof binder or a zip
+                  bag in the glove box. A wet atlas is still a better plan than a dead phone, but only just.
+                </p>
+              </div>
+            </aside>
+          </section>
+
+          <section class="map-download" id="tier-2">
+            <div class="map-download-hd">
+              <span class="k">Tier 2</span>
+              <h3>Full-State Offline Street Map</h3>
+              <span class="sz">{state.streets.sizeLabel}</span>
+            </div>
+            <p>
+              {state.streets.summary} {state.tileEntries.toLocaleString('en-US')} tiles. Bounding box {bboxLabel}.
+              Sources: OpenStreetMap contributors (ODbL) via Protomaps, 2026-12-19 build.
+            </p>
+            <a class="pdf-btn pdf-btn-steel" href={streetsHref}>
+              <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" aria-hidden="true">
+                <path d="M12 3v12m0 0-4.5-4.5M12 15l4.5-4.5M4 21h16"></path>
+              </svg>
+              <span>Download {state.streets.filename}</span>
+              <span class="sz">{state.streets.sizeLabel}</span>
+            </a>
+            <aside class="callout tip">
+              <div class="callout-label">How to use this offline</div>
+              <div class="callout-body">
+                <p>
+                  While you still have a connection, drag the <span class="mono">.pmtiles</span> file onto{' '}
+                  <a href="https://pmtiles.io">pmtiles.io</a> to confirm it opens. After that, keep the file
+                  itself. On a laptop, QGIS can add a PMTiles layer, or run a one-command local viewer with{' '}
+                  <span class="mono">pmtiles serve {state.streets.filename}</span> and point MapLibre at the local URL.
+                </p>
+                <p>
+                  Organic Maps and OsmAnd are the usual phone tools for offline streets, but they want their
+                  own map packages. This archive is the MapLibre / Protomaps file: one download, every {state.name}{' '}
+                  {state.subdivisionKind === 'parishes' ? 'parish' : 'county'}, no account.
+                </p>
+              </div>
+            </aside>
+          </section>
+
+          <section class="map-download" id="tier-3">
+            <div class="map-download-hd">
+              <span class="k">Tier 3</span>
+              <h3>{state.localFocusCounty} USGS 1:24,000 Topographic Pack</h3>
+              <span class="sz">{state.topos.sizeLabel}</span>
+            </div>
+            <p>
+              {state.topos.summary} Contour lines, creeks, elevation, power lines, and rural roads. Sources: U.S.
+              Geological Survey US Topo, public domain.
+            </p>
+            <a class="pdf-btn" href={toposHref}>
+              <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" aria-hidden="true">
+                <path d="M12 3v12m0 0-4.5-4.5M12 15l4.5-4.5M4 21h16"></path>
+              </svg>
+              <span>{state.topos.zipLabel}</span>
+              <span class="sz">{state.topos.sizeLabel}</span>
+            </a>
+            <TopoQuadViewer
+              title={`${state.localFocusCounty} USGS topographic sheets`}
+              subtitle={`Pan and zoom the 1:24,000 US Topo quads. ${state.defaultQuadName} is the default sheet; click a thumbnail to switch.`}
+              quads={topoManifest.quads}
+              defaultSlug={state.defaultQuadSlug}
+            />
+            <div class="table-scroll">
+              <table class="data">
+                <caption>
+                  {topoManifest.quadCount} USGS 7.5-minute US Topo GeoPDFs in this ZIP.
+                </caption>
+                <thead>
+                  <tr><th>Quad</th><th>What it covers</th></tr>
+                </thead>
+                <tbody>
+                  {state.quadNotes.map((quad) => (
+                    <tr>
+                      <td>{quad.name}</td>
+                      <td>{quad.note}</td>
+                    </tr>
+                  ))}
+                </tbody>
+              </table>
+            </div>
+            <p>
+              Any other {state.name} {state.subdivisionKind === 'parishes' ? 'parish' : 'county'} can be added on
+              demand from the USGS National Map. This pack starts with {state.localFocusCounty} so the local atlas
+              sheet and the contour sheets describe the same ground.
+            </p>
+          </section>
+        </div>
+
+        <h2>Checksums</h2>
+        <p>
+          If a download finishes and the hash does not match, download it again. A truncated {state.streets.sizeLabel}{' '}
+          file is a very large paperweight.
+        </p>
+        <div class="table-scroll">
+          <table class="data checksum-table">
+            <thead>
+              <tr><th>File</th><th>Bytes</th><th>SHA-256</th></tr>
+            </thead>
+            <tbody>
+              {[
+                { ...state.atlas, href: atlasHref },
+                { ...state.streets, href: streetsHref },
+                { ...state.topos, href: toposHref },
+              ].map((file) => (
+                <tr>
+                  <td>
+                    <a href={file.href}>{file.filename}</a>
+                    <div class="pdf-meta">{file.sizeLabel}</div>
+                  </td>
+                  <td class="mono">{file.bytes.toLocaleString('en-US')}</td>
+                  <td>
+                    <code class="sha">{file.sha256}</code>
+                    <button class="copy-btn" type="button" data-copy={file.sha256}>Copy</button>
+                  </td>
+                </tr>
+              ))}
+            </tbody>
+          </table>
+        </div>
+        <p class="pdf-meta">
+          Manifests:
+          <a href={manifestUrl}>{state.slug}-maps-manifest.json</a>
+          ·
+          <a href={usgsIndexUrl}>usgs-{state.slug}-index.json</a>
+          ·
+          <a href={toposManifestUrl}>topos/manifest.json</a>
+        </p>
+
+        <h2>Nearby state packs</h2>
+        <p>
+          These live packs use the same three-tier layout. Cross the state line on paper before you need to.
+        </p>
+        <p class="map-adjacent">
+          <a href="/vault/maps">All maps &amp; atlases</a>
+          {
+            state.adjacent.map((neighbor) => (
+              <a href={`/vault/maps/${neighbor.slug}`}>{neighbor.name}</a>
+            ))
+          }
+        </p>
+
+        <h2>Sources and attribution</h2>
+        <ul>
+          <li>
+            <strong>U.S. Census Bureau TIGER/Line 2023.</strong> U.S. government work, public domain.
+            Used for the printable atlas boundaries, roads, and hydrography.
+          </li>
+          <li>
+            <strong>Natural Earth 10m.</strong> Public domain. Used for the atlas locator context beyond the state line.
+          </li>
+          <li>
+            <strong>USGS US Topo 1:24,000.</strong> U.S. government work, public domain. The {state.localFocusCounty} GeoPDF pack.
+          </li>
+          <li>
+            <strong>OpenStreetMap contributors.</strong> Street archive licensed under the Open Database License (ODbL).
+            © OpenStreetMap contributors. The live map and <span class="mono">{state.streets.filename}</span> are produced works of that database.
+          </li>
+          <li>
+            <strong>Protomaps basemap.</strong> Tile schema and default style, BSD licensed. This page uses{' '}
+            <span class="mono">@protomaps/basemaps</span> with a Workshop Blueprint tint, self-hosted Noto Sans glyphs (SIL OFL), and MapLibre GL JS (BSD).
+          </li>
+        </ul>
+      </div>
+    </article>
+  </div>
+</section>
