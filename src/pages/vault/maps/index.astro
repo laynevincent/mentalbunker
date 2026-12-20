@@ -5,7 +5,7 @@ import { liveStateMaps, regionalStateMaps, subdivisionLabel, texasShelfCard } fr
 
 <Base
   title="Maps & Atlases"
-  description="Offline map packs for the Vault: a printable atlas, a full-state street archive, and USGS topographic sheets. Texas, Oklahoma, Arkansas, Louisiana, New Mexico, and Colorado are live."
+  description="Interactive 3D World Globe plus offline map packs for the Vault: a printable atlas, a full-state street archive, and USGS topographic sheets. Texas, Oklahoma, Arkansas, Louisiana, New Mexico, and Colorado are live."
   footerNote="Maps & Atlases · 100% copyright-clean"
 >
   <div class="wrap page-intro" data-pagefind-body>
@@ -22,14 +22,36 @@ import { liveStateMaps, regionalStateMaps, subdivisionLabel, texasShelfCard } fr
     </div>
     <h1>Maps &amp; Atlases</h1>
     <p>
-      Paper still works when the cell bars do not. This shelf holds three kinds of map for the same ground:
-      a printable atlas you can put in a binder, a street-level vector archive for a laptop, and USGS
-      topographic sheets for the county you actually live in.
+      Paper still works when the cell bars do not. Start with the interactive 3D World Globe, then open a
+      state pack for the same ground: a printable atlas you can put in a binder, a street-level vector
+      archive for a laptop, and USGS topographic sheets for the county you actually live in.
     </p>
   </div>
 
   <div class="wrap catalog maps-shelf" data-pagefind-body>
     <span class="visually-hidden" data-pagefind-filter="wing:The Vault"></span>
+
+    <a class="map-world-feature" href="/vault/maps/world">
+      <div>
+        <div class="kicker">
+          <span class="badge">Live</span>
+          <span class="mono">Worldwide · Zoom 0–10 · 3.85 GB</span>
+        </div>
+        <h2>3D World Globe (Zoom 0–10)</h2>
+        <p>
+          Spin a MapLibre globe of the whole Earth, flatten it to Mercator, and jump from Whole Earth to
+          South-Central US. Six live state packs continue from this base map to street-level zoom 14, with
+          printable atlases and USGS topos.
+        </p>
+        <div class="map-state-meta">
+          <span>PMTiles · 3.85 GB</span>
+          <span>Zoom 0–10</span>
+          <span>Globe / Flat</span>
+          <span>Open /vault/maps/world</span>
+        </div>
+      </div>
+      <div class="map-world-orbit" aria-hidden="true">3D Globe</div>
+    </a>
 
     <section class="why">
       <div class="blk-h">

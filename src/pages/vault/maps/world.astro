@@ -1,0 +1,254 @@
+---
+import Base from '../../../layouts/Base.astro';
+import {
+  worldGlobePack,
+  worldJumps,
+  worldLiveStates,
+  worldManifestUrl,
+  worldStart,
+} from '../../../lib/world-maps';
+---
+
+<Base
+  title="3D World Globe"
+  description="Interactive 3D World Globe from a worldwide zoom 0–10 PMTiles archive. Spin the Earth, jump to a region, then open the six live street-level state packs."
+  footerNote="World globe · Public domain + ODbL"
+>
+  <section class="guide-wrap">
+    <div class="wrap">
+      <article class="sheet maps-sheet" data-pagefind-body>
+        <span class="visually-hidden" data-pagefind-filter="wing:The Vault"></span>
+        <span class="visually-hidden" data-pagefind-meta="guide:MAPS-WORLD"></span>
+        <header class="sheet-hd">
+          <div>
+            <div class="crumbs">
+              <a href="/vault">The Vault</a>
+              {' → '}
+              <a href="/vault/maps">Maps &amp; Atlases</a>
+              {' → '}
+              <b>World Globe</b>
+            </div>
+            <div class="tags">
+              <span class="tag fg">MAPS-WORLD</span>
+              <span class="tag">Public domain + ODbL</span>
+              <span class="badge">Live · Zoom 0–10</span>
+            </div>
+            <h1>3D World Globe</h1>
+            <p class="subtitle">Worldwide base map · MapLibre globe · six street-level state packs</p>
+          </div>
+        </header>
+
+        <div class="specbar" style="--spec-cols:6">
+          <div><div class="k">Archive</div><div class="v">{worldGlobePack.sizeLabel}</div></div>
+          <div><div class="k">Zoom</div><div class="v">0–10</div></div>
+          <div><div class="k">Tiles</div><div class="v">1,398,101</div></div>
+          <div><div class="k">Projection</div><div class="v">Globe / Mercator</div></div>
+          <div><div class="k">Live states</div><div class="v">6 · zoom 0–14</div></div>
+          <div><div class="k">Start</div><div class="v">North America</div></div>
+        </div>
+
+        <div class="sheet-body prose">
+          <section class="why">
+            <div class="blk-h">
+              <span class="n">Why a globe</span>
+              <h3>See the whole Earth before you pick a road</h3>
+            </div>
+            <div class="why-body">
+              <p>
+                A state street map is the right tool once you know which county you are in. The globe is the
+                shelf above that: a worldwide zoom 0–10 archive you can spin, flatten, and jump across. When
+                you land on Texas, Oklahoma, Arkansas, Louisiana, New Mexico, or Colorado, open that state’s
+                full zoom-14 pack for streets, a printable atlas, and USGS topos.
+              </p>
+              <p>
+                The live viewer reads <span class="mono">world-z0-10.pmtiles</span> with HTTP Range requests.
+                No tile server and no API key. MapLibre overzooms past 10 so town names stay readable; the
+                six state archives are the files that actually hold street-level geometry.
+              </p>
+            </div>
+          </section>
+
+          <div class="texas-map world-map" data-world-map>
+            <div class="world-toolbar">
+              <div class="map-jump world-proj" role="group" aria-label="Map projection">
+                <button type="button" data-projection="globe" aria-pressed="true">3D Globe</button>
+                <button type="button" data-projection="mercator" aria-pressed="false">Flat Mercator</button>
+              </div>
+              <div class="world-zoom-chip" aria-live="polite">
+                Zoom: <b data-map-zoom>{worldStart.zoom.toFixed(1)}</b> / {worldGlobePack.maxZoom}
+              </div>
+            </div>
+            <div class="map-jump" role="group" aria-label="Jump to a world region">
+              {
+                worldJumps.map((jump) => (
+                  <button type="button" data-map-jump={jump.id} aria-pressed={jump.id === 'reset' ? 'true' : 'false'}>
+                    {jump.label}
+                  </button>
+                ))
+              }
+            </div>
+            <div class="map-frame world-frame" data-projection="globe">
+              <div
+                class="map-canvas world-canvas"
+                data-map-canvas
+                data-projection="globe"
+                role="application"
+                aria-label="Interactive 3D world globe"
+              ></div>
+              <p class="map-status" data-map-status data-state="loading">Loading the world globe…</p>
+            </div>
+            <div class="map-readout" aria-live="polite">
+              <span>Zoom <b data-map-zoom>{worldStart.zoom.toFixed(1)}</b> / {worldGlobePack.maxZoom}</span>
+              <span data-map-projection>3D Globe</span>
+              <span data-map-cursor>Move the pointer over the map</span>
+              <span>Tiles from the worldwide PMTiles archive · no API key</span>
+            </div>
+            <p class="world-overzoom-note">
+              MapLibre smoothly overzooms past zoom 10. For street-level zoom 14, open one of the six live
+              state packs below.
+            </p>
+          </div>
+
+          <h2>Six full street-level states</h2>
+          <p>
+            These packs go to zoom 14. Zoom in past 4.2 to see the state markers on the map, or use a link
+            in this strip to open that state’s street map, printable atlas, and USGS topos.
+          </p>
+          <div class="world-state-strip">
+            {
+              worldLiveStates.map((state) => (
+                <a href={state.href}>
+                  <span class="abbr">{state.abbr}</span>
+                  <span>
+                    <strong>{state.name}</strong>
+                    <em>Zoom 0–14 · atlas · topos</em>
+                  </span>
+                </a>
+              ))
+            }
+          </div>
+
+          <h2>Offline download and verification</h2>
+          <p>
+            The globe archive is optional and heavier than the core bunker ZIP. Take it if you want the
+            worldwide base map on a laptop with the radios off. Sizes below are decimal.
+          </p>
+
+          <div class="map-download-stack">
+            <section class="map-download" id="world-archive">
+              <div class="map-download-hd">
+                <span class="k">World · Zoom 0–10</span>
+                <h3>World Globe Archive</h3>
+                <span class="sz">{worldGlobePack.sizeLabel}</span>
+              </div>
+              <p>
+                {worldGlobePack.summary} {worldGlobePack.addressedTiles.toLocaleString('en-US')} addressed
+                tiles. Bounding box [-180, -85.05, 180, 85.05]. Sources: OpenStreetMap contributors (ODbL)
+                via Protomaps, 2026-12-19 build, plus Natural Earth public-domain context in the tile schema.
+              </p>
+              <div class="map-action-row">
+                <a class="pdf-btn" href={worldGlobePack.href}>
+                  <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" aria-hidden="true">
+                    <path d="M12 3v12m0 0-4.5-4.5M12 15l4.5-4.5M4 21h16"></path>
+                  </svg>
+                  <span>Download world-z0-10.pmtiles</span>
+                  <span class="sz">{worldGlobePack.sizeLabel}</span>
+                </a>
+                <a class="pdf-btn pdf-btn-steel" href={worldManifestUrl}>
+                  <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" aria-hidden="true">
+                    <path d="M12 3v12m0 0-4.5-4.5M12 15l4.5-4.5M4 21h16"></path>
+                  </svg>
+                  <span>world-maps-manifest.json</span>
+                </a>
+              </div>
+              <aside class="callout tip">
+                <div class="callout-label">How to use this offline</div>
+                <div class="callout-body">
+                  <p>
+                    While you still have a connection, drag the <span class="mono">.pmtiles</span> file onto{' '}
+                    <a href="https://pmtiles.io">pmtiles.io</a> to confirm it opens. After that, keep the file
+                    itself. On a laptop, run <span class="mono">pmtiles serve world-z0-10.pmtiles</span> and
+                    point MapLibre at the local URL.
+                  </p>
+                  <p>
+                    Global zoom can be upgraded deeper anytime by swapping the <span class="mono">.pmtiles</span>
+                    archive. The viewer reads whatever zoom range the file advertises.
+                  </p>
+                </div>
+              </aside>
+            </section>
+          </div>
+
+          <h2>Checksums</h2>
+          <p>
+            If a download finishes and the hash does not match, download it again. A truncated 3.85 GB file
+            is a very large paperweight.
+          </p>
+          <div class="table-scroll">
+            <table class="data checksum-table">
+              <thead>
+                <tr><th>File</th><th>Bytes</th><th>SHA-256</th></tr>
+              </thead>
+              <tbody>
+                <tr>
+                  <td>
+                    <a href={worldGlobePack.href}>{worldGlobePack.filename}</a>
+                    <div class="pdf-meta">{worldGlobePack.sizeLabel} · Zoom 0–10</div>
+                  </td>
+                  <td class="mono">{worldGlobePack.bytes.toLocaleString('en-US')}</td>
+                  <td>
+                    <code class="sha">{worldGlobePack.sha256}</code>
+                    <button class="copy-btn" type="button" data-copy={worldGlobePack.sha256}>Copy</button>
+                  </td>
+                </tr>
+              </tbody>
+            </table>
+          </div>
+          <p>On Windows, check the archive after the download finishes:</p>
+          <pre class="verify-snippet"><code>certutil -hashfile world-z0-10.pmtiles SHA256</code></pre>
+          <p class="pdf-meta">
+            Manifest:
+            <a href={worldManifestUrl}>world-maps-manifest.json</a>
+          </p>
+
+          <h2>Sources and attribution</h2>
+          <ul>
+            <li>
+              <strong>OpenStreetMap contributors.</strong> Street and place archive licensed under the Open
+              Database License (ODbL). © OpenStreetMap contributors. The live globe and
+              <span class="mono">world-z0-10.pmtiles</span> are produced works of that database.
+            </li>
+            <li>
+              <strong>Natural Earth.</strong> Public domain. Used for locator context in the Protomaps schema.
+            </li>
+            <li>
+              <strong>Protomaps basemap.</strong> Tile schema and default style, BSD licensed. This page uses{' '}
+              <span class="mono">@protomaps/basemaps</span> with a Workshop Blueprint tint, self-hosted Noto
+              Sans glyphs (SIL OFL), and MapLibre GL JS (BSD) with native globe projection.
+            </li>
+          </ul>
+        </div>
+      </article>
+    </div>
+  </section>
+</Base>
+
+<script>
+  import '../../../scripts/world-map';
+
+  document.querySelectorAll<HTMLButtonElement>('[data-copy]').forEach((button) => {
+    button.addEventListener('click', async () => {
+      const value = button.dataset.copy;
+      if (!value) return;
+      try {
+        await navigator.clipboard.writeText(value);
+        button.textContent = 'Copied';
+        window.setTimeout(() => {
+          button.textContent = 'Copy';
+        }, 1600);
+      } catch {
+        button.textContent = 'Select the hash';
+      }
+    });
+  });
+</script>
