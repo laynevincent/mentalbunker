@@ -1,0 +1,50 @@
+<svg viewBox="0 0 720 640" xmlns="http://www.w3.org/2000/svg" font-family="IBM Plex Mono, monospace">
+  <title>Heat detection signs and gestation lengths for cattle, horses, sheep, goats, and pigs</title>
+  <defs>
+    <marker id="fg102-arrow" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse">
+      <path d="M0 0 L10 5 L0 10 z" fill="#1C2329"/>
+    </marker>
+  </defs>
+  <rect x="548" y="12" width="156" height="46" fill="#FFFFFF" stroke="#1C2329" stroke-width="1.5"/>
+  <path d="M548 34 H704 M636 34 V58" fill="none" stroke="#1C2329" stroke-width="1"/>
+  <text x="558" y="28" font-size="11" fill="#1C2329">MB · BREED</text>
+  <text x="558" y="50" font-size="10" fill="#4B5560">SCALE NTS</text>
+  <text x="646" y="50" font-size="10" fill="#4B5560">REV A</text>
+  <text x="16" y="28" font-size="12" fill="#245682">FIG. 1 · HEAT SIGNS AND GESTATION LENGTHS</text>
+
+  <rect x="16" y="64" width="688" height="400" fill="#FFFFFF" stroke="#1C2329" stroke-width="1.4"/>
+  <rect x="16" y="64" width="688" height="22" fill="#245682"/>
+  <text x="28" y="79" font-size="11" fill="#FFFFFF">WRITE THE BREEDING DATE · DUE DATES ARE NEIGHBORHOODS, NOT APPOINTMENTS</text>
+
+  <rect x="40" y="110" width="300" height="280" fill="#FFFFFF" stroke="#1C2329"/>
+  <text x="56" y="136" font-size="9" fill="#1C2329">HEAT YOU CAN SEE</text>
+  <text x="56" y="166" font-size="8" fill="#245682">CATTLE: STANDS TO BE MOUNTED</text>
+  <text x="56" y="188" font-size="8" fill="#245682">HORSE: SQUATS, WINKS, SEEKS</text>
+  <text x="56" y="210" font-size="8" fill="#245682">GOAT / SHEEP: STANDS, TAIL FLAGS</text>
+  <text x="56" y="232" font-size="8" fill="#245682">PIG: STANDS RIGID TO BACK PRESSURE</text>
+  <text x="56" y="264" font-size="8" fill="#D97706">CYCLE ABOUT 17–21 DAYS</text>
+  <text x="56" y="294" font-size="8" fill="#4B5560">A MARKING HARNESS TELLS YOU</text>
+  <text x="56" y="312" font-size="8" fill="#4B5560">WHO WAS BRED AND WHEN</text>
+  <text x="56" y="342" font-size="8" fill="#4B5560">RETURN TO HEAT MEANS SHE</text>
+  <text x="56" y="360" font-size="8" fill="#4B5560">DID NOT SETTLE</text>
+
+  <rect x="370" y="110" width="310" height="280" fill="#E4ECF3" stroke="#245682"/>
+  <text x="386" y="136" font-size="9" fill="#245682">GESTATION FROM BREEDING DATE</text>
+  <text x="386" y="170" font-size="8" fill="#1C2329">CATTLE .............. ~283 DAYS</text>
+  <text x="386" y="194" font-size="8" fill="#1C2329">HORSE ............... ~340 DAYS</text>
+  <text x="386" y="218" font-size="8" fill="#1C2329">DONKEY .............. ~12 MONTHS</text>
+  <text x="386" y="242" font-size="8" fill="#1C2329">SHEEP / GOAT ........ ~150 DAYS</text>
+  <text x="386" y="266" font-size="8" fill="#1C2329">PIG ................. ~114 DAYS</text>
+  <text x="386" y="300" font-size="8" fill="#D97706">3 MONTHS, 3 WEEKS, 3 DAYS</text>
+  <text x="386" y="330" font-size="8" fill="#4B5560">POULTRY HATCH DAYS LIVE ON FG-100</text>
+  <text x="386" y="360" font-size="8" fill="#4B5560">PREPARE THE STALL EARLY</text>
+  <text x="40" y="420" font-size="8" fill="#D97706">A MALE LEFT IN IS A SURPRISE BIRTH IN THE WRONG MONTH. CATCHING HIM IS WORK. SO IS A SNOWSTORM CALF.</text>
+  <text x="40" y="440" font-size="8" fill="#4B5560">COUNT FROM THE BREEDING DATE, NOT FROM THE DAY SHE LOOKED ROUND.</text>
+
+  <text x="16" y="492" font-size="9" fill="#1C2329">Standing heat is the reliable cattle sign. Restlessness alone is a rumor.</text>
+  <text x="16" y="512" font-size="9" fill="#4B5560">Tease a mare across a stout fence. A stallion is not a lawn ornament either.</text>
+  <text x="16" y="540" font-size="9" fill="#D97706">Write the date the same day. “Sometime in May” is how births collide with funerals and haying.</text>
+  <text x="16" y="568" font-size="9" fill="#245682">FG-96 through FG-100 keep the species. This figure is the calendar they share.</text>
+  <text x="16" y="596" font-size="9" fill="#1C2329">Watch early. Individuals vary. A due date is a window, not a train.</text>
+  <text x="16" y="620" font-size="9" fill="#4B5560">Plan the male’s exit when the breeding season ends.</text>
+</svg>

@@ -1,0 +1,47 @@
+<svg viewBox="0 0 720 640" xmlns="http://www.w3.org/2000/svg" font-family="IBM Plex Mono, monospace">
+  <title>Four-paddock rotation with one paddock grazed, three resting, and water in each paddock</title>
+  <defs>
+    <marker id="fg101-arrow" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse">
+      <path d="M0 0 L10 5 L0 10 z" fill="#1C2329"/>
+    </marker>
+  </defs>
+  <rect x="548" y="12" width="156" height="46" fill="#FFFFFF" stroke="#1C2329" stroke-width="1.5"/>
+  <path d="M548 34 H704 M636 34 V58" fill="none" stroke="#1C2329" stroke-width="1"/>
+  <text x="558" y="28" font-size="11" fill="#1C2329">MB · PASTURE</text>
+  <text x="558" y="50" font-size="10" fill="#4B5560">SCALE NTS</text>
+  <text x="646" y="50" font-size="10" fill="#4B5560">REV A</text>
+  <text x="16" y="28" font-size="12" fill="#245682">FIG. 1 · GRAZE ONE PADDOCK, REST THE OTHERS</text>
+
+  <rect x="16" y="64" width="688" height="400" fill="#FFFFFF" stroke="#1C2329" stroke-width="1.4"/>
+  <rect x="16" y="64" width="688" height="22" fill="#245682"/>
+  <text x="28" y="79" font-size="11" fill="#FFFFFF">PLAN · LEAVE LEAF · WATER IN REACH · MOVE BEFORE THE GROUND IS DIRT</text>
+
+  <rect x="50" y="110" width="280" height="150" fill="#FEF3E0" stroke="#D97706" stroke-width="1.6"/>
+  <text x="66" y="134" font-size="9" fill="#D97706">PADDOCK 1 · GRAZING</text>
+  <circle cx="140" cy="190" r="12" fill="#D97706"/>
+  <circle cx="180" cy="210" r="12" fill="#D97706"/>
+  <circle cx="220" cy="185" r="12" fill="#D97706"/>
+  <rect x="270" y="200" width="36" height="22" fill="#FFFFFF" stroke="#245682"/>
+  <text x="274" y="215" font-size="7" fill="#245682">H2O</text>
+  <rect x="370" y="110" width="280" height="150" fill="#E4ECF3" stroke="#245682" stroke-width="1.6"/>
+  <text x="386" y="134" font-size="9" fill="#245682">PADDOCK 2 · RESTING</text>
+  <path d="M400 200 H620" fill="none" stroke="#245682"/>
+  <path d="M400 220 H620" fill="none" stroke="#245682"/>
+  <rect x="50" y="280" width="280" height="150" fill="#E4ECF3" stroke="#245682" stroke-width="1.6"/>
+  <text x="66" y="304" font-size="9" fill="#245682">PADDOCK 4 · RESTING</text>
+  <path d="M80 370 H300" fill="none" stroke="#245682"/>
+  <rect x="370" y="280" width="280" height="150" fill="#E4ECF3" stroke="#245682" stroke-width="1.6"/>
+  <text x="386" y="304" font-size="9" fill="#245682">PADDOCK 3 · RESTING</text>
+  <path d="M400 370 H620" fill="none" stroke="#245682"/>
+  <path d="M330 185 H370" fill="none" stroke="#1C2329" stroke-width="1.4" marker-end="url(#fg101-arrow)"/>
+  <path d="M510 260 V280" fill="none" stroke="#1C2329" stroke-width="1.4" marker-end="url(#fg101-arrow)"/>
+  <path d="M370 355 H330" fill="none" stroke="#1C2329" stroke-width="1.4" marker-end="url(#fg101-arrow)"/>
+  <text x="40" y="450" font-size="8" fill="#D97706">RESIDUAL LEAF IS NEXT MONTH’S MEAL. A GOLF GREEN IS A PASTURE THAT ALREADY LOST.</text>
+
+  <text x="16" y="492" font-size="9" fill="#1C2329">Move on residual forage, not on a calendar that has not seen your rain.</text>
+  <text x="16" y="512" font-size="9" fill="#4B5560">Water in every paddock, or move the trough. A long walk to drink makes a trail and skips the far grass.</text>
+  <text x="16" y="540" font-size="9" fill="#D97706">Rest means rest. A few stolen days of grazing undo the recovery you just paid for.</text>
+  <text x="16" y="568" font-size="9" fill="#245682">FG-96 set a cow-calf acreage range. This figure is how you correct that range with your eyes.</text>
+  <text x="16" y="596" font-size="9" fill="#1C2329">Keep a sacrifice paddock for mud. Do not sacrifice the whole farm.</text>
+  <text x="16" y="620" font-size="9" fill="#4B5560">Count noses at the move. Rotation with an open gate is a garden tour.</text>
+</svg>

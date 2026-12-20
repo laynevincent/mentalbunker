@@ -1,0 +1,58 @@
+<svg viewBox="0 0 720 640" xmlns="http://www.w3.org/2000/svg" font-family="IBM Plex Mono, monospace">
+  <title>Daily draft animal check of water, forage, feet, and harness, with approach at the shoulder and kick zone behind</title>
+  <defs>
+    <marker id="fg99b-arrow" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse">
+      <path d="M0 0 L10 5 L0 10 z" fill="#1C2329"/>
+    </marker>
+  </defs>
+  <rect x="548" y="12" width="156" height="46" fill="#FFFFFF" stroke="#1C2329" stroke-width="1.5"/>
+  <path d="M548 34 H704 M636 34 V58" fill="none" stroke="#1C2329" stroke-width="1"/>
+  <text x="558" y="28" font-size="11" fill="#1C2329">MB · TEAM</text>
+  <text x="558" y="50" font-size="10" fill="#4B5560">SCALE NTS</text>
+  <text x="646" y="50" font-size="10" fill="#4B5560">REV A</text>
+  <text x="16" y="28" font-size="12" fill="#245682">FIG. 2 · DAILY CHECK AND THE KICK ZONE</text>
+
+  <rect x="16" y="64" width="688" height="400" fill="#FFFFFF" stroke="#1C2329" stroke-width="1.4"/>
+  <rect x="16" y="64" width="688" height="22" fill="#245682"/>
+  <text x="28" y="79" font-size="11" fill="#FFFFFF">WATER · FORAGE · FEET · HARNESS CONTACT · APPROACH AT THE SHOULDER</text>
+
+  <ellipse cx="280" cy="250" rx="130" ry="55" fill="#E4ECF3" stroke="#245682" stroke-width="1.5"/>
+  <circle cx="400" cy="220" r="28" fill="#E4ECF3" stroke="#245682"/>
+  <path d="M180 290 V340 M230 300 V350 M320 300 V350 M370 290 V340" fill="none" stroke="#245682" stroke-width="5"/>
+  <text x="230" y="254" font-size="9" fill="#245682">HORSE OR MULE</text>
+  <path d="M430 250 A90 90 0 0 1 360 340" fill="none" stroke="#D97706" stroke-width="2" stroke-dasharray="6 4"/>
+  <text x="430" y="330" font-size="8" fill="#D97706">KICK ZONE</text>
+  <circle cx="400" cy="180" r="8" fill="#FFFFFF" stroke="#1C2329"/>
+  <text x="416" y="176" font-size="8" fill="#1C2329">APPROACH HERE</text>
+  <path d="M408 186 L400 200" fill="none" stroke="#1C2329" stroke-width="1.2" marker-end="url(#fg99b-arrow)"/>
+
+  <rect x="40" y="120" width="150" height="50" fill="#FFFFFF" stroke="#1C2329"/>
+  <text x="52" y="142" font-size="8" fill="#1C2329">1 WATER</text>
+  <text x="52" y="158" font-size="8" fill="#4B5560">8–12 GAL</text>
+  <rect x="40" y="180" width="150" height="50" fill="#FFFFFF" stroke="#1C2329"/>
+  <text x="52" y="202" font-size="8" fill="#1C2329">2 FORAGE</text>
+  <text x="52" y="218" font-size="8" fill="#4B5560">HAY FIRST</text>
+  <rect x="40" y="240" width="150" height="50" fill="#FFFFFF" stroke="#1C2329"/>
+  <text x="52" y="262" font-size="8" fill="#1C2329">3 FEET</text>
+  <text x="52" y="278" font-size="8" fill="#4B5560">PICK STONES</text>
+  <rect x="40" y="300" width="150" height="50" fill="#FFFFFF" stroke="#1C2329"/>
+  <text x="52" y="322" font-size="8" fill="#1C2329">4 HARNESS SKIN</text>
+  <text x="52" y="338" font-size="8" fill="#4B5560">NO GALLS</text>
+
+  <rect x="500" y="140" width="180" height="200" fill="#FEF3E0" stroke="#D97706"/>
+  <text x="516" y="166" font-size="9" fill="#D97706">STOP WORK IF</text>
+  <text x="516" y="196" font-size="8" fill="#1C2329">LIMP OR HEAT IN FOOT</text>
+  <text x="516" y="218" font-size="8" fill="#1C2329">WILL NOT EAT</text>
+  <text x="516" y="240" font-size="8" fill="#1C2329">COLIC SIGNS</text>
+  <text x="516" y="262" font-size="8" fill="#1C2329">BROKEN TRACE</text>
+  <text x="516" y="284" font-size="8" fill="#1C2329">BLOWN, HEAVY BREATH</text>
+  <text x="516" y="316" font-size="8" fill="#D97706">FG-104 IS THE TRIAGE</text>
+  <text x="40" y="440" font-size="8" fill="#D97706">A HORSE THAT WILL NOT EAT IS A SAME-DAY PROBLEM. GRAIN IS FOR WORK, NOT BOREDOM.</text>
+
+  <text x="16" y="492" font-size="9" fill="#1C2329">Change feed slowly. Sudden grain is founder. Lush spring grass can do the same.</text>
+  <text x="16" y="512" font-size="9" fill="#4B5560">Groom where the collar sits. Dirt under leather becomes a gall, and a gall is a week off.</text>
+  <text x="16" y="540" font-size="9" fill="#D97706">Approach at the shoulder. Speak. A startled horse kicks first and apologizes never.</text>
+  <text x="16" y="568" font-size="9" fill="#245682">FG-103 is the trim and the stitch. This figure is the daily look that keeps both rare.</text>
+  <text x="16" y="596" font-size="9" fill="#1C2329">Work cool hours in summer. Rest and water the team. A blown horse is next week’s missing tractor.</text>
+  <text x="16" y="620" font-size="9" fill="#4B5560">Lines stay in the hands. Wrists are not hitching posts.</text>
+</svg>

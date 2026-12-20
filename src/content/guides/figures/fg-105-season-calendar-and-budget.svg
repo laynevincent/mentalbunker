@@ -1,0 +1,64 @@
+<svg viewBox="0 0 720 640" xmlns="http://www.w3.org/2000/svg" font-family="IBM Plex Mono, monospace">
+  <title>Four-season farm chore calendar and a winter budget of hay bales against mouths and water against heat</title>
+  <defs>
+    <marker id="fg105b-arrow" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse">
+      <path d="M0 0 L10 5 L0 10 z" fill="#1C2329"/>
+    </marker>
+  </defs>
+  <rect x="548" y="12" width="156" height="46" fill="#FFFFFF" stroke="#1C2329" stroke-width="1.5"/>
+  <path d="M548 34 H704 M636 34 V58" fill="none" stroke="#1C2329" stroke-width="1"/>
+  <text x="558" y="28" font-size="11" fill="#1C2329">MB · YEAR</text>
+  <text x="558" y="50" font-size="10" fill="#4B5560">SCALE NTS</text>
+  <text x="646" y="50" font-size="10" fill="#4B5560">REV A</text>
+  <text x="16" y="28" font-size="12" fill="#245682">FIG. 2 · FOUR SEASONS AND A WINTER BUDGET</text>
+
+  <rect x="16" y="64" width="688" height="400" fill="#FFFFFF" stroke="#1C2329" stroke-width="1.4"/>
+  <rect x="16" y="64" width="688" height="22" fill="#245682"/>
+  <text x="28" y="79" font-size="11" fill="#FFFFFF">SPRING BIRTHS · SUMMER HAY · FALL CULL · WINTER ICE · COUNT BALES AGAINST MOUTHS</text>
+
+  <rect x="40" y="110" width="150" height="140" fill="#E4ECF3" stroke="#245682"/>
+  <text x="80" y="136" font-size="9" fill="#245682">SPRING</text>
+  <text x="52" y="164" font-size="8" fill="#4B5560">BIRTHS</text>
+  <text x="52" y="184" font-size="8" fill="#4B5560">FENCE REPAIR</text>
+  <text x="52" y="204" font-size="8" fill="#4B5560">MUD, GARDEN</text>
+  <text x="52" y="224" font-size="8" fill="#4B5560">PASTURE FLUSH</text>
+  <rect x="210" y="110" width="150" height="140" fill="#FEF3E0" stroke="#D97706"/>
+  <text x="250" y="136" font-size="9" fill="#D97706">SUMMER</text>
+  <text x="222" y="164" font-size="8" fill="#4B5560">HAY</text>
+  <text x="222" y="184" font-size="8" fill="#4B5560">WATER, FLIES</text>
+  <text x="222" y="204" font-size="8" fill="#4B5560">BREEDING</text>
+  <text x="222" y="224" font-size="8" fill="#4B5560">GARDEN PEAK</text>
+  <rect x="380" y="110" width="150" height="140" fill="#E4ECF3" stroke="#245682"/>
+  <text x="430" y="136" font-size="9" fill="#245682">FALL</text>
+  <text x="392" y="164" font-size="8" fill="#4B5560">HARVEST</text>
+  <text x="392" y="184" font-size="8" fill="#4B5560">WEAN, CULL</text>
+  <text x="392" y="204" font-size="8" fill="#4B5560">WOOD, LAST HAY</text>
+  <text x="392" y="224" font-size="8" fill="#4B5560">BODY CONDITION</text>
+  <rect x="550" y="110" width="130" height="140" fill="#FEF3E0" stroke="#D97706"/>
+  <text x="580" y="136" font-size="9" fill="#D97706">WINTER</text>
+  <text x="562" y="164" font-size="8" fill="#4B5560">ICE, HAY</text>
+  <text x="562" y="184" font-size="8" fill="#4B5560">BEDDING</text>
+  <text x="562" y="204" font-size="8" fill="#4B5560">REPAIRS</text>
+  <text x="562" y="224" font-size="8" fill="#4B5560">BOOKS</text>
+
+  <rect x="40" y="280" width="310" height="140" fill="#FFFFFF" stroke="#1C2329"/>
+  <text x="56" y="306" font-size="9" fill="#1C2329">HAY BUDGET</text>
+  <text x="56" y="334" font-size="8" fill="#4B5560">MOUTHS × WINTER DAYS</text>
+  <text x="56" y="354" font-size="8" fill="#4B5560">COW ~2–3% BODY WT / DAY</text>
+  <text x="56" y="374" font-size="8" fill="#4B5560">ADD A MARGIN FOR MOLD</text>
+  <text x="56" y="394" font-size="8" fill="#D97706">IF IT DOES NOT CLOSE, CULL</text>
+  <rect x="370" y="280" width="310" height="140" fill="#FFFFFF" stroke="#1C2329"/>
+  <text x="386" y="306" font-size="9" fill="#1C2329">WATER BUDGET</text>
+  <text x="386" y="334" font-size="8" fill="#4B5560">ADD SPECIES DAILY GALLONS</text>
+  <text x="386" y="354" font-size="8" fill="#4B5560">ADD HEAT AND LACTATION</text>
+  <text x="386" y="374" font-size="8" fill="#4B5560">ICE IS A DAILY CHORE</text>
+  <text x="386" y="394" font-size="8" fill="#D97706">A FROZEN TROUGH IS DRY</text>
+  <text x="40" y="440" font-size="8" fill="#4B5560">WRITE THE CHORES. A FARM THAT LIVES IN ONE PERSON’S HEAD DIES WHEN THAT PERSON IS SICK.</text>
+
+  <text x="16" y="492" font-size="9" fill="#1C2329">Winter is not a vacation. It is a slower emergency with more mouths.</text>
+  <text x="16" y="512" font-size="9" fill="#4B5560">Body condition going into winter is the feed budget wearing hide.</text>
+  <text x="16" y="540" font-size="9" fill="#D97706">Hope is not a forage. Sell or butcher before winter if the stack is short, not during it.</text>
+  <text x="16" y="568" font-size="9" fill="#245682">Neighbor swaps want a written tally. Feed the crew. Water and bread are structural.</text>
+  <text x="16" y="596" font-size="9" fill="#1C2329">FG-101 is the hay. FG-70 is the manure. This figure is the year that holds both.</text>
+  <text x="16" y="620" font-size="9" fill="#4B5560">Walk the farm at dusk once a week with empty hands. You will see what chores missed.</text>
+</svg>

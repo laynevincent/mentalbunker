@@ -1,0 +1,55 @@
+<svg viewBox="0 0 720 640" xmlns="http://www.w3.org/2000/svg" font-family="IBM Plex Mono, monospace">
+  <title>Livestock vital sign sites and a quarantine pen separated from the home herd</title>
+  <defs>
+    <marker id="fg104-arrow" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse">
+      <path d="M0 0 L10 5 L0 10 z" fill="#1C2329"/>
+    </marker>
+  </defs>
+  <rect x="548" y="12" width="156" height="46" fill="#FFFFFF" stroke="#1C2329" stroke-width="1.5"/>
+  <path d="M548 34 H704 M636 34 V58" fill="none" stroke="#1C2329" stroke-width="1"/>
+  <text x="558" y="28" font-size="11" fill="#1C2329">MB · VET</text>
+  <text x="558" y="50" font-size="10" fill="#4B5560">SCALE NTS</text>
+  <text x="646" y="50" font-size="10" fill="#4B5560">REV A</text>
+  <text x="16" y="28" font-size="12" fill="#245682">FIG. 1 · VITALS AND A QUARANTINE PEN</text>
+
+  <rect x="16" y="64" width="688" height="400" fill="#FFFFFF" stroke="#1C2329" stroke-width="1.4"/>
+  <rect x="16" y="64" width="688" height="22" fill="#245682"/>
+  <text x="28" y="79" font-size="11" fill="#FFFFFF">TEMPERATURE · PULSE · RESPIRATION · NEW ANIMALS STAY APART TWO TO FOUR WEEKS</text>
+
+  <ellipse cx="180" cy="230" rx="100" ry="50" fill="#E4ECF3" stroke="#245682"/>
+  <circle cx="270" cy="200" r="24" fill="#E4ECF3" stroke="#245682"/>
+  <text x="140" y="234" font-size="8" fill="#245682">ANIMAL</text>
+  <circle cx="270" cy="200" r="6" fill="#D97706"/>
+  <text x="284" y="196" font-size="8" fill="#D97706">PULSE AT JAW</text>
+  <circle cx="90" cy="230" r="6" fill="#D97706"/>
+  <text x="40" y="214" font-size="8" fill="#D97706">RECTAL TEMP</text>
+  <path d="M180 270 V300" fill="none" stroke="#245682" stroke-width="1.3" marker-end="url(#fg104-arrow)"/>
+  <text x="188" y="300" font-size="8" fill="#245682">FLANK BREATHS</text>
+  <rect x="40" y="320" width="260" height="80" fill="#FFFFFF" stroke="#1C2329"/>
+  <text x="52" y="342" font-size="8" fill="#1C2329">CATTLE ~101.5°F · HORSE ~100°F</text>
+  <text x="52" y="360" font-size="8" fill="#1C2329">SHEEP/GOAT/PIG ~102.5°F</text>
+  <text x="52" y="378" font-size="8" fill="#4B5560">EXCITEMENT RAISES PULSE</text>
+
+  <rect x="360" y="120" width="150" height="220" fill="#FEF3E0" stroke="#D97706" stroke-width="1.5"/>
+  <text x="376" y="146" font-size="9" fill="#D97706">QUARANTINE</text>
+  <text x="376" y="170" font-size="8" fill="#4B5560">NEW STOCK</text>
+  <text x="376" y="190" font-size="8" fill="#4B5560">OWN WATER</text>
+  <text x="376" y="210" font-size="8" fill="#4B5560">OWN TOOLS</text>
+  <text x="376" y="230" font-size="8" fill="#4B5560">OWN BOOTS</text>
+  <text x="376" y="260" font-size="8" fill="#D97706">2–4 WEEKS</text>
+  <rect x="540" y="120" width="140" height="220" fill="#E4ECF3" stroke="#245682" stroke-width="1.5"/>
+  <text x="556" y="146" font-size="9" fill="#245682">HOME HERD</text>
+  <text x="556" y="180" font-size="8" fill="#4B5560">JOIN ONLY WHEN</text>
+  <text x="556" y="200" font-size="8" fill="#4B5560">BORINGLY</text>
+  <text x="556" y="220" font-size="8" fill="#4B5560">HEALTHY</text>
+  <path d="M510 230 H540" fill="none" stroke="#1C2329" stroke-width="1.4" marker-end="url(#fg104-arrow)"/>
+  <text x="40" y="430" font-size="8" fill="#D97706">ONE NIGHT IN THE HOME PASTURE IS HOW A HERD COUGH STARTS. WASH BEFORE YOU WALK BACK.</text>
+  <text x="40" y="450" font-size="8" fill="#4B5560">WRITE THE NUMBERS. MEMORY IS A POOR THERMOMETER.</text>
+
+  <text x="16" y="492" font-size="9" fill="#1C2329">Take vitals on a quiet animal if you can. Compare to that animal’s normal, not only to the chart.</text>
+  <text x="16" y="512" font-size="9" fill="#4B5560">Look at gums, eyes, manure, urine, appetite, and whether the animal wants to stand.</text>
+  <text x="16" y="540" font-size="9" fill="#D97706">Some diseases jump to people. Wash hands. Do not drink raw milk from a sick cow.</text>
+  <text x="16" y="568" font-size="9" fill="#245682">If a veterinarian still exists, use one. This figure is what you can do while you wait, or when waiting is all you have.</text>
+  <text x="16" y="596" font-size="9" fill="#1C2329">Chores are a physical exam. A cow that did not come to feed is a message.</text>
+  <text x="16" y="620" font-size="9" fill="#4B5560">FG-96 through FG-100 are ordinary days. This figure is the watch that keeps them ordinary.</text>
+</svg>

@@ -1,0 +1,47 @@
+<svg viewBox="0 0 720 640" xmlns="http://www.w3.org/2000/svg" font-family="IBM Plex Mono, monospace">
+  <title>Hoof trim diagram showing wall, sole, frog, and a balanced foot versus a long toe</title>
+  <defs>
+    <marker id="fg103-arrow" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse">
+      <path d="M0 0 L10 5 L0 10 z" fill="#1C2329"/>
+    </marker>
+  </defs>
+  <rect x="548" y="12" width="156" height="46" fill="#FFFFFF" stroke="#1C2329" stroke-width="1.5"/>
+  <path d="M548 34 H704 M636 34 V58" fill="none" stroke="#1C2329" stroke-width="1"/>
+  <text x="558" y="28" font-size="11" fill="#1C2329">MB · HOOF</text>
+  <text x="558" y="50" font-size="10" fill="#4B5560">SCALE NTS</text>
+  <text x="646" y="50" font-size="10" fill="#4B5560">REV A</text>
+  <text x="16" y="28" font-size="12" fill="#245682">FIG. 1 · BALANCE THE FOOT, DO NOT DISH THE SOLE</text>
+
+  <rect x="16" y="64" width="688" height="400" fill="#FFFFFF" stroke="#1C2329" stroke-width="1.4"/>
+  <rect x="16" y="64" width="688" height="22" fill="#245682"/>
+  <text x="28" y="79" font-size="11" fill="#FFFFFF">SIDE VIEW · WALL LEVEL WITH SOLE · FROG HEALTHY · LONG TOE LEVERS THE JOINT</text>
+
+  <path d="M80 280 L120 160 L200 150 L240 280 Z" fill="#E4ECF3" stroke="#245682" stroke-width="1.5"/>
+  <path d="M120 160 L200 150" fill="none" stroke="#D97706" stroke-width="3"/>
+  <text x="130" y="140" font-size="8" fill="#D97706">CORONET</text>
+  <path d="M90 280 H230" fill="none" stroke="#1C2329" stroke-width="2"/>
+  <text x="100" y="300" font-size="8" fill="#1C2329">GROUND</text>
+  <ellipse cx="160" cy="250" rx="28" ry="16" fill="#FEF3E0" stroke="#D97706"/>
+  <text x="142" y="254" font-size="8" fill="#D97706">FROG</text>
+  <text x="70" y="200" font-size="8" fill="#245682">WALL</text>
+  <text x="200" y="230" font-size="8" fill="#245682">SOLE</text>
+  <text x="90" y="330" font-size="9" fill="#245682">BALANCED FOOT</text>
+  <path d="M160 150 V120" fill="none" stroke="#245682" stroke-width="1.3" marker-end="url(#fg103-arrow)"/>
+  <text x="168" y="118" font-size="8" fill="#245682">HOOF-PASTERN LINE</text>
+
+  <path d="M400 280 L430 170 L560 140 L600 280 Z" fill="#FEF3E0" stroke="#D97706" stroke-width="1.5"/>
+  <path d="M410 280 H590" fill="none" stroke="#1C2329" stroke-width="2"/>
+  <text x="470" y="200" font-size="8" fill="#D97706">LONG TOE</text>
+  <text x="500" y="250" font-size="8" fill="#D97706">COLLAPSED HEEL</text>
+  <text x="430" y="330" font-size="9" fill="#D97706">UNBALANCED FOOT</text>
+  <text x="400" y="360" font-size="8" fill="#4B5560">A LONG TOE LEVERS THE JOINT AND SHORTENS THE STRIDE</text>
+  <text x="40" y="400" font-size="8" fill="#4B5560">PARE THE WALL. LEAVE LIVE SOLE. DEAD SOLE FLAKES. LIVE SOLE SPRINGS.</text>
+  <text x="40" y="440" font-size="8" fill="#D97706">A HOOF KNIFE CUTS HIDE. CUT AWAY FROM YOURSELF. BOOTS ON. THE ANIMAL TIED OR HELD.</text>
+
+  <text x="16" y="492" font-size="9" fill="#1C2329">Small ruminants get the same balance on a smaller scale. Sit or tilt. Do not draw blood.</text>
+  <text x="16" y="512" font-size="9" fill="#4B5560">Cattle trim in a chute. A cow that cannot walk cannot graze.</text>
+  <text x="16" y="540" font-size="9" fill="#D97706">Thrush is a black, foul frog in wet stalls. Dry footing is the first medicine.</text>
+  <text x="16" y="568" font-size="9" fill="#245682">Take a little. You can take more. You cannot put horn back.</text>
+  <text x="16" y="596" font-size="9" fill="#1C2329">Stand the animal and watch it walk. A pretty trim that walks short is not finished.</text>
+  <text x="16" y="620" font-size="9" fill="#4B5560">FG-99 picks feet daily. This figure is the trim those daily looks are waiting for.</text>
+</svg>
