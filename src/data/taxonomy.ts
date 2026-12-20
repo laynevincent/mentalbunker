@@ -46,7 +46,7 @@ export const categories: Category[] = [
     slug: 'food-water-wildcraft',
     code: 'W1-FW',
     title: 'Food, Water & Wildcraft',
-    summary: 'Purification, foraging, gardening, preservation, hunting.',
+    summary: 'Purification, foraging, gardening, preservation, hunting, livestock, pasture, and farm operations.',
     track: 'Provisions',
     wing: 'field-guides',
   },

@@ -1,0 +1,52 @@
+<svg viewBox="0 0 720 640" xmlns="http://www.w3.org/2000/svg" font-family="IBM Plex Mono, monospace">
+  <title>Woodlot pig paddock with hut, wallow, water, and a farrowing nest with guard rails and piglet creep</title>
+  <defs>
+    <marker id="fg97-arrow" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse">
+      <path d="M0 0 L10 5 L0 10 z" fill="#1C2329"/>
+    </marker>
+  </defs>
+  <rect x="548" y="12" width="156" height="46" fill="#FFFFFF" stroke="#1C2329" stroke-width="1.5"/>
+  <path d="M548 34 H704 M636 34 V58" fill="none" stroke="#1C2329" stroke-width="1"/>
+  <text x="558" y="28" font-size="11" fill="#1C2329">MB · HOGS</text>
+  <text x="558" y="50" font-size="10" fill="#4B5560">SCALE NTS</text>
+  <text x="646" y="50" font-size="10" fill="#4B5560">REV A</text>
+  <text x="16" y="28" font-size="12" fill="#245682">FIG. 1 · WOODLOT PADDOCK AND FARROWING NEST</text>
+
+  <rect x="16" y="64" width="688" height="400" fill="#FFFFFF" stroke="#1C2329" stroke-width="1.4"/>
+  <rect x="16" y="64" width="688" height="22" fill="#245682"/>
+  <text x="28" y="79" font-size="11" fill="#FFFFFF">PLAN · ROTATE BEFORE THE GROUND BECOMES A MUD PIT</text>
+
+  <rect x="40" y="110" width="300" height="280" fill="#E4ECF3" stroke="#245682" stroke-width="1.5"/>
+  <text x="52" y="130" font-size="9" fill="#245682">PADDOCK A · IN USE</text>
+  <rect x="60" y="150" width="80" height="50" fill="#FEF3E0" stroke="#D97706"/>
+  <text x="78" y="180" font-size="8" fill="#D97706">HUT</text>
+  <ellipse cx="220" cy="200" rx="40" ry="22" fill="#FFFFFF" stroke="#245682"/>
+  <text x="198" y="204" font-size="8" fill="#245682">WALLOW</text>
+  <rect x="70" y="250" width="50" height="28" fill="#FFFFFF" stroke="#1C2329"/>
+  <text x="76" y="268" font-size="8" fill="#1C2329">WATER</text>
+  <circle cx="160" cy="300" r="10" fill="#D97706"/>
+  <circle cx="190" cy="318" r="10" fill="#D97706"/>
+  <text x="150" y="348" font-size="8" fill="#D97706">PIGS</text>
+  <path d="M340 250 H380" fill="none" stroke="#1C2329" stroke-width="1.4" marker-end="url(#fg97-arrow)"/>
+  <text x="300" y="410" font-size="8" fill="#4B5560">MOVE BEFORE ROOTING WINS</text>
+
+  <rect x="390" y="110" width="280" height="280" fill="#FFFFFF" stroke="#1C2329" stroke-width="1.5"/>
+  <text x="402" y="130" font-size="9" fill="#1C2329">FARROWING NEST</text>
+  <rect x="420" y="160" width="220" height="160" fill="#FEF3E0" stroke="#D97706"/>
+  <rect x="440" y="180" width="180" height="16" fill="#FFFFFF" stroke="#1C2329"/>
+  <rect x="440" y="284" width="180" height="16" fill="#FFFFFF" stroke="#1C2329"/>
+  <text x="470" y="174" font-size="8" fill="#1C2329">GUARD RAIL</text>
+  <ellipse cx="530" cy="240" rx="50" ry="28" fill="#E4ECF3" stroke="#245682"/>
+  <text x="508" y="244" font-size="8" fill="#245682">SOW</text>
+  <rect x="600" y="200" width="28" height="80" fill="#FFFFFF" stroke="#245682"/>
+  <text x="548" y="330" font-size="8" fill="#245682">PIGLET CREEP</text>
+  <text x="402" y="360" font-size="8" fill="#4B5560">DEEP BEDDING · DRY FLOOR · QUIET</text>
+  <text x="40" y="440" font-size="8" fill="#D97706">A SOW THAT ROLLS AGAINST A BARE WALL CAN CRUSH A PIGLET. RAILS GIVE THE SMALL ONES A DOOR.</text>
+
+  <text x="16" y="492" font-size="9" fill="#1C2329">Woodlot and pasture pigs need shade, water, and a paddock they have not already rewritten.</text>
+  <text x="16" y="512" font-size="9" fill="#4B5560">Keep the wallow away from the drinker. Mud is cooling. Mud in the trough is a chore.</text>
+  <text x="16" y="540" font-size="9" fill="#D97706">Farrow in a mild season if you can. Deep bedding is the heat lamp you can grow.</text>
+  <text x="16" y="568" font-size="9" fill="#245682">FG-93 is the gate. This figure is the lot the gate is supposed to hold.</text>
+  <text x="16" y="596" font-size="9" fill="#1C2329">A two-step latch is not fussiness. A pig that opens a gate becomes a garden critic.</text>
+  <text x="16" y="620" font-size="9" fill="#4B5560">Walk the fence after rain. Root holes appear overnight and look like accidents.</text>
+</svg>

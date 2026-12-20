@@ -1,0 +1,50 @@
+<svg viewBox="0 0 720 640" xmlns="http://www.w3.org/2000/svg" font-family="IBM Plex Mono, monospace">
+  <title>Working farm layout with house on high ground, barn, water, pasture, garden, manure downhill of the well, and wagon lanes</title>
+  <defs>
+    <marker id="fg105-arrow" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse">
+      <path d="M0 0 L10 5 L0 10 z" fill="#1C2329"/>
+    </marker>
+  </defs>
+  <rect x="548" y="12" width="156" height="46" fill="#FFFFFF" stroke="#1C2329" stroke-width="1.5"/>
+  <path d="M548 34 H704 M636 34 V58" fill="none" stroke="#1C2329" stroke-width="1"/>
+  <text x="558" y="28" font-size="11" fill="#1C2329">MB · FARM</text>
+  <text x="558" y="50" font-size="10" fill="#4B5560">SCALE NTS</text>
+  <text x="646" y="50" font-size="10" fill="#4B5560">REV A</text>
+  <text x="16" y="28" font-size="12" fill="#245682">FIG. 1 · FARM LAYOUT A CHORE DAY CAN SURVIVE</text>
+
+  <rect x="16" y="64" width="688" height="400" fill="#FFFFFF" stroke="#1C2329" stroke-width="1.4"/>
+  <rect x="16" y="64" width="688" height="22" fill="#245682"/>
+  <text x="28" y="79" font-size="11" fill="#FFFFFF">PLAN · HOUSE HIGH · WATER ABOVE TROUGHS · MANURE DOWNHILL OF THE WELL · LANES A WAGON CAN USE</text>
+
+  <rect x="50" y="110" width="120" height="80" fill="#E4ECF3" stroke="#245682"/>
+  <text x="78" y="154" font-size="9" fill="#245682">HOUSE</text>
+  <text x="62" y="174" font-size="8" fill="#4B5560">HIGH, DRY</text>
+  <rect x="190" y="110" width="100" height="70" fill="#FEF3E0" stroke="#D97706"/>
+  <text x="210" y="150" font-size="9" fill="#D97706">GARDEN</text>
+  <rect x="50" y="220" width="80" height="50" fill="#FFFFFF" stroke="#245682"/>
+  <text x="62" y="250" font-size="8" fill="#245682">WELL</text>
+  <rect x="320" y="110" width="160" height="100" fill="#E4ECF3" stroke="#245682"/>
+  <text x="360" y="164" font-size="9" fill="#245682">BARN</text>
+  <text x="340" y="184" font-size="8" fill="#4B5560">LOFT AIRS</text>
+  <rect x="510" y="110" width="160" height="80" fill="#FFFFFF" stroke="#1C2329"/>
+  <text x="540" y="154" font-size="9" fill="#1C2329">SPRING / TANK</text>
+  <path d="M590 190 V230" fill="none" stroke="#245682" stroke-width="1.4" marker-end="url(#fg105-arrow)"/>
+  <rect x="510" y="230" width="160" height="50" fill="#E4ECF3" stroke="#245682"/>
+  <text x="548" y="260" font-size="8" fill="#245682">TROUGH</text>
+  <rect x="200" y="230" width="280" height="140" fill="#FEF3E0" stroke="#D97706"/>
+  <text x="280" y="300" font-size="9" fill="#D97706">PASTURE / PADDOCKS</text>
+  <rect x="50" y="300" width="120" height="70" fill="#FFFFFF" stroke="#D97706"/>
+  <text x="68" y="340" font-size="8" fill="#D97706">MANURE</text>
+  <text x="58" y="358" font-size="8" fill="#4B5560">DOWNHILL</text>
+  <path d="M170 180 H320" fill="none" stroke="#1C2329" stroke-width="2"/>
+  <text x="200" y="174" font-size="8" fill="#1C2329">LANE</text>
+  <text x="40" y="400" font-size="8" fill="#4B5560">FG-88 IS THE HOUSE DIRT. FG-84 IS THE DRAINAGE. THIS FIGURE IS THE WORKING FARM AROUND THEM.</text>
+  <text x="40" y="440" font-size="8" fill="#D97706">A MANURE PILE UPHILL OF THE WELL IS A GIFT TO ILLNESS. START SMALLER THAN YOUR AMBITION.</text>
+
+  <text x="16" y="492" font-size="9" fill="#1C2329">Water, fence, and shelter come before the sale barn. A pretty animal in an open field is a neighbor’s animal by morning.</text>
+  <text x="16" y="512" font-size="9" fill="#4B5560">Lanes want to be wide enough for a wagon and dry enough for February.</text>
+  <text x="16" y="540" font-size="9" fill="#D97706">Two cows you can hay are a farm. Twenty cows you cannot water are a disaster with a brand.</text>
+  <text x="16" y="568" font-size="9" fill="#245682">Keep the garden close. Keep manure out of the spring. Gravity is a farmhand that does not eat.</text>
+  <text x="16" y="596" font-size="9" fill="#1C2329">Quarantine sits apart from the home pasture. FG-104 drew that pen.</text>
+  <text x="16" y="620" font-size="9" fill="#4B5560">Walk the layout in mud season in your head before you set a post.</text>
+</svg>

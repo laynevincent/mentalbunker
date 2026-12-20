@@ -1,0 +1,55 @@
+<svg viewBox="0 0 720 640" xmlns="http://www.w3.org/2000/svg" font-family="IBM Plex Mono, monospace">
+  <title>Hand milking squeeze sequence and a newborn calf standing to nurse colostrum</title>
+  <defs>
+    <marker id="fg96b-arrow" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse">
+      <path d="M0 0 L10 5 L0 10 z" fill="#1C2329"/>
+    </marker>
+  </defs>
+  <rect x="548" y="12" width="156" height="46" fill="#FFFFFF" stroke="#1C2329" stroke-width="1.5"/>
+  <path d="M548 34 H704 M636 34 V58" fill="none" stroke="#1C2329" stroke-width="1"/>
+  <text x="558" y="28" font-size="11" fill="#1C2329">MB · DAIRY</text>
+  <text x="558" y="50" font-size="10" fill="#4B5560">SCALE NTS</text>
+  <text x="646" y="50" font-size="10" fill="#4B5560">REV A</text>
+  <text x="16" y="28" font-size="12" fill="#245682">FIG. 2 · HAND MILKING AND THE CALF’S FIRST HOURS</text>
+
+  <rect x="16" y="64" width="688" height="400" fill="#FFFFFF" stroke="#1C2329" stroke-width="1.4"/>
+  <rect x="16" y="64" width="688" height="22" fill="#245682"/>
+  <text x="28" y="79" font-size="11" fill="#FFFFFF">SQUEEZE, DO NOT YANK · COLOSTRUM IN THE FIRST HOURS · NAVEL CLEAN AND DRY</text>
+
+  <text x="40" y="112" font-size="10" fill="#245682">HAND MILKING</text>
+  <rect x="48" y="128" width="36" height="90" rx="10" fill="#E4ECF3" stroke="#245682"/>
+  <text x="40" y="236" font-size="8" fill="#245682">1 TRAP TOP</text>
+  <path d="M66 150 H92" fill="none" stroke="#D97706" stroke-width="2"/>
+  <rect x="148" y="128" width="36" height="90" rx="10" fill="#E4ECF3" stroke="#245682"/>
+  <text x="136" y="236" font-size="8" fill="#245682">2 SQUEEZE DOWN</text>
+  <path d="M166 150 V200" fill="none" stroke="#D97706" stroke-width="2" marker-end="url(#fg96b-arrow)"/>
+  <rect x="248" y="128" width="36" height="90" rx="10" fill="#FEF3E0" stroke="#D97706"/>
+  <text x="236" y="236" font-size="8" fill="#D97706">3 RELEASE, REPEAT</text>
+  <path d="M266 200 V150" fill="none" stroke="#1C2329" stroke-width="1.4" marker-end="url(#fg96b-arrow)"/>
+  <text x="40" y="262" font-size="8" fill="#4B5560">STRIP FIRST. CLOTS OR BLOOD ARE A MASTITIS LOOK, NOT A CHEESE DAY.</text>
+  <text x="40" y="278" font-size="8" fill="#4B5560">EMPTY THE UDDER. A HALF-MILKED COW IS AN INVITATION TO TROUBLE.</text>
+  <rect x="40" y="300" width="250" height="70" fill="#FFFFFF" stroke="#1C2329"/>
+  <text x="52" y="322" font-size="8" fill="#1C2329">CLEAN HANDS · CLEAN UDDER · DRY TEATS</text>
+  <text x="52" y="340" font-size="8" fill="#1C2329">FILTER THE PAIL · COOL FAST</text>
+  <text x="52" y="358" font-size="8" fill="#245682">FG-54 TAKES THE MILK FROM HERE</text>
+
+  <text x="360" y="112" font-size="10" fill="#D97706">NEWBORN CALF</text>
+  <ellipse cx="470" cy="200" rx="70" ry="36" fill="#FEF3E0" stroke="#D97706"/>
+  <circle cx="530" cy="188" r="16" fill="#FEF3E0" stroke="#D97706"/>
+  <path d="M420 230 V270 M450 232 V272 M500 232 V272 M530 228 V268" fill="none" stroke="#D97706" stroke-width="3"/>
+  <text x="430" y="292" font-size="8" fill="#D97706">STANDS AND NURSES</text>
+  <rect x="360" y="310" width="300" height="110" fill="#FFFFFF" stroke="#1C2329"/>
+  <text x="372" y="332" font-size="8" fill="#1C2329">1 CLEAR THE NOSE. LET THE COW LICK.</text>
+  <text x="372" y="350" font-size="8" fill="#1C2329">2 COLOSTRUM IN THE FIRST HOURS.</text>
+  <text x="372" y="368" font-size="8" fill="#1C2329">3 NAVEL CLEAN, DRY, DIPPED IF YOU CAN.</text>
+  <text x="372" y="386" font-size="8" fill="#1C2329">4 A CALF THAT WILL NOT NURSE IS SAME-DAY.</text>
+  <text x="372" y="404" font-size="8" fill="#245682">BIRTH TROUBLE LIVES ON FG-102.</text>
+  <text x="40" y="440" font-size="8" fill="#D97706">RAW MILK IS A PATHOGEN RISK. CHILDREN, PREGNANCY, AND FRAIL ADULTS ARE THE WRONG TEST KITCHEN.</text>
+
+  <text x="16" y="492" font-size="9" fill="#1C2329">Milk at the same hours. The cow learns the clock, and so do you.</text>
+  <text x="16" y="512" font-size="9" fill="#4B5560">Trap the teat at the top so milk cannot slip back into the udder, then squeeze down the length.</text>
+  <text x="16" y="540" font-size="9" fill="#D97706">Do not pull the teat like a rope. Pulling injures tissue and teaches the cow to kick.</text>
+  <text x="16" y="568" font-size="9" fill="#245682">Colostrum is the calf’s first vaccine. A bottle is the backup when the cow will not stand still.</text>
+  <text x="16" y="596" font-size="9" fill="#1C2329">Cool milk fast. A warm pail in August is a science experiment you did not mean to run.</text>
+  <text x="16" y="620" font-size="9" fill="#4B5560">FG-104 is mastitis and scours. This figure is the daily work that prevents a few of those days.</text>
+</svg>

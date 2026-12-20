@@ -598,5 +598,65 @@
     "pages": 5,
     "guideId": "FG-95",
     "title": "Farm Wagons, Two-Wheel Carts & Basic Wheelwrighting"
+  },
+  "fg-100-poultry-and-waterfowl-at-farm-scale.pdf": {
+    "bytes": 64236,
+    "pages": 6,
+    "guideId": "FG-100",
+    "title": "Poultry & Waterfowl at Farm Scale"
+  },
+  "fg-101-pasture-management-rotational-grazing-and-haymaking.pdf": {
+    "bytes": 62490,
+    "pages": 6,
+    "guideId": "FG-101",
+    "title": "Pasture Management, Rotational Grazing & Haymaking"
+  },
+  "fg-102-livestock-breeding-birthing-and-young-stock-care.pdf": {
+    "bytes": 66279,
+    "pages": 6,
+    "guideId": "FG-102",
+    "title": "Livestock Breeding, Birthing & Young-Stock Care"
+  },
+  "fg-103-hoof-trimming-farrier-basics-and-harness-tack-repair.pdf": {
+    "bytes": 63174,
+    "pages": 6,
+    "guideId": "FG-103",
+    "title": "Hoof Trimming, Farrier Basics & Harness/Tack Repair"
+  },
+  "fg-104-field-livestock-veterinary-care-and-disease-prevention.pdf": {
+    "bytes": 68203,
+    "pages": 6,
+    "guideId": "FG-104",
+    "title": "Field Livestock Veterinary Care & Disease Prevention"
+  },
+  "fg-105-starting-and-running-a-working-farm-or-ranch.pdf": {
+    "bytes": 64949,
+    "pages": 6,
+    "guideId": "FG-105",
+    "title": "Starting & Running a Working Farm or Ranch"
+  },
+  "fg-96-raising-and-managing-beef-and-dairy-cattle.pdf": {
+    "bytes": 70199,
+    "pages": 7,
+    "guideId": "FG-96",
+    "title": "Raising & Managing Beef & Dairy Cattle"
+  },
+  "fg-97-raising-hogs-and-pigs.pdf": {
+    "bytes": 64111,
+    "pages": 6,
+    "guideId": "FG-97",
+    "title": "Raising Hogs & Pigs"
+  },
+  "fg-98-raising-goats-and-sheep.pdf": {
+    "bytes": 64681,
+    "pages": 6,
+    "guideId": "FG-98",
+    "title": "Raising Goats & Sheep"
+  },
+  "fg-99-horses-mules-and-draft-oxen.pdf": {
+    "bytes": 63440,
+    "pages": 6,
+    "guideId": "FG-99",
+    "title": "Horses, Mules & Draft Oxen"
   }
 }

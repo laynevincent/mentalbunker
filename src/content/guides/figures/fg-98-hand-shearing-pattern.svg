@@ -1,0 +1,48 @@
+<svg viewBox="0 0 720 640" xmlns="http://www.w3.org/2000/svg" font-family="IBM Plex Mono, monospace">
+  <title>Hand shearing a dry sheep: stretch the skin, cut close, keep the fleece in one piece</title>
+  <defs>
+    <marker id="fg98b-arrow" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse">
+      <path d="M0 0 L10 5 L0 10 z" fill="#1C2329"/>
+    </marker>
+  </defs>
+  <rect x="548" y="12" width="156" height="46" fill="#FFFFFF" stroke="#1C2329" stroke-width="1.5"/>
+  <path d="M548 34 H704 M636 34 V58" fill="none" stroke="#1C2329" stroke-width="1"/>
+  <text x="558" y="28" font-size="11" fill="#1C2329">MB · WOOL</text>
+  <text x="558" y="50" font-size="10" fill="#4B5560">SCALE NTS</text>
+  <text x="646" y="50" font-size="10" fill="#4B5560">REV A</text>
+  <text x="16" y="28" font-size="12" fill="#245682">FIG. 2 · HAND SHEARS, DRY FLEECE, ONE PIECE</text>
+
+  <rect x="16" y="64" width="688" height="400" fill="#FFFFFF" stroke="#1C2329" stroke-width="1.4"/>
+  <rect x="16" y="64" width="688" height="22" fill="#245682"/>
+  <text x="28" y="79" font-size="11" fill="#FFFFFF">DRY SHEEP · CLEAN FLOOR · STRETCH SKIN · NO SECOND CUTS IF YOU CAN HELP IT</text>
+
+  <ellipse cx="220" cy="250" rx="120" ry="70" fill="#FEF3E0" stroke="#D97706" stroke-width="1.5"/>
+  <circle cx="330" cy="220" r="28" fill="#FEF3E0" stroke="#D97706"/>
+  <path d="M140 300 V340 M180 310 V350 M250 310 V350 M290 300 V340" fill="none" stroke="#D97706" stroke-width="4"/>
+  <text x="170" y="250" font-size="9" fill="#D97706">SHEEP, DRY</text>
+  <path d="M120 200 H300" fill="none" stroke="#245682" stroke-width="1.4" marker-end="url(#fg98b-arrow)"/>
+  <text x="140" y="188" font-size="8" fill="#245682">BLADE PATH, SKIN STRETCHED</text>
+  <rect x="80" y="360" width="280" height="50" fill="#E4ECF3" stroke="#245682"/>
+  <text x="100" y="390" font-size="8" fill="#245682">CLEAN FLOOR · FLEECE STAYS TOGETHER</text>
+
+  <rect x="400" y="120" width="270" height="280" fill="#FFFFFF" stroke="#1C2329"/>
+  <text x="416" y="146" font-size="9" fill="#1C2329">HAND SHEAR RULES</text>
+  <text x="416" y="176" font-size="8" fill="#4B5560">1 SHEAR A DRY ANIMAL.</text>
+  <text x="416" y="198" font-size="8" fill="#4B5560">2 STRETCH THE SKIN FLAT.</text>
+  <text x="416" y="220" font-size="8" fill="#4B5560">3 CUT CLOSE, NOT INTO HIDE.</text>
+  <text x="416" y="242" font-size="8" fill="#4B5560">4 AVOID SECOND CUTS.</text>
+  <text x="416" y="264" font-size="8" fill="#4B5560">5 SKIRT MANURE TAGS.</text>
+  <text x="416" y="286" font-size="8" fill="#4B5560">6 KEEP THE FLEECE IN ONE PIECE.</text>
+  <text x="416" y="308" font-size="8" fill="#4B5560">7 WATCH THE SKY AFTER.</text>
+  <text x="416" y="340" font-size="8" fill="#D97706">A CUT IS A FLY TARGET.</text>
+  <text x="416" y="360" font-size="8" fill="#D97706">A COLD RAIN ON A SHORN</text>
+  <text x="416" y="378" font-size="8" fill="#D97706">SHEEP IS HYPOTHERMIA.</text>
+  <text x="40" y="440" font-size="8" fill="#4B5560">FG-57 WASHES AND SPINS WHAT THIS FIGURE TAKES OFF THE SHEEP.</text>
+
+  <text x="16" y="492" font-size="9" fill="#1C2329">Shear before hot weather. A full fleece in a humid summer is a heat load with legs.</text>
+  <text x="16" y="512" font-size="9" fill="#4B5560">Wet wool molds and dulls blades. Wait for a dry day even if the calendar is impatient.</text>
+  <text x="16" y="540" font-size="9" fill="#D97706">Hair sheep still need a clip or a shed check. Wool sheep do not get a vote.</text>
+  <text x="16" y="568" font-size="9" fill="#245682">Practice on a calm older ewe. The first fleece of the year is not the day to invent a new hold.</text>
+  <text x="16" y="596" font-size="9" fill="#1C2329">Short bits from second cuts spin poorly. One clean pass beats three nervous ones.</text>
+  <text x="16" y="620" font-size="9" fill="#4B5560">Bag the fleece dry. Damp wool in a sack is compost with lanolin.</text>
+</svg>

@@ -1,0 +1,54 @@
+<svg viewBox="0 0 720 640" xmlns="http://www.w3.org/2000/svg" font-family="IBM Plex Mono, monospace">
+  <title>Cattle flight zone, point of balance at the shoulder, crowding tub, and chute with handlers outside the rail</title>
+  <defs>
+    <marker id="fg96-arrow" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse">
+      <path d="M0 0 L10 5 L0 10 z" fill="#1C2329"/>
+    </marker>
+    <marker id="fg96-steel" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse">
+      <path d="M0 0 L10 5 L0 10 z" fill="#245682"/>
+    </marker>
+  </defs>
+  <rect x="548" y="12" width="156" height="46" fill="#FFFFFF" stroke="#1C2329" stroke-width="1.5"/>
+  <path d="M548 34 H704 M636 34 V58" fill="none" stroke="#1C2329" stroke-width="1"/>
+  <text x="558" y="28" font-size="11" fill="#1C2329">MB · CATTLE</text>
+  <text x="558" y="50" font-size="10" fill="#4B5560">SCALE NTS</text>
+  <text x="646" y="50" font-size="10" fill="#4B5560">REV A</text>
+  <text x="16" y="28" font-size="12" fill="#245682">FIG. 1 · FLIGHT ZONE, POINT OF BALANCE, AND CHUTE</text>
+
+  <rect x="16" y="64" width="688" height="400" fill="#FFFFFF" stroke="#1C2329" stroke-width="1.4"/>
+  <rect x="16" y="64" width="688" height="22" fill="#245682"/>
+  <text x="28" y="79" font-size="11" fill="#FFFFFF">PLAN · PRESSURE MOVES CATTLE · PEOPLE STAY OUTSIDE THE RAIL</text>
+
+  <ellipse cx="150" cy="250" rx="78" ry="48" fill="#E4ECF3" stroke="#245682" stroke-width="1.4"/>
+  <ellipse cx="150" cy="250" rx="42" ry="26" fill="#FEF3E0" stroke="#D97706" stroke-width="1.3"/>
+  <circle cx="150" cy="250" r="8" fill="#1C2329"/>
+  <text x="118" y="254" font-size="8" fill="#1C2329">COW</text>
+  <text x="78" y="198" font-size="8" fill="#245682">FLIGHT ZONE</text>
+  <path d="M150 250 L150 188" fill="none" stroke="#D97706" stroke-width="1.4" marker-end="url(#fg96-arrow)"/>
+  <text x="158" y="210" font-size="8" fill="#D97706">POINT OF BALANCE</text>
+  <text x="158" y="222" font-size="8" fill="#D97706">AT THE SHOULDER</text>
+  <circle cx="92" cy="318" r="7" fill="#FFFFFF" stroke="#1C2329"/>
+  <text x="70" y="338" font-size="8" fill="#1C2329">HANDLER</text>
+  <path d="M100 312 L128 278" fill="none" stroke="#1C2329" stroke-width="1.2" marker-end="url(#fg96-arrow)"/>
+  <text x="40" y="360" font-size="8" fill="#4B5560">STEP BEHIND SHOULDER: WALKS ON</text>
+  <text x="40" y="374" font-size="8" fill="#4B5560">STEP AHEAD: BACKS OR TURNS</text>
+
+  <path d="M280 160 L430 160 L500 250 L430 340 L280 340 Z" fill="#E4ECF3" stroke="#245682" stroke-width="1.5"/>
+  <text x="330" y="250" font-size="9" fill="#245682">CROWDING TUB</text>
+  <rect x="500" y="220" width="160" height="60" fill="#FEF3E0" stroke="#D97706" stroke-width="1.5"/>
+  <text x="538" y="254" font-size="9" fill="#D97706">CHUTE</text>
+  <rect x="648" y="228" width="18" height="44" fill="#FFFFFF" stroke="#1C2329"/>
+  <text x="612" y="292" font-size="8" fill="#1C2329">HEADGATE</text>
+  <path d="M430 250 L500 250" fill="none" stroke="#245682" stroke-width="1.4" marker-end="url(#fg96-steel)"/>
+  <circle cx="360" cy="380" r="7" fill="#FFFFFF" stroke="#1C2329"/>
+  <text x="300" y="404" font-size="8" fill="#1C2329">WORK FROM OUTSIDE</text>
+  <path d="M368 374 L400 340" fill="none" stroke="#1C2329" stroke-width="1.2"/>
+  <text x="40" y="440" font-size="8" fill="#D97706">A SOLID TUB SIDE KEEPS CATTLE FROM WATCHING YOU AND DECIDING TO LEAVE.</text>
+
+  <text x="16" y="492" font-size="9" fill="#1C2329">Enter the flight zone to move cattle. Leave it so they settle. Quiet work beats a speech.</text>
+  <text x="16" y="512" font-size="9" fill="#4B5560">The point of balance is the shoulder. Position, not volume, is what walks a cow into the alley.</text>
+  <text x="16" y="540" font-size="9" fill="#D97706">Never wrap a lead around your hand. Never stand in the only exit. A bull is not a 4-H project with horns.</text>
+  <text x="16" y="568" font-size="9" fill="#245682">FG-93 is the wood of the corral. This figure is the animal using it.</text>
+  <text x="16" y="596" font-size="9" fill="#1C2329">Practice the chute on a quiet day. The first trip through should not be an emergency.</text>
+  <text x="16" y="620" font-size="9" fill="#4B5560">Children watch from outside. A crowding tub is not a playground.</text>
+</svg>

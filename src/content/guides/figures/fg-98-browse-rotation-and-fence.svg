@@ -1,0 +1,59 @@
+<svg viewBox="0 0 720 640" xmlns="http://www.w3.org/2000/svg" font-family="IBM Plex Mono, monospace">
+  <title>Goat browse paddocks and sheep pasture in rotation, with woven-wire fence and a two-step latch</title>
+  <defs>
+    <marker id="fg98-arrow" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse">
+      <path d="M0 0 L10 5 L0 10 z" fill="#1C2329"/>
+    </marker>
+  </defs>
+  <rect x="548" y="12" width="156" height="46" fill="#FFFFFF" stroke="#1C2329" stroke-width="1.5"/>
+  <path d="M548 34 H704 M636 34 V58" fill="none" stroke="#1C2329" stroke-width="1"/>
+  <text x="558" y="28" font-size="11" fill="#1C2329">MB · FLOCK</text>
+  <text x="558" y="50" font-size="10" fill="#4B5560">SCALE NTS</text>
+  <text x="646" y="50" font-size="10" fill="#4B5560">REV A</text>
+  <text x="16" y="28" font-size="12" fill="#245682">FIG. 1 · BROWSE, GRAZE, REST, AND HOLD THE FENCE</text>
+
+  <rect x="16" y="64" width="688" height="400" fill="#FFFFFF" stroke="#1C2329" stroke-width="1.4"/>
+  <rect x="16" y="64" width="688" height="22" fill="#245682"/>
+  <text x="28" y="79" font-size="11" fill="#FFFFFF">PLAN · GOATS EAT UP · SHEEP EAT DOWN · PADDOCKS REST BEHIND THE MOB</text>
+
+  <rect x="40" y="110" width="150" height="120" fill="#FEF3E0" stroke="#D97706"/>
+  <text x="52" y="132" font-size="8" fill="#D97706">GOAT BROWSE</text>
+  <text x="52" y="150" font-size="8" fill="#4B5560">IN USE</text>
+  <path d="M70 200 L90 160 L110 200" fill="none" stroke="#D97706"/>
+  <path d="M120 200 L140 155 L160 200" fill="none" stroke="#D97706"/>
+  <rect x="210" y="110" width="150" height="120" fill="#E4ECF3" stroke="#245682"/>
+  <text x="222" y="132" font-size="8" fill="#245682">REST</text>
+  <text x="222" y="150" font-size="8" fill="#4B5560">REGROW</text>
+  <rect x="380" y="110" width="150" height="120" fill="#E4ECF3" stroke="#245682"/>
+  <text x="392" y="132" font-size="8" fill="#245682">SHEEP GRASS</text>
+  <text x="392" y="150" font-size="8" fill="#4B5560">IN USE</text>
+  <path d="M400 200 H510" fill="none" stroke="#245682"/>
+  <rect x="550" y="110" width="130" height="120" fill="#FFFFFF" stroke="#1C2329"/>
+  <text x="562" y="132" font-size="8" fill="#1C2329">REST</text>
+  <path d="M190 170 H210" fill="none" stroke="#1C2329" stroke-width="1.3" marker-end="url(#fg98-arrow)"/>
+  <path d="M360 170 H380" fill="none" stroke="#1C2329" stroke-width="1.3" marker-end="url(#fg98-arrow)"/>
+  <path d="M530 170 H550" fill="none" stroke="#1C2329" stroke-width="1.3" marker-end="url(#fg98-arrow)"/>
+
+  <rect x="40" y="260" width="400" height="150" fill="#FFFFFF" stroke="#1C2329"/>
+  <text x="52" y="282" font-size="9" fill="#1C2329">FENCE BOTH SPECIES RESPECT</text>
+  <path d="M70 310 V390" fill="none" stroke="#D97706" stroke-width="4"/>
+  <path d="M400 310 V390" fill="none" stroke="#D97706" stroke-width="4"/>
+  <path d="M70 320 H400 M70 340 H400 M70 360 H400 M70 380 H400" fill="none" stroke="#245682" stroke-width="1.4"/>
+  <text x="90" y="308" font-size="8" fill="#245682">WOVEN WIRE TIGHT TO GROUND</text>
+  <text x="90" y="404" font-size="8" fill="#4B5560">HEIGHT A GOAT CANNOT CASUALLY HOP</text>
+
+  <rect x="470" y="260" width="210" height="150" fill="#FEF3E0" stroke="#D97706"/>
+  <text x="486" y="284" font-size="9" fill="#D97706">TWO-STEP LATCH</text>
+  <rect x="510" y="310" width="50" height="70" fill="#FFFFFF" stroke="#1C2329"/>
+  <circle cx="575" cy="330" r="8" fill="#FFFFFF" stroke="#1C2329"/>
+  <circle cx="575" cy="360" r="8" fill="#FFFFFF" stroke="#1C2329"/>
+  <text x="500" y="396" font-size="8" fill="#4B5560">A HOOK IS A TOY</text>
+  <text x="40" y="440" font-size="8" fill="#D97706">SHEEP AND GOATS DO NOT SHARE A MINERAL TUB. COPPER THAT HELPS A GOAT CAN POISON A SHEEP.</text>
+
+  <text x="16" y="492" font-size="9" fill="#1C2329">Rotate before the forage is dirt. Rest is how plants and parasite control both work.</text>
+  <text x="16" y="512" font-size="9" fill="#4B5560">Fence orchard trees. A goat is a pruning crew with no off switch.</text>
+  <text x="16" y="540" font-size="9" fill="#D97706">Night housing beats a speech about coyotes. Guardians help after they are bonded, not the day they arrive.</text>
+  <text x="16" y="568" font-size="9" fill="#245682">FG-80 is the wire. FG-101 is the paddock rest. This figure is the flock using both.</text>
+  <text x="16" y="596" font-size="9" fill="#1C2329">Count noses at the gate. A missing goat is usually conducting research in the garden.</text>
+  <text x="16" y="620" font-size="9" fill="#4B5560">Dry shelter. Wet small ruminants chill even when the calendar says spring.</text>
+</svg>

@@ -1,0 +1,56 @@
+<svg viewBox="0 0 720 640" xmlns="http://www.w3.org/2000/svg" font-family="IBM Plex Mono, monospace">
+  <title>Cattle left-flank bloat, horse colic signs, and a dehydrated scouring calf</title>
+  <defs>
+    <marker id="fg104b-arrow" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse">
+      <path d="M0 0 L10 5 L0 10 z" fill="#1C2329"/>
+    </marker>
+  </defs>
+  <rect x="548" y="12" width="156" height="46" fill="#FFFFFF" stroke="#1C2329" stroke-width="1.5"/>
+  <path d="M548 34 H704 M636 34 V58" fill="none" stroke="#1C2329" stroke-width="1"/>
+  <text x="558" y="28" font-size="11" fill="#1C2329">MB · TRIAGE</text>
+  <text x="558" y="50" font-size="10" fill="#4B5560">SCALE NTS</text>
+  <text x="646" y="50" font-size="10" fill="#4B5560">REV A</text>
+  <text x="16" y="28" font-size="12" fill="#245682">FIG. 2 · BLOAT, COLIC, AND SCOURS</text>
+
+  <rect x="16" y="64" width="688" height="400" fill="#FFFFFF" stroke="#1C2329" stroke-width="1.4"/>
+  <rect x="16" y="64" width="688" height="22" fill="#245682"/>
+  <text x="28" y="79" font-size="11" fill="#FFFFFF">LEFT FLANK · HORSE PAIN · DEHYDRATION · DO NOT DRENCH AN ANIMAL THAT CANNOT SWALLOW</text>
+
+  <rect x="40" y="110" width="200" height="250" fill="#FFFFFF" stroke="#1C2329"/>
+  <text x="56" y="134" font-size="9" fill="#1C2329">CATTLE BLOAT</text>
+  <ellipse cx="140" cy="230" rx="60" ry="40" fill="#E4ECF3" stroke="#245682"/>
+  <ellipse cx="110" cy="210" rx="28" ry="22" fill="#FEF3E0" stroke="#D97706"/>
+  <text x="78" y="214" font-size="8" fill="#D97706">LEFT</text>
+  <text x="56" y="290" font-size="8" fill="#4B5560">SWOLLEN LEFT FLANK</text>
+  <text x="56" y="308" font-size="8" fill="#4B5560">HARD BREATHING</text>
+  <text x="56" y="326" font-size="8" fill="#D97706">EMERGENCY HOUR</text>
+  <text x="56" y="344" font-size="8" fill="#4B5560">WALK. KEEP STANDING.</text>
+
+  <rect x="260" y="110" width="200" height="250" fill="#FFFFFF" stroke="#1C2329"/>
+  <text x="276" y="134" font-size="9" fill="#1C2329">HORSE COLIC</text>
+  <ellipse cx="360" cy="220" rx="55" ry="32" fill="#E4ECF3" stroke="#245682"/>
+  <text x="300" y="270" font-size="8" fill="#4B5560">PAWING · ROLLING</text>
+  <text x="300" y="288" font-size="8" fill="#4B5560">LOOKS AT FLANK</text>
+  <text x="300" y="306" font-size="8" fill="#4B5560">NO MANURE</text>
+  <text x="300" y="324" font-size="8" fill="#D97706">WALK GENTLY</text>
+  <text x="300" y="342" font-size="8" fill="#4B5560">NO MYSTERY DRENCH</text>
+
+  <rect x="480" y="110" width="200" height="250" fill="#FFFFFF" stroke="#1C2329"/>
+  <text x="496" y="134" font-size="9" fill="#1C2329">SCOURS</text>
+  <ellipse cx="580" cy="220" rx="40" ry="24" fill="#FEF3E0" stroke="#D97706"/>
+  <text x="510" y="270" font-size="8" fill="#4B5560">RUNNY MANURE</text>
+  <text x="510" y="288" font-size="8" fill="#4B5560">SUNKEN EYES</text>
+  <text x="510" y="306" font-size="8" fill="#4B5560">WILL NOT DRINK</text>
+  <text x="510" y="324" font-size="8" fill="#D97706">ELECTROLYTES</text>
+  <text x="510" y="342" font-size="8" fill="#4B5560">OFTEN, SMALL AMOUNTS</text>
+  <text x="40" y="390" font-size="8" fill="#D97706">MASTITIS: HOT QUARTER, CLOTS, ABNORMAL MILK. MILK OUT. KEEP CLEAN. THAT MILK IS NOT CHEESE.</text>
+  <text x="40" y="430" font-size="8" fill="#4B5560">A STOMACH TUBE IS A SKILLED TOOL. IF YOU DO NOT KNOW HOW, DO NOT INVENT THE SKILL ON A DYING COW.</text>
+  <text x="40" y="450" font-size="8" fill="#4B5560">FG-102 IS THE NEWBORN. THIS FIGURE IS THE NEWBORN THAT GOT SICK.</text>
+
+  <text x="16" y="492" font-size="9" fill="#1C2329">Frothy bloat from lush legumes and free-gas bloat from a choke are both emergencies.</text>
+  <text x="16" y="512" font-size="9" fill="#4B5560">Many horse colics are gut pain. Some become a surgical hour. Get help if help exists.</text>
+  <text x="16" y="540" font-size="9" fill="#D97706">Scours kills by dehydration. Clean water, a pinch of salt, a little sugar or honey, given often.</text>
+  <text x="16" y="568" font-size="9" fill="#245682">Pasture rest is the first parasite medicine. Pale eyelids in sheep and goats are a FAMACHA look.</text>
+  <text x="16" y="596" font-size="9" fill="#1C2329">Know the toxic plants on your ground. Wilted cherry, yew, oleander, and nightshade are not forage.</text>
+  <text x="16" y="620" font-size="9" fill="#4B5560">A bitter tea is not a dewormer. Do not experiment on pregnant animals.</text>
+</svg>

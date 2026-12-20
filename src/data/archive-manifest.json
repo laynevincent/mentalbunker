@@ -1,12 +1,12 @@
 {
   "version": "2026-12-20",
   "buildDate": "2026-12-20",
-  "fieldGuideCount": 95,
+  "fieldGuideCount": 105,
   "vaultCount": 5,
-  "pdfCount": 100,
-  "totalPdfBytes": 6401265,
-  "zipBytes": 5967023,
-  "zipSha256": "b0e6bfdf03cb2a2b097bc3ad293eadf2edf3f32637c7a59f1268ee0d18d9f8ec",
+  "pdfCount": 110,
+  "totalPdfBytes": 7053027,
+  "zipBytes": 6585672,
+  "zipSha256": "64e10a8a9ca4a0d219b0d40af3448541c6860258fd8eb2c953e7c45e070e8073",
   "files": [
     {
       "guideId": "FG-01",
@@ -97,6 +97,60 @@
       "bytes": 59904,
       "pages": 5,
       "sha256": "a3acc7c6a64431677e371d7dc62d8d4aa392b503ae68e85a011790f39b3b30ea"
+    },
+    {
+      "guideId": "FG-100",
+      "wing": "field-guides",
+      "title": "Poultry & Waterfowl at Farm Scale",
+      "filename": "fg-100-poultry-and-waterfowl-at-farm-scale.pdf",
+      "bytes": 64236,
+      "pages": 6,
+      "sha256": "d7a153896f94104a8bb638961cd0c532a64eff264371b45550366159464073ce"
+    },
+    {
+      "guideId": "FG-101",
+      "wing": "field-guides",
+      "title": "Pasture Management, Rotational Grazing & Haymaking",
+      "filename": "fg-101-pasture-management-rotational-grazing-and-haymaking.pdf",
+      "bytes": 62490,
+      "pages": 6,
+      "sha256": "57ff822e78ea5ef44458b628f4d9fcd292ea7e3fec207d1f32e7311fe9e9a717"
+    },
+    {
+      "guideId": "FG-102",
+      "wing": "field-guides",
+      "title": "Livestock Breeding, Birthing & Young-Stock Care",
+      "filename": "fg-102-livestock-breeding-birthing-and-young-stock-care.pdf",
+      "bytes": 66279,
+      "pages": 6,
+      "sha256": "64a1f257c4eb3c67b622a6b8010a5d7d3dc8d0fea3bac9a3bfdd1f6bc6d2ab81"
+    },
+    {
+      "guideId": "FG-103",
+      "wing": "field-guides",
+      "title": "Hoof Trimming, Farrier Basics & Harness/Tack Repair",
+      "filename": "fg-103-hoof-trimming-farrier-basics-and-harness-tack-repair.pdf",
+      "bytes": 63174,
+      "pages": 6,
+      "sha256": "d33b768c3e47bf675161bf8696ef62b4be7dffc5c88e048e4f2ef8e8c2f2cd02"
+    },
+    {
+      "guideId": "FG-104",
+      "wing": "field-guides",
+      "title": "Field Livestock Veterinary Care & Disease Prevention",
+      "filename": "fg-104-field-livestock-veterinary-care-and-disease-prevention.pdf",
+      "bytes": 68203,
+      "pages": 6,
+      "sha256": "d41bf6057d894f13878a52aa9e2a7e17a2a850558dcbb20ea3da02bc0a3678bf"
+    },
+    {
+      "guideId": "FG-105",
+      "wing": "field-guides",
+      "title": "Starting & Running a Working Farm or Ranch",
+      "filename": "fg-105-starting-and-running-a-working-farm-or-ranch.pdf",
+      "bytes": 64949,
+      "pages": 6,
+      "sha256": "bdf47c04af35d06d981a79b8d1b2866b522f07129322a55ae41ee12e4a3b1fc5"
     },
     {
       "guideId": "FG-11",
@@ -862,6 +916,42 @@
       "bytes": 62383,
       "pages": 5,
       "sha256": "461d247e70256f420bf13d518be8bebed012d9767a1543a9c1d52aa40024d1bd"
+    },
+    {
+      "guideId": "FG-96",
+      "wing": "field-guides",
+      "title": "Raising & Managing Beef & Dairy Cattle",
+      "filename": "fg-96-raising-and-managing-beef-and-dairy-cattle.pdf",
+      "bytes": 70199,
+      "pages": 7,
+      "sha256": "5ab2ccaf34d4442fcef4ade205df07ec4455bca42e3d10bd14392f1426a034ca"
+    },
+    {
+      "guideId": "FG-97",
+      "wing": "field-guides",
+      "title": "Raising Hogs & Pigs",
+      "filename": "fg-97-raising-hogs-and-pigs.pdf",
+      "bytes": 64111,
+      "pages": 6,
+      "sha256": "526e75feb504953a795da180b011d3797f63d48f01073170534a104ae912a82d"
+    },
+    {
+      "guideId": "FG-98",
+      "wing": "field-guides",
+      "title": "Raising Goats & Sheep",
+      "filename": "fg-98-raising-goats-and-sheep.pdf",
+      "bytes": 64681,
+      "pages": 6,
+      "sha256": "f3bebb6c5d23554d8fe09340377730f00545340d8f81f7994dceb4a0592d49db"
+    },
+    {
+      "guideId": "FG-99",
+      "wing": "field-guides",
+      "title": "Horses, Mules & Draft Oxen",
+      "filename": "fg-99-horses-mules-and-draft-oxen.pdf",
+      "bytes": 63440,
+      "pages": 6,
+      "sha256": "e42c114dd728c61a1238186f18c2087bb85041b8717fb962409e02e698085875"
     },
     {
       "guideId": "V-01",

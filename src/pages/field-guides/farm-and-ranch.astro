@@ -1,0 +1,208 @@
+---
+import Base from '../../layouts/Base.astro';
+
+const steps = [
+  {
+    n: '01',
+    id: 'FG-88',
+    href: '/guides/fg-88-site-selection-layout-and-no-supply-chain-foundations',
+    title: 'Site, Water & Layout',
+    body: 'High dry ground, drainage, and a house that does not sit in splash. Pair with FG-71 and FG-33 for wells, springs, and gravity water before any animal arrives.',
+  },
+  {
+    n: '02',
+    id: 'FG-101',
+    href: '/guides/fg-101-pasture-management-rotational-grazing-and-haymaking',
+    title: 'Pasture, Hay & Troughs',
+    body: 'Stocking rates, paddock rest, hand haymaking, and gravity water. Grass is the farm’s real crop. Hay is that crop moved into winter.',
+  },
+  {
+    n: '03',
+    id: 'FG-92',
+    href: '/guides/fg-92-amish-style-barns-outbuildings-and-farm-structures',
+    title: 'Barns & Outbuildings',
+    body: 'Stalls, lofts, coops, spring houses, and smokehouses. Shelter before stock. Cross-link the Tree to House path for the buildings themselves.',
+  },
+  {
+    n: '04',
+    id: 'FG-93',
+    href: '/guides/fg-93-stockades-palisades-corrals-fencing-and-heavy-gates',
+    title: 'Fencing, Corrals & Gates',
+    body: 'Posts, rails, corrals, and gates that hold. FG-80 is the wire. A farm without a fence is a suggestion.',
+  },
+  {
+    n: '05',
+    id: 'FG-95',
+    href: '/guides/fg-95-farm-wagons-two-wheel-carts-and-basic-wheelwrighting',
+    title: 'Wagons & Haul',
+    body: 'Carts, wagons, and the running gear a team can pull. FG-94 is the handcart and sledge. Fuel is optional. A hitch is not.',
+  },
+  {
+    n: '06',
+    id: 'FG-11',
+    href: '/guides/fg-11-backyard-chickens-rabbits-and-small-livestock',
+    title: 'Small Livestock Start',
+    body: 'Backyard chickens and rabbits: mesh, daily care, and illness caught early. The on-ramp before a farm-scale flock.',
+  },
+  {
+    n: '07',
+    id: 'FG-96',
+    href: '/guides/fg-96-raising-and-managing-beef-and-dairy-cattle',
+    title: 'Beef & Dairy Cattle',
+    body: 'Breed choice, pasture and water, chutes, hand milking, calves, and the herd year.',
+  },
+  {
+    n: '08',
+    id: 'FG-97',
+    href: '/guides/fg-97-raising-hogs-and-pigs',
+    title: 'Hogs & Pigs',
+    body: 'Pasture and woodlot pigs, farrowing, hog-proof fence, forage and slop, humane harvest and salt cure.',
+  },
+  {
+    n: '09',
+    id: 'FG-98',
+    href: '/guides/fg-98-raising-goats-and-sheep',
+    title: 'Goats & Sheep',
+    body: 'Dairy and meat goats, wool and hair sheep, browse rotation, hand shearing, predators, and guardians.',
+  },
+  {
+    n: '10',
+    id: 'FG-99',
+    href: '/guides/fg-99-horses-mules-and-draft-oxen',
+    title: 'Horses, Mules & Oxen',
+    body: 'Draft stock, collars and yokes, hitching to wagon, plow, and sledge, and daily care without fuel.',
+  },
+  {
+    n: '11',
+    id: 'FG-100',
+    href: '/guides/fg-100-poultry-and-waterfowl-at-farm-scale',
+    title: 'Farm Poultry & Waterfowl',
+    body: 'Ducks, geese, turkeys, guineas, heritage chickens, broody hatches, and breeding flocks that replace themselves.',
+  },
+  {
+    n: '12',
+    id: 'FG-102',
+    href: '/guides/fg-102-livestock-breeding-birthing-and-young-stock-care',
+    title: 'Breeding & Birthing',
+    body: 'Heat, gestation calendars, normal versus assisted birth, colostrum, orphans, and not breeding the herd into a corner.',
+  },
+  {
+    n: '13',
+    id: 'FG-103',
+    href: '/guides/fg-103-hoof-trimming-farrier-basics-and-harness-tack-repair',
+    title: 'Hooves, Farrier & Tack',
+    body: 'Trim goat, sheep, cattle, and horse feet. Pull a shoe. Stitch leather. Repair harness with rawhide and rope.',
+  },
+  {
+    n: '14',
+    id: 'FG-104',
+    href: '/guides/fg-104-field-livestock-veterinary-care-and-disease-prevention',
+    title: 'Field Veterinary Care',
+    body: 'Vital signs, quarantine, bloat, colic, mastitis, scours, wounds, parasites, and a field kit.',
+  },
+  {
+    n: '15',
+    id: 'FG-105',
+    href: '/guides/fg-105-starting-and-running-a-working-farm-or-ranch',
+    title: 'Run the Farm Year',
+    body: 'Site layout, four-season chores, feed and water budgets, manure, winter prep, and neighbor labor-swaps.',
+  },
+];
+
+const companions = [
+  { href: '/guides/fg-54-dairy-cheesemaking-and-cultured-foods', label: 'FG-54 Dairy' },
+  { href: '/guides/fg-70-composting-soil-building-and-natural-fertilizers', label: 'FG-70 Compost' },
+  { href: '/guides/fg-71-water-testing-driven-wells-hand-pumps-and-spring-boxes', label: 'FG-71 Wells' },
+  { href: '/guides/fg-80-fencing-h-braces-wire-stretchers-and-heavy-gates', label: 'FG-80 Wire Fence' },
+  { href: '/guides/fg-09-food-preservation-without-a-freezer', label: 'FG-09 Preservation' },
+  { href: '/guides/fg-94-handcarts-wheelbarrows-stone-boats-and-sledges', label: 'FG-94 Handcarts' },
+  { href: '/field-guides/homestead-construction', label: 'Tree to House roadmap' },
+];
+---
+
+<Base
+  title="Farm & Ranch Operations"
+  description="Master roadmap for starting and running a working farm or ranch: site, pasture, water, buildings, fencing, species care, breeding, hooves, field veterinary work, and the year-round operation."
+  footerNote="Farm and ranch roadmap · 100% copyright-clean"
+>
+  <div class="wrap page-intro" data-pagefind-body>
+    <span class="visually-hidden" data-pagefind-filter="wing:Field Guides"></span>
+    <div class="crumbs">
+      <a href="/field-guides">Wing 1 / The Field Guides</a>
+      {' / '}
+      <a href="/field-guides/food-water-wildcraft">Food, Water &amp; Wildcraft</a>
+      {' / '}
+      <b>Farm &amp; Ranch</b>
+    </div>
+    <div class="spec-strip">
+      <span class="hl">W1-FW</span>
+      <span>Master roadmap</span>
+      <span>FG-11 · FG-92–95 · FG-96–FG-105</span>
+      <span>Pasture, stock &amp; hand tools</span>
+    </div>
+    <h1>Farm &amp; Ranch Operations</h1>
+    <p>
+      Start with water, fence, and grass. Finish with a herd you can feed through winter and a wagon
+      a team can pull. Every sheet on this path assumes the feed store, the clinic, and the fuel tank
+      may be rumors: forage, hand tools, field triage, and neighbors who still know how to swap a day’s work.
+    </p>
+  </div>
+
+  <div class="wrap catalog homestead-roadmap" data-pagefind-body>
+    <span class="visually-hidden" data-pagefind-filter="wing:Field Guides"></span>
+
+    <section class="why">
+      <div class="blk-h">
+        <span class="n">Farm rule</span>
+        <h3>Like the animals still have to eat when the catalog is gone</h3>
+      </div>
+      <div class="why-body">
+        <p>
+          These sheets teach stocking, handling, birth, feet, and the chore year — then show the
+          forage-first baseline. Salvage wire, a sound wagon, and a borrowed bull are welcome when
+          you have them. A grain contract and a clinic on speed-dial are not the plan.
+        </p>
+      </div>
+    </section>
+
+    <ol class="roadmap-steps">
+      {
+        steps.map((step) => (
+          <li>
+            <a class="roadmap-step" href={step.href}>
+              <span class="roadmap-n">{step.n}</span>
+              <span class="roadmap-id">{step.id}</span>
+              <span class="roadmap-copy">
+                <strong>{step.title}</strong>
+                <em>{step.body}</em>
+              </span>
+            </a>
+          </li>
+        ))
+      }
+    </ol>
+
+    <h2 class="wh" style="margin-top:28px">
+      <span class="tag">Beside the path</span>
+      <span style="font-family:var(--font-display);text-transform:uppercase">Companion sheets</span>
+      <span class="rule"></span>
+    </h2>
+    <p class="roadmap-companions">
+      {
+        companions.map((item, index) => (
+          <>
+            {index > 0 && ' · '}
+            <a href={item.href}>{item.label}</a>
+          </>
+        ))
+      }
+    </p>
+    <p class="roadmap-companions">
+      <a href="/field-guides/food-water-wildcraft">Open the W1-FW track →</a>
+      {' · '}
+      <a href="/field-guides/homestead-construction">Tree to House roadmap →</a>
+      {' · '}
+      <a href="/field-guides">All field guides →</a>
+    </p>
+  </div>
+</Base>

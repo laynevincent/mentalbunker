@@ -1,0 +1,53 @@
+<svg viewBox="0 0 720 640" xmlns="http://www.w3.org/2000/svg" font-family="IBM Plex Mono, monospace">
+  <title>Horseshoe nail path from white line through the wall to a clinch, and a two-needle saddle stitch in leather</title>
+  <defs>
+    <marker id="fg103b-arrow" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse">
+      <path d="M0 0 L10 5 L0 10 z" fill="#1C2329"/>
+    </marker>
+  </defs>
+  <rect x="548" y="12" width="156" height="46" fill="#FFFFFF" stroke="#1C2329" stroke-width="1.5"/>
+  <path d="M548 34 H704 M636 34 V58" fill="none" stroke="#1C2329" stroke-width="1"/>
+  <text x="558" y="28" font-size="11" fill="#1C2329">MB · SHOE</text>
+  <text x="558" y="50" font-size="10" fill="#4B5560">SCALE NTS</text>
+  <text x="646" y="50" font-size="10" fill="#4B5560">REV A</text>
+  <text x="16" y="28" font-size="12" fill="#245682">FIG. 2 · NAIL PATH, CLINCH, AND SADDLE STITCH</text>
+
+  <rect x="16" y="64" width="688" height="400" fill="#FFFFFF" stroke="#1C2329" stroke-width="1.4"/>
+  <rect x="16" y="64" width="688" height="22" fill="#245682"/>
+  <text x="28" y="79" font-size="11" fill="#FFFFFF">TRIM FIRST · NAIL IN THE WHITE LINE · CLINCH · STITCH LEATHER SO IT HOLDS</text>
+
+  <path d="M80 340 L110 160 L250 150 L290 340 Z" fill="#E4ECF3" stroke="#245682" stroke-width="1.5"/>
+  <path d="M90 340 H280" fill="none" stroke="#1C2329" stroke-width="6"/>
+  <text x="140" y="360" font-size="8" fill="#1C2329">SHOE</text>
+  <path d="M140 340 L155 250" fill="none" stroke="#D97706" stroke-width="2"/>
+  <circle cx="155" cy="250" r="4" fill="#D97706"/>
+  <text x="164" y="248" font-size="8" fill="#D97706">EXIT AND CLINCH</text>
+  <text x="100" y="300" font-size="8" fill="#245682">WHITE LINE ENTRY</text>
+  <path d="M200 340 L185 230" fill="none" stroke="#D97706" stroke-width="2" stroke-dasharray="4 3"/>
+  <text x="200" y="220" font-size="8" fill="#D97706">TOO HIGH = QUICK</text>
+  <text x="80" y="390" font-size="8" fill="#4B5560">TOO LOW: SHOE LOOSENS. TOO HIGH: LAME HORSE.</text>
+
+  <rect x="360" y="120" width="310" height="250" fill="#FFFFFF" stroke="#1C2329"/>
+  <text x="376" y="146" font-size="9" fill="#1C2329">SADDLE STITCH</text>
+  <path d="M400 200 H620" fill="none" stroke="#245682" stroke-width="8"/>
+  <path d="M400 240 H620" fill="none" stroke="#245682" stroke-width="8"/>
+  <circle cx="430" cy="220" r="4" fill="#D97706"/>
+  <circle cx="470" cy="220" r="4" fill="#D97706"/>
+  <circle cx="510" cy="220" r="4" fill="#D97706"/>
+  <circle cx="550" cy="220" r="4" fill="#D97706"/>
+  <circle cx="590" cy="220" r="4" fill="#D97706"/>
+  <path d="M430 200 L430 240 M470 200 L470 240 M510 200 L510 240 M550 200 L550 240 M590 200 L590 240" fill="none" stroke="#D97706" stroke-width="1.4"/>
+  <text x="376" y="280" font-size="8" fill="#4B5560">TWO NEEDLES · WAXED THREAD</text>
+  <text x="376" y="300" font-size="8" fill="#4B5560">EACH HOLE USED TWICE</text>
+  <text x="376" y="330" font-size="8" fill="#D97706">A RUNNING STITCH PULLS OUT</text>
+  <text x="376" y="350" font-size="8" fill="#D97706">IN THE FURROW</text>
+  <text x="40" y="420" font-size="8" fill="#4B5560">PULL A SHOE BY CUTTING CLINCHES. DO NOT RIP THE WALL. FG-25 IS THE FORGE FOR HOT SHOEING.</text>
+  <text x="40" y="440" font-size="8" fill="#D97706">A SHOE NAILED ONTO A LONG, UNBALANCED FOOT IS JEWELRY ON A LIMP.</text>
+
+  <text x="16" y="492" font-size="9" fill="#1C2329">Cold shoeing fits iron to a trimmed foot. Hot shoeing seats the shoe with forge heat, then cools, nails, and clinches.</text>
+  <text x="16" y="512" font-size="9" fill="#4B5560">Barefoot is honest if work and ground allow it. Shoes are for wear, not fashion. Goats do not need iron.</text>
+  <text x="16" y="540" font-size="9" fill="#D97706">Rawhide soaks, wraps, and dries tight. It is a repair. A spare hame strap is still cheaper than a runaway.</text>
+  <text x="16" y="568" font-size="9" fill="#245682">FG-41 is the leather. FG-18 is the splice. This figure is the shoe and the stitch under load.</text>
+  <text x="16" y="596" font-size="9" fill="#1C2329">Oil dry leather. Muddy leather wants cleaning first. Oil on mud is a paste, not care.</text>
+  <text x="16" y="620" font-size="9" fill="#4B5560">A loose shoe that slaps is a pulled shoe waiting to tear the wall.</text>
+</svg>

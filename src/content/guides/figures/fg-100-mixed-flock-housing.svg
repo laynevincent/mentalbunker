@@ -1,0 +1,53 @@
+<svg viewBox="0 0 720 640" xmlns="http://www.w3.org/2000/svg" font-family="IBM Plex Mono, monospace">
+  <title>Mixed poultry housing with high roosts for chickens and guineas, dry floor for waterfowl, drinkers on gravel, and hardware cloth</title>
+  <defs>
+    <marker id="fg100-arrow" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse">
+      <path d="M0 0 L10 5 L0 10 z" fill="#1C2329"/>
+    </marker>
+    <pattern id="fg100-mesh" width="8" height="8" patternUnits="userSpaceOnUse">
+      <path d="M0 0 H8 M0 0 V8" fill="none" stroke="#245682" stroke-width="0.6"/>
+    </pattern>
+  </defs>
+  <rect x="548" y="12" width="156" height="46" fill="#FFFFFF" stroke="#1C2329" stroke-width="1.5"/>
+  <path d="M548 34 H704 M636 34 V58" fill="none" stroke="#1C2329" stroke-width="1"/>
+  <text x="558" y="28" font-size="11" fill="#1C2329">MB · FLOCK</text>
+  <text x="558" y="50" font-size="10" fill="#4B5560">SCALE NTS</text>
+  <text x="646" y="50" font-size="10" fill="#4B5560">REV A</text>
+  <text x="16" y="28" font-size="12" fill="#245682">FIG. 1 · MIXED FLOCK HOUSING AND PREDATOR MESH</text>
+
+  <rect x="16" y="64" width="688" height="400" fill="#FFFFFF" stroke="#1C2329" stroke-width="1.4"/>
+  <rect x="16" y="64" width="688" height="22" fill="#245682"/>
+  <text x="28" y="79" font-size="11" fill="#FFFFFF">ELEVATION · ROOSTS HIGH · WATERFOWL DRY · AIR ABOVE THE BIRDS · MESH ON EVERY HOLE</text>
+
+  <path d="M80 360 L80 160 L360 110 L640 160 L640 360 Z" fill="#FFFFFF" stroke="#1C2329" stroke-width="1.5"/>
+  <path d="M80 160 L360 110 L640 160" fill="none" stroke="#D97706" stroke-width="3"/>
+  <rect x="100" y="150" width="40" height="28" fill="url(#fg100-mesh)" stroke="#245682"/>
+  <rect x="580" y="150" width="40" height="28" fill="url(#fg100-mesh)" stroke="#245682"/>
+  <text x="108" y="144" font-size="8" fill="#245682">VENT</text>
+  <path d="M140 164 H200" fill="none" stroke="#245682" stroke-width="1.2" marker-end="url(#fg100-arrow)"/>
+  <text x="210" y="168" font-size="8" fill="#245682">AIR CROSSES HIGH</text>
+
+  <path d="M140 220 H300" fill="none" stroke="#D97706" stroke-width="4"/>
+  <text x="150" y="212" font-size="8" fill="#D97706">CHICKEN / GUINEA ROOST</text>
+  <rect x="140" y="250" width="50" height="36" fill="#FEF3E0" stroke="#D97706"/>
+  <text x="146" y="272" font-size="8" fill="#D97706">NEST</text>
+  <rect x="360" y="300" width="240" height="50" fill="#E4ECF3" stroke="#245682"/>
+  <text x="400" y="330" font-size="8" fill="#245682">DUCK / GOOSE DRY FLOOR</text>
+  <rect x="500" y="250" width="70" height="28" fill="#FFFFFF" stroke="#1C2329"/>
+  <text x="508" y="268" font-size="8" fill="#1C2329">DRINKER</text>
+  <rect x="490" y="278" width="90" height="16" fill="#E4ECF3" stroke="#245682"/>
+  <text x="492" y="290" font-size="7" fill="#245682">GRAVEL</text>
+  <rect x="80" y="360" width="560" height="16" fill="#FEF3E0" stroke="#D97706"/>
+  <text x="280" y="372" font-size="8" fill="#D97706">SKIRT 12 IN OR MORE</text>
+  <rect x="300" y="300" width="40" height="60" fill="#FFFFFF" stroke="#1C2329"/>
+  <text x="292" y="292" font-size="8" fill="#1C2329">POP DOOR</text>
+  <text x="40" y="400" font-size="8" fill="#4B5560">HARDWARE CLOTH ON VENTS, WINDOWS, AND THE SKIRT. CHICKEN WIRE IS NOT THE SECURITY LAYER.</text>
+  <text x="40" y="440" font-size="8" fill="#D97706">LOCK UP AT DUSK. A RUN IS DAYLIGHT HOUSING. NIGHT BELONGS BEHIND A TWO-STEP LATCH.</text>
+
+  <text x="16" y="492" font-size="9" fill="#1C2329">Chickens hate duck puddles. Ducks hate a high roost as a bedroom. Shared yards still want housing that fits each bird.</text>
+  <text x="16" y="512" font-size="9" fill="#4B5560">Drinkers sit on gravel or wire so the puddle drains away from bedding.</text>
+  <text x="16" y="540" font-size="9" fill="#D97706">Ducklings drown in steep buckets. Give water they can climb out of.</text>
+  <text x="16" y="568" font-size="9" fill="#245682">FG-11 drew the backyard skirt. This figure scales it to a farm flock.</text>
+  <text x="16" y="596" font-size="9" fill="#1C2329">Guineas roost high and alarm-call. That is a feature if you wanted an alarm.</text>
+  <text x="16" y="620" font-size="9" fill="#4B5560">Raise the house off mud. Ammonia means more air or drier bedding, not a tighter box.</text>
+</svg>

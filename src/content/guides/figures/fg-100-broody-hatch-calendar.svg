@@ -1,0 +1,49 @@
+<svg viewBox="0 0 720 640" xmlns="http://www.w3.org/2000/svg" font-family="IBM Plex Mono, monospace">
+  <title>Broody hen nest and incubation calendar for chickens, ducks, turkeys, Muscovies, and geese</title>
+  <defs>
+    <marker id="fg100b-arrow" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse">
+      <path d="M0 0 L10 5 L0 10 z" fill="#1C2329"/>
+    </marker>
+  </defs>
+  <rect x="548" y="12" width="156" height="46" fill="#FFFFFF" stroke="#1C2329" stroke-width="1.5"/>
+  <path d="M548 34 H704 M636 34 V58" fill="none" stroke="#1C2329" stroke-width="1"/>
+  <text x="558" y="28" font-size="11" fill="#1C2329">MB · HATCH</text>
+  <text x="558" y="50" font-size="10" fill="#4B5560">SCALE NTS</text>
+  <text x="646" y="50" font-size="10" fill="#4B5560">REV A</text>
+  <text x="16" y="28" font-size="12" fill="#245682">FIG. 2 · BROODY NEST AND HATCH DAYS</text>
+
+  <rect x="16" y="64" width="688" height="400" fill="#FFFFFF" stroke="#1C2329" stroke-width="1.4"/>
+  <rect x="16" y="64" width="688" height="22" fill="#245682"/>
+  <text x="28" y="79" font-size="11" fill="#FFFFFF">A HEN THAT STAYS · FERTILE EGGS · DAYS BY SPECIES · NO CORD REQUIRED</text>
+
+  <ellipse cx="180" cy="240" rx="90" ry="60" fill="#FEF3E0" stroke="#D97706" stroke-width="1.5"/>
+  <ellipse cx="180" cy="250" rx="50" ry="28" fill="#FFFFFF" stroke="#D97706"/>
+  <circle cx="160" cy="248" r="8" fill="#E4ECF3" stroke="#245682"/>
+  <circle cx="180" cy="252" r="8" fill="#E4ECF3" stroke="#245682"/>
+  <circle cx="200" cy="248" r="8" fill="#E4ECF3" stroke="#245682"/>
+  <text x="140" y="200" font-size="9" fill="#D97706">BROODY HEN</text>
+  <text x="128" y="320" font-size="8" fill="#4B5560">QUIET CRATE · FEED NEARBY</text>
+  <rect x="80" y="350" width="200" height="50" fill="#FFFFFF" stroke="#1C2329"/>
+  <text x="92" y="372" font-size="8" fill="#1C2329">LET HER OFF ONCE A DAY</text>
+  <text x="92" y="388" font-size="8" fill="#4B5560">IF SHE WILL GO</text>
+
+  <rect x="320" y="120" width="350" height="280" fill="#FFFFFF" stroke="#1C2329"/>
+  <text x="336" y="146" font-size="9" fill="#1C2329">INCUBATION DAYS</text>
+  <text x="336" y="176" font-size="8" fill="#245682">CHICKEN .............. ABOUT 21</text>
+  <text x="336" y="200" font-size="8" fill="#245682">DUCK ................. ABOUT 28</text>
+  <text x="336" y="224" font-size="8" fill="#245682">TURKEY ............... ABOUT 28</text>
+  <text x="336" y="248" font-size="8" fill="#245682">MUSCOVY .............. ABOUT 35</text>
+  <text x="336" y="272" font-size="8" fill="#245682">GOOSE ............ 28 TO 35</text>
+  <text x="336" y="306" font-size="8" fill="#D97706">STORE EGGS COOL, POINTED END DOWN</text>
+  <text x="336" y="326" font-size="8" fill="#D97706">SET WITHIN ABOUT A WEEK</text>
+  <text x="336" y="356" font-size="8" fill="#4B5560">REMOVE A ROTTEN EGG BEFORE IT FAILS</text>
+  <text x="336" y="376" font-size="8" fill="#4B5560">LOUDLY IN THE NEST</text>
+  <text x="40" y="440" font-size="8" fill="#D97706">LEAVE HATCH DAY ALONE UNLESS A CHICK IS SHRINK-WRAPPED. HELP IS A LAST RESORT.</text>
+
+  <text x="16" y="492" font-size="9" fill="#1C2329">A hen that visits a nest is not a broody. A broody growls, fluffs, and stays.</text>
+  <text x="16" y="512" font-size="9" fill="#4B5560">Too many eggs chill at the edges. Size the clutch to the hen.</text>
+  <text x="16" y="540" font-size="9" fill="#D97706">Heritage birds that mate and brood are the hatchery when the cord is dead.</text>
+  <text x="16" y="568" font-size="9" fill="#245682">Candle with a lamp or the sun if you can. A clear egg at a week is usually infertile.</text>
+  <text x="16" y="596" font-size="9" fill="#1C2329">Poults and ducklings need the mother’s heat, dry footing, and water they cannot drown in.</text>
+  <text x="16" y="620" font-size="9" fill="#4B5560">Write the set date on a board. Memory is how hatch day becomes a surprise.</text>
+</svg>
