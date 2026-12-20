@@ -17,10 +17,14 @@ export interface MapPrintSnapshot {
   printedAt: string;
   scaleLabel: string;
   scaleWidthPx: number;
+  canvasWidth: number;
+  canvasHeight: number;
   filename: string;
 }
 
 const PRINT_ROOT_ID = 'map-print-root';
+const PRINT_IFRAME_ID = 'map-print-frame';
+const PRINT_IFRAME_TIMEOUT_MS = 60_000;
 
 function formatCoord(value: number, digits = 4): string {
   return value.toFixed(digits);
@@ -94,6 +98,25 @@ async function waitForRender(map: MapLibreMap): Promise<void> {
   });
 }
 
+export function escapePrintHtml(value: string): string {
+  return value
+    .replace(/&/g, '&amp;')
+    .replace(/</g, '&lt;')
+    .replace(/>/g, '&gt;')
+    .replace(/"/g, '&quot;')
+    .replace(/'/g, '&#39;');
+}
+
+function sheetTitle(title: string): string {
+  return title.trim() || 'Custom Map Print';
+}
+
+function scaleBarPercent(snapshot: MapPrintSnapshot): string {
+  const canvasWidth = Math.max(snapshot.canvasWidth, 1);
+  const percent = Math.max(8, Math.min(42, (snapshot.scaleWidthPx / canvasWidth) * 100));
+  return `${percent.toFixed(2)}%`;
+}
+
 export async function captureMapPng(map: MapLibreMap): Promise<string> {
   if (!map.loaded()) {
     await new Promise<void>((resolve) => map.once('idle', () => resolve()));
@@ -116,6 +139,7 @@ export async function buildPrintSnapshot(
   viewer: HighZoomViewer,
 ): Promise<MapPrintSnapshot> {
   const dataUrl = await captureMapPng(map);
+  const canvas = map.getCanvas();
   const center = map.getCenter();
   const zoom = map.getZoom();
   const tier = activeDetailTier(center.lng, center.lat, zoom, viewer);
@@ -133,6 +157,8 @@ export async function buildPrintSnapshot(
     printedAt: new Date().toLocaleString('en-US', { dateStyle: 'medium', timeStyle: 'short' }),
     scaleLabel: scale.label,
     scaleWidthPx: scale.widthPx,
+    canvasWidth: canvas.width,
+    canvasHeight: canvas.height,
     filename: `mental-bunker-map-z${zoom.toFixed(1)}-${formatCoord(lat)}-${formatCoord(lon)}.png`,
   };
 }
@@ -144,6 +170,251 @@ export function downloadSnapshotPng(snapshot: MapPrintSnapshot) {
   document.body.appendChild(link);
   link.click();
   link.remove();
+}
+
+const PRINT_DOCUMENT_CSS = `
+  @page { size: letter landscape; margin: 0.35in; }
+  html, body {
+    margin: 0;
+    padding: 0;
+    width: 100%;
+    height: 100%;
+    overflow: hidden;
+    background: #fff;
+    -webkit-print-color-adjust: exact;
+    print-color-adjust: exact;
+  }
+  .sheet {
+    height: 7.7in;
+    max-height: 7.7in;
+    box-sizing: border-box;
+    display: flex;
+    flex-direction: column;
+    gap: 8pt;
+    page-break-inside: avoid;
+    break-inside: avoid;
+    color: #1c2329;
+    font-family: "IBM Plex Sans", "Segoe UI", Helvetica, Arial, sans-serif;
+  }
+  .kicker {
+    margin: 0;
+    font-family: "IBM Plex Mono", ui-monospace, Consolas, monospace;
+    font-size: 8.5pt;
+    letter-spacing: 0.08em;
+    text-transform: uppercase;
+    color: #245682;
+  }
+  h1 {
+    margin: 1pt 0 0;
+    font-size: 16pt;
+    line-height: 1.1;
+    text-transform: uppercase;
+  }
+  .meta {
+    display: flex;
+    flex-wrap: nowrap;
+    align-items: stretch;
+    gap: 6pt;
+    margin: 0;
+  }
+  .meta div {
+    flex: 1 1 0;
+    min-width: 0;
+    border: 0.6pt solid #cbd5e1;
+    padding: 3pt 5pt;
+  }
+  .meta dt {
+    margin: 0;
+    font-family: "IBM Plex Mono", ui-monospace, Consolas, monospace;
+    font-size: 7pt;
+    letter-spacing: 0.06em;
+    text-transform: uppercase;
+    color: #4b5560;
+  }
+  .meta dd {
+    margin: 1pt 0 0;
+    font-size: 8pt;
+    line-height: 1.15;
+    white-space: normal;
+    overflow-wrap: anywhere;
+  }
+  .meta div:nth-child(3) { flex: 1.6 1 0; }
+  .frame {
+    flex: 1 1 auto;
+    min-height: 0;
+    position: relative;
+    overflow: hidden;
+    border: 1pt solid #cbd5e1;
+    background: #e8eef3;
+  }
+  .frame img {
+    width: 100%;
+    height: 100%;
+    object-fit: contain;
+    display: block;
+  }
+  .compass {
+    position: absolute;
+    top: 8pt;
+    right: 8pt;
+    padding: 3pt;
+    background: rgba(255, 255, 255, 0.92);
+    border: 0.8pt solid #1c2329;
+  }
+  .scale {
+    position: absolute;
+    left: 8pt;
+    bottom: 8pt;
+    display: grid;
+    gap: 2pt;
+    padding: 4pt 6pt;
+    background: rgba(255, 255, 255, 0.92);
+    border: 0.8pt solid #1c2329;
+    font-family: "IBM Plex Mono", ui-monospace, Consolas, monospace;
+    font-size: 8pt;
+  }
+  .scale span {
+    display: block;
+    height: 6pt;
+    border: 0.8pt solid #1c2329;
+    border-top: 0;
+    background: linear-gradient(90deg, #1c2329 0 50%, #fff 50% 100%);
+  }
+  .scale em { font-style: normal; }
+  footer {
+    margin: 0;
+    font-family: "IBM Plex Mono", ui-monospace, Consolas, monospace;
+    font-size: 8pt;
+    color: #4b5560;
+    white-space: nowrap;
+  }
+`;
+
+export function buildPrintDocumentHtml(snapshot: MapPrintSnapshot, title = snapshot.title): string {
+  const heading = escapePrintHtml(sheetTitle(title));
+  const center = escapePrintHtml(`${formatCoord(snapshot.lat)}, ${formatCoord(snapshot.lon)}`);
+  const zoom = escapePrintHtml(`z${snapshot.zoom.toFixed(1)}`);
+  const tier = escapePrintHtml(snapshot.tierLabel);
+  const projection = escapePrintHtml(snapshot.projectionLabel);
+  const printed = escapePrintHtml(snapshot.printedAt);
+  const scaleLabel = escapePrintHtml(snapshot.scaleLabel);
+  const scaleWidth = scaleBarPercent(snapshot);
+  const imageSrc = snapshot.dataUrl;
+
+  return `<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8" />
+  <title>${heading} — Mental Bunker Map Print</title>
+  <style>${PRINT_DOCUMENT_CSS}</style>
+</head>
+<body>
+  <article class="sheet">
+    <header>
+      <p class="kicker">MENTAL BUNKER — CUSTOM MAP PRINT</p>
+      <h1>${heading}</h1>
+    </header>
+    <dl class="meta">
+      <div><dt>Center</dt><dd>${center}</dd></div>
+      <div><dt>Zoom</dt><dd>${zoom}</dd></div>
+      <div><dt>Detail</dt><dd>${tier}</dd></div>
+      <div><dt>Projection</dt><dd>${projection}</dd></div>
+      <div><dt>Printed</dt><dd>${printed}</dd></div>
+    </dl>
+    <div class="frame">
+      <img data-print-image alt="Captured map view" src="${imageSrc}" />
+      <div class="compass" aria-hidden="true">
+        <svg viewBox="0 0 48 72" width="28" height="42">
+          <polygon points="24,4 34,40 24,34 14,40" fill="#1c2329"></polygon>
+          <polygon points="24,68 34,40 24,46 14,40" fill="#8a939c"></polygon>
+          <text x="24" y="22" text-anchor="middle" font-size="11" font-family="IBM Plex Sans, sans-serif" fill="#fff">N</text>
+        </svg>
+      </div>
+      <div class="scale">
+        <span style="width:${scaleWidth}"></span>
+        <em>${scaleLabel}</em>
+      </div>
+    </div>
+    <footer>mentalbunker.com · © OpenStreetMap contributors · Natural Earth</footer>
+  </article>
+</body>
+</html>`;
+}
+
+function removePrintIframe() {
+  document.getElementById(PRINT_IFRAME_ID)?.remove();
+}
+
+async function waitForDecodedImage(image: HTMLImageElement | null): Promise<void> {
+  if (!image) throw new Error('The print sheet image is missing.');
+  if (!image.complete || image.naturalWidth < 1) {
+    await new Promise<void>((resolve, reject) => {
+      image.onload = () => resolve();
+      image.onerror = () => reject(new Error('The captured map image failed to load for printing.'));
+    });
+  }
+  if (typeof image.decode === 'function') {
+    await image.decode();
+  }
+  if (image.naturalWidth < 1) {
+    throw new Error('The captured map image failed to decode for printing.');
+  }
+}
+
+export async function printSnapshotViaIframe(
+  snapshot: MapPrintSnapshot,
+  title = snapshot.title,
+): Promise<void> {
+  removePrintIframe();
+
+  const iframe = document.createElement('iframe');
+  iframe.id = PRINT_IFRAME_ID;
+  iframe.setAttribute('data-map-print-frame', '');
+  iframe.setAttribute('aria-hidden', 'true');
+  iframe.setAttribute('tabindex', '-1');
+  iframe.style.position = 'fixed';
+  iframe.style.width = '0';
+  iframe.style.height = '0';
+  iframe.style.border = '0';
+  document.body.appendChild(iframe);
+
+  const doc = iframe.contentDocument;
+  const win = iframe.contentWindow;
+  if (!doc || !win) {
+    iframe.remove();
+    throw new Error('Could not create the print frame.');
+  }
+
+  doc.open();
+  doc.write(buildPrintDocumentHtml(snapshot, title));
+  doc.close();
+
+  try {
+    await waitForDecodedImage(doc.querySelector<HTMLImageElement>('[data-print-image]'));
+  } catch (error) {
+    iframe.remove();
+    throw error;
+  }
+
+  iframe.dataset.ready = 'true';
+
+  let cleaned = false;
+  const cleanup = () => {
+    if (cleaned) return;
+    cleaned = true;
+    win.removeEventListener('afterprint', onAfterPrint);
+    window.removeEventListener('afterprint', onAfterPrint);
+    iframe.remove();
+  };
+  const onAfterPrint = () => {
+    window.setTimeout(cleanup, 1000);
+  };
+  win.addEventListener('afterprint', onAfterPrint);
+  window.addEventListener('afterprint', onAfterPrint);
+  window.setTimeout(cleanup, PRINT_IFRAME_TIMEOUT_MS);
+
+  win.focus();
+  win.print();
 }
 
 function ensurePrintRoot(): HTMLElement {
@@ -221,6 +492,11 @@ function fillPrintRoot(root: HTMLElement, snapshot: MapPrintSnapshot) {
   if (image) image.src = snapshot.dataUrl;
 }
 
+function currentSheetTitle(root: HTMLElement, snapshot: MapPrintSnapshot): string {
+  const titleInput = root.querySelector<HTMLInputElement>('[data-print-title]');
+  return sheetTitle(titleInput?.value || snapshot.title);
+}
+
 function bindPrintRoot(root: HTMLElement, snapshotRef: { current: MapPrintSnapshot | null }) {
   if (root.dataset.bound === 'true') return;
   root.dataset.bound = 'true';
@@ -229,7 +505,20 @@ function bindPrintRoot(root: HTMLElement, snapshotRef: { current: MapPrintSnapsh
   titleInput?.addEventListener('input', () => {
     if (heading) heading.textContent = titleInput.value.trim() || 'Custom Map Print';
   });
-  root.querySelector('[data-print-now]')?.addEventListener('click', () => window.print());
+  root.querySelector('[data-print-now]')?.addEventListener('click', async () => {
+    const snapshot = snapshotRef.current;
+    if (!snapshot) return;
+    const button = root.querySelector<HTMLButtonElement>('[data-print-now]');
+    if (button) button.disabled = true;
+    try {
+      await printSnapshotViaIframe(snapshot, currentSheetTitle(root, snapshot));
+    } catch (error) {
+      const message = error instanceof Error ? error.message : 'Print failed.';
+      window.alert(message);
+    } finally {
+      if (button) button.disabled = false;
+    }
+  });
   root.querySelector('[data-print-save]')?.addEventListener('click', () => {
     if (snapshotRef.current) downloadSnapshotPng(snapshotRef.current);
   });
@@ -243,7 +532,6 @@ export async function openPrintView(
   map: MapLibreMap,
   host: HTMLElement,
   viewer: HighZoomViewer,
-  autoPrint = true,
 ): Promise<MapPrintSnapshot> {
   const snapshot = await buildPrintSnapshot(map, host, viewer);
   const root = ensurePrintRoot();
@@ -270,9 +558,6 @@ export async function openPrintView(
     image.onerror = () => reject(new Error('The captured map image failed to load for printing.'));
   });
 
-  if (autoPrint) {
-    window.setTimeout(() => window.print(), 50);
-  }
   return snapshot;
 }
 
@@ -284,7 +569,7 @@ export function bindMapPrintControls(map: MapLibreMap, host: HTMLElement, viewer
     button.addEventListener('click', async () => {
       button.disabled = true;
       try {
-        await openPrintView(map, host, viewer, true);
+        await openPrintView(map, host, viewer);
       } catch (error) {
         const message = error instanceof Error ? error.message : 'Print View failed.';
         window.alert(message);

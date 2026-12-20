@@ -1813,12 +1813,16 @@ footer.site a:hover { color: var(--white); }
 .map-print-sheet {
   box-sizing: border-box;
   width: min(11in, 100%);
-  min-height: 7.7in;
+  height: min(7.7in, calc(100vh - 120px));
+  max-height: 7.7in;
   margin: 0 auto;
-  padding: 0.28in;
+  padding: 0.22in;
   border: var(--border);
   background: #fff;
   color: #1c2329;
+  display: flex;
+  flex-direction: column;
+  gap: 8px;
 }
 .map-print-kicker {
   margin: 0;
@@ -1829,19 +1833,20 @@ footer.site a:hover { color: var(--white); }
   color: #245682;
 }
 .map-print-hd h1 {
-  margin: 4px 0 10px;
-  font-size: 1.35rem;
+  margin: 2px 0 0;
+  font-size: 1.2rem;
   text-transform: uppercase;
 }
 .map-print-meta {
   display: grid;
   grid-template-columns: repeat(5, minmax(0, 1fr));
-  gap: 8px;
-  margin: 0 0 10px;
+  gap: 6px;
+  margin: 0;
 }
 .map-print-meta div {
   border: 1px solid #c9ccc4;
-  padding: 6px 8px;
+  padding: 4px 7px;
+  min-width: 0;
 }
 .map-print-meta dt {
   font-family: var(--font-mono);
@@ -1850,17 +1855,23 @@ footer.site a:hover { color: var(--white); }
   text-transform: uppercase;
   color: #4b5560;
 }
-.map-print-meta dd { margin: 2px 0 0; font-size: 12px; }
+.map-print-meta dd {
+  margin: 2px 0 0;
+  font-size: 12px;
+  line-height: 1.2;
+}
 .map-print-frame {
   position: relative;
-  border: 1px solid #1c2329;
+  flex: 1 1 auto;
+  min-height: 0;
+  overflow: hidden;
+  border: 1px solid #cbd5e1;
   background: #d5dee6;
 }
 .map-print-frame img {
   display: block;
   width: 100%;
-  height: auto;
-  max-height: 6.3in;
+  height: 100%;
   object-fit: contain;
   background: #d5dee6;
 }
@@ -1892,7 +1903,7 @@ footer.site a:hover { color: var(--white); }
   background: linear-gradient(90deg, #1c2329 0 50%, #fff 50% 100%);
 }
 .map-print-ft {
-  margin-top: 8px;
+  margin: 0;
   font-family: var(--font-mono);
   font-size: 11px;
   color: #4b5560;
@@ -2724,25 +2735,25 @@ footer.site a:hover { color: var(--white); }
 @media print {
   @page {
     size: letter landscape;
-    margin: 0.4in;
+    margin: 0.35in;
   }
-  body.map-print-open * { visibility: hidden !important; }
-  body.map-print-open .map-print-root,
-  body.map-print-open .map-print-root * { visibility: visible !important; }
+  body.map-print-open > *:not(#map-print-root) { display: none !important; }
   body.map-print-open .map-print-root {
     position: static;
     inset: auto;
-    overflow: visible;
+    overflow: hidden;
     background: #fff;
     padding: 0;
   }
   body.map-print-open .map-print-chrome { display: none !important; }
   body.map-print-open .map-print-sheet {
     width: 100%;
-    min-height: 0;
+    height: 7.7in;
+    max-height: 7.7in;
     margin: 0;
     padding: 0;
     border: 0;
+    page-break-inside: avoid;
+    break-inside: avoid;
   }
-  body.map-print-open .map-print-frame img { max-height: 6.1in; }
 }
