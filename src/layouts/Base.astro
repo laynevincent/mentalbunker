@@ -8,16 +8,18 @@ interface Props {
   title?: string;
   description?: string;
   footerNote?: string;
+  canonicalPath?: string;
 }
 
 const {
   title,
   description = 'Illustrated field guides and shop manuals, each paired with a print-ready PDF, plus a public-domain vault of classics and government manuals.',
   footerNote = '100% copyright-clean',
+  canonicalPath,
 } = Astro.props;
 
 const fullTitle = title ? `${title} · Mental Bunker` : 'Mental Bunker — Know how to fix it, build it, and keep it.';
-const canonical = new URL(Astro.url.pathname, Astro.site);
+const canonical = new URL(canonicalPath ?? Astro.url.pathname, Astro.site);
 ---
 
 <!doctype html>
@@ -34,6 +36,7 @@ const canonical = new URL(Astro.url.pathname, Astro.site);
     <meta property="og:description" content={description} />
     <meta property="og:type" content="website" />
     <meta property="og:url" content={canonical} />
+    <slot name="head" />
   </head>
   <body>
     <a class="skip" href="#content">Skip to content</a>

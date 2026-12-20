@@ -1,0 +1,195 @@
+---
+import Base from '../layouts/Base.astro';
+
+const categories = [
+  { value: 'topic', label: 'Suggest a topic' },
+  { value: 'error-or-tip', label: 'Spot an error or shop tip' },
+  { value: 'classic', label: 'Recommend a classic' },
+  { value: 'original-guide', label: 'Submit an original guide' },
+  { value: 'other', label: 'Something else' },
+];
+---
+
+<Base
+  title="Contribute to Mental Bunker"
+  description="Suggest a topic, send a shop tip or correction, recommend a public-domain classic, or submit an original copyright-clean guide."
+  footerNote="100% copyright-clean · Workbench"
+>
+  <Fragment slot="head">
+    <script src="https://challenges.cloudflare.com/turnstile/v0/api.js?render=explicit" async defer></script>
+  </Fragment>
+
+  <div class="wrap page-intro">
+    <div class="spec-strip">
+      <span class="hl">Workbench</span>
+      <span>Contribute</span>
+      <span>Turnstile</span>
+    </div>
+    <h1>Contribute to Mental Bunker</h1>
+    <p>Got a topic we should cover, a shop tip or correction, a public-domain gem, or an original guide? Send it straight to the workbench.</p>
+  </div>
+
+  <div class="wrap contribute-page">
+    <form class="sheet contribute-form" id="contribute-form" novalidate>
+      <div class="sheet-body">
+        <div class="form-banner" id="contribute-banner" hidden></div>
+
+        <label class="field">
+          <span>Category</span>
+          <select name="category" id="category" required>
+            {categories.map((item) => <option value={item.value}>{item.label}</option>)}
+          </select>
+        </label>
+
+        <label class="field">
+          <span>Title</span>
+          <input name="title" id="title" type="text" required minlength="3" maxlength="200" />
+        </label>
+
+        <label class="field">
+          <span>Message</span>
+          <textarea name="message" id="message" required minlength="10" maxlength="10000" rows="8"></textarea>
+        </label>
+
+        <label class="field">
+          <span>Name <em>Optional</em></span>
+          <input name="name" id="name" type="text" maxlength="120" />
+        </label>
+
+        <label class="field">
+          <span>Email <em>Optional — only if you'd like a reply</em></span>
+          <input name="email" id="email" type="email" maxlength="200" />
+        </label>
+
+        <label class="field">
+          <span>Source URL <em>Optional — reference link or public-domain source</em></span>
+          <input name="source_url" id="source_url" type="url" maxlength="500" />
+        </label>
+
+        <input type="text" name="website" tabindex="-1" autocomplete="off" aria-hidden="true" class="visually-hidden" />
+
+        <div class="field">
+          <span>Human check</span>
+          <div id="turnstile-widget"></div>
+        </div>
+
+        <button class="pdf-btn" type="submit" id="contribute-submit">Send to the workbench</button>
+      </div>
+    </form>
+  </div>
+
+<script is:inline>
+  const VALID = ['topic', 'error-or-tip', 'classic', 'original-guide', 'other'];
+  const form = document.getElementById('contribute-form');
+  const banner = document.getElementById('contribute-banner');
+  const category = document.getElementById('category');
+  const submit = document.getElementById('contribute-submit');
+  const params = new URLSearchParams(window.location.search);
+  const requested = params.get('category');
+  if (category instanceof HTMLSelectElement && requested && VALID.includes(requested)) {
+    category.value = requested;
+  }
+
+  let widgetId = null;
+  let token = '';
+
+  function showBanner(kind, text) {
+    if (!banner) return;
+    banner.hidden = false;
+    banner.className = 'form-banner ' + kind;
+    banner.textContent = text;
+    banner.scrollIntoView({ behavior: 'smooth', block: 'center' });
+  }
+
+  function renderTurnstile() {
+    if (!window.turnstile || widgetId !== null) return;
+    widgetId = window.turnstile.render('#turnstile-widget', {
+      sitekey: '0x4AAAAAAG46d-gh0pN29aEh',
+      action: 'contribute',
+      theme: 'light',
+      callback: function (value) {
+        token = value;
+      },
+      'expired-callback': function () {
+        token = '';
+      },
+      'error-callback': function () {
+        token = '';
+      },
+    });
+  }
+
+  let turnstileTries = 0;
+  function waitForTurnstile() {
+    if (window.turnstile) {
+      renderTurnstile();
+      return;
+    }
+    turnstileTries += 1;
+    if (turnstileTries > 200) {
+      showBanner('error', 'The human check could not load. Refresh the page and try again.');
+      return;
+    }
+    window.setTimeout(waitForTurnstile, 50);
+  }
+  waitForTurnstile();
+
+  if (form instanceof HTMLFormElement) {
+    form.addEventListener('submit', async function (event) {
+      event.preventDefault();
+      if (!token) {
+        showBanner('error', 'Complete the human check before sending.');
+        return;
+      }
+      if (!form.reportValidity()) return;
+
+      const data = new FormData(form);
+      const payload = {
+        category: String(data.get('category') || ''),
+        title: String(data.get('title') || '').trim(),
+        message: String(data.get('message') || '').trim(),
+        name: String(data.get('name') || '').trim(),
+        email: String(data.get('email') || '').trim(),
+        source_url: String(data.get('source_url') || '').trim(),
+        website: String(data.get('website') || ''),
+        'cf-turnstile-response': token,
+      };
+
+      if (submit instanceof HTMLButtonElement) submit.disabled = true;
+      try {
+        const response = await fetch('/api/contribute', {
+          method: 'POST',
+          headers: { 'Content-Type': 'application/json' },
+          body: JSON.stringify(payload),
+        });
+        let body = {};
+        try {
+          body = await response.json();
+        } catch (error) {
+          body = {};
+        }
+        if (response.ok && body && body.ok) {
+          showBanner('ok', 'Thanks—received and logged as submission #' + body.id + '.');
+          form.reset();
+          if (category instanceof HTMLSelectElement && requested && VALID.includes(requested)) {
+            category.value = requested;
+          }
+          token = '';
+          if (window.turnstile && widgetId !== null) window.turnstile.reset(widgetId);
+        } else {
+          const detail = body && (body.error || body.message) ? String(body.error || body.message) : 'The workbench could not take that submission.';
+          showBanner('error', detail + ' Try again in a moment.');
+          token = '';
+          if (window.turnstile && widgetId !== null) window.turnstile.reset(widgetId);
+        }
+      } catch (error) {
+        showBanner('error', 'Network error. Check the connection and try again.');
+        token = '';
+        if (window.turnstile && widgetId !== null) window.turnstile.reset(widgetId);
+      } finally {
+        if (submit instanceof HTMLButtonElement) submit.disabled = false;
+      }
+    });
+  }
+</script>
+</Base>

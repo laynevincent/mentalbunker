@@ -1,0 +1,305 @@
+---
+import Base from '../layouts/Base.astro';
+import { allCollections, collectionHref, collectionZipHref, omnibusHref } from '../lib/collections';
+import { archiveManifest, archiveUrl } from '../lib/archive';
+import { liveMapDownloadRows } from '../lib/map-downloads';
+import { allGuides } from '../lib/guides';
+import { formatBytes, pdfHref } from '../lib/pdf';
+import { wings } from '../data/taxonomy';
+
+const archive = archiveManifest();
+const href = archiveUrl();
+const zipSize = archive.zipBytes > 0 ? formatBytes(archive.zipBytes) : 'ZIP';
+const guides = await allGuides();
+const packs = allCollections();
+const vaultWorkCount = packs.reduce((sum, pack) => sum + pack.workCount, 0);
+const mapRows = liveMapDownloadRows();
+const groups = [
+  { wing: 'field-guides' as const, label: 'Field guides' },
+  { wing: 'vault' as const, label: 'The Vault' },
+];
+---
+
+<Base
+  title="Take the Bunker With You"
+  description="Whole-archive ZIPs, Vault collection bundles, regional state map packs, and SHA-256 checksums for offline reading."
+  footerNote="100% copyright-clean · Downloads Hub"
+>
+  <div class="wrap page-intro" data-pagefind-body>
+    <div class="spec-strip">
+      <span class="hl">Downloads Hub</span>
+      <span>Offline packs</span>
+      <span>SHA-256</span>
+    </div>
+    <h1>Take the Bunker With You</h1>
+    <p>
+      The everyday ZIP stays small. Vault collections ship as their own packs. Maps are optional large downloads, listed separately so they do not inflate the core bunker. Every file below is the current build, with a checksum you can check after the copy finishes.
+    </p>
+    <nav class="doc-contents downloads-jump" aria-label="Download sections">
+      <a href="#core-bunker">Core Bunker</a>
+      <a href="#vault-bundles">Vault Bundles</a>
+      <a href="#state-maps">State Maps</a>
+      <a href="#verification">Verification</a>
+    </nav>
+  </div>
+
+  <div class="wrap downloads-page" data-pagefind-body>
+    <div class="downloads-stats">
+      <div>
+        <span class="k">Core Bunker ZIP</span>
+        <strong>{guides.length} sheets · {zipSize}</strong>
+      </div>
+      <div>
+        <span class="k">Vault Collection Bundles</span>
+        <strong>{packs.length} · {vaultWorkCount} works</strong>
+      </div>
+      <div>
+        <span class="k">Regional State Map Packs</span>
+        <strong>{mapRows.length} live</strong>
+      </div>
+      <div>
+        <span class="k">Total Hosted Archive</span>
+        <strong>4.69 GB</strong>
+      </div>
+    </div>
+
+    <section class="archive-block" id="core-bunker">
+      <div class="blk-h"><span class="n">01</span><h2>Core Bunker Archive</h2></div>
+      <p>
+        The lean ZIP: {archive.fieldGuideCount} field guides and {archive.vaultCount} Vault editions (V-01 through V-05), a plain-language index, and SHA-256 checksums. US Letter, the same files as the buttons on each sheet.
+        The core file is <span class="mono">{href.replace('https://', '')}</span>.
+        {archive.zipBytes > 0 && (
+          <>
+            {' '}
+            It is {formatBytes(archive.zipBytes)} and holds {archive.pdfCount} PDFs
+            ({archive.fieldGuideCount} field guides, {archive.vaultCount} core Vault editions), a README, and a manifest.
+          </>
+        )}
+      </p>
+      <div class="bunker-action downloads-core-action">
+        <a class="pdf-btn" href={href}>
+          <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" aria-hidden="true">
+            <path d="M12 3v12m0 0-4.5-4.5M12 15l4.5-4.5M4 21h16"></path>
+          </svg>
+          <span>Download Whole Bunker (ZIP)</span>
+          <span class="sz">({archive.pdfCount} PDFs · {zipSize})</span>
+        </a>
+        <p class="pdf-meta">
+          {archive.zipSha256 ? `SHA-256 ${archive.zipSha256}` : 'Checksum after the archive build'}
+        </p>
+      </div>
+      <ul>
+        <li><span class="mono">README.txt</span> — what you downloaded, the build date, and the copyright note.</li>
+        <li><span class="mono">field-guides/</span> — the original sheets, FG-01 onward.</li>
+        <li><span class="mono">vault/</span> — V-01 through V-05, government works and the 1910 Giles translation.</li>
+        <li><span class="mono">manifest.json</span> — byte size and SHA-256 for each file in the bundle.</li>
+      </ul>
+      <details class="pdf-index">
+        <summary>Full PDF index · {archive.pdfCount} files</summary>
+        <p>Same files as the core ZIP. Collection PDFs are listed on each collection page, not in this table.</p>
+        {
+          groups.map((group) => {
+            const rows = archive.files.filter((file) => file.wing === group.wing);
+            return (
+              <div class="table-scroll">
+                <table class="data archive-table">
+                  <caption>
+                    {wings[group.wing].label} · {group.label} · {rows.length} {rows.length === 1 ? 'file' : 'files'}
+                  </caption>
+                  <thead>
+                    <tr>
+                      <th>ID</th>
+                      <th>Sheet</th>
+                      <th>Pages</th>
+                      <th>Size</th>
+                      <th>SHA-256</th>
+                    </tr>
+                  </thead>
+                  <tbody>
+                    {rows.map((file) => (
+                      <tr>
+                        <td class="mono">{file.guideId}</td>
+                        <td>
+                          <a href={pdfHref(file.filename)}>{file.title}</a>
+                        </td>
+                        <td>{file.pages}</td>
+                        <td>{formatBytes(file.bytes)}</td>
+                        <td class="sha">{file.sha256}</td>
+                      </tr>
+                    ))}
+                  </tbody>
+                </table>
+              </div>
+            );
+          })
+        }
+      </details>
+    </section>
+
+    <section class="archive-block" id="vault-bundles">
+      <div class="blk-h"><span class="n">02</span><h2>Vault Collection Bundles</h2></div>
+      <p>
+        Multi-volume Vault collections are too large for the core ZIP. Each pack is the complete set: one ZIP of every individual PDF, the omnibus volumes, and a web page for each work. Sizes and SHA-256 checksums come from the committed collection manifests, so a later R2 refresh stays in step with this page.
+      </p>
+      <div class="vault-bundle-grid">
+        {
+          packs.map((pack) => (
+            <article class="vault-bundle-card">
+              <div class="spec-strip">
+                <span class="hl">{pack.guideId}</span>
+                <span>{pack.workCount} works</span>
+              </div>
+              <h3>{pack.title}</h3>
+              <p>
+                {pack.manifest.zip.bytes > 0 ? formatBytes(pack.manifest.zip.bytes) : 'ZIP'} complete pack.
+                The {pack.manifest.omnibus.length} omnibus {pack.manifest.omnibus.length === 1 ? 'volume is a' : 'volumes are'} separate {pack.manifest.omnibus.length === 1 ? 'download' : 'downloads'}.
+              </p>
+              {pack.manifest.zip.sha256 && <p class="pdf-meta sha">ZIP SHA-256 {pack.manifest.zip.sha256}</p>}
+              <a class="pdf-btn pdf-btn-steel" href={collectionZipHref(pack)}>
+                <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" aria-hidden="true">
+                  <path d="M12 3v12m0 0-4.5-4.5M12 15l4.5-4.5M4 21h16"></path>
+                </svg>
+                <span>Download {pack.guideId} (ZIP)</span>
+                {pack.manifest.zip.bytes > 0 && <span class="sz">({formatBytes(pack.manifest.zip.bytes)})</span>}
+              </a>
+              <div class="omnibus-row">
+                {pack.manifest.omnibus.map((volume) => (
+                  <a class="omnibus-card" href={omnibusHref(pack, volume.filename)}>
+                    <span class="k">Omnibus</span>
+                    <strong>{volume.title}</strong>
+                    <em>
+                      {volume.works} works
+                      {volume.pages > 0 ? ` · ${volume.pages} pp` : ''}
+                      {volume.bytes > 0 ? ` · ${formatBytes(volume.bytes)}` : ''}
+                    </em>
+                  </a>
+                ))}
+              </div>
+              <a class="bunker-more" href={collectionHref(pack)}>Open {pack.guideId} collection →</a>
+            </article>
+          ))
+        }
+      </div>
+    </section>
+
+    <section class="archive-block" id="state-maps">
+      <div class="blk-h"><span class="n">03</span><h2>Regional State Map Packs ({mapRows.length} States Live)</h2></div>
+      <p>
+        These files are not inside the core bunker ZIP. Each live state pack ships a printable atlas, a full-state street archive, and a starter USGS topo ZIP. Open <a href="/vault/maps">Maps &amp; Atlases</a> for the live maps, print tips, and checksums.
+      </p>
+      <div class="map-pack-tools">
+        <label class="visually-hidden" for="map-filter">Filter states</label>
+        <input id="map-filter" type="search" placeholder="Filter states…" autocomplete="off" />
+        <div class="wing-pills" role="group" aria-label="Sort map packs">
+          <button type="button" data-sort="name" aria-pressed="true">A–Z</button>
+          <button type="button" data-sort="size" aria-pressed="false">Size</button>
+        </div>
+      </div>
+      <div class="table-scroll">
+        <table class="data map-pack-table" id="map-pack-table">
+          <caption>Live state packs · atlas, streets, and topo ZIP</caption>
+          <thead>
+            <tr>
+              <th>State / Counties</th>
+              <th>Tier 1 Atlas PDF</th>
+              <th>Tier 2 .pmtiles</th>
+              <th>Tier 3 Topo ZIP</th>
+              <th>Pack Total</th>
+              <th>Shelf</th>
+            </tr>
+          </thead>
+          <tbody>
+            {
+              mapRows.map((row) => (
+                <tr data-name={row.name} data-bytes={row.totalBytes}>
+                  <td>
+                    <strong>{row.name}</strong>
+                    <span class="map-pack-sub">{row.subdivisionLabel}</span>
+                  </td>
+                  <td>
+                    <a href={row.atlasHref}>{row.atlasSize}</a>
+                  </td>
+                  <td>
+                    <a href={row.streetsHref}>{row.streetsSize}</a>
+                  </td>
+                  <td>
+                    <a href={row.toposHref}>{row.toposSize}</a>
+                    <span class="map-pack-sub">{row.toposCounty}</span>
+                  </td>
+                  <td>{row.totalSize}</td>
+                  <td>
+                    <a href={row.href}>/vault/maps/{row.slug}</a>
+                  </td>
+                </tr>
+              ))
+            }
+          </tbody>
+        </table>
+      </div>
+      <p class="search-status" id="map-filter-status" aria-live="polite"></p>
+    </section>
+
+    <section class="archive-block" id="verification">
+      <div class="blk-h"><span class="n">04</span><h2>Offline Reading &amp; Verification</h2></div>
+      <ul>
+        <li>Unzip onto a phone, a laptop, or a USB stick. The PDFs open in any reader. They do not need this website again.</li>
+        <li>Print the sheets you will actually use. A three-ring binder still works when the battery does not.</li>
+        <li>Keep the street archives on a laptop. The printable atlas is the glove-box copy.</li>
+        <li>The green dot in the masthead means this bundle is the current build, not a plan. When a sheet is revised, the ZIP and this page move together.</li>
+      </ul>
+      <p>On Windows, check the core ZIP after the download finishes:</p>
+      <pre class="verify-snippet"><code>certutil -hashfile mental-bunker-whole-bunker-latest.zip SHA256</code></pre>
+      <p>
+        The SHA-256 should match
+        {' '}
+        <span class="sha">{archive.zipSha256 || 'generated by npm run build:archive'}</span>.
+      </p>
+    </section>
+  </div>
+</Base>
+
+<script>
+  const table = document.getElementById('map-pack-table');
+  const filter = document.getElementById('map-filter');
+  const status = document.getElementById('map-filter-status');
+  const sortButtons = document.querySelectorAll('.map-pack-tools .wing-pills button');
+  if (table instanceof HTMLTableElement && filter instanceof HTMLInputElement && status) {
+    const tbody = table.tBodies[0];
+    let sortKey: 'name' | 'size' = 'name';
+
+    const rows = () => Array.from(tbody.querySelectorAll('tr'));
+
+    function apply() {
+      const query = filter.value.trim().toLowerCase();
+      const visible = rows().filter((row) => {
+        const name = (row.getAttribute('data-name') || '').toLowerCase();
+        const match = !query || name.includes(query);
+        row.hidden = !match;
+        return match;
+      });
+      visible.sort((a, b) => {
+        if (sortKey === 'size') {
+          return Number(b.getAttribute('data-bytes') || 0) - Number(a.getAttribute('data-bytes') || 0);
+        }
+        return (a.getAttribute('data-name') || '').localeCompare(b.getAttribute('data-name') || '');
+      });
+      visible.forEach((row) => tbody.appendChild(row));
+      rows()
+        .filter((row) => row.hidden)
+        .forEach((row) => tbody.appendChild(row));
+      status.textContent = visible.length === 1 ? '1 state' : `${visible.length} states`;
+    }
+
+    filter.addEventListener('input', apply);
+    sortButtons.forEach((button) => {
+      button.addEventListener('click', () => {
+        sortKey = button.getAttribute('data-sort') === 'size' ? 'size' : 'name';
+        sortButtons.forEach((item) => {
+          item.setAttribute('aria-pressed', item === button ? 'true' : 'false');
+        });
+        apply();
+      });
+    });
+    apply();
+  }
+</script>

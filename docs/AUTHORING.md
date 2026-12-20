@@ -156,7 +156,7 @@ After the PDFs change, rebuild the offline bundle and commit the summary (not th
 npm run build:archive
 ```
 
-That writes `dist-archive/mental-bunker-whole-bunker-latest.zip` (gitignored), `dist-archive/manifest.json` (the R2 bucket manifest), and `src/data/archive-manifest.json` (counts, sizes, and SHA-256 for the site). The homepage banner and `/archive` read the committed summary. They do not fetch the ZIP to learn how big it is.
+That writes `dist-archive/mental-bunker-whole-bunker-latest.zip` (gitignored), `dist-archive/manifest.json` (the R2 bucket manifest), and `src/data/archive-manifest.json` (counts, sizes, and SHA-256 for the site). The Downloads Hub at `/downloads` reads the committed summary. It does not fetch the ZIP to learn how big it is. `/archive` redirects to `/downloads`.
 
 [`.github/workflows/print-pdfs.yml`](../.github/workflows/print-pdfs.yml) rebuilds the PDFs on demand and uploads an artifact. It does not commit them.
 

@@ -2,21 +2,48 @@
 import Base from '../layouts/Base.astro';
 import CollectionRows from '../components/CollectionRows.astro';
 import WingCatalog from '../components/WingCatalog.astro';
-import BunkerCallout from '../components/BunkerCallout.astro';
 import Schematic from '../components/Schematic.astro';
 import PdfButton from '../components/PdfButton.astro';
 import { allGuides, guideHref } from '../lib/guides';
-import { categories } from '../data/taxonomy';
 
 const guides = await allGuides();
 const flagship = guides.find((guide) => guide.data.guideId === 'FG-01');
-const indexRows = [
-  categories.find((c) => c.code === 'W1-72'),
-  categories.find((c) => c.code === 'W1-FW'),
-  categories.find((c) => c.code === 'W1-CT'),
-  categories.find((c) => c.code === 'W2-GOV'),
-  categories.find((c) => c.code === 'W2-LIT'),
-].filter((row) => row !== undefined);
+const houseRules = [
+  {
+    title: 'Practical, and no doom',
+    body: 'Built for real utility and genuinely fun to read on a normal Tuesday.',
+  },
+  {
+    title: '100% copyright-clean',
+    body: 'Original writing and illustrations, U.S. public domain, and open-licensed sources only.',
+  },
+  {
+    title: 'Web + print-ready PDF',
+    body: 'Every guide reads cleanly in a browser and prints straight to US Letter.',
+  },
+  {
+    title: 'Built to go offline',
+    body: 'Whole-archive ZIPs, self-hosted maps, and SHA-256 checksums for thumb drives and binders.',
+  },
+];
+const contributeCards = [
+  {
+    title: 'Suggest a topic',
+    body: 'Missing a repair, skill, or reference you wish was here?',
+  },
+  {
+    title: 'Spot an error or shop tip',
+    body: 'Catch a typo, wrong torque spec, or better field method.',
+  },
+  {
+    title: 'Recommend a classic',
+    body: 'Point us to a pre-1931 public-domain book or U.S. government manual.',
+  },
+  {
+    title: 'Submit an original guide',
+    body: 'Share your own copyright-clean field guide or illustrated walkthrough.',
+  },
+];
 ---
 
 <Base footerNote="100% copyright-clean · Original schematic">
@@ -30,9 +57,9 @@ const indexRows = [
             <span>100% Copyright-Clean</span>
             <span>Print-Ready</span>
           </div>
-          <h1>Know how to fix it,<br /><em>build it, and keep it.</em></h1>
+          <h1>All the skills, manuals and guides you'll need for <em>your post-apocalyptic paradise.</em></h1>
           <p class="hero-lead">
-            Illustrated field guides and shop manuals, each paired with a print-ready PDF, plus a public-domain vault of classics and government manuals. Built to live in a 3-ring binder.
+            Practical skills, shop manuals, maps, and timeless public-domain classics — useful when things go sideways, and genuinely enjoyable to read on a normal Tuesday. Every entry is 100% copyright-clean, readable online, and paired with a print-ready PDF. The whole shelf is built to live offline on a thumb drive or in a 3-ring binder.
           </p>
           <form class="search" action="/search" method="get" role="search">
             <span class="ico" aria-hidden="true">
@@ -45,39 +72,44 @@ const indexRows = [
             <input id="q" name="q" placeholder="Search titles, parts, or skills…" />
             <button type="submit">Search</button>
           </form>
+          <nav class="hero-jumps" aria-label="Jump to a shelf">
+            <a href="#field-guides">Field Guides</a>
+            <a href="#the-vault">The Vault</a>
+            <a href="#maps">Maps &amp; Atlases</a>
+          </nav>
         </div>
-        <aside class="index-card">
-          <div class="hd"><span>Master Index</span><span>Sheet 01</span></div>
-          <table>
-            <tbody>
-              {
-                indexRows.map((row) => (
-                  <tr>
-                    <td class="k">{row.code}</td>
-                    <td>
-                      <a href={`/${row.wing}/${row.slug}`}>{row.title}</a>
-                    </td>
-                    <td class="v">{row.wing === 'field-guides' ? 'Wing 1' : 'Wing 2'}</td>
-                  </tr>
-                ))
-              }
-            </tbody>
-          </table>
+        <aside class="index-card house-rules">
+          <div class="hd"><span>House Rules</span><span>Sheet 01</span></div>
+          <ol>
+            {
+              houseRules.map((rule, index) => (
+                <li>
+                  <span class="n">{String(index + 1).padStart(2, '0')}</span>
+                  <span>
+                    <strong>{rule.title}</strong>
+                    <em>{rule.body}</em>
+                  </span>
+                </li>
+              ))
+            }
+          </ol>
           <div class="ft">
             <span>Every entry: Web + PDF</span>
-            <a href="/catalog">Open index →</a>
+            <a href="/about">About &amp; copyright →</a>
           </div>
         </aside>
       </div>
     </section>
 
-    <BunkerCallout compact />
-
     <div class="wrap catalog">
-      <WingCatalog wing="field-guides" />
-      <WingCatalog wing="vault" />
+      <div id="field-guides">
+        <WingCatalog wing="field-guides" />
+      </div>
+      <div id="the-vault">
+        <WingCatalog wing="vault" />
+      </div>
       <CollectionRows wing="vault" />
-      <div class="sheet-list maps-home-card">
+      <div class="sheet-list maps-home-card" id="maps">
         <div class="sheet-row maps-home-row">
           <span class="gid">MAPS</span>
           <span>
@@ -104,6 +136,37 @@ const indexRows = [
       </div>
     </div>
   </div>
+
+  <section class="contribute-home" data-pagefind-ignore>
+    <div class="wrap contribute-home-grid">
+      <div>
+        <div class="spec-strip">
+          <span class="hl">Workbench</span>
+          <span>Open shelf</span>
+          <span>Copyright-clean</span>
+        </div>
+        <h2>Want to Contribute?</h2>
+        <p>
+          The bunker gets better when readers pitch in. Send a missing topic, a shop correction, a public-domain classic, or an original guide. We read every note at the workbench.
+        </p>
+        <div class="cta-row">
+          <a class="pdf-btn" href="/contribute?category=topic">Suggest a Topic or Fix →</a>
+          <a class="pdf-btn pdf-btn-steel" href="/contribute?category=original-guide">Contribute a Guide →</a>
+        </div>
+      </div>
+      <div class="contribute-cards">
+        {
+          contributeCards.map((card, index) => (
+            <article class="contribute-card">
+              <span class="k">{String(index + 1).padStart(2, '0')}</span>
+              <strong>{card.title}</strong>
+              <em>{card.body}</em>
+            </article>
+          ))
+        }
+      </div>
+    </div>
+  </section>
 
   {
     flagship && (
@@ -185,4 +248,21 @@ const indexRows = [
       </div>
     )
   }
+
+  <section class="offline-banner" data-pagefind-ignore>
+    <div class="wrap offline-banner-grid">
+      <div>
+        <div class="spec-strip">
+          <span class="hl">Downloads Hub</span>
+          <span>Offline ZIP</span>
+          <span>Maps &amp; Vault packs</span>
+        </div>
+        <h2>Take the Bunker Offline</h2>
+        <p>
+          All whole-archive ZIPs, Vault bundles, and regional state map packs now live in our dedicated Downloads Hub.
+        </p>
+      </div>
+      <a class="pdf-btn" href="/downloads">Open the Downloads Hub →</a>
+    </div>
+  </section>
 </Base>
