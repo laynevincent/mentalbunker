@@ -3,6 +3,11 @@ import Base from '../../../layouts/Base.astro';
 import TopoQuadViewer from '../../../components/TopoQuadViewer.astro';
 import ellisTopos from '../../../data/maps/texas-ellis-topos-manifest.json';
 import {
+  GLOBE_VIEWER_MAX_ZOOM,
+  maxZoomJumpsForViewer,
+  texasCitiesMaxZoomPack,
+} from '../../../lib/globe-highzoom';
+import {
   ellisQuads,
   packById,
   texasAtlasPages,
@@ -17,11 +22,12 @@ const atlas = packById('atlas');
 const streets = packById('pmtiles');
 const topos = packById('usgs');
 const topoManifest = ellisTopos as TopoManifest;
+const maxZoomJumps = maxZoomJumpsForViewer('texas');
 ---
 
 <Base
   title="Texas 3-Tier Map Showcase"
-  description="Live Texas street map, viewable printable atlas, pan-and-zoom Ellis County USGS 1:24,000 topos, plus three offline downloads: a 4.5 MB atlas, a 664.1 MB PMTiles street archive, and a 224.2 MB topo pack."
+  description="Live Texas street map with z15 metro building detail, viewable printable atlas, pan-and-zoom Ellis County USGS 1:24,000 topos, plus offline downloads: a 4.5 MB atlas, a 664.1 MB statewide PMTiles archive, a 274.8 MB cities max-zoom archive, and a 224.2 MB topo pack."
   footerNote="Texas maps · Public domain + ODbL"
 >
   <section class="guide-wrap">
@@ -44,7 +50,7 @@ const topoManifest = ellisTopos as TopoManifest;
               <span class="badge">Prototype — Live</span>
             </div>
             <h1>Texas 3-Tier Map Showcase</h1>
-            <p class="subtitle">Printable atlas · statewide streets · Ellis County topos</p>
+            <p class="subtitle">Printable atlas · statewide streets · 11 metro max-zoom cities · Ellis County topos</p>
           </div>
         </header>
 
@@ -53,7 +59,7 @@ const topoManifest = ellisTopos as TopoManifest;
           <div><div class="k">Streets</div><div class="v">{streets.sizeLabel}</div></div>
           <div><div class="k">Topos</div><div class="v">{topos.sizeLabel} ZIP</div></div>
           <div><div class="k">Counties</div><div class="v">254</div></div>
-          <div><div class="k">Street zoom</div><div class="v">0–14</div></div>
+          <div><div class="k">Street zoom</div><div class="v">0–18</div></div>
           <div><div class="k">Local focus</div><div class="v">Waxahachie</div></div>
         </div>
 
@@ -88,21 +94,37 @@ const topoManifest = ellisTopos as TopoManifest;
                 ))
               }
             </div>
+            <div class="map-print-toolbar map-print-toolbar-inline" role="group" aria-label="Print and save the current map view">
+              <button type="button" data-map-print>Print View</button>
+              <button type="button" data-map-save-png>Save PNG</button>
+            </div>
+            <div class="map-jump map-jump-maxzoom" role="group" aria-label="Texas Max-Zoom Cities">
+              <span class="map-jump-label">Texas Max-Zoom Cities</span>
+              {
+                maxZoomJumps.map((jump) => (
+                  <button type="button" data-maxzoom-jump={jump.id} aria-pressed="false">
+                    {jump.label}
+                  </button>
+                ))
+              }
+            </div>
             <div class="map-frame">
               <div class="map-canvas" data-map-canvas role="application" aria-label="Interactive Texas street map"></div>
               <p class="map-status" data-map-status data-state="loading">Loading the Texas street map…</p>
             </div>
             <div class="map-readout" aria-live="polite">
-              <span>Zoom <b data-map-zoom>5.4</b></span>
+              <span>Zoom <b data-map-zoom>5.4</b> / {GLOBE_VIEWER_MAX_ZOOM}</span>
+              <span class="world-tier-badge" data-map-tier data-tier="statewide">Texas Statewide z11–14</span>
               <span data-map-cursor>Move the pointer over the map</span>
-              <span>Tiles from the statewide PMTiles archive · no API key</span>
+              <span>Statewide z0–14 · metro z15 · no API key</span>
             </div>
           </div>
 
-          <h2>Three downloads</h2>
+          <h2>Downloads</h2>
           <p>
             These packs are optional and heavier than the core bunker ZIP. Take what you will actually use.
-            Sizes below are decimal megabytes.
+            Sizes below are decimal megabytes. The live street map reads the statewide archive through zoom
+            14, then the 274.8 MB cities max-zoom archive at zoom 15 inside the 11 metro boxes.
           </p>
 
           <div class="map-download-stack">
@@ -186,6 +208,32 @@ const topoManifest = ellisTopos as TopoManifest;
               </aside>
             </section>
 
+            <section class="map-download" id="texas-cities-maxzoom">
+              <div class="map-download-hd">
+                <span class="k">Metro max-zoom · z15</span>
+                <h3>Texas Cities Max-Zoom Archive</h3>
+                <span class="sz">{texasCitiesMaxZoomPack.sizeLabel}</span>
+              </div>
+              <p>
+                True Protomaps max zoom for Dallas–Fort Worth, Houston, San Antonio, Austin, El Paso, Corpus
+                Christi, Lubbock, Amarillo, Waco, Laredo, and the Rio Grande Valley. Individual building
+                footprints, house numbers, and fine POIs. {texasCitiesMaxZoomPack.bytes.toLocaleString('en-US')} bytes.
+                SHA-256 <span class="mono">{texasCitiesMaxZoomPack.sha256}</span>.
+              </p>
+              <div class="map-action-row">
+                <a class="pdf-btn" href={texasCitiesMaxZoomPack.url}>
+                  <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" aria-hidden="true">
+                    <path d="M12 3v12m0 0-4.5-4.5M12 15l4.5-4.5M4 21h16"></path>
+                  </svg>
+                  <span>Download texas-cities-maxzoom.pmtiles</span>
+                  <span class="sz">{texasCitiesMaxZoomPack.sizeLabel}</span>
+                </a>
+                <a class="pdf-btn pdf-btn-steel" href={texasCitiesMaxZoomPack.manifestUrl}>
+                  <span>texas-cities-maxzoom-manifest.json</span>
+                </a>
+              </div>
+            </section>
+
             <section class="map-download" id="tier-3">
               <div class="map-download-hd">
                 <span class="k">Tier 3</span>
@@ -253,12 +301,25 @@ const topoManifest = ellisTopos as TopoManifest;
                     </td>
                   </tr>
                 ))}
+                <tr>
+                  <td>
+                    <a href={texasCitiesMaxZoomPack.url}>{texasCitiesMaxZoomPack.filename}</a>
+                    <div class="pdf-meta">{texasCitiesMaxZoomPack.sizeLabel} · Zoom 15</div>
+                  </td>
+                  <td class="mono">{texasCitiesMaxZoomPack.bytes.toLocaleString('en-US')}</td>
+                  <td>
+                    <code class="sha">{texasCitiesMaxZoomPack.sha256}</code>
+                    <button class="copy-btn" type="button" data-copy={texasCitiesMaxZoomPack.sha256}>Copy</button>
+                  </td>
+                </tr>
               </tbody>
             </table>
           </div>
           <p class="pdf-meta">
             Manifests:
             <a href={texasManifestUrl}>texas-maps-manifest.json</a>
+            ·
+            <a href={texasCitiesMaxZoomPack.manifestUrl}>texas-cities-maxzoom-manifest.json</a>
             ·
             <a href={texasUsgsIndexUrl}>usgs-texas-index.json</a>
             ·
@@ -291,7 +352,8 @@ const topoManifest = ellisTopos as TopoManifest;
             </li>
             <li>
               <strong>OpenStreetMap contributors.</strong> Street archive licensed under the Open Database License (ODbL).
-              © OpenStreetMap contributors. The live map and <span class="mono">texas.pmtiles</span> are produced works of that database.
+              © OpenStreetMap contributors. The live map, <span class="mono">texas.pmtiles</span>, and
+              <span class="mono">texas-cities-maxzoom.pmtiles</span> are produced works of that database.
             </li>
             <li>
               <strong>Protomaps basemap.</strong> Tile schema and default style, BSD licensed. This page uses{' '}

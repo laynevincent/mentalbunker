@@ -16,7 +16,7 @@ export const worldGlobePack = {
   addressedTiles: 1_398_101,
   sourceBuild: 'Protomaps 20261219.pmtiles',
   summary:
-    'Worldwide zoom 0–10 PMTiles archive. Full-Earth globe view down to regional roads and towns. MapLibre overzooms past 10; the six live state packs continue to street-level zoom 14.',
+    'Worldwide zoom 0–10 PMTiles archive. Full-Earth globe view down to regional roads and towns. Inside Texas the live globe stacks statewide zoom 11–14 streets and z15 metro building detail.',
 } as const;
 
 export const worldStart = {

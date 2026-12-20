@@ -1718,7 +1718,9 @@ footer.site a:hover { color: var(--white); }
 }
 .world-zoom-chip {
   display: flex;
+  flex-wrap: wrap;
   align-items: center;
+  gap: 8px 12px;
   padding: 8px 14px;
   border-left: var(--border);
   background: var(--dark);
@@ -1727,9 +1729,187 @@ footer.site a:hover { color: var(--white); }
   font-size: 11px;
   letter-spacing: 0.06em;
   text-transform: uppercase;
-  white-space: nowrap;
 }
 .world-zoom-chip b { color: var(--white); font-weight: 600; }
+.world-tier-badge {
+  display: inline-flex;
+  align-items: center;
+  max-width: 100%;
+  padding: 2px 8px;
+  border: 1px solid rgba(255, 255, 255, 0.18);
+  background: rgba(255, 255, 255, 0.06);
+  color: var(--white);
+  letter-spacing: 0.04em;
+  white-space: nowrap;
+}
+.world-tier-badge[data-tier="statewide"] { border-color: #d97706; }
+.world-tier-badge[data-tier="metro-maxzoom"] { border-color: #8fb0cc; }
+.map-print-toolbar {
+  display: flex;
+  align-items: stretch;
+  border-left: var(--border);
+  background: var(--white);
+}
+.map-print-toolbar button,
+.map-print-chrome button {
+  appearance: none;
+  border: 0;
+  border-right: var(--border);
+  background: var(--white);
+  color: var(--ink);
+  min-height: var(--tap);
+  padding: 8px 12px;
+  font-family: var(--font-mono);
+  font-size: 11px;
+  letter-spacing: 0.06em;
+  text-transform: uppercase;
+  cursor: pointer;
+}
+.map-print-toolbar button:hover,
+.map-print-chrome button:hover { background: var(--steel-soft); }
+.map-print-toolbar button:disabled { opacity: 0.55; cursor: wait; }
+.map-print-toolbar-inline {
+  border: var(--border);
+  border-bottom: 0;
+}
+.map-jump-maxzoom { border-top: 0; }
+.map-print-root {
+  position: fixed;
+  inset: 0;
+  z-index: 80;
+  overflow: auto;
+  background: rgba(28, 35, 41, 0.72);
+  padding: 18px;
+}
+.map-print-root[hidden] { display: none !important; }
+.map-print-chrome {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 12px;
+  align-items: end;
+  justify-content: space-between;
+  max-width: 11in;
+  margin: 0 auto 12px;
+  padding: 10px 12px;
+  border: var(--border);
+  background: var(--paper);
+}
+.map-print-chrome label {
+  display: grid;
+  gap: 4px;
+  font-family: var(--font-mono);
+  font-size: 11px;
+  letter-spacing: 0.06em;
+  text-transform: uppercase;
+}
+.map-print-chrome input {
+  min-width: min(420px, 70vw);
+  min-height: var(--tap);
+  border: var(--border);
+  padding: 6px 8px;
+  font: inherit;
+}
+.map-print-actions { display: flex; border: var(--border); }
+.map-print-sheet {
+  box-sizing: border-box;
+  width: min(11in, 100%);
+  min-height: 7.7in;
+  margin: 0 auto;
+  padding: 0.28in;
+  border: var(--border);
+  background: #fff;
+  color: #1c2329;
+}
+.map-print-kicker {
+  margin: 0;
+  font-family: var(--font-mono);
+  font-size: 11px;
+  letter-spacing: 0.08em;
+  text-transform: uppercase;
+  color: #245682;
+}
+.map-print-hd h1 {
+  margin: 4px 0 10px;
+  font-size: 1.35rem;
+  text-transform: uppercase;
+}
+.map-print-meta {
+  display: grid;
+  grid-template-columns: repeat(5, minmax(0, 1fr));
+  gap: 8px;
+  margin: 0 0 10px;
+}
+.map-print-meta div {
+  border: 1px solid #c9ccc4;
+  padding: 6px 8px;
+}
+.map-print-meta dt {
+  font-family: var(--font-mono);
+  font-size: 10px;
+  letter-spacing: 0.06em;
+  text-transform: uppercase;
+  color: #4b5560;
+}
+.map-print-meta dd { margin: 2px 0 0; font-size: 12px; }
+.map-print-frame {
+  position: relative;
+  border: 1px solid #1c2329;
+  background: #d5dee6;
+}
+.map-print-frame img {
+  display: block;
+  width: 100%;
+  height: auto;
+  max-height: 6.3in;
+  object-fit: contain;
+  background: #d5dee6;
+}
+.map-print-compass {
+  position: absolute;
+  top: 10px;
+  right: 10px;
+  padding: 4px;
+  background: rgba(255, 255, 255, 0.88);
+  border: 1px solid #1c2329;
+}
+.map-print-scale {
+  position: absolute;
+  left: 10px;
+  bottom: 10px;
+  display: grid;
+  gap: 3px;
+  padding: 6px 8px;
+  background: rgba(255, 255, 255, 0.9);
+  border: 1px solid #1c2329;
+  font-family: var(--font-mono);
+  font-size: 11px;
+}
+.map-print-scale span {
+  display: block;
+  height: 8px;
+  border: 1px solid #1c2329;
+  border-top: 0;
+  background: linear-gradient(90deg, #1c2329 0 50%, #fff 50% 100%);
+}
+.map-print-ft {
+  margin-top: 8px;
+  font-family: var(--font-mono);
+  font-size: 11px;
+  color: #4b5560;
+}
+.map-jump-label {
+  display: flex;
+  align-items: center;
+  padding: 8px 12px;
+  border-right: var(--border);
+  border-bottom: var(--border);
+  background: var(--dark);
+  color: var(--white);
+  font-family: var(--font-mono);
+  font-size: 11px;
+  letter-spacing: 0.08em;
+  text-transform: uppercase;
+}
 .world-frame[data-projection="globe"],
 .world-canvas[data-projection="globe"] {
   background: #1c2329;
@@ -2204,6 +2384,9 @@ footer.site a:hover { color: var(--white); }
   .map-canvas { height: 400px; }
   .world-canvas { height: 440px; }
   .world-zoom-chip { width: 100%; border-left: 0; border-top: var(--border); }
+  .map-print-toolbar { width: 100%; border-left: 0; border-top: var(--border); }
+  .map-print-toolbar button { flex: 1 1 46%; }
+  .map-print-meta { grid-template-columns: 1fr 1fr; }
   .world-state-strip { grid-template-columns: 1fr; }
   .map-jump button { flex: 1 1 46%; }
   .topo-viewport { height: 460px; }
@@ -2536,4 +2719,30 @@ footer.site a:hover { color: var(--white); }
   #vault-bundles,
   #state-maps,
   #verification { scroll-margin-top: calc(var(--header-h) + 16px); }
+}
+
+@media print {
+  @page {
+    size: letter landscape;
+    margin: 0.4in;
+  }
+  body.map-print-open * { visibility: hidden !important; }
+  body.map-print-open .map-print-root,
+  body.map-print-open .map-print-root * { visibility: visible !important; }
+  body.map-print-open .map-print-root {
+    position: static;
+    inset: auto;
+    overflow: visible;
+    background: #fff;
+    padding: 0;
+  }
+  body.map-print-open .map-print-chrome { display: none !important; }
+  body.map-print-open .map-print-sheet {
+    width: 100%;
+    min-height: 0;
+    margin: 0;
+    padding: 0;
+    border: 0;
+  }
+  body.map-print-open .map-print-frame img { max-height: 6.1in; }
 }

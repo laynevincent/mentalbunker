@@ -1,4 +1,4 @@
-import { layers, namedFlavor, type Flavor } from '@protomaps/basemaps';
+import { layers } from '@protomaps/basemaps';
 import {
   AttributionControl,
   FullscreenControl,
@@ -12,6 +12,15 @@ import {
 import { Protocol } from 'pmtiles';
 import 'maplibre-gl/dist/maplibre-gl.css';
 import workerUrl from 'maplibre-gl/dist/maplibre-gl-worker.mjs?worker&url';
+import {
+  GLOBE_VIEWER_MAX_ZOOM,
+  activeDetailTier,
+  maxZoomJumpsForViewer,
+  overlaysForViewer,
+} from '../lib/globe-highzoom';
+import { overlaySources, pmtilesVectorSource, stackedOverlayLayers } from '../lib/globe-overlays';
+import { bindMapPrintControls, MAP_PRINT_CONTEXT } from '../lib/map-print';
+import { workshopFlavor } from '../lib/map-flavor';
 import { texasBounds, texasJumps, texasPmtilesUrl } from '../lib/maps';
 
 setWorkerUrl(workerUrl);
@@ -21,54 +30,8 @@ const PADDED_BOUNDS: [[number, number], [number, number]] = [
   [texasBounds[0] - 0.55, texasBounds[1] - 0.4],
   [texasBounds[2] + 0.55, texasBounds[3] + 0.4],
 ];
-
-function workshopFlavor(): Flavor {
-  const light = namedFlavor('light');
-  return {
-    ...light,
-    background: '#d5dee6',
-    earth: '#f2f3ef',
-    park_a: '#d5e0d4',
-    park_b: '#c5d5c4',
-    hospital: '#efe4dc',
-    industrial: '#e4e6e2',
-    school: '#efe8d8',
-    wood_a: '#d3ddd0',
-    wood_b: '#c3d1be',
-    pedestrian: '#eceae3',
-    scrub_a: '#d7ddd0',
-    scrub_b: '#c9d3c0',
-    sand: '#ebe4d2',
-    beach: '#efe6cc',
-    water: '#8fb0cc',
-    buildings: '#d5d2c8',
-    highway: '#d97706',
-    highway_casing_early: '#1c2329',
-    highway_casing_late: '#1c2329',
-    bridges_highway: '#d97706',
-    bridges_highway_casing: '#1c2329',
-    tunnel_highway: '#c4842a',
-    major: '#ffffff',
-    major_casing_early: '#245682',
-    major_casing_late: '#245682',
-    minor_b: '#ffffff',
-    minor_casing: '#c9ccc4',
-    railway: '#4b5560',
-    boundaries: '#245682',
-    city_label: '#1c2329',
-    city_label_halo: '#f2f3ef',
-    state_label: '#245682',
-    state_label_halo: '#f2f3ef',
-    country_label: '#1c2329',
-    ocean_label: '#245682',
-    roads_label_major: '#1c2329',
-    roads_label_major_halo: '#fbfcfb',
-    roads_label_minor: '#4b5560',
-    roads_label_minor_halo: '#fbfcfb',
-    subplace_label: '#4b5560',
-    subplace_label_halo: '#f2f3ef',
-  };
-}
+const texasOverlays = overlaysForViewer('texas');
+const texasMaxZoomJumps = maxZoomJumpsForViewer('texas');
 
 function setStatus(root: HTMLElement, kind: 'loading' | 'ready' | 'error', message: string) {
   const status = root.querySelector<HTMLElement>('[data-map-status]');
@@ -97,12 +60,21 @@ async function archiveReachable(url: string): Promise<boolean> {
 
 function bindReadout(map: MapLibreMap, root: HTMLElement) {
   const zoomEl = root.querySelector<HTMLElement>('[data-map-zoom]');
+  const tierEl = root.querySelector<HTMLElement>('[data-map-tier]');
   const cursorEl = root.querySelector<HTMLElement>('[data-map-cursor]');
-  const paintZoom = () => {
-    if (zoomEl) zoomEl.textContent = map.getZoom().toFixed(1);
+  const paint = () => {
+    const zoom = map.getZoom();
+    const center = map.getCenter();
+    if (zoomEl) zoomEl.textContent = zoom.toFixed(1);
+    if (tierEl) {
+      const tier = activeDetailTier(center.lng, center.lat, zoom, 'texas');
+      tierEl.textContent = tier.label;
+      tierEl.dataset.tier = tier.tier;
+    }
   };
-  paintZoom();
-  map.on('zoom', paintZoom);
+  paint();
+  map.on('zoom', paint);
+  map.on('move', paint);
   map.on('mousemove', (event) => {
     if (!cursorEl) return;
     cursorEl.textContent = `${formatCoord(event.lngLat.lat, 'N', 'S')}  ${formatCoord(event.lngLat.lng, 'E', 'W')}`;
@@ -121,9 +93,31 @@ function bindJumps(map: MapLibreMap, root: HTMLElement) {
       root.querySelectorAll('[data-map-jump]').forEach((other) => {
         other.setAttribute('aria-pressed', other === button ? 'true' : 'false');
       });
+      root.querySelectorAll('[data-maxzoom-jump]').forEach((other) => {
+        other.setAttribute('aria-pressed', 'false');
+      });
       map.flyTo({ center: jump.center, zoom: jump.zoom, essential: true });
     });
   });
+
+  root.querySelectorAll<HTMLButtonElement>('[data-maxzoom-jump]').forEach((button) => {
+    button.addEventListener('click', () => {
+      const id = button.dataset.maxzoomJump;
+      const jump = texasMaxZoomJumps.find((item) => item.id === id);
+      if (!jump) return;
+      root.querySelectorAll('[data-maxzoom-jump]').forEach((other) => {
+        other.setAttribute('aria-pressed', other === button ? 'true' : 'false');
+      });
+      root.querySelectorAll('[data-map-jump]').forEach((other) => {
+        other.setAttribute('aria-pressed', 'false');
+      });
+      map.flyTo({ center: jump.center, zoom: jump.zoom, essential: true });
+    });
+  });
+}
+
+function isIgnorableMapError(message: string): boolean {
+  return /glyph|pbf|could not load|AJAXError|Not Found|404|tile/i.test(message);
 }
 
 export async function mountTexasMap(root: HTMLElement) {
@@ -145,6 +139,7 @@ export async function mountTexasMap(root: HTMLElement) {
   }
 
   const origin = window.location.origin;
+  const flavor = workshopFlavor();
   const map = new Map({
     container: canvas,
     style: {
@@ -152,22 +147,22 @@ export async function mountTexasMap(root: HTMLElement) {
       glyphs: `${origin}/maps/basemaps/fonts/{fontstack}/{range}.pbf`,
       sprite: `${origin}/maps/basemaps/sprites/v4/light`,
       sources: {
-        [SOURCE_ID]: {
-          type: 'vector',
-          url: `pmtiles://${texasPmtilesUrl}`,
-          attribution:
-            '© <a href="https://www.openstreetmap.org/copyright">OpenStreetMap</a> contributors (ODbL) · Protomaps (BSD) · Mental Bunker',
-        },
+        [SOURCE_ID]: pmtilesVectorSource(texasPmtilesUrl, {
+          minzoom: 0,
+          maxzoom: 14,
+        }),
+        ...overlaySources(texasOverlays),
       },
-      layers: layers(SOURCE_ID, workshopFlavor(), { lang: 'en' }),
+      layers: [...layers(SOURCE_ID, flavor, { lang: 'en' }), ...stackedOverlayLayers(texasOverlays, flavor)],
     },
     center: texasJumps[0].center,
     zoom: texasJumps[0].zoom,
     minZoom: 5,
-    maxZoom: 14,
+    maxZoom: GLOBE_VIEWER_MAX_ZOOM,
     maxBounds: PADDED_BOUNDS,
     attributionControl: false,
     cooperativeGestures: false,
+    canvasContextAttributes: MAP_PRINT_CONTEXT,
   });
 
   map.addControl(new NavigationControl({ visualizePitch: false }), 'top-right');
@@ -183,6 +178,7 @@ export async function mountTexasMap(root: HTMLElement) {
 
   bindReadout(map, root);
   bindJumps(map, root);
+  bindMapPrintControls(map, root, 'texas');
 
   const syncSize = () => map.resize();
   syncSize();
@@ -198,6 +194,7 @@ export async function mountTexasMap(root: HTMLElement) {
   map.on('error', (event) => {
     const message = event.error?.message || 'The map style or tile archive reported an error.';
     if (!reachable) return;
+    if (isIgnorableMapError(message)) return;
     setStatus(
       root,
       'error',

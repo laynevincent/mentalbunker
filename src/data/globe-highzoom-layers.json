@@ -1,0 +1,133 @@
+{
+  "viewerMaxZoom": 18,
+  "base": {
+    "id": "world-base",
+    "sourceId": "protomaps",
+    "label": "Global Base z0–10",
+    "tier": "global-base",
+    "url": "https://downloads.mentalbunker.com/maps/world/world-z0-10.pmtiles",
+    "filename": "world-z0-10.pmtiles",
+    "minzoom": 0,
+    "maxzoom": 10
+  },
+  "overlays": [
+    {
+      "id": "texas-statewide",
+      "sourceId": "texas-statewide",
+      "label": "Texas Statewide z11–14",
+      "tier": "statewide",
+      "url": "https://downloads.mentalbunker.com/maps/texas/texas.pmtiles",
+      "filename": "texas.pmtiles",
+      "minzoom": 0,
+      "maxzoom": 14,
+      "sourceMinZoom": 11,
+      "sourceMaxZoom": 14,
+      "overlayMinZoom": 11,
+      "bounds": [-106.65, 25.83, -93.5, 36.5],
+      "coverageBoxes": [
+        {
+          "id": "texas",
+          "label": "Texas",
+          "bbox": [-106.65, 25.83, -93.5, 36.5]
+        }
+      ],
+      "quickJumps": [],
+      "viewers": ["world"],
+      "bytes": 664072412,
+      "sizeLabel": "664.1 MB",
+      "sha256": "f05817c6e99521e06907eb38a094f6d808509504fad8eb72e315b1d3e6a16900"
+    },
+    {
+      "id": "texas-cities-maxzoom",
+      "sourceId": "texas-cities-maxzoom",
+      "label": "Texas Metro Max-Zoom z15 — Building Detail",
+      "tier": "metro-maxzoom",
+      "url": "https://downloads.mentalbunker.com/maps/texas/texas-cities-maxzoom.pmtiles",
+      "filename": "texas-cities-maxzoom.pmtiles",
+      "manifestUrl": "https://downloads.mentalbunker.com/maps/texas/texas-cities-maxzoom-manifest.json",
+      "minzoom": 15,
+      "maxzoom": 15,
+      "sourceMinZoom": 15,
+      "sourceMaxZoom": 15,
+      "overlayMinZoom": 15,
+      "addressMinZoom": 15,
+      "bounds": [-106.66, 25.84, -94.8, 35.32],
+      "coverageBoxes": [
+        {
+          "id": "dfw",
+          "label": "Dallas–Fort Worth",
+          "bbox": [-97.75, 32.0, -96.2, 33.4]
+        },
+        {
+          "id": "houston",
+          "label": "Houston Metro",
+          "bbox": [-96.1, 29.2, -94.8, 30.4]
+        },
+        {
+          "id": "san-antonio",
+          "label": "San Antonio Metro",
+          "bbox": [-98.85, 29.15, -98.1, 29.8]
+        },
+        {
+          "id": "austin",
+          "label": "Austin Metro",
+          "bbox": [-98.05, 29.95, -97.4, 30.75]
+        },
+        {
+          "id": "el-paso",
+          "label": "El Paso",
+          "bbox": [-106.66, 31.6, -106.2, 32.01]
+        },
+        {
+          "id": "corpus-christi",
+          "label": "Corpus Christi",
+          "bbox": [-97.65, 27.55, -97.15, 27.95]
+        },
+        {
+          "id": "lubbock",
+          "label": "Lubbock",
+          "bbox": [-102.05, 33.4, -101.65, 33.72]
+        },
+        {
+          "id": "amarillo",
+          "label": "Amarillo",
+          "bbox": [-102.0, 35.05, -101.65, 35.32]
+        },
+        {
+          "id": "waco",
+          "label": "Waco",
+          "bbox": [-97.35, 31.4, -96.95, 31.7]
+        },
+        {
+          "id": "laredo",
+          "label": "Laredo",
+          "bbox": [-99.62, 27.38, -99.35, 27.68]
+        },
+        {
+          "id": "rgv",
+          "label": "Rio Grande Valley",
+          "bbox": [-98.55, 25.84, -97.13, 26.45]
+        }
+      ],
+      "quickJumps": [
+        { "id": "waxahachie", "label": "Waxahachie", "center": [-96.8483, 32.3865], "zoom": 15.5 },
+        { "id": "dallas", "label": "Dallas", "center": [-96.797, 32.7767], "zoom": 15.5 },
+        { "id": "fort-worth", "label": "Fort Worth", "center": [-97.3308, 32.7555], "zoom": 15.5 },
+        { "id": "houston", "label": "Houston", "center": [-95.3698, 29.7604], "zoom": 15.5 },
+        { "id": "austin", "label": "Austin", "center": [-97.7431, 30.2672], "zoom": 15.5 },
+        { "id": "san-antonio", "label": "San Antonio", "center": [-98.4936, 29.4241], "zoom": 15.5 },
+        { "id": "el-paso", "label": "El Paso", "center": [-106.485, 31.7619], "zoom": 15.5 },
+        { "id": "corpus-christi", "label": "Corpus Christi", "center": [-97.3964, 27.8006], "zoom": 15.5 },
+        { "id": "lubbock", "label": "Lubbock", "center": [-101.8552, 33.5779], "zoom": 15.5 },
+        { "id": "amarillo", "label": "Amarillo", "center": [-101.8313, 35.222], "zoom": 15.5 },
+        { "id": "waco", "label": "Waco", "center": [-97.1467, 31.5493], "zoom": 15.5 },
+        { "id": "laredo", "label": "Laredo", "center": [-99.5075, 27.5306], "zoom": 15.5 },
+        { "id": "mcallen-rgv", "label": "McAllen / RGV", "center": [-98.23, 26.2034], "zoom": 15.5 }
+      ],
+      "viewers": ["world", "texas"],
+      "bytes": 274748822,
+      "sizeLabel": "274.8 MB",
+      "sha256": "28a31081ed20d0946db614020e6fc244ab57f94c1e7da9e95c2b3ebe74a4fa57"
+    }
+  ]
+}
