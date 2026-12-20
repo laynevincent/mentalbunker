@@ -1,4 +1,4 @@
-import { layers, namedFlavor, type Flavor } from '@protomaps/basemaps';
+import { layers } from '@protomaps/basemaps';
 import {
   AttributionControl,
   FullscreenControl,
@@ -13,61 +13,26 @@ import {
 import { Protocol } from 'pmtiles';
 import 'maplibre-gl/dist/maplibre-gl.css';
 import workerUrl from 'maplibre-gl/dist/maplibre-gl-worker.mjs?worker&url';
+import {
+  GLOBE_VIEWER_MAX_ZOOM,
+  activeDetailTier,
+  globeHighZoomRegistry,
+  maxZoomJumpsForViewer,
+  overlaysForViewer,
+} from '../lib/globe-highzoom';
+import { overlaySources, pmtilesVectorSource, stackedOverlayLayers } from '../lib/globe-overlays';
+import { bindMapPrintControls, MAP_PRINT_CONTEXT } from '../lib/map-print';
+import { workshopFlavor } from '../lib/map-flavor';
 import { worldJumps, worldLiveStates, worldPmtilesUrl, worldStart } from '../lib/world-maps';
 
 setWorkerUrl(workerUrl);
 
-const SOURCE_ID = 'protomaps';
+const SOURCE_ID = globeHighZoomRegistry.base.sourceId;
 const MARKER_MIN_ZOOM = 4.2;
+const MARKER_MAX_ZOOM = 8.5;
 const stateMarkers: HTMLElement[] = [];
-
-function workshopFlavor(): Flavor {
-  const light = namedFlavor('light');
-  return {
-    ...light,
-    background: '#d5dee6',
-    earth: '#f2f3ef',
-    park_a: '#d5e0d4',
-    park_b: '#c5d5c4',
-    hospital: '#efe4dc',
-    industrial: '#e4e6e2',
-    school: '#efe8d8',
-    wood_a: '#d3ddd0',
-    wood_b: '#c3d1be',
-    pedestrian: '#eceae3',
-    scrub_a: '#d7ddd0',
-    scrub_b: '#c9d3c0',
-    sand: '#ebe4d2',
-    beach: '#efe6cc',
-    water: '#8fb0cc',
-    buildings: '#d5d2c8',
-    highway: '#d97706',
-    highway_casing_early: '#1c2329',
-    highway_casing_late: '#1c2329',
-    bridges_highway: '#d97706',
-    bridges_highway_casing: '#1c2329',
-    tunnel_highway: '#c4842a',
-    major: '#ffffff',
-    major_casing_early: '#245682',
-    major_casing_late: '#245682',
-    minor_b: '#ffffff',
-    minor_casing: '#c9ccc4',
-    railway: '#4b5560',
-    boundaries: '#245682',
-    city_label: '#1c2329',
-    city_label_halo: '#f2f3ef',
-    state_label: '#245682',
-    state_label_halo: '#f2f3ef',
-    country_label: '#1c2329',
-    ocean_label: '#245682',
-    roads_label_major: '#1c2329',
-    roads_label_major_halo: '#fbfcfb',
-    roads_label_minor: '#4b5560',
-    roads_label_minor_halo: '#fbfcfb',
-    subplace_label: '#4b5560',
-    subplace_label_halo: '#f2f3ef',
-  };
-}
+const worldOverlays = overlaysForViewer('world');
+const worldMaxZoomJumps = maxZoomJumpsForViewer('world');
 
 function setStatus(root: HTMLElement, kind: 'loading' | 'ready' | 'error', message: string) {
   const status = root.querySelector<HTMLElement>('[data-map-status]');
@@ -96,15 +61,24 @@ async function archiveReachable(url: string): Promise<boolean> {
 
 function bindReadout(map: MapLibreMap, root: HTMLElement) {
   const zoomEls = root.querySelectorAll<HTMLElement>('[data-map-zoom]');
+  const tierEls = root.querySelectorAll<HTMLElement>('[data-map-tier]');
   const cursorEl = root.querySelector<HTMLElement>('[data-map-cursor]');
-  const paintZoom = () => {
-    const label = map.getZoom().toFixed(1);
+  const paint = () => {
+    const zoom = map.getZoom();
+    const center = map.getCenter();
+    const label = zoom.toFixed(1);
+    const tier = activeDetailTier(center.lng, center.lat, zoom, 'world');
     zoomEls.forEach((el) => {
       el.textContent = label;
     });
+    tierEls.forEach((el) => {
+      el.textContent = tier.label;
+      el.dataset.tier = tier.tier;
+    });
   };
-  paintZoom();
-  map.on('zoom', paintZoom);
+  paint();
+  map.on('zoom', paint);
+  map.on('move', paint);
   map.on('mousemove', (event) => {
     if (!cursorEl) return;
     cursorEl.textContent = `${formatCoord(event.lngLat.lat, 'N', 'S')}  ${formatCoord(event.lngLat.lng, 'E', 'W')}`;
@@ -149,6 +123,7 @@ function bindJumps(map: MapLibreMap, root: HTMLElement) {
       const jump = worldJumps.find((item) => item.id === id);
       if (!jump) return;
       setPressed(root, '[data-map-jump]', button);
+      setPressed(root, '[data-maxzoom-jump]', null);
       if (id === 'reset') {
         applyProjection(map, root, 'globe');
       }
@@ -157,8 +132,23 @@ function bindJumps(map: MapLibreMap, root: HTMLElement) {
   });
 }
 
+function bindMaxZoomJumps(map: MapLibreMap, root: HTMLElement) {
+  root.querySelectorAll<HTMLButtonElement>('[data-maxzoom-jump]').forEach((button) => {
+    button.addEventListener('click', () => {
+      const id = button.dataset.maxzoomJump;
+      const jump = worldMaxZoomJumps.find((item) => item.id === id);
+      if (!jump) return;
+      setPressed(root, '[data-maxzoom-jump]', button);
+      setPressed(root, '[data-map-jump]', null);
+      applyProjection(map, root, 'mercator');
+      map.flyTo({ center: jump.center, zoom: jump.zoom, essential: true });
+    });
+  });
+}
+
 function syncMarkerVisibility(map: MapLibreMap) {
-  const show = map.getZoom() >= MARKER_MIN_ZOOM;
+  const zoom = map.getZoom();
+  const show = zoom >= MARKER_MIN_ZOOM && zoom < MARKER_MAX_ZOOM;
   stateMarkers.forEach((marker) => {
     marker.hidden = !show;
   });
@@ -177,6 +167,10 @@ function addStateMarkers(map: MapLibreMap) {
   });
   syncMarkerVisibility(map);
   map.on('zoom', () => syncMarkerVisibility(map));
+}
+
+function isIgnorableMapError(message: string): boolean {
+  return /glyph|pbf|could not load|AJAXError|Not Found|404|tile/i.test(message);
 }
 
 export async function mountWorldMap(root: HTMLElement) {
@@ -198,6 +192,7 @@ export async function mountWorldMap(root: HTMLElement) {
   }
 
   const origin = window.location.origin;
+  const flavor = workshopFlavor();
   const map = new Map({
     container: canvas,
     style: {
@@ -206,14 +201,13 @@ export async function mountWorldMap(root: HTMLElement) {
       glyphs: `${origin}/maps/basemaps/fonts/{fontstack}/{range}.pbf`,
       sprite: `${origin}/maps/basemaps/sprites/v4/light`,
       sources: {
-        [SOURCE_ID]: {
-          type: 'vector',
-          url: `pmtiles://${worldPmtilesUrl}`,
-          attribution:
-            '© <a href="https://www.openstreetmap.org/copyright">OpenStreetMap</a> contributors (ODbL) · Protomaps (BSD) · Mental Bunker',
-        },
+        [SOURCE_ID]: pmtilesVectorSource(worldPmtilesUrl, {
+          minzoom: globeHighZoomRegistry.base.minzoom,
+          maxzoom: globeHighZoomRegistry.base.maxzoom,
+        }),
+        ...overlaySources(worldOverlays),
       },
-      layers: layers(SOURCE_ID, workshopFlavor(), { lang: 'en' }),
+      layers: [...layers(SOURCE_ID, flavor, { lang: 'en' }), ...stackedOverlayLayers(worldOverlays, flavor)],
       sky: {
         'atmosphere-blend': ['interpolate', ['linear'], ['zoom'], 0, 1, 5, 1, 7, 0],
       },
@@ -225,9 +219,10 @@ export async function mountWorldMap(root: HTMLElement) {
     center: worldStart.center,
     zoom: worldStart.zoom,
     minZoom: 0,
-    maxZoom: 14,
+    maxZoom: GLOBE_VIEWER_MAX_ZOOM,
     attributionControl: false,
     cooperativeGestures: false,
+    canvasContextAttributes: MAP_PRINT_CONTEXT,
   });
 
   map.addControl(new NavigationControl({ visualizePitch: true }), 'top-right');
@@ -244,6 +239,8 @@ export async function mountWorldMap(root: HTMLElement) {
   bindReadout(map, root);
   bindProjection(map, root);
   bindJumps(map, root);
+  bindMaxZoomJumps(map, root);
+  bindMapPrintControls(map, root, 'world');
 
   const syncSize = () => map.resize();
   syncSize();
@@ -267,6 +264,7 @@ export async function mountWorldMap(root: HTMLElement) {
   map.on('error', (event) => {
     const message = event.error?.message || 'The map style or tile archive reported an error.';
     if (!reachable) return;
+    if (isIgnorableMapError(message)) return;
     setStatus(
       root,
       'error',

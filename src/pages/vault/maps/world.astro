@@ -1,17 +1,24 @@
 ---
 import Base from '../../../layouts/Base.astro';
 import {
+  GLOBE_VIEWER_MAX_ZOOM,
+  maxZoomJumpsForViewer,
+  texasCitiesMaxZoomPack,
+} from '../../../lib/globe-highzoom';
+import {
   worldGlobePack,
   worldJumps,
   worldLiveStates,
   worldManifestUrl,
   worldStart,
 } from '../../../lib/world-maps';
+
+const maxZoomJumps = maxZoomJumpsForViewer('world');
 ---
 
 <Base
   title="3D World Globe"
-  description="Interactive 3D World Globe from a worldwide zoom 0–10 PMTiles archive. Spin the Earth, jump to a region, then open the six live street-level state packs."
+  description="Interactive 3D World Globe from a worldwide zoom 0–10 PMTiles archive. Zoom into Texas for statewide streets, then into 11 metros for z15 building footprints and house numbers."
   footerNote="World globe · Public domain + ODbL"
 >
   <section class="guide-wrap">
@@ -31,19 +38,19 @@ import {
             <div class="tags">
               <span class="tag fg">MAPS-WORLD</span>
               <span class="tag">Public domain + ODbL</span>
-              <span class="badge">Live · Zoom 0–10</span>
+              <span class="badge">Live · Zoom 0–18</span>
             </div>
             <h1>3D World Globe</h1>
-            <p class="subtitle">Worldwide base map · MapLibre globe · six street-level state packs</p>
+            <p class="subtitle">Worldwide base map · Texas z11–14 · 11 metro max-zoom packs at z15</p>
           </div>
         </header>
 
         <div class="specbar" style="--spec-cols:6">
           <div><div class="k">Archive</div><div class="v">{worldGlobePack.sizeLabel}</div></div>
-          <div><div class="k">Zoom</div><div class="v">0–10</div></div>
+          <div><div class="k">Zoom</div><div class="v">0–18</div></div>
           <div><div class="k">Tiles</div><div class="v">1,398,101</div></div>
           <div><div class="k">Projection</div><div class="v">Globe / Mercator</div></div>
-          <div><div class="k">Live states</div><div class="v">6 · zoom 0–14</div></div>
+          <div><div class="k">Texas metros</div><div class="v">11 · z15</div></div>
           <div><div class="k">Start</div><div class="v">North America</div></div>
         </div>
 
@@ -56,14 +63,18 @@ import {
             <div class="why-body">
               <p>
                 A state street map is the right tool once you know which county you are in. The globe is the
-                shelf above that: a worldwide zoom 0–10 archive you can spin, flatten, and jump across. When
-                you land on Texas, Oklahoma, Arkansas, Louisiana, New Mexico, or Colorado, open that state’s
-                full zoom-14 pack for streets, a printable atlas, and USGS topos.
+                shelf above that: a worldwide zoom 0–10 archive you can spin, flatten, and jump across. Inside
+                Texas the same viewer stacks two more archives: statewide streets at zoom 11–14, then z15
+                building footprints, house numbers, and fine POIs in 11 major metros.
               </p>
               <p>
-                The live viewer reads <span class="mono">world-z0-10.pmtiles</span> with HTTP Range requests.
-                No tile server and no API key. MapLibre overzooms past 10 so town names stay readable; the
-                six state archives are the files that actually hold street-level geometry.
+                The live viewer reads <span class="mono">world-z0-10.pmtiles</span>,
+                <span class="mono">texas.pmtiles</span>, and
+                <span class="mono">texas-cities-maxzoom.pmtiles</span> with HTTP Range requests.
+                No tile server and no API key. Outside Texas, MapLibre overzooms the world base. Inside rural
+                Texas past zoom 14, empty z15 tiles fall through to the statewide archive. Oklahoma, Arkansas,
+                Louisiana, New Mexico, and Colorado still open from their own zoom-14 packs for atlases and
+                USGS topos.
               </p>
             </div>
           </section>
@@ -75,13 +86,28 @@ import {
                 <button type="button" data-projection="mercator" aria-pressed="false">Flat Mercator</button>
               </div>
               <div class="world-zoom-chip" aria-live="polite">
-                Zoom: <b data-map-zoom>{worldStart.zoom.toFixed(1)}</b> / {worldGlobePack.maxZoom}
+                <span>z<b data-map-zoom>{worldStart.zoom.toFixed(1)}</b> / {GLOBE_VIEWER_MAX_ZOOM}</span>
+                <span class="world-tier-badge" data-map-tier data-tier="global-base">Global Base z0–10</span>
+              </div>
+              <div class="map-print-toolbar" role="group" aria-label="Print and save the current map view">
+                <button type="button" data-map-print>Print View</button>
+                <button type="button" data-map-save-png>Save PNG</button>
               </div>
             </div>
             <div class="map-jump" role="group" aria-label="Jump to a world region">
               {
                 worldJumps.map((jump) => (
                   <button type="button" data-map-jump={jump.id} aria-pressed={jump.id === 'reset' ? 'true' : 'false'}>
+                    {jump.label}
+                  </button>
+                ))
+              }
+            </div>
+            <div class="map-jump map-jump-maxzoom" role="group" aria-label="Texas Max-Zoom Cities">
+              <span class="map-jump-label">Texas Max-Zoom Cities</span>
+              {
+                maxZoomJumps.map((jump) => (
+                  <button type="button" data-maxzoom-jump={jump.id} aria-pressed="false">
                     {jump.label}
                   </button>
                 ))
@@ -98,14 +124,16 @@ import {
               <p class="map-status" data-map-status data-state="loading">Loading the world globe…</p>
             </div>
             <div class="map-readout" aria-live="polite">
-              <span>Zoom <b data-map-zoom>{worldStart.zoom.toFixed(1)}</b> / {worldGlobePack.maxZoom}</span>
+              <span>Zoom <b data-map-zoom>{worldStart.zoom.toFixed(1)}</b> / {GLOBE_VIEWER_MAX_ZOOM}</span>
+              <span class="world-tier-badge" data-map-tier data-tier="global-base">Global Base z0–10</span>
               <span data-map-projection>3D Globe</span>
               <span data-map-cursor>Move the pointer over the map</span>
-              <span>Tiles from the worldwide PMTiles archive · no API key</span>
+              <span>World z0–10 · Texas z11–14 · metro z15 · no API key</span>
             </div>
             <p class="world-overzoom-note">
-              MapLibre smoothly overzooms past zoom 10. For street-level zoom 14, open one of the six live
-              state packs below.
+              Zoom 0–10 is the worldwide base. Zoom 11–14 inside Texas switches to the statewide street
+              archive. Zoom 15+ inside the 11 metro boxes switches to building-level z15 tiles, stretched
+              cleanly to zoom 18. Rural Texas past 14 keeps the statewide z14 tiles.
             </p>
           </div>
 
@@ -135,6 +163,35 @@ import {
           </p>
 
           <div class="map-download-stack">
+            <section class="map-download" id="texas-cities-maxzoom">
+              <div class="map-download-hd">
+                <span class="k">Texas metros · Zoom 15</span>
+                <h3>Texas Cities Max-Zoom Archive</h3>
+                <span class="sz">{texasCitiesMaxZoomPack.sizeLabel}</span>
+              </div>
+              <p>
+                True Protomaps max zoom for 11 Texas metros: individual building footprints, house numbers,
+                and fine POIs. {texasCitiesMaxZoomPack.bytes.toLocaleString('en-US')} bytes. Bounding box
+                [-106.66, 25.84, -94.80, 35.32]. The live globe and the Texas street map both read this file
+                from zoom 15.
+              </p>
+              <div class="map-action-row">
+                <a class="pdf-btn" href={texasCitiesMaxZoomPack.url}>
+                  <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" aria-hidden="true">
+                    <path d="M12 3v12m0 0-4.5-4.5M12 15l4.5-4.5M4 21h16"></path>
+                  </svg>
+                  <span>Download texas-cities-maxzoom.pmtiles</span>
+                  <span class="sz">{texasCitiesMaxZoomPack.sizeLabel}</span>
+                </a>
+                <a class="pdf-btn pdf-btn-steel" href={texasCitiesMaxZoomPack.manifestUrl}>
+                  <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" aria-hidden="true">
+                    <path d="M12 3v12m0 0-4.5-4.5M12 15l4.5-4.5M4 21h16"></path>
+                  </svg>
+                  <span>texas-cities-maxzoom-manifest.json</span>
+                </a>
+              </div>
+            </section>
+
             <section class="map-download" id="world-archive">
               <div class="map-download-hd">
                 <span class="k">World · Zoom 0–10</span>
@@ -201,14 +258,28 @@ import {
                     <button class="copy-btn" type="button" data-copy={worldGlobePack.sha256}>Copy</button>
                   </td>
                 </tr>
+                <tr>
+                  <td>
+                    <a href={texasCitiesMaxZoomPack.url}>{texasCitiesMaxZoomPack.filename}</a>
+                    <div class="pdf-meta">{texasCitiesMaxZoomPack.sizeLabel} · Zoom 15 · 11 Texas metros</div>
+                  </td>
+                  <td class="mono">{texasCitiesMaxZoomPack.bytes.toLocaleString('en-US')}</td>
+                  <td>
+                    <code class="sha">{texasCitiesMaxZoomPack.sha256}</code>
+                    <button class="copy-btn" type="button" data-copy={texasCitiesMaxZoomPack.sha256}>Copy</button>
+                  </td>
+                </tr>
               </tbody>
             </table>
           </div>
-          <p>On Windows, check the archive after the download finishes:</p>
-          <pre class="verify-snippet"><code>certutil -hashfile world-z0-10.pmtiles SHA256</code></pre>
+          <p>On Windows, check an archive after the download finishes:</p>
+          <pre class="verify-snippet"><code>certutil -hashfile world-z0-10.pmtiles SHA256
+certutil -hashfile texas-cities-maxzoom.pmtiles SHA256</code></pre>
           <p class="pdf-meta">
-            Manifest:
+            Manifests:
             <a href={worldManifestUrl}>world-maps-manifest.json</a>
+            ·
+            <a href={texasCitiesMaxZoomPack.manifestUrl}>texas-cities-maxzoom-manifest.json</a>
           </p>
 
           <h2>Sources and attribution</h2>
@@ -216,7 +287,8 @@ import {
             <li>
               <strong>OpenStreetMap contributors.</strong> Street and place archive licensed under the Open
               Database License (ODbL). © OpenStreetMap contributors. The live globe and
-              <span class="mono">world-z0-10.pmtiles</span> are produced works of that database.
+              <span class="mono">world-z0-10.pmtiles</span>, <span class="mono">texas.pmtiles</span>, and
+              <span class="mono">texas-cities-maxzoom.pmtiles</span> are produced works of that database.
             </li>
             <li>
               <strong>Natural Earth.</strong> Public domain. Used for locator context in the Protomaps schema.
