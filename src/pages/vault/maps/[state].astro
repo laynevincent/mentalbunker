@@ -1,0 +1,74 @@
+---
+import Base from '../../../layouts/Base.astro';
+import StateMapShowcase from '../../../components/StateMapShowcase.astro';
+import {
+  regionalStateBySlug,
+  regionalStateMaps,
+  regionalTopoManifests,
+} from '../../../data/state-maps';
+
+export function getStaticPaths() {
+  return regionalStateMaps.map((state) => ({
+    params: { state: state.slug },
+    props: { slug: state.slug },
+  }));
+}
+
+interface Props {
+  slug: string;
+}
+
+const { slug } = Astro.props;
+const state = regionalStateBySlug(slug);
+const topoManifest = regionalTopoManifests[slug];
+if (!state || !topoManifest) {
+  throw new Error(`Unknown regional map state: ${slug}`);
+}
+---
+
+<Base
+  title={`${state.name} 3-Tier Map Showcase`}
+  description={`Live ${state.name} street map, viewable printable atlas, pan-and-zoom ${state.localFocusCounty} USGS 1:24,000 topos, plus three offline downloads: a ${state.atlas.sizeLabel} atlas, a ${state.streets.sizeLabel} PMTiles street archive, and a ${state.topos.sizeLabel} topo pack.`}
+  footerNote={`${state.name} maps · Public domain + ODbL`}
+>
+  <StateMapShowcase state={state} topoManifest={topoManifest} />
+</Base>
+
+<script>
+  import '../../../scripts/state-map';
+
+  const atlasToggle = document.querySelector<HTMLButtonElement>('[data-atlas-toggle]');
+  const atlasInline = document.querySelector<HTMLElement>('[data-atlas-inline]');
+  const atlasFrame = document.querySelector<HTMLIFrameElement>('[data-atlas-frame]');
+  atlasToggle?.addEventListener('click', () => {
+    if (!atlasInline || !atlasFrame) return;
+    const open = atlasInline.hasAttribute('hidden');
+    if (open) {
+      const atlasHref = atlasInline.dataset.atlasSrc;
+      if (atlasHref && !atlasFrame.src) atlasFrame.src = atlasHref;
+      atlasInline.removeAttribute('hidden');
+      atlasToggle.setAttribute('aria-expanded', 'true');
+      atlasToggle.querySelector('span')!.textContent = 'Hide atlas on this page';
+    } else {
+      atlasInline.setAttribute('hidden', '');
+      atlasToggle.setAttribute('aria-expanded', 'false');
+      atlasToggle.querySelector('span')!.textContent = 'Show atlas on this page';
+    }
+  });
+
+  document.querySelectorAll<HTMLButtonElement>('[data-copy]').forEach((button) => {
+    button.addEventListener('click', async () => {
+      const value = button.dataset.copy;
+      if (!value) return;
+      try {
+        await navigator.clipboard.writeText(value);
+        button.textContent = 'Copied';
+        window.setTimeout(() => {
+          button.textContent = 'Copy';
+        }, 1600);
+      } catch {
+        button.textContent = 'Select the hash';
+      }
+    });
+  });
+</script>
