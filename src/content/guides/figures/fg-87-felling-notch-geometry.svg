@@ -1,0 +1,69 @@
+<svg viewBox="0 0 720 640" xmlns="http://www.w3.org/2000/svg" font-family="IBM Plex Mono, monospace">
+  <title>Open-face felling notch, hinge wood, back cut, and two 45-degree escape paths</title>
+  <defs>
+    <marker id="fg87-arrow" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse">
+      <path d="M0 0 L10 5 L0 10 z" fill="#1C2329"/>
+    </marker>
+    <marker id="fg87-steel" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse">
+      <path d="M0 0 L10 5 L0 10 z" fill="#245682"/>
+    </marker>
+    <marker id="fg87-amber" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse">
+      <path d="M0 0 L10 5 L0 10 z" fill="#D97706"/>
+    </marker>
+  </defs>
+  <rect x="548" y="12" width="156" height="46" fill="#FFFFFF" stroke="#1C2329" stroke-width="1.5"/>
+  <path d="M548 34 H704 M636 34 V58" fill="none" stroke="#1C2329" stroke-width="1"/>
+  <text x="558" y="28" font-size="11" fill="#1C2329">MB · TIMBER</text>
+  <text x="558" y="50" font-size="10" fill="#4B5560">SCALE NTS</text>
+  <text x="646" y="50" font-size="10" fill="#4B5560">REV A</text>
+  <text x="16" y="28" font-size="12" fill="#245682">FIG. 1 · OPEN-FACE NOTCH, HINGE, AND ESCAPE</text>
+
+  <rect x="16" y="64" width="430" height="400" fill="#FFFFFF" stroke="#1C2329" stroke-width="1.4"/>
+  <rect x="16" y="64" width="430" height="22" fill="#245682"/>
+  <text x="28" y="79" font-size="11" fill="#FFFFFF">PLAN · TREE FALLS TOWARD THE NOTCH</text>
+
+  <circle cx="210" cy="250" r="78" fill="#FEF3E0" stroke="#D97706" stroke-width="1.6"/>
+  <path d="M210 172 L148 250 L210 250 Z" fill="#FFFFFF" stroke="#1C2329" stroke-width="1.4"/>
+  <path d="M148 250 H210" fill="none" stroke="#245682" stroke-width="2"/>
+  <text x="168" y="232" font-size="8" fill="#1C2329">NOTCH</text>
+  <text x="176" y="268" font-size="8" fill="#245682">~70°</text>
+  <rect x="198" y="236" width="24" height="28" fill="#E4ECF3" stroke="#245682" stroke-width="1.2"/>
+  <text x="232" y="228" font-size="8" fill="#245682">HINGE</text>
+  <path d="M222 250 H288" fill="none" stroke="#D97706" stroke-width="2"/>
+  <text x="248" y="272" font-size="8" fill="#D97706">BACK CUT</text>
+  <path d="M210 172 V120" fill="none" stroke="#1C2329" stroke-width="1.4" marker-end="url(#fg87-arrow)"/>
+  <text x="218" y="128" font-size="8" fill="#1C2329">FALL LINE</text>
+  <path d="M288 250 L360 190" fill="none" stroke="#245682" stroke-width="1.4" marker-end="url(#fg87-steel)"/>
+  <path d="M288 250 L360 310" fill="none" stroke="#245682" stroke-width="1.4" marker-end="url(#fg87-steel)"/>
+  <text x="318" y="176" font-size="8" fill="#245682">ESCAPE 45°</text>
+  <text x="318" y="328" font-size="8" fill="#245682">ESCAPE 45°</text>
+  <text x="36" y="400" font-size="8" fill="#4B5560">Hinge is uncut wood, about 1/10 of diameter, even thickness.</text>
+  <text x="36" y="416" font-size="8" fill="#4B5560">Back cut sits 1–2 in above the notch floor. Never cut the hinge.</text>
+  <text x="36" y="440" font-size="8" fill="#D97706">Clear both 45° paths before the first cut. Do not run down the fall line.</text>
+
+  <rect x="462" y="64" width="242" height="400" fill="#FFFFFF" stroke="#1C2329" stroke-width="1.4"/>
+  <rect x="462" y="64" width="242" height="22" fill="#245682"/>
+  <text x="474" y="79" font-size="11" fill="#FFFFFF">ELEVATION · NOTCH AND BACK CUT</text>
+  <rect x="548" y="110" width="70" height="280" fill="#FEF3E0" stroke="#D97706" stroke-width="1.5"/>
+  <path d="M548 250 L500 210 L548 210 Z" fill="#FFFFFF" stroke="#1C2329" stroke-width="1.3"/>
+  <path d="M548 250 H500" fill="none" stroke="#245682" stroke-width="1.6"/>
+  <path d="M618 238 H560" fill="none" stroke="#D97706" stroke-width="2"/>
+  <text x="474" y="198" font-size="8" fill="#1C2329">TOP CUT</text>
+  <text x="474" y="258" font-size="8" fill="#245682">FLOOR</text>
+  <text x="624" y="232" font-size="8" fill="#D97706">BACK CUT</text>
+  <text x="624" y="248" font-size="8" fill="#D97706">1–2 IN UP</text>
+  <rect x="548" y="238" width="12" height="24" fill="#E4ECF3" stroke="#245682"/>
+  <text x="474" y="300" font-size="8" fill="#245682">HINGE</text>
+  <text x="474" y="360" font-size="8" fill="#4B5560">Wedges go in the</text>
+  <text x="474" y="374" font-size="8" fill="#4B5560">back cut, never</text>
+  <text x="474" y="388" font-size="8" fill="#4B5560">the notch.</text>
+  <text x="474" y="416" font-size="8" fill="#D97706">A hung tree is a</text>
+  <text x="474" y="430" font-size="8" fill="#D97706">stop-work event.</text>
+
+  <text x="16" y="492" font-size="9" fill="#1C2329">Open-face notch: about 70°. Conventional notch: about 45°. Humboldt: sloping floor, used on steep ground.</text>
+  <text x="16" y="512" font-size="9" fill="#D97706">Lean, rot, wind, and a hung top change the plan. FG-17 already said a small sound tree is the practice tree.</text>
+  <text x="16" y="532" font-size="9" fill="#4B5560">Two escape paths at about 45° from the fall line, cleared of brush. The sawyer leaves before the tree commits.</text>
+  <text x="16" y="552" font-size="9" fill="#245682">Never cut from the downhill side of a tree that can roll. Never stand under a hung tree to “just finish it.”</text>
+  <text x="16" y="580" font-size="9" fill="#1C2329">Axe, crosscut, or chainsaw: the geometry is the same. The hinge steers. The notch aims. The back cut releases.</text>
+  <text x="16" y="608" font-size="9" fill="#4B5560">This figure is layout, not a license to drop a tree over a house, a wire, or a person who wandered in for a look.</text>
+</svg>

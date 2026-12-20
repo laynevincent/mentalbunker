@@ -91,6 +91,7 @@ Sheets on the shelf so far:
 - **FG-14** — Dental, Eye & Everyday Care When Clinics Are Closed (original). Avulsed-tooth handling, eye irrigation, and the homemade rehydration mix follow public ADA, ophthalmology, and CDC guidance. Filed under Health & First Aid.
 - **FG-15** — Small 2-Stroke & 4-Stroke Engine Repair (original). Generic fuel, spark, and compression diagnostics. No branded owner’s manual. Filed under Craft, Trades & “Vanishing Tech.”
 - **FG-16** — Portable Generators: Sizing, Maintenance & Troubleshooting (original). CDC and CPSC placement rules, the same backfeed ban as FG-02. Filed under Craft, Trades & “Vanishing Tech.”
+- **FG-87 through FG-95** — Start and run a farm or ranch, Batch 1: felling and milling timber, no-supply-chain foundations, timber-frame/log/stick houses, roofs and dry-in, house systems, barns and outbuildings, fencing and palisades, handcarts, and wagons. Hand-tool, local-material, and salvage methods. Master roadmap at `/field-guides/homestead-construction`. Filed under Craft, Trades & “Vanishing Tech.”
 - **V-01** — The Declaration of Independence and the U.S. Constitution, from National Archives transcriptions (U.S. government works, public domain), with a short original introduction.
 - **V-02** — USDA Complete Guide to Home Canning, 2015 revision, core reference (U.S. government work).
 - **V-03** — U.S. Army Survival Manual, FM 21-76 (1992), core field edition (U.S. government work).

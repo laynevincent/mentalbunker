@@ -62,7 +62,7 @@ export const categories: Category[] = [
     slug: 'craft-trades',
     code: 'W1-CT',
     title: 'Craft, Trades & “Vanishing Tech”',
-    summary: 'Woodworking, knots, engines, generators, pumps, repairs.',
+    summary: 'Woodworking, timber, homestead construction, engines, pumps, repairs.',
     track: 'Shop Manuals',
     wing: 'field-guides',
   },

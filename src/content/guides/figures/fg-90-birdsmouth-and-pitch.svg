@@ -1,0 +1,50 @@
+<svg viewBox="0 0 720 640" xmlns="http://www.w3.org/2000/svg" font-family="IBM Plex Mono, monospace">
+  <title>Common rafter birdsmouth seat on the plate and a framing-square pitch triangle</title>
+  <defs>
+    <marker id="fg90-arrow" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse">
+      <path d="M0 0 L10 5 L0 10 z" fill="#1C2329"/>
+    </marker>
+    <marker id="fg90-steel" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse">
+      <path d="M0 0 L10 5 L0 10 z" fill="#245682"/>
+    </marker>
+  </defs>
+  <rect x="548" y="12" width="156" height="46" fill="#FFFFFF" stroke="#1C2329" stroke-width="1.5"/>
+  <path d="M548 34 H704 M636 34 V58" fill="none" stroke="#1C2329" stroke-width="1"/>
+  <text x="558" y="28" font-size="11" fill="#1C2329">MB · ROOF</text>
+  <text x="558" y="50" font-size="10" fill="#4B5560">SCALE NTS</text>
+  <text x="646" y="50" font-size="10" fill="#4B5560">REV A</text>
+  <text x="16" y="28" font-size="12" fill="#245682">FIG. 1 · BIRD'S MOUTH AND THE PITCH TRIANGLE</text>
+
+  <rect x="16" y="64" width="430" height="360" fill="#FFFFFF" stroke="#1C2329" stroke-width="1.4"/>
+  <rect x="16" y="64" width="430" height="22" fill="#245682"/>
+  <text x="28" y="79" font-size="11" fill="#FFFFFF">BIRD'S MOUTH · SEAT ON THE PLATE, HEEL LEFT FOR STRENGTH</text>
+  <rect x="80" y="300" width="220" height="36" fill="#E4ECF3" stroke="#245682" stroke-width="1.4"/>
+  <text x="150" y="322" font-size="8" fill="#245682">PLATE</text>
+  <path d="M70 300 L250 120 L286 140 L140 300 Z" fill="#FEF3E0" stroke="#D97706" stroke-width="1.5"/>
+  <path d="M140 300 H200 V276 H140" fill="#FFFFFF" stroke="#1C2329" stroke-width="1.4"/>
+  <text x="148" y="296" font-size="7" fill="#1C2329">SEAT</text>
+  <text x="206" y="286" font-size="7" fill="#1C2329">HEEL</text>
+  <text x="250" y="200" font-size="8" fill="#D97706">RAFTER</text>
+  <text x="40" y="360" font-size="8" fill="#4B5560">Seat bears on the plate. Do not notch away more than about 1/3 of rafter depth.</text>
+  <text x="40" y="376" font-size="8" fill="#D97706">A birdsmouth cut too deep is a hinge, not a seat.</text>
+  <text x="40" y="400" font-size="8" fill="#1C2329">Collar ties or a ridge beam keep rafters from spreading the walls.</text>
+
+  <rect x="462" y="64" width="242" height="360" fill="#FFFFFF" stroke="#1C2329" stroke-width="1.4"/>
+  <rect x="462" y="64" width="242" height="22" fill="#245682"/>
+  <text x="474" y="79" font-size="11" fill="#FFFFFF">PITCH · RISE OVER RUN</text>
+  <path d="M500 340 H660 V180 Z" fill="#E4ECF3" stroke="#245682" stroke-width="1.5"/>
+  <text x="560" y="358" font-size="8" fill="#245682">RUN 12</text>
+  <text x="668" y="270" font-size="8" fill="#245682">RISE</text>
+  <text x="560" y="250" font-size="8" fill="#1C2329">RAFTER</text>
+  <text x="478" y="390" font-size="8" fill="#1C2329">6/12 GENTLE</text>
+  <text x="478" y="406" font-size="8" fill="#1C2329">8/12 COMMON</text>
+  <text x="478" y="422" font-size="8" fill="#D97706">12/12 STEEP, SHAKES LIKE IT</text>
+
+  <text x="16" y="452" font-size="9" fill="#1C2329">Framing square: tongue is rise, body is run. Step the square along the rafter for unit length, or compute.</text>
+  <text x="16" y="472" font-size="9" fill="#4B5560">Common rafter length ≈ square root of rise² + run², plus overhang, minus half the ridge thickness.</text>
+  <text x="16" y="500" font-size="9" fill="#D97706">Snow country wants pitch and a load path, not a hope that the metal will hold a drift by itself.</text>
+  <text x="16" y="528" font-size="9" fill="#245682">Purlins carry sheathing or shakes between principals. Space them for the covering you actually have.</text>
+  <text x="16" y="556" font-size="9" fill="#1C2329">FG-40 is emergency tarping and stick headers. This sheet is laying out a roof you mean to keep.</text>
+  <text x="16" y="584" font-size="9" fill="#4B5560">Work from a tied-off stance. A roof is a slope with opinions. FG-40 already said do not walk a damaged one.</text>
+  <text x="16" y="612" font-size="9" fill="#1C2329">Cut one pattern rafter. Test it. Then cut the rest. The first rafter is a drawing you can stand on, briefly.</text>
+</svg>

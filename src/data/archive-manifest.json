@@ -1,12 +1,12 @@
 {
-  "version": "2026-12-19",
-  "buildDate": "2026-12-19",
-  "fieldGuideCount": 86,
+  "version": "2026-12-20",
+  "buildDate": "2026-12-20",
+  "fieldGuideCount": 95,
   "vaultCount": 5,
-  "pdfCount": 91,
-  "totalPdfBytes": 5837175,
-  "zipBytes": 5431929,
-  "zipSha256": "3cedce6e43225f5ee7886f46e637a24474f966ea74de0ea5bb4c75c76bfb2855",
+  "pdfCount": 100,
+  "totalPdfBytes": 6401265,
+  "zipBytes": 5967023,
+  "zipSha256": "84fc76fc893109a7cd8cfcce2ee75aab13de737a3612b5a2948f60d3105c5b3d",
   "files": [
     {
       "guideId": "FG-01",
@@ -781,6 +781,87 @@
       "bytes": 64675,
       "pages": 6,
       "sha256": "b9d8ac933b122e0ea751066445318140fbe479bd5e94637876ca2319a178fc3d"
+    },
+    {
+      "guideId": "FG-87",
+      "wing": "field-guides",
+      "title": "Felling, Bucking & Milling Timber Without a Sawmill",
+      "filename": "fg-87-felling-bucking-and-milling-timber-without-a-sawmill.pdf",
+      "bytes": 69651,
+      "pages": 7,
+      "sha256": "48b3d085b7c093f91344e06e63600155e057af6622203f0b802b5194dfaacbe7"
+    },
+    {
+      "guideId": "FG-88",
+      "wing": "field-guides",
+      "title": "Site Selection, Layout & No-Supply-Chain Foundations",
+      "filename": "fg-88-site-selection-layout-and-no-supply-chain-foundations.pdf",
+      "bytes": 63485,
+      "pages": 6,
+      "sha256": "d6906b1265e470e2198f6da52700209173d970d0347780b0353fbe80c901c863"
+    },
+    {
+      "guideId": "FG-89",
+      "wing": "field-guides",
+      "title": "Building a Timber-Frame, Log & Stick House",
+      "filename": "fg-89-building-a-timber-frame-log-and-stick-house.pdf",
+      "bytes": 64614,
+      "pages": 6,
+      "sha256": "4a9e10189d54b5e3a41e3880b89088b564807feefbcf0b143cd51bae31d3ea93"
+    },
+    {
+      "guideId": "FG-90",
+      "wing": "field-guides",
+      "title": "Roof Framing, Riven Shakes, Metal Roofing & Drying In",
+      "filename": "fg-90-roof-framing-riven-shakes-metal-roofing-and-drying-in.pdf",
+      "bytes": 62608,
+      "pages": 6,
+      "sha256": "ab603b6249d0a40a07df17f8fb3e30e614f8603f50e1efff7a6bf65dc5218c0e"
+    },
+    {
+      "guideId": "FG-91",
+      "wing": "field-guides",
+      "title": "Heat, Chimneys, Plaster, Siding & Off-Grid House Systems",
+      "filename": "fg-91-heat-chimneys-plaster-siding-and-off-grid-house-systems.pdf",
+      "bytes": 55793,
+      "pages": 5,
+      "sha256": "d7c1cfe492f6f14ba61b3f8ee55994cfea6e9f2fd75d0cdc522118139f85deec"
+    },
+    {
+      "guideId": "FG-92",
+      "wing": "field-guides",
+      "title": "Amish-Style Barns, Outbuildings & Farm Structures",
+      "filename": "fg-92-amish-style-barns-outbuildings-and-farm-structures.pdf",
+      "bytes": 61193,
+      "pages": 6,
+      "sha256": "7591a384187a1e306f8ef21034a20419981c34c477fcd7e4ca4779143661e7ce"
+    },
+    {
+      "guideId": "FG-93",
+      "wing": "field-guides",
+      "title": "Stockades, Palisades, Corrals, Fencing & Heavy Gates",
+      "filename": "fg-93-stockades-palisades-corrals-fencing-and-heavy-gates.pdf",
+      "bytes": 62259,
+      "pages": 6,
+      "sha256": "01408d964e9aeac63fe374e55e32253ecdd0d79bb374e1a892008011e61b7f6a"
+    },
+    {
+      "guideId": "FG-94",
+      "wing": "field-guides",
+      "title": "Handcarts, Wheelbarrows, Stone Boats & Sledges",
+      "filename": "fg-94-handcarts-wheelbarrows-stone-boats-and-sledges.pdf",
+      "bytes": 62104,
+      "pages": 6,
+      "sha256": "395a153efddcbff7d47bee13d559913b11afd867fd823e1c8d8a286184ae54ce"
+    },
+    {
+      "guideId": "FG-95",
+      "wing": "field-guides",
+      "title": "Farm Wagons, Two-Wheel Carts & Basic Wheelwrighting",
+      "filename": "fg-95-farm-wagons-two-wheel-carts-and-basic-wheelwrighting.pdf",
+      "bytes": 62383,
+      "pages": 5,
+      "sha256": "461d247e70256f420bf13d518be8bebed012d9767a1543a9c1d52aa40024d1bd"
     },
     {
       "guideId": "V-01",

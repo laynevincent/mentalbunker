@@ -1,0 +1,48 @@
+<svg viewBox="0 0 720 640" xmlns="http://www.w3.org/2000/svg" font-family="IBM Plex Mono, monospace">
+  <title>Timber-frame bent elevation with posts, tie beam, plates, and diagonal knee braces</title>
+  <defs>
+    <marker id="fg89-arrow" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse">
+      <path d="M0 0 L10 5 L0 10 z" fill="#1C2329"/>
+    </marker>
+  </defs>
+  <rect x="548" y="12" width="156" height="46" fill="#FFFFFF" stroke="#1C2329" stroke-width="1.5"/>
+  <path d="M548 34 H704 M636 34 V58" fill="none" stroke="#1C2329" stroke-width="1"/>
+  <text x="558" y="28" font-size="11" fill="#1C2329">MB · HOUSE</text>
+  <text x="558" y="50" font-size="10" fill="#4B5560">SCALE NTS</text>
+  <text x="646" y="50" font-size="10" fill="#4B5560">REV A</text>
+  <text x="16" y="28" font-size="12" fill="#245682">FIG. 1 · A BENT IS A WALL FRAME YOU RAISE AS ONE PIECE</text>
+
+  <rect x="16" y="64" width="688" height="430" fill="#FFFFFF" stroke="#1C2329" stroke-width="1.4"/>
+  <rect x="16" y="64" width="688" height="22" fill="#245682"/>
+  <text x="28" y="79" font-size="11" fill="#FFFFFF">ELEVATION · POSTS, TIE, PLATE, KNEE BRACES · LOAD GOES DOWN THE POSTS</text>
+
+  <rect x="80" y="430" width="560" height="22" fill="#E4ECF3" stroke="#245682" stroke-width="1.4"/>
+  <text x="330" y="446" font-size="8" fill="#245682">SILL</text>
+  <rect x="110" y="150" width="28" height="280" fill="#FEF3E0" stroke="#D97706" stroke-width="1.5"/>
+  <rect x="582" y="150" width="28" height="280" fill="#FEF3E0" stroke="#D97706" stroke-width="1.5"/>
+  <text x="96" y="300" font-size="8" fill="#D97706">POST</text>
+  <text x="616" y="300" font-size="8" fill="#D97706">POST</text>
+  <rect x="110" y="150" width="500" height="28" fill="#FEF3E0" stroke="#D97706" stroke-width="1.5"/>
+  <text x="330" y="168" font-size="8" fill="#D97706">TIE BEAM / PLATE</text>
+  <path d="M138 250 L230 178" fill="none" stroke="#245682" stroke-width="8" stroke-linecap="round"/>
+  <path d="M582 250 L490 178" fill="none" stroke="#245682" stroke-width="8" stroke-linecap="round"/>
+  <text x="168" y="268" font-size="8" fill="#245682">KNEE BRACE</text>
+  <text x="500" y="268" font-size="8" fill="#245682">KNEE BRACE</text>
+  <circle cx="124" cy="164" r="4" fill="#FFFFFF" stroke="#1C2329"/>
+  <circle cx="596" cy="164" r="4" fill="#FFFFFF" stroke="#1C2329"/>
+  <circle cx="150" cy="236" r="3.5" fill="#FFFFFF" stroke="#1C2329"/>
+  <circle cx="214" cy="190" r="3.5" fill="#FFFFFF" stroke="#1C2329"/>
+  <text x="250" y="300" font-size="9" fill="#1C2329">PEG THE JOINTS. BRACE THE CORNERS.</text>
+  <text x="250" y="318" font-size="8" fill="#4B5560">A square without braces is a parallelogram waiting for wind.</text>
+  <path d="M360 150 V110" fill="none" stroke="#1C2329" stroke-width="1.3" marker-end="url(#fg89-arrow)"/>
+  <text x="368" y="124" font-size="8" fill="#1C2329">ROOF LOAD</text>
+  <path d="M124 430 V470" fill="none" stroke="#1C2329" stroke-width="1.3" marker-end="url(#fg89-arrow)"/>
+  <path d="M596 430 V470" fill="none" stroke="#1C2329" stroke-width="1.3" marker-end="url(#fg89-arrow)"/>
+  <text x="300" y="478" font-size="8" fill="#4B5560">LOAD PATH: ROOF → PLATE → POST → SILL → PIER</text>
+
+  <text x="16" y="520" font-size="9" fill="#1C2329">Assemble the bent on the deck. Peg it. Raise it as a unit with pike poles and a tackle. FG-45 is the heavy lift.</text>
+  <text x="16" y="540" font-size="9" fill="#D97706">A bent that is not braced during the raise can fold. Temporary guy lines are cheaper than a crushed raising crew.</text>
+  <text x="16" y="560" font-size="9" fill="#4B5560">Joinery geometry lives on FG-78. Tenon about one-third the timber. Drawbore toward the shoulder.</text>
+  <text x="16" y="588" font-size="9" fill="#245682">Log walls and stick walls are different load paths. Do not mix them in one wall and hope the nails sort it out.</text>
+  <text x="16" y="612" font-size="9" fill="#1C2329">This sheet is household framing rules of thumb, not an engineering stamp for a two-story house on a ridge.</text>
+</svg>

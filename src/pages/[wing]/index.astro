@@ -33,6 +33,25 @@ const guides = guidesIn(await allGuides(), wing);
   </div>
   <div class="wrap catalog">
     <WingCatalog wing={wing} />
+    {
+      wing === 'field-guides' && (
+        <div class="sheet-list homestead-home-card">
+          <a class="sheet-row" href="/field-guides/homestead-construction">
+            <span class="gid">BUILD</span>
+            <span>
+              <strong>Tree to House &amp; Homestead Build</strong>
+              <em>
+                Sequential roadmap: timber, foundation, house, roof, systems, barns and outbuildings,
+                stockades and fencing, then carts and wagons. Cross-links FG-78 timber framing.
+              </em>
+            </span>
+            <span class="gmeta">
+              <span class="badge">FG-78 · FG-87–95</span>
+            </span>
+          </a>
+        </div>
+      )
+    }
     <h2 class="wh" style="margin-top:28px">
       <span class="tag">Sheets</span>
       <span style="font-family:var(--font-display);text-transform:uppercase">Filed so far</span>

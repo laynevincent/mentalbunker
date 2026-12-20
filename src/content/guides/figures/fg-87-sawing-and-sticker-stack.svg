@@ -1,0 +1,73 @@
+<svg viewBox="0 0 720 640" xmlns="http://www.w3.org/2000/svg" font-family="IBM Plex Mono, monospace">
+  <title>Flat-sawn versus quarter-sawn boards and a stickered air-drying stack</title>
+  <defs>
+    <marker id="fg87b-arrow" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse">
+      <path d="M0 0 L10 5 L0 10 z" fill="#1C2329"/>
+    </marker>
+    <marker id="fg87b-steel" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse">
+      <path d="M0 0 L10 5 L0 10 z" fill="#245682"/>
+    </marker>
+  </defs>
+  <rect x="548" y="12" width="156" height="46" fill="#FFFFFF" stroke="#1C2329" stroke-width="1.5"/>
+  <path d="M548 34 H704 M636 34 V58" fill="none" stroke="#1C2329" stroke-width="1"/>
+  <text x="558" y="28" font-size="11" fill="#1C2329">MB · TIMBER</text>
+  <text x="558" y="50" font-size="10" fill="#4B5560">SCALE NTS</text>
+  <text x="646" y="50" font-size="10" fill="#4B5560">REV A</text>
+  <text x="16" y="28" font-size="12" fill="#245682">FIG. 2 · GRAIN ORIENTATION AND A STICKER STACK</text>
+
+  <rect x="16" y="64" width="340" height="280" fill="#FFFFFF" stroke="#1C2329" stroke-width="1.4"/>
+  <rect x="16" y="64" width="340" height="22" fill="#245682"/>
+  <text x="28" y="79" font-size="11" fill="#FFFFFF">FLAT-SAWN · RINGS RUN ACROSS THE FACE</text>
+  <circle cx="120" cy="200" r="78" fill="#FEF3E0" stroke="#D97706" stroke-width="1.4"/>
+  <circle cx="120" cy="200" r="52" fill="none" stroke="#D97706" stroke-width="0.8"/>
+  <circle cx="120" cy="200" r="28" fill="none" stroke="#D97706" stroke-width="0.8"/>
+  <rect x="48" y="186" width="144" height="18" fill="#E4ECF3" stroke="#245682" stroke-width="1.2"/>
+  <text x="220" y="150" font-size="8" fill="#1C2329">CATHEDRAL GRAIN</text>
+  <text x="220" y="168" font-size="8" fill="#4B5560">WIDE FACE</text>
+  <text x="220" y="186" font-size="8" fill="#D97706">CUPS AS IT DRIES</text>
+  <text x="220" y="214" font-size="8" fill="#1C2329">TANGENTIAL SHRINK</text>
+  <text x="220" y="230" font-size="8" fill="#1C2329">IS THE BIG MOVE</text>
+  <text x="36" y="310" font-size="8" fill="#4B5560">Fast to mill. Honest for sheathing if you allow the cup.</text>
+
+  <rect x="364" y="64" width="340" height="280" fill="#FFFFFF" stroke="#1C2329" stroke-width="1.4"/>
+  <rect x="364" y="64" width="340" height="22" fill="#245682"/>
+  <text x="376" y="79" font-size="11" fill="#FFFFFF">QUARTER-SAWN · RINGS RUN THROUGH THE THICKNESS</text>
+  <circle cx="468" cy="200" r="78" fill="#FEF3E0" stroke="#D97706" stroke-width="1.4"/>
+  <circle cx="468" cy="200" r="52" fill="none" stroke="#D97706" stroke-width="0.8"/>
+  <circle cx="468" cy="200" r="28" fill="none" stroke="#D97706" stroke-width="0.8"/>
+  <rect x="458" y="128" width="18" height="144" fill="#E4ECF3" stroke="#245682" stroke-width="1.2"/>
+  <text x="568" y="150" font-size="8" fill="#1C2329">STRAIGHT GRAIN</text>
+  <text x="568" y="168" font-size="8" fill="#4B5560">NARROWER BOARDS</text>
+  <text x="568" y="186" font-size="8" fill="#245682">MORE STABLE WIDTH</text>
+  <text x="568" y="214" font-size="8" fill="#1C2329">RADIAL FACE</text>
+  <text x="568" y="230" font-size="8" fill="#1C2329">WEARS EVENLY</text>
+  <text x="384" y="310" font-size="8" fill="#4B5560">Slower. Worth it for floors, sills faces, and tool handles.</text>
+
+  <rect x="16" y="360" width="688" height="260" fill="#FFFFFF" stroke="#1C2329" stroke-width="1.4"/>
+  <rect x="16" y="360" width="688" height="22" fill="#245682"/>
+  <text x="28" y="375" font-size="11" fill="#FFFFFF">STICKER STACK · AIR THROUGH EVERY COURSE · WEIGHT ON TOP · OFF THE GROUND</text>
+  <rect x="80" y="560" width="420" height="16" fill="#E4ECF3" stroke="#245682"/>
+  <text x="40" y="572" font-size="8" fill="#245682">BEARERS</text>
+  <rect x="100" y="536" width="380" height="18" fill="#FEF3E0" stroke="#D97706"/>
+  <rect x="110" y="524" width="12" height="12" fill="#FFFFFF" stroke="#1C2329"/>
+  <rect x="200" y="524" width="12" height="12" fill="#FFFFFF" stroke="#1C2329"/>
+  <rect x="290" y="524" width="12" height="12" fill="#FFFFFF" stroke="#1C2329"/>
+  <rect x="380" y="524" width="12" height="12" fill="#FFFFFF" stroke="#1C2329"/>
+  <rect x="450" y="524" width="12" height="12" fill="#FFFFFF" stroke="#1C2329"/>
+  <rect x="100" y="500" width="380" height="18" fill="#FEF3E0" stroke="#D97706"/>
+  <rect x="110" y="488" width="12" height="12" fill="#FFFFFF" stroke="#1C2329"/>
+  <rect x="200" y="488" width="12" height="12" fill="#FFFFFF" stroke="#1C2329"/>
+  <rect x="290" y="488" width="12" height="12" fill="#FFFFFF" stroke="#1C2329"/>
+  <rect x="380" y="488" width="12" height="12" fill="#FFFFFF" stroke="#1C2329"/>
+  <rect x="450" y="488" width="12" height="12" fill="#FFFFFF" stroke="#1C2329"/>
+  <rect x="100" y="464" width="380" height="18" fill="#FEF3E0" stroke="#D97706"/>
+  <rect x="100" y="440" width="380" height="18" fill="#E4ECF3" stroke="#245682"/>
+  <text x="250" y="454" font-size="8" fill="#245682">WEIGHT / ROOF</text>
+  <text x="520" y="430" font-size="8" fill="#1C2329">STICKERS IN LINE</text>
+  <text x="520" y="446" font-size="8" fill="#4B5560">OVER THE BEARERS</text>
+  <text x="520" y="470" font-size="8" fill="#D97706">ENDS COATED</text>
+  <text x="520" y="486" font-size="8" fill="#4B5560">TO SLOW CHECKS</text>
+  <text x="520" y="514" font-size="8" fill="#1C2329">SHADE, NOT A</text>
+  <text x="520" y="530" font-size="8" fill="#1C2329">CLOSED SHED</text>
+  <text x="40" y="600" font-size="8" fill="#4B5560">Stickers about 3/4 in thick, 16–24 in apart, stacked plumb. A crooked sticker prints a crooked board.</text>
+</svg>

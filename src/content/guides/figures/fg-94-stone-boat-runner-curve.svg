@@ -1,0 +1,41 @@
+<svg viewBox="0 0 720 640" xmlns="http://www.w3.org/2000/svg" font-family="IBM Plex Mono, monospace">
+  <title>Stone boat with upswept runner noses so the sled climbs over ruts instead of digging in</title>
+  <defs>
+    <marker id="fg94-arrow" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse">
+      <path d="M0 0 L10 5 L0 10 z" fill="#1C2329"/>
+    </marker>
+  </defs>
+  <rect x="548" y="12" width="156" height="46" fill="#FFFFFF" stroke="#1C2329" stroke-width="1.5"/>
+  <path d="M548 34 H704 M636 34 V58" fill="none" stroke="#1C2329" stroke-width="1"/>
+  <text x="558" y="28" font-size="11" fill="#1C2329">MB · HAUL</text>
+  <text x="558" y="50" font-size="10" fill="#4B5560">SCALE NTS</text>
+  <text x="646" y="50" font-size="10" fill="#4B5560">REV A</text>
+  <text x="16" y="28" font-size="12" fill="#245682">FIG. 1 · STONE BOAT RUNNERS WITH AN UPSWEPT NOSE</text>
+
+  <rect x="16" y="64" width="688" height="360" fill="#FFFFFF" stroke="#1C2329" stroke-width="1.4"/>
+  <rect x="16" y="64" width="688" height="22" fill="#245682"/>
+  <text x="28" y="79" font-size="11" fill="#FFFFFF">ELEVATION · TWO RUNNERS, CROSS BUNKS, DECK · NO WHEELS REQUIRED</text>
+
+  <path d="M80 300 Q120 220 180 250 H560 Q620 250 650 300" fill="none" stroke="#D97706" stroke-width="10" stroke-linecap="round"/>
+  <path d="M80 340 Q120 260 180 290 H560 Q620 290 650 340" fill="none" stroke="#D97706" stroke-width="10" stroke-linecap="round"/>
+  <rect x="200" y="230" width="18" height="90" fill="#E4ECF3" stroke="#245682"/>
+  <rect x="360" y="230" width="18" height="90" fill="#E4ECF3" stroke="#245682"/>
+  <rect x="520" y="230" width="18" height="90" fill="#E4ECF3" stroke="#245682"/>
+  <rect x="190" y="210" width="360" height="16" fill="#FEF3E0" stroke="#D97706"/>
+  <text x="300" y="200" font-size="8" fill="#D97706">DECK / BUNKS</text>
+  <text x="70" y="250" font-size="8" fill="#D97706">NOSE UP</text>
+  <path d="M80 300 L40 300" fill="none" stroke="#245682" stroke-width="1.4" marker-end="url(#fg94-arrow)"/>
+  <text x="40" y="292" font-size="8" fill="#245682">PULL</text>
+  <path d="M40 380 H680" fill="none" stroke="#4B5560" stroke-width="1.2"/>
+  <text x="40" y="396" font-size="8" fill="#4B5560">GROUND</text>
+  <text x="200" y="360" font-size="8" fill="#1C2329">FLAT BEARING RUN</text>
+  <text x="40" y="412" font-size="8" fill="#4B5560">A square nose plows. A curved nose climbs. Oil or grease on dry wood is optional. Mud is not a lubricant you planned.</text>
+
+  <text x="16" y="452" font-size="9" fill="#1C2329">Hew runners from a straight hardwood. Peg or trenail the bunks. A stone boat is a sled for rock, manure, and stubborn stumps.</text>
+  <text x="16" y="472" font-size="9" fill="#D97706">Load low and centered. A high load on a stone boat is a tip waiting for a rut.</text>
+  <text x="16" y="500" font-size="9" fill="#4B5560">Hitch with a chain or a tongue. FG-18 is the knots. Draft animals want a swingletree so the pull is even. FG-95.</text>
+  <text x="16" y="528" font-size="9" fill="#245682">A log sledge is the same idea with fewer boards: two runners, two bunks, and a chain.</text>
+  <text x="16" y="556" font-size="9" fill="#1C2329">Zero wheels is a feature when the shop has no axle. It is also slower. That is the trade.</text>
+  <text x="16" y="584" font-size="9" fill="#4B5560">Keep fingers out of the hitch when the team leans in. A stone boat does not have brakes worth the name.</text>
+  <text x="16" y="612" font-size="9" fill="#1C2329">This figure is the runner curve. The rest of the sheet is wheelbarrows and handcarts for when you do have a wheel.</text>
+</svg>

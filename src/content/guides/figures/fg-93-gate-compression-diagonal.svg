@@ -1,0 +1,46 @@
+<svg viewBox="0 0 720 640" xmlns="http://www.w3.org/2000/svg" font-family="IBM Plex Mono, monospace">
+  <title>Heavy farm gate with compression diagonal from bottom hinge to top latch so the gate does not sag</title>
+  <defs>
+    <marker id="fg93-arrow" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse">
+      <path d="M0 0 L10 5 L0 10 z" fill="#1C2329"/>
+    </marker>
+    <marker id="fg93-amber" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse">
+      <path d="M0 0 L10 5 L0 10 z" fill="#D97706"/>
+    </marker>
+  </defs>
+  <rect x="548" y="12" width="156" height="46" fill="#FFFFFF" stroke="#1C2329" stroke-width="1.5"/>
+  <path d="M548 34 H704 M636 34 V58" fill="none" stroke="#1C2329" stroke-width="1"/>
+  <text x="558" y="28" font-size="11" fill="#1C2329">MB · FENCE</text>
+  <text x="558" y="50" font-size="10" fill="#4B5560">SCALE NTS</text>
+  <text x="646" y="50" font-size="10" fill="#4B5560">REV A</text>
+  <text x="16" y="28" font-size="12" fill="#245682">FIG. 1 · GATE DIAGONAL IN COMPRESSION, NOT TENSION</text>
+
+  <rect x="16" y="64" width="688" height="400" fill="#FFFFFF" stroke="#1C2329" stroke-width="1.4"/>
+  <rect x="16" y="64" width="688" height="22" fill="#245682"/>
+  <text x="28" y="79" font-size="11" fill="#FFFFFF">ELEVATION · BRACE RUNS FROM BOTTOM HINGE UP TO TOP LATCH</text>
+
+  <rect x="80" y="120" width="28" height="300" fill="#FEF3E0" stroke="#D97706" stroke-width="1.5"/>
+  <text x="56" y="270" font-size="8" fill="#D97706">HINGE POST</text>
+  <rect x="560" y="120" width="28" height="300" fill="#FEF3E0" stroke="#D97706" stroke-width="1.5"/>
+  <text x="500" y="430" font-size="8" fill="#D97706">LATCH POST</text>
+  <rect x="108" y="150" width="452" height="18" fill="#E4ECF3" stroke="#245682"/>
+  <rect x="108" y="360" width="452" height="18" fill="#E4ECF3" stroke="#245682"/>
+  <rect x="108" y="150" width="18" height="228" fill="#E4ECF3" stroke="#245682"/>
+  <rect x="542" y="150" width="18" height="228" fill="#E4ECF3" stroke="#245682"/>
+  <path d="M126 360 L542 168" fill="none" stroke="#D97706" stroke-width="8"/>
+  <text x="230" y="330" font-size="9" fill="#D97706">COMPRESSION DIAGONAL</text>
+  <circle cx="108" cy="170" r="6" fill="#FFFFFF" stroke="#1C2329"/>
+  <circle cx="108" cy="350" r="6" fill="#FFFFFF" stroke="#1C2329"/>
+  <text x="120" y="140" font-size="8" fill="#1C2329">TOP HINGE</text>
+  <text x="120" y="400" font-size="8" fill="#1C2329">BOTTOM HINGE</text>
+  <text x="470" y="140" font-size="8" fill="#1C2329">LATCH</text>
+  <path d="M542 168 L600 168" fill="none" stroke="#245682" stroke-width="1.3" marker-end="url(#fg93-arrow)"/>
+  <text x="40" y="440" font-size="8" fill="#4B5560">The latch end wants to drop. The diagonal in compression holds it up. The reverse diagonal asks a board to act like a cable.</text>
+
+  <text x="16" y="492" font-size="9" fill="#1C2329">Hang the gate on a post that does not lean. FG-80 already hung a heavy gate with an inverted top J-bolt.</text>
+  <text x="16" y="512" font-size="9" fill="#D97706">A sagging gate is usually a weak hinge post, a missing diagonal, or a diagonal run the wrong way.</text>
+  <text x="16" y="540" font-size="9" fill="#4B5560">Mortise the rails into the stiles if you can. Peg or drawbore. Nails alone work loose when cattle lean.</text>
+  <text x="16" y="568" font-size="9" fill="#245682">Leave swing clearance. A gate that drags is a gate someone will lift off its hinges and leave open.</text>
+  <text x="16" y="596" font-size="9" fill="#1C2329">Corrals want a gate that latches from horseback or with one cold hand. Fancy hardware is optional. A latch that holds is not.</text>
+  <text x="16" y="620" font-size="9" fill="#4B5560">This figure is the diagonal. The post, the hinge, and the brace are a system.</text>
+</svg>

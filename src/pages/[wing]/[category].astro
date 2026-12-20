@@ -33,6 +33,22 @@ const wing = wings[category.wing];
     <h1>{category.title}</h1>
     <p>{category.summary}</p>
     <CollectionRows wing={category.wing} category={category.slug} />
+    {
+      category.slug === 'craft-trades' && (
+        <div class="sheet-list homestead-home-card">
+          <a class="sheet-row" href="/field-guides/homestead-construction">
+            <span class="gid">BUILD</span>
+            <span>
+              <strong>Tree to House &amp; Homestead Build</strong>
+              <em>Open the sequential construction roadmap for FG-78 and FG-87 through FG-95.</em>
+            </span>
+            <span class="gmeta">
+              <span class="badge">Roadmap</span>
+            </span>
+          </a>
+        </div>
+      )
+    }
     <GuideList guides={guides} />
   </div>
 </Base>
