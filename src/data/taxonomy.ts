@@ -152,10 +152,10 @@ export function findCategory(wing: string, slug: string): Category | undefined {
 }
 
 export const nav = [
-  { href: '/', label: 'Home' },
   { href: '/field-guides', label: 'Field Guides' },
   { href: '/vault', label: 'The Vault' },
   { href: '/vault/maps', label: 'Maps' },
   { href: '/shop-manuals', label: 'Shop Manuals' },
-  { href: '/archive', label: 'Archive' },
+  { href: '/downloads', label: 'Downloads' },
+  { href: '/contribute', label: 'Contribute' },
 ] as const;

@@ -5,11 +5,10 @@ import { archiveManifest } from '../lib/archive';
 const archive = archiveManifest();
 
 const path = Astro.url.pathname.replace(/\/$/, '') || '/';
+const navPath = path === '/archive' ? '/downloads' : path;
 function current(href: string): 'page' | undefined {
-  if (href === '/') return path === '/' ? 'page' : undefined;
   const ranked = nav
-    .filter((item) => item.href !== '/')
-    .filter((item) => path === item.href || path.startsWith(`${item.href}/`))
+    .filter((item) => navPath === item.href || navPath.startsWith(`${item.href}/`))
     .sort((a, b) => b.href.length - a.href.length);
   return ranked[0]?.href === href ? 'page' : undefined;
 }
@@ -40,13 +39,13 @@ function current(href: string): 'page' | undefined {
           </a>
         ))
       }
-      <a class="archive-pill archive-mobile" href="/archive">
+      <a class="archive-pill archive-mobile" href="/downloads">
         <span class="dot" aria-hidden="true"></span>
         <span class="t"><b>Download the whole bunker</b><span>{archive.pdfCount} PDFs · one ZIP</span></span>
       </a>
     </nav>
     <div class="top-spacer"></div>
-    <a class="archive-pill" href="/archive">
+    <a class="archive-pill" href="/downloads">
       <span class="dot" aria-hidden="true"></span>
       <span class="t"><b>Download the whole bunker</b><span>{archive.pdfCount} PDFs · one ZIP</span></span>
     </a>

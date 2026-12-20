@@ -1,185 +1,26 @@
 ---
 import Base from '../layouts/Base.astro';
-import BunkerCallout from '../components/BunkerCallout.astro';
-import { allCollections, collectionHref, omnibusHref } from '../lib/collections';
-import { archiveManifest, archiveUrl } from '../lib/archive';
-import { regionalStateMaps, stateAssetUrl } from '../data/state-maps';
-import { texasPacks } from '../lib/maps';
-import { formatBytes, pdfHref } from '../lib/pdf';
-import { wings } from '../data/taxonomy';
-
-const archive = archiveManifest();
-const href = archiveUrl();
-const packs = allCollections();
-const groups = [
-  { wing: 'field-guides' as const, label: 'Field guides' },
-  { wing: 'vault' as const, label: 'The Vault' },
-];
 ---
 
 <Base
-  title="Download the Whole Bunker"
-  description="A lean core ZIP of the field guides and Vault manuals, Vault collection packs starting with Shakespeare, and optional large map packs starting with Texas."
+  title="Downloads have moved"
+  description="Downloads have moved to /downloads."
+  canonicalPath="/downloads"
   footerNote="100% copyright-clean"
 >
-  <BunkerCallout />
-  <div class="wrap archive-page" data-pagefind-body>
-    <h1 class="visually-hidden">Download the Whole Bunker</h1>
-    <p class="archive-lead">
-      The core bunker stays small. Multi-volume collections are their own packs. Maps are optional large downloads, listed separately so they do not inflate the everyday ZIP.
-      The core file is <span class="mono">{href.replace('https://', '')}</span>.
-      {archive.zipBytes > 0 && (
-        <>
-          {' '}
-          It is {formatBytes(archive.zipBytes)} and holds {archive.pdfCount} PDFs
-          ({archive.fieldGuideCount} field guides, {archive.vaultCount} core Vault editions), a README, and a manifest.
-        </>
-      )}
+  <Fragment slot="head">
+    <meta http-equiv="refresh" content="0;url=/downloads" />
+  </Fragment>
+  <div class="wrap page-intro" data-pagefind-ignore>
+    <div class="spec-strip">
+      <span class="hl">Moved</span>
+      <span>Downloads Hub</span>
+    </div>
+    <h1>Downloads have moved to /downloads</h1>
+    <p>
+      The whole-bunker ZIP, Vault bundles, map packs, and checksums now live in the Downloads Hub.
+      {' '}
+      <a href="/downloads">Open /downloads →</a>
     </p>
-
-    {
-      packs.map((pack) => (
-        <section class="archive-block">
-          <h2>Vault collection packs · {pack.guideId}</h2>
-          <p>
-            {pack.title}. {pack.workCount} works. The ZIP holds a README, a manifest, and one PDF per work.
-            The {pack.manifest.omnibus.length} omnibus {pack.manifest.omnibus.length === 1 ? 'volume is a' : 'volumes are'} separate {pack.manifest.omnibus.length === 1 ? 'download' : 'downloads'}, so you are not storing the same text twice.
-            Per-work files are linked from <a href={collectionHref(pack)}>the collection page</a>.
-          </p>
-          {pack.manifest.zip.sha256 && (
-            <p class="pdf-meta">ZIP SHA-256 {pack.manifest.zip.sha256}</p>
-          )}
-          <div class="omnibus-row">
-            {pack.manifest.omnibus.map((volume) => (
-              <a class="omnibus-card" href={omnibusHref(pack, volume.filename)}>
-                <span class="k">Omnibus</span>
-                <strong>{volume.title}</strong>
-                <em>
-                  {volume.works} works
-                  {volume.pages > 0 ? ` · ${volume.pages} pp` : ''}
-                  {volume.bytes > 0 ? ` · ${formatBytes(volume.bytes)}` : ''}
-                </em>
-              </a>
-            ))}
-          </div>
-        </section>
-      ))
-    }
-
-    <section class="archive-block">
-      <h2>Maps &amp; Atlases (Optional Large Packs)</h2>
-      <p>
-        These files are not inside the core bunker ZIP. Six live state packs each ship a printable atlas,
-        a full-state street archive, and a starter USGS topo ZIP: Texas, Oklahoma, Arkansas, Louisiana,
-        New Mexico, and Colorado. Open <a href="/vault/maps">Maps &amp; Atlases</a> for the live maps, print tips, and checksums.
-      </p>
-      <div class="omnibus-row maps-archive-row">
-        {
-          texasPacks.map((pack) => (
-            <a class="omnibus-card" href={pack.href}>
-              <span class="k">Tier {pack.tier} · Texas</span>
-              <strong>{pack.title}</strong>
-              <em>{pack.sizeLabel} · {pack.filename}</em>
-            </a>
-          ))
-        }
-        {
-          regionalStateMaps.flatMap((state) => [
-            {
-              href: stateAssetUrl(state.slug, state.atlas.filename),
-              k: `Tier 1 · ${state.name}`,
-              title: `Printable ${state.name} State & Regional Atlas`,
-              sizeLabel: state.atlas.sizeLabel,
-              filename: state.atlas.filename,
-            },
-            {
-              href: stateAssetUrl(state.slug, state.streets.filename),
-              k: `Tier 2 · ${state.name}`,
-              title: `Full-State Offline Street-Level Vector Map`,
-              sizeLabel: state.streets.sizeLabel,
-              filename: state.streets.filename,
-            },
-            {
-              href: stateAssetUrl(state.slug, state.topos.filename),
-              k: `Tier 3 · ${state.name}`,
-              title: `${state.localFocusCounty} USGS 1:24,000 Topographic Pack`,
-              sizeLabel: state.topos.sizeLabel,
-              filename: state.topos.filename,
-            },
-          ]).map((pack) => (
-            <a class="omnibus-card" href={pack.href}>
-              <span class="k">{pack.k}</span>
-              <strong>{pack.title}</strong>
-              <em>{pack.sizeLabel} · {pack.filename}</em>
-            </a>
-          ))
-        }
-      </div>
-    </section>
-
-    <section class="archive-block">
-      <h2>What is in the core ZIP</h2>
-      <ul>
-        <li><span class="mono">README.txt</span> — what you downloaded, the build date, and the copyright note.</li>
-        <li><span class="mono">field-guides/</span> — the original sheets, FG-01 onward.</li>
-        <li><span class="mono">vault/</span> — V-01 through V-05, government works and the 1910 Giles translation.</li>
-        <li><span class="mono">manifest.json</span> — byte size and SHA-256 for each file in the bundle.</li>
-      </ul>
-    </section>
-
-    <section class="archive-block">
-      <h2>Core bunker, one PDF at a time</h2>
-      <p>Same files as the core ZIP. Collection PDFs are listed on each collection page, not in this table.</p>
-      {
-        groups.map((group) => {
-          const rows = archive.files.filter((file) => file.wing === group.wing);
-          return (
-            <div class="table-scroll">
-              <table class="data archive-table">
-                <caption>
-                  {wings[group.wing].label} · {group.label} · {rows.length} {rows.length === 1 ? 'file' : 'files'}
-                </caption>
-                <thead>
-                  <tr>
-                    <th>ID</th>
-                    <th>Sheet</th>
-                    <th>Pages</th>
-                    <th>Size</th>
-                    <th>SHA-256</th>
-                  </tr>
-                </thead>
-                <tbody>
-                  {rows.map((file) => (
-                    <tr>
-                      <td class="mono">{file.guideId}</td>
-                      <td>
-                        <a href={pdfHref(file.filename)}>{file.title}</a>
-                      </td>
-                      <td>{file.pages}</td>
-                      <td>{formatBytes(file.bytes)}</td>
-                      <td class="sha">{file.sha256}</td>
-                    </tr>
-                  ))}
-                </tbody>
-              </table>
-            </div>
-          );
-        })
-      }
-    </section>
-
-    <section class="archive-block">
-      <h2>Offline tips</h2>
-      <ul>
-        <li>Unzip onto a phone, a laptop, or a USB stick. The PDFs open in any reader. They do not need this website again.</li>
-        <li>
-          Check the ZIP if you want to be sure the download finished. Its SHA-256 is
-          {' '}
-          <span class="sha">{archive.zipSha256 || 'generated by npm run build:archive'}</span>.
-        </li>
-        <li>Print the sheets you will actually use. A three-ring binder still works when the battery does not.</li>
-        <li>The green dot in the masthead means this bundle is the current build, not a plan. When a sheet is revised, the ZIP and this page move together.</li>
-      </ul>
-    </section>
   </div>
 </Base>

@@ -59,7 +59,7 @@ PUBLIC_COLLECTIONS_BASE_URL=https://downloads.mentalbunker.com/collections
 
 `.github/workflows/deploy.yml` sets these for the production build. `PUBLIC_PDF_BASE_URL` is joined to each guide’s `pdfFilename`, with no trailing slash required. `PUBLIC_ARCHIVE_URL` and `PUBLIC_COLLECTIONS_BASE_URL` default in code to the live downloads host when unset. Changing them means rebuilding the site. See `.env.example`.
 
-The offline bundle itself is built with `npm run build:archive` (after `npm run pdfs`) and is not committed. The small summary at `src/data/archive-manifest.json` is committed so the homepage and `/archive` can show counts, sizes, and SHA-256 checksums without a runtime fetch. Upload `dist-archive/mental-bunker-whole-bunker-latest.zip` to the `archives/` key and `dist-archive/manifest.json` to the bucket root when you refresh R2.
+The offline bundle itself is built with `npm run build:archive` (after `npm run pdfs`) and is not committed. The small summary at `src/data/archive-manifest.json` is committed so the Downloads Hub at `/downloads` can show counts, sizes, and SHA-256 checksums without a runtime fetch. `/archive` redirects there so older bookmarks keep working. Upload `dist-archive/mental-bunker-whole-bunker-latest.zip` to the `archives/` key and `dist-archive/manifest.json` to the bucket root when you refresh R2.
 
 ## Theme
 
