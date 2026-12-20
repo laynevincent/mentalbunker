@@ -3,6 +3,7 @@ import Base from '../layouts/Base.astro';
 import { allCollections, collectionHref, collectionZipHref, omnibusHref } from '../lib/collections';
 import { archiveManifest, archiveUrl } from '../lib/archive';
 import { liveMapDownloadRows } from '../lib/map-downloads';
+import { worldGlobePack, worldManifestUrl } from '../lib/world-maps';
 import { allGuides } from '../lib/guides';
 import { formatBytes, pdfHref } from '../lib/pdf';
 import { wings } from '../data/taxonomy';
@@ -22,7 +23,7 @@ const groups = [
 
 <Base
   title="Take the Bunker With You"
-  description="Whole-archive ZIPs, Vault collection bundles, regional state map packs, and SHA-256 checksums for offline reading."
+  description="Whole-archive ZIPs, Vault collection bundles, the world globe archive, regional state map packs, and SHA-256 checksums for offline reading."
   footerNote="100% copyright-clean · Downloads Hub"
 >
   <div class="wrap page-intro" data-pagefind-body>
@@ -38,7 +39,7 @@ const groups = [
     <nav class="doc-contents downloads-jump" aria-label="Download sections">
       <a href="#core-bunker">Core Bunker</a>
       <a href="#vault-bundles">Vault Bundles</a>
-      <a href="#state-maps">State Maps</a>
+      <a href="#state-maps">Maps</a>
       <a href="#verification">Verification</a>
     </nav>
   </div>
@@ -54,12 +55,12 @@ const groups = [
         <strong>{packs.length} · {vaultWorkCount} works</strong>
       </div>
       <div>
-        <span class="k">Regional State Map Packs</span>
-        <strong>{mapRows.length} live</strong>
+        <span class="k">Maps · Globe + States</span>
+        <strong>World + {mapRows.length} live</strong>
       </div>
       <div>
         <span class="k">Total Hosted Archive</span>
-        <strong>4.69 GB</strong>
+        <strong>8.54 GB</strong>
       </div>
     </div>
 
@@ -183,10 +184,39 @@ const groups = [
     </section>
 
     <section class="archive-block" id="state-maps">
-      <div class="blk-h"><span class="n">03</span><h2>Regional State Map Packs ({mapRows.length} States Live)</h2></div>
+      <div class="blk-h"><span class="n">03</span><h2>Maps · World Globe and {mapRows.length} State Packs</h2></div>
       <p>
-        These files are not inside the core bunker ZIP. Each live state pack ships a printable atlas, a full-state street archive, and a starter USGS topo ZIP. Open <a href="/vault/maps">Maps &amp; Atlases</a> for the live maps, print tips, and checksums.
+        These files are not inside the core bunker ZIP. The worldwide globe archive is the zoom 0–10 base map.
+        Each live state pack ships a printable atlas, a full-state street archive, and a starter USGS topo ZIP.
+        Open <a href="/vault/maps">Maps &amp; Atlases</a> for the live maps, print tips, and checksums.
       </p>
+      <article class="world-download-card">
+        <span class="k">World Globe Archive · Zoom 0–10</span>
+        <h3>world-z0-10.pmtiles</h3>
+        <p>
+          Worldwide PMTiles archive for the interactive 3D World Globe. {worldGlobePack.sizeLabel}, zoom 0–10.
+          SHA-256 <span class="sha">{worldGlobePack.sha256}</span>.
+        </p>
+        <div class="map-action-row">
+          <a class="pdf-btn" href={worldGlobePack.href}>
+            <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" aria-hidden="true">
+              <path d="M12 3v12m0 0-4.5-4.5M12 15l4.5-4.5M4 21h16"></path>
+            </svg>
+            <span>Download world-z0-10.pmtiles</span>
+            <span class="sz">{worldGlobePack.sizeLabel}</span>
+          </a>
+          <a class="pdf-btn pdf-btn-steel" href="/vault/maps/world">
+            <span>Open the 3D World Globe</span>
+          </a>
+          <a class="pdf-btn pdf-btn-steel" href={worldManifestUrl}>
+            <span>world-maps-manifest.json</span>
+          </a>
+        </div>
+        <p class="pdf-meta">
+          {worldGlobePack.bytes.toLocaleString('en-US')} bytes · Windows:
+          <span class="mono">certutil -hashfile world-z0-10.pmtiles SHA256</span>
+        </p>
+      </article>
       <div class="map-pack-tools">
         <label class="visually-hidden" for="map-filter">Filter states</label>
         <input id="map-filter" type="search" placeholder="Filter states…" autocomplete="off" />
