@@ -1,7 +1,7 @@
 {
-  "id": "v-10",
-  "slug": "v-10-education-and-curriculum",
-  "guideId": "V-10",
+  "id": "v-11",
+  "slug": "v-11-education-and-curriculum",
+  "guideId": "V-11",
   "title": "Education & Curriculum: Foundations to Advanced",
   "category": "foundational-science",
   "dataDir": "education-curriculum",
@@ -16,7 +16,7 @@
   "provenance": "us-public-domain-pre-1931",
   "updated": "2026-12-30",
   "hubSubtitle": "Foundations \u2192 Intermediate \u2192 Advanced \u00b7 20 works \u00b7 Web + print-ready PDF",
-  "zipLabel": "Download V-10 Education & Curriculum (ZIP)",
+  "zipLabel": "Download V-11 Education & Curriculum (ZIP)",
   "zipNote": "20 individual US Letter PDFs, a README, and a manifest. Omnibus volumes are separate downloads below.",
   "files": {
     "prefix": "education-curriculum",

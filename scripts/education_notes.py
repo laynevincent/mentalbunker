@@ -2,9 +2,9 @@
 
 from __future__ import annotations
 
-COLLECTION_ID = "v-10"
-COLLECTION_GUIDE_ID = "V-10"
-COLLECTION_SLUG = "v-10-education-and-curriculum"
+COLLECTION_ID = "v-11"
+COLLECTION_GUIDE_ID = "V-11"
+COLLECTION_SLUG = "v-11-education-and-curriculum"
 COLLECTION_TITLE = "Education & Curriculum: Foundations to Advanced"
 COLLECTION_DATA_DIR = "education-curriculum"
 COLLECTION_PREFIX = "education-curriculum"

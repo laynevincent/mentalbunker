@@ -4,7 +4,7 @@ import WorkReader from '../../../components/WorkReader.astro';
 import { collectionBySlug, readWork, type IndexWork } from '../../../lib/collections';
 
 export function getStaticPaths() {
-  const collection = collectionBySlug('v-10-education-and-curriculum');
+  const collection = collectionBySlug('v-10-world-history-alternate');
   if (!collection) return [];
   return collection.works.map((work) => ({
     params: { work: work.slug },
@@ -16,7 +16,7 @@ interface Props {
   work: IndexWork;
 }
 
-const collection = collectionBySlug('v-10-education-and-curriculum');
+const collection = collectionBySlug('v-10-world-history-alternate');
 if (!collection) {
   throw new Error('V-10 collection is not registered');
 }
@@ -26,7 +26,7 @@ const work = readWork(collection, listed.slug);
 
 <Base
   title={work.title}
-  description={`${work.title}, from Education & Curriculum: Foundations to Advanced. U.S. public domain or original.`}
+  description={`${work.title}, from World History — Alternate Narrative. U.S. Public Domain.`}
   footerNote={`${collection.guideId} · ${work.title}`}
 >
   <WorkReader collection={collection} work={work} />

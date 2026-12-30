@@ -1,0 +1,238 @@
+{
+  "source": "Project Gutenberg (pre-1931 U.S. public-domain editions, boilerplate removed)",
+  "sourceNote": "All eleven works are U.S. public-domain editions published before 1931 (1740–1919), prepared from Project Gutenberg plain-text editions with all Project Gutenberg headers, footers, licenses, and trademarks removed. Original Mental Bunker introductions, editorial framing, and print stylesheets are copyright-clean original writing.",
+  "workCount": 11,
+  "works": [
+    {
+      "slug": "plato-timaeus",
+      "title": "Timaeus",
+      "fullTitle": "Timaeus (The First Account of Atlantis)",
+      "kind": "document",
+      "shelf": "lost-continents",
+      "order": 1,
+      "words": 72731,
+      "sections": [
+        "Opening",
+        "Section 1",
+        "Section 2",
+        "Section 3",
+        "Section 4",
+        "Section 5",
+        "Section 6",
+        "Section 7",
+        "Section 8"
+      ],
+      "author": "Plato",
+      "date": "c. 360 BCE (trans. 1871)"
+    },
+    {
+      "slug": "plato-critias",
+      "title": "Critias",
+      "fullTitle": "Critias (The Unfinished Atlantis Dialogue)",
+      "kind": "document",
+      "shelf": "lost-continents",
+      "order": 2,
+      "words": 9840,
+      "sections": [
+        "Opening"
+      ],
+      "author": "Plato",
+      "date": "c. 360 BCE (trans. 1871)"
+    },
+    {
+      "slug": "donnelly-atlantis",
+      "title": "Atlantis: The Antediluvian World",
+      "fullTitle": "Atlantis: The Antediluvian World",
+      "kind": "document",
+      "shelf": "lost-continents",
+      "order": 3,
+      "words": 141243,
+      "sections": [
+        "Part 1: Opening",
+        "Part 2: PART III",
+        "Part 3: CHAPTER I",
+        "Part 4: CHAPTER IV",
+        "Part 5: CHAPTER II",
+        "Part 6: CHAPTER V",
+        "Part 7: CHAPTER I",
+        "Part 8: CHAPTER IV",
+        "Part 9: CHAPTER VII",
+        "Part 10: PART IV",
+        "Part 11: CHAPTER III",
+        "Part 12: CHAPTER VI",
+        "Part 13: CHAPTER II",
+        "Part 14: CHAPTER V",
+        "Part 15: CHAPTER VIII",
+        "CHAPTER XI"
+      ],
+      "author": "Ignatius Donnelly",
+      "date": "1882"
+    },
+    {
+      "slug": "scott-elliot-atlantis-lemuria",
+      "title": "The Story of Atlantis and the Lost Lemuria",
+      "fullTitle": "The Story of Atlantis and the Lost Lemuria",
+      "kind": "document",
+      "shelf": "lost-continents",
+      "order": 4,
+      "words": 39308,
+      "sections": [
+        "Opening",
+        "PREFACE"
+      ],
+      "author": "W. Scott-Elliot",
+      "date": "1896 / 1904"
+    },
+    {
+      "slug": "le-plongeon-sacred-mysteries-mayas",
+      "title": "Sacred Mysteries Among the Mayas and the Quiches",
+      "fullTitle": "Sacred Mysteries Among the Mayas and the Quiches, 11,500 Years Ago",
+      "kind": "document",
+      "shelf": "lost-continents",
+      "order": 5,
+      "words": 39543,
+      "sections": [
+        "Opening",
+        "PREFACE"
+      ],
+      "author": "Augustus Le Plongeon",
+      "date": "1886"
+    },
+    {
+      "slug": "donnelly-ragnarok",
+      "title": "Ragnarok: The Age of Fire and Gravel",
+      "fullTitle": "Ragnarok: The Age of Fire and Gravel",
+      "kind": "document",
+      "shelf": "megaliths-catastrophism",
+      "order": 6,
+      "words": 124181,
+      "sections": [
+        "Part 1: Opening",
+        "Part 2: PART III. THE LEGENDS",
+        "Part 3: CHAPTER I",
+        "Part 4: CHAPTER IV",
+        "Part 5: CHAPTER VII",
+        "Part 6: CHAPTER I",
+        "Part 7: CHAPTER IV",
+        "Part 8: CHAPTER II",
+        "Part 9: CHAPTER V",
+        "Part 10: CHAPTER VIII",
+        "Part 11: CHAPTER XI",
+        "Part 12: PART IV",
+        "Part 13: CHAPTER III",
+        "Part 14: CHAPTER VI"
+      ],
+      "author": "Ignatius Donnelly",
+      "date": "1883"
+    },
+    {
+      "slug": "lockyer-stonehenge-astronomically-considered",
+      "title": "Stonehenge Astronomically Considered",
+      "fullTitle": "Stonehenge and Other British Stone Monuments Astronomically Considered",
+      "kind": "document",
+      "shelf": "megaliths-catastrophism",
+      "order": 7,
+      "words": 81587,
+      "sections": [
+        "Part 1: Opening",
+        "Part 2: CHAPTER I",
+        "Part 3: CHAPTER III",
+        "Part 4: CHAPTER V",
+        "Part 5: CHAPTER VII",
+        "Part 6: CHAPTER IX",
+        "Part 7: CHAPTER XI",
+        "Part 8: CHAPTER XIII",
+        "Part 9: CHAPTER XV",
+        "Part 10: CHAPTER XVII",
+        "Part 11: CHAPTER XIX",
+        "Part 12: CHAPTER XXI",
+        "Part 13: CHAPTER XXIII",
+        "Part 14: CHAPTER XXV",
+        "Part 15: CHAPTER XXVII",
+        "Part 16: CHAPTER XXIX"
+      ],
+      "author": "Sir Norman Lockyer",
+      "date": "1906"
+    },
+    {
+      "slug": "stukeley-stonehenge-british-druids",
+      "title": "Stonehenge, a Temple Restor'd to the British Druids",
+      "fullTitle": "Stonehenge, a Temple Restor'd to the British Druids",
+      "kind": "document",
+      "shelf": "megaliths-catastrophism",
+      "order": 8,
+      "words": 48829,
+      "sections": [
+        "Opening",
+        "PREFACE"
+      ],
+      "author": "William Stukeley",
+      "date": "1740"
+    },
+    {
+      "slug": "baldwin-ancient-america",
+      "title": "Ancient America",
+      "fullTitle": "Ancient America, in Notes on American Archaeology",
+      "kind": "document",
+      "shelf": "megaliths-catastrophism",
+      "order": 9,
+      "words": 65854,
+      "sections": [
+        "Opening",
+        "PREFACE",
+        "APPENDIX"
+      ],
+      "author": "John D. Baldwin",
+      "date": "1872"
+    },
+    {
+      "slug": "fort-book-of-the-damned",
+      "title": "The Book of the Damned",
+      "fullTitle": "The Book of the Damned",
+      "kind": "document",
+      "shelf": "anomalies-heterodox",
+      "order": 10,
+      "words": 107779,
+      "sections": [
+        "Opening"
+      ],
+      "author": "Charles Fort",
+      "date": "1919"
+    },
+    {
+      "slug": "symmes-concentric-spheres",
+      "title": "Symmes's Theory of Concentric Spheres",
+      "fullTitle": "Symmes's Theory of Concentric Spheres: Demonstrating That the Earth Is Hollow, Habitable Within, and Widely Open About the Poles",
+      "kind": "document",
+      "shelf": "anomalies-heterodox",
+      "order": 11,
+      "words": 34147,
+      "sections": [
+        "Opening",
+        "Preface",
+        "CHAPTER I",
+        "CHAPTER II",
+        "CHAPTER III",
+        "CHAPTER IV",
+        "CHAPTER V",
+        "CHAPTER VI",
+        "CHAPTER VII",
+        "CHAPTER VIII",
+        "CHAPTER IX",
+        "CHAPTER X",
+        "CHAPTER I",
+        "CHAPTER II",
+        "CHAPTER III",
+        "CHAPTER IV",
+        "CHAPTER V",
+        "CHAPTER VI",
+        "CHAPTER VII",
+        "CHAPTER VIII",
+        "CHAPTER IX",
+        "CHAPTER X"
+      ],
+      "author": "John Cleves Symmes & James McBride",
+      "date": "1826"
+    }
+  ]
+}

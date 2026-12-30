@@ -1,0 +1,48 @@
+{
+  "id": "v-09",
+  "slug": "v-09-world-history-standard",
+  "guideId": "V-09",
+  "title": "World History — Standard Narrative",
+  "wing": "vault",
+  "category": "historic-documents",
+  "dataDir": "world-history-standard",
+  "summary": "Ten landmark public-domain histories tracing the mainstream archaeological and historical record from ancient Greece and Rome through the Renaissance to the modern global synthesis.",
+  "why": [
+    "If you ever have to explain how humans got from bronze spears and clay tablets to printing presses, steam engines, and constitutional republics, it helps to have the primary witnesses and the great synthesis historians on the same shelf. Here are Herodotus asking everybody in the Mediterranean what happened, Thucydides refusing to blame the gods for a bad naval strategy, Caesar writing his own war correspondence from Gaul, Gibbon dissecting an empire over a thousand pages, and H. G. Wells and Hendrik Willem van Loon pulling the whole human story together in single readable volumes.",
+    "This is the standard narrative shelf: mainstream historical and archaeological scholarship as preserved in classic U.S. public-domain editions. For the speculative, disputed, and wonderfully strange counter-histories — lost continents, catastrophism, pyramidology, and Fortean anomalies — walk one aisle over to V-10 (World History — Alternate Narrative). Both shelves belong in a well-stocked bunker, as long as the labels on the binders stay clear."
+  ],
+  "canonNote": "Work count: 10 public-domain histories across four chronological shelves (Ancient Greece & the Near East, Rome & Late Antiquity, Medieval & Renaissance Worlds, Global Synthesis). Multi-volume monuments (Herodotus, Gibbon) are represented here by their complete Volume I; all other works are complete single-volume editions.",
+  "sourceNote": "All ten works are U.S. public-domain editions published before 1931 (1776–1922), prepared from Project Gutenberg plain-text editions with all Project Gutenberg headers, footers, licenses, and trademarks removed. Original Mental Bunker introductions, page layout, and print stylesheets are copyright-clean original writing.",
+  "provenance": "us-public-domain-pre-1931",
+  "updated": "2026-12-30",
+  "hubSubtitle": "Four shelves · 10 works · Web + print-ready PDF",
+  "zipLabel": "Download World History — Standard Narrative (ZIP)",
+  "zipNote": "10 individual print-ready US Letter PDFs, a README, and a manifest.json with SHA-256 checksums.",
+  "files": {
+    "prefix": "world-history-standard",
+    "zip": "world-history-standard-complete.zip",
+    "omnibus": {}
+  },
+  "shelves": [
+    {
+      "id": "ancient-greece",
+      "title": "Ancient Greece & the Near East",
+      "blurb": "The inventors of Western history: inquiry, eyewitness war reporting, and a ten-thousand-man march home."
+    },
+    {
+      "id": "rome-late-antiquity",
+      "title": "Rome & Late Antiquity",
+      "blurb": "Frontier campaigns, ethnographic sharp elbows, and the most famous autopsy of an empire ever written."
+    },
+    {
+      "id": "medieval-renaissance",
+      "title": "Medieval & Renaissance Worlds",
+      "blurb": "A courtier's portrait of Charlemagne and the classic study of how Italy reinvented politics, art, and the individual."
+    },
+    {
+      "id": "global-synthesis",
+      "title": "Global Synthesis",
+      "blurb": "Two brisk, readable 1920s single-volume world histories that cover everything from trilobites to the twentieth century."
+    }
+  ]
+}

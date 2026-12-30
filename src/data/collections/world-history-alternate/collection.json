@@ -1,0 +1,43 @@
+{
+  "id": "v-10",
+  "slug": "v-10-world-history-alternate",
+  "guideId": "V-10",
+  "title": "World History — Alternate Narrative",
+  "wing": "vault",
+  "category": "historic-documents",
+  "dataDir": "world-history-alternate",
+  "summary": "Eleven pre-1931 public-domain classics of alternative, speculative, and disputed history — lost continents, comet catastrophism, megalithic astronomy, Mound Builder diffusionism, Hollow Earth theories, and Fortean anomalies.",
+  "why": [
+    "Every mainstream history has a shadow shelf sitting right beside it: the lost continents, comet impacts, ancient transoceanic voyages, Druid temples, Hollow Earth expeditions, and unexplained oddities that mainstream archaeology and geology either rejected, outgrew, or politely filed under 'interesting if true.' Here are the original pre-1931 source books that kicked off almost every modern alternative-history debate — from Plato's Timaeus and Critias to Ignatius Donnelly's Atlantis and Ragnarok, Norman Lockyer's astronomical Stonehenge, and Charles Fort's gloriously cranky Book of the Damned.",
+    "A clear label on the binder matters: these works represent alternative, heterodox, or historically superseded claims, not established consensus archaeology or geology. We keep them on their own shelf because they are endlessly fun to read, because they sharpen your critical-thinking muscles when compared against V-09 (Standard Narrative), and because occasionally a heterodox question — like whether ancient monuments tracked the solstices, or whether cosmic impacts shape Earth history — eventually wanders back into serious science in a very different form."
+  ],
+  "canonNote": "Work count: 11 pre-1931 U.S. public-domain works across three shelves (Lost Continents & Antediluvian Civilizations, Megaliths, Ancient America & Catastrophism, and Anomalous Records & Heterodox Earth Theories). Every introduction clearly notes where the author's claims diverge from mainstream scholarship.",
+  "sourceNote": "All eleven works are U.S. public-domain editions published before 1931 (1740–1919), prepared from Project Gutenberg plain-text editions with all Project Gutenberg headers, footers, licenses, and trademarks removed. Original Mental Bunker introductions, editorial framing, and print stylesheets are copyright-clean original writing.",
+  "provenance": "us-public-domain-pre-1931",
+  "updated": "2026-12-30",
+  "hubSubtitle": "Three shelves · 11 works · Web + print-ready PDF",
+  "zipLabel": "Download World History — Alternate Narrative (ZIP)",
+  "zipNote": "11 individual print-ready US Letter PDFs, a README, and a manifest.json with SHA-256 checksums.",
+  "files": {
+    "prefix": "world-history-alternate",
+    "zip": "world-history-alternate-complete.zip",
+    "omnibus": {}
+  },
+  "shelves": [
+    {
+      "id": "lost-continents",
+      "title": "Lost Continents & Antediluvian Civilizations",
+      "blurb": "From Plato's original Atlantis dialogues to the nineteenth-century books that built Atlantis, Lemuria, and Mu into modern myth."
+    },
+    {
+      "id": "megaliths-catastrophism",
+      "title": "Megaliths, Ancient America & Catastrophism",
+      "blurb": "Comet strikes, solstice-aligned stone circles, eighteenth-century Druids, and nineteenth-century debates over the Americas' ancient builders."
+    },
+    {
+      "id": "anomalies-heterodox",
+      "title": "Anomalous Records & Heterodox Earth Theories",
+      "blurb": "Charles Fort's catalog of things science swept off the desk, plus America's most earnest Hollow Earth expedition pitch."
+    }
+  ]
+}
