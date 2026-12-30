@@ -12,6 +12,9 @@ import sacredManifest from '../data/collections/sacred-texts-manifest.json';
 import educationMeta from '../data/collections/education-curriculum/collection.json';
 import educationIndex from '../data/collections/education-curriculum/index.json';
 import educationManifest from '../data/collections/education-curriculum-manifest.json';
+import usdaLivestockMeta from '../data/collections/usda-livestock/collection.json';
+import usdaLivestockIndex from '../data/collections/usda-livestock/index.json';
+import usdaLivestockManifest from '../data/collections/usda-livestock-manifest.json';
 
 export interface ShelfMeta {
   id: string;
@@ -208,7 +211,15 @@ const educationCurriculum: CollectionRecord = {
   workCount: educationIndex.workCount,
 };
 
-const COLLECTIONS: CollectionRecord[] = [shakespeare, foundational, sacredTexts, educationCurriculum];
+const usdaLivestock: CollectionRecord = {
+  ...(usdaLivestockMeta as Omit<CollectionRecord, 'works' | 'manifest' | 'workCount'>),
+  wing: 'vault',
+  works: usdaLivestockIndex.works as IndexWork[],
+  manifest: usdaLivestockManifest as CollectionManifest,
+  workCount: usdaLivestockIndex.workCount,
+};
+
+const COLLECTIONS: CollectionRecord[] = [shakespeare, foundational, sacredTexts, educationCurriculum, usdaLivestock];
 
 export function allCollections(): CollectionRecord[] {
   return COLLECTIONS;

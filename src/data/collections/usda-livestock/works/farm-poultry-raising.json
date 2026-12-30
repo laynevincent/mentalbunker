@@ -1,0 +1,627 @@
+{
+ "slug": "farm-poultry-raising",
+ "title": "Farm Poultry Raising",
+ "fullTitle": "Farm Poultry Raising (Farmers' Bulletin No. 1524)",
+ "kind": "document",
+ "shelf": "poultry",
+ "order": 9,
+ "author": "USDA Bureau of Animal Industry",
+ "date": "1928",
+ "byline": "U.S. Department of Agriculture, Bureau of Animal Industry · Farmers' Bulletin No. 1524 (1928)",
+ "provenance": "us-gov-public-domain",
+ "why": [
+  "The farm flock paid for a surprising amount of groceries, and this 1928 bulletin walks through breeds, breeding, incubation, brooding, feeding, culling, housing, marketing eggs and birds, and keeping predators and disease outside the fence.",
+  "Chickens still reward the same things: dry housing, clean water, decent feed, and a farmer who actually looks at the birds."
+ ],
+ "sourceNote": "Prepared from the Internet Archive scan of USDA Farmers' Bulletin No. 1524 (1928), a U.S. federal government work in the U.S. public domain. OCR text was cleaned; illegible ration formulas and chart lettering were omitted or replaced with a short note.",
+ "searchAliases": [
+  "Farm Poultry Raising",
+  "Farm Poultry Raising (Farmers' Bulletin No. 1524)",
+  "USDA",
+  "livestock",
+  "Farmers Bulletin"
+ ],
+ "relatedGuides": [
+  {
+   "id": "FG-100",
+   "title": "Poultry & Waterfowl at Farm Scale",
+   "href": "/guides/fg-100-poultry-and-waterfowl-at-farm-scale/"
+  }
+ ],
+ "sections": [
+  {
+   "label": "ECONOMIC POSITION OF FARM POULTRY",
+   "blocks": [
+    {
+     "type": "prose",
+     "paragraphs": [
+      "A GOOD FARM FLOCK is not only an important factor in the production of staple food products, but also in increasing the revenue from the farm. Most farmers now appreciate the fact that a well-kept flock pays as well, relatively, as most other branches of farming, and as a result interest in farm poultry raising has become widespread.",
+      "Surveys conducted during recent years in a number of farm poultry-raising sections have shown that the larger portion of the poultry income is obtained from eggs. This is true even in the corn and wheat sections of the United States, although the proportion of the revenue obtained from eggs in those sections is not so high as in the Atlantic coast and the Pacific coast sections. This situation indicates that egg production igs relatively more important than poultry-meat production, and special attention should, therefore, be given to the improvement of farm flocks in respect to their laying ability.",
+      "During recent years, however, so much attention has been given to the question of breeding for egg production that the best interests of the poultrymeat industry may have been sacrificed, at least to some extent. However important may be the matter of developing heavy-laying strains, there will always be a large proportion of chickens other than those used for laying and breeding purposes and for which it igs necessary to develop efficient means in preparing for market. In order to accomplish this the young stock must grow well during the spring and summer months and advantage should be taken of the market situation, because prices of live and dressed poultry are usually highest during the fall and early winter months.",
+      "The revenue to be obtained from the farm flock depends on success in breeding, feeding, and management. A proper combination of these factors makes for efficiency, and efficiency makes for success. The factor of breeding may be considered the basis for success, for no amount of good feeding and proper manfollowing: JuLL, M. A., os A. R., Bunyra, H., Stocum, R. R., Jackson, D., MunpuM,. W,, LANG WORTHY, C. F, and McATEHR, W. L. THH POULTRY INDUSTRY, U. 8. \"Dept. Agr. Yearbook, 1924: 377-456, illus. 1925.",
+      "Management will make poorly bred hens lay many eggs. Good feeding, however, is of great importance, for it is only through good feeding that a well-bred flock can respond efficiently. Lastly, proper management, which includes incubating, rearing, housing, and sanitation, is of service in obtaining maximum results from a well-bred and well-fed flock.",
+      "When laying hens are fed all the grain they will consume, as is the case at most commercial poultry plants, it is found that average Leghorn hens, and those of Similar breeds, consume from 70 to 85 pounds of grain per year, whereas the Plymouth Rocks, Rhode Island Reds, Wyandottes, and similar breeds consume from 80 to 95 pounds of grain per year. In addition, both the smaller and the heavier breeds consume from 2 to 8 pounds of oyster shells and about 1 pound of grit per bird. On the average farm, however, some of the grain is obtained from the fields, and thus the cost of production is reduced somewhat. Such waste grain, insects, and other food are found by the chickens in the fields and about the yards during the spring and summer months: but, in most parts of the country the chickens do not have access to range during the late fall and winter months. The feeding of laying stock during this time is vitally important, because the profits to be made in poultry raising depend to a aoe extent on the number of eggs produced during the fall and winter months.",
+      "The correct basis for determining the worth of any hen as a layer should be not only the total number of eggs produced but also the time of production. Ten eggs laid in November or December are worth approximately 20 laid in April or May. According to the census, the average farm hen lays less than 60 eggs a year, principally from March to June, the season of lowest prices, and consequently the season of relatively lower profits, than at other times of the year. There is great room for improvement in increasing the production of farm flocks. A study of the trend in the average monthly farm prices from 1910 to 1924 shows that lowest wholesale egg prices prevail in April, and that there is a slight increase in July and August, with a more perceptible increase beginning in September. The highest price is reached in December, which is also the season of highest profits, provided there is good egg production. Moreover, if there iS good egg production during the fall and winter, the average price per dozen for the year is increased.",
+      "Now, if the average Leghorn laying hen on a commercial poultry plant consumes from 70 to 85 pounds of grain feed in a year, it is a simple matter to determine the number of eggs, depending on their price, required to pay fol the feed consumed. Likewise, in the case of the heavier breeds, such as the Plymouth Rocks and Rhode Island Reds, if the average bird on a commercial poultry plant consumes from 80 to 95 pounds of feed a year, it is not difficult to ascertain the number of eggs they must produce to pay for the feed. The important point for farmers to realize is that it takes fewer eggs from October to January to pay for a given quantity of grain than during any other time of the year. Therefore, the greater the egg production during the fall and winter the greater are the profits. What farmers should realize above all else is that, although they can not control the price of.grain or the price of eggs from season to season, they can control production, at least to a considerable extent."
+     ]
+    }
+   ],
+   "id": "sec-01-economic-position-of-farm-poultry"
+  },
+  {
+   "label": "EFFICIENT MARKETING INFLUENCES PROFITS",
+   "blocks": [
+    {
+     "type": "prose",
+     "paragraphs": [
+      "Efficient methods of production alone do not necessarily bring the highest net returns from a farm flock, becauSe methods of marketing may be very wasteful. Before a farmer can hope to realize the greatest profits from a farm flock he must be able to market his eggs and poultry to the best advantage. This brings up the matter of the most profitable number of birds for a farmer to keep. Although the exact number is a matter for him to decide, nevertheless, a flock of 200 to 400 is particularly desirable in order that the management of the flock and the marketing of the eggS may be put on the most economical basis.:",
+      "Too many farmers fail to realize that one reason why they do not receive a higher average price per dozen for their eggs is that their eggs are not graded. When small and bad eggs are marketed with the good ones the result: is a lower price for all. If only a few eggs are obtained from a small flock, grading is less likely to be done than when the eggs are produced by a good-sized flock,?"
+     ]
+    }
+   ],
+   "id": "sec-02-efficient-marketing-influences-profits"
+  },
+  {
+   "label": "SIZE OF FLOCK IMPORTANT",
+   "blocks": [
+    {
+     "type": "prose",
+     "paragraphs": [
+      "Maintaining a farm flock of about 200 or 400 birds enables the flock to be divided to advantage for breeding purposes. A flock of 200, for instance, can readily be divided into two units — 50 yearlings and 150 pullets, and a flock of 400 into 100 yearlings and two units of 150 pullets each. The pullets are used primarily for egg production and the yearlings for breeding purposes. AS explained later, yearlings are preferable to pullets as breeders because usually they lay larger eggs which hatch into bigger chicks. Moreover, the yearling hens have gone through a molt the preceding fall, and thus have had a rest prior to the breeding season, and for that reason they produce stronger chicks than pullets. <A still more important reason for using yearlings as breeders is that they should be only the best birds of the pullet flock of the preceding laying year, and the continuous selection from year to year should assist greatly in improving the quality of the pullets raised each year. Farmers should give much more attention to the selection of their breeding stock every year and flock units of about 200 or 400 birds will enable them to do this to advantage.:",
+      "If a farmer is unable to keep a large flock of hens, there are advantages in limiting himself to a flock large enough to supply his table with eggs and poultry meat throughout the year. This in itself is a considerable asset, because such a flock costs relatively little to feed. On the other hand, the keeping of a flock of 200 or more not only has the advantage of making production and marketing more efficient, but enables the owner to make more progress in breeding, because he has a larger number of birds to select from in mating. Also, the cost of labor per bird is reduced materially as well as cost of housing and general cost of flock management. Every farmer, therefore, who has an outlet for surplus stock and can market eggs and poultry meat and can command good prices is advised to maintain a flock of 200 or more birds."
+     ]
+    }
+   ],
+   "id": "sec-03-size-of-flock-important"
+  },
+  {
+   "label": "BREEDS AND BREEDING",
+   "blocks": [
+    {
+     "type": "prose",
+     "paragraphs": [
+      "A 6-pound hen laying 144 eggs in a year produces about three times her own body weight, and one laying 240 eggs produces about five times her own weight. For such hard work a hen must be vigorous and in the best of health. Vigor is indicated by a bright, full eye, bright-red comb and wattles, a welldeveloped body, and strong, well-placed legs. A poor layer, on the other hand, usually has a dull eye, narrow beak and head, an extremely long and narrow back, weak abdominal muscles, and sometimes weak legs. The constitutional vigor of a bird should be considered first in selecting it for the breeding pen, and poultry breeders ought to develop the ability to distinguish a good bird from a poor one.",
+      "The Department of Agriculture frequently receives requests for literature on breeds and varieties that are suited to farm poultry raising conditions in various parts of the United States. There are many such breeds, but the strain or breeding of the birds is more important than the breed or variety to which they belong. There are, however, a few breeds and varieties, such as the Barred and White Plymouth Rocks (fig. 1), Rhode Island Red, White Wyandotte, and the Single-Comb White Leghorn, that are kept to a greater extent than all other breeds and varieties combined. It is not so much that these five varieties combine economic qualities superior to other varieties, but they have gained wide popularity and have been bred to a greater extent than others."
+     ]
+    }
+   ],
+   "id": "sec-04-breeds-and-breeding"
+  },
+  {
+   "label": "CLASSES AND STANDARD WEIGHTS",
+   "blocks": [
+    {
+     "type": "prose",
+     "paragraphs": [
+      "The different breeds and varieties of chickens of interest to farmers are described in detail in Farmers' Bulletin 1506 of the United States Department of Agriculture.\" It is sufficient to mention here that all birds belonging to the American class, which includes such breeds as the Plymouth Rock, Rhode Island Red (figs. 1, 2, and 3), Wyandotte, and Jersey Black Giant, possess qualities which make them popular in the production of eggs and meat. They are birds of good size and have good fleshing qualities. They are clean legged (that is, the shanks are free of feathering), the skin, beak, and shanks are yellow, PNGLISH, AND MEDITHRRANEAN CLASSHS, U, S. Dept. Agr, Farmers' Bul. 1506, 37 pp., except in the Jersey Black Giant, in which the skin is yellow and the beak and shanks are black, aud all of them lay brown-shelled eggs.",
+      "The birds belonging to the Asiatic class, the most important breed of which is the Brahma, have feathered shanks, yellow skin, and lay brown-shelled eggs.",
+      "The birds belonging to the English class, which includes the Orpington, Cornish, and Sussex, show great diversity in character. All are of good size and have been noted for their excellent fleshing properties. The Orpington and Sussex have white skin, but the Cornish has yellow skin. AH lay brownshelled eggs.",
+      "The breeds belonging to the Mediterranean class, which includes the Leghorn, Ancona, Minorca, and others, also possess economic qualities which make them popular in the production of eggs and poultry meat. They are elean legged, the skin of the Leghorn and Aneona is yellow and in the Minorca it is white; all lay white-shelled eggs Fic. 1. — Barred Plymouth Rocks are particularly well adapted for farm poultry raising. When properly bred they make good Inyers. They are of good size and hive good fleshing properties and theiv yellow skin minakes them popular as a table fowl The standard weights of the principal breeds are given in Table J, TabsLe J1. — Standard weights of breeds and varicties mentioned in this bulletin Standard weights Breed Varicty Se — = Cock Hen Cockerel Pullet Pounds Piimnds Pounds Pounds"
+     ]
+    }
+   ],
+   "id": "sec-05-classes-and-standard-weights"
+  },
+  {
+   "label": "BREEDING FOR EGG PRODUCTION",
+   "blocks": [
+    {
+     "type": "prose",
+     "paragraphs": [
+      "The ability to lay eggs is inherited. To develop an egg-laying strain requires careful selection and the adoption of a consistent breeding policy. What is most needed is the development of winter layers. The averuge farm hen should not only lay at least 144 eggs in a year but most of them should be laid from Oetober to March. Not only is this neeessary for profitable production but from the standpoint of breeding it is highly desirable, beeause heavy winter laying pullets make the best breeders as yearlings."
+     ]
+    }
+   ],
+   "id": "sec-06-breeding-for-egg-production"
+  },
+  {
+   "label": "SELECTION OF FEMALE BREEDERS",
+   "blocks": [
+    {
+     "type": "prose",
+     "paragraphs": [
+      "The seleetion of female breeders is a very important matter, because with a little care the farmer can soon improve the quality of his flock materially. Seleeting pullets to be used as breeders in their seeond year is relatively simple, if one observes his birds closely. In the first place, females selected for breeding purposes should conforin reasonably well to the standard qualifieations for the breed and variety. They should show standard breed, type, and color. The more important disqualifications, such as side sprigs in single-comb varieties, stubs in eclean-legged breeds, and \"foreign\" color markings, should not be tolerated. If proper attention is not paid to these matters, the flock may lose the distinetive features of the breed and variety to which it belongs. Female breeders should also be seleeted very carefully on the basis of eonstitutional vigor. The farmer should scleet females with bright, full eyes, combs and wattles of good texture, wide baeks, and fairly deep bodies, and those that are well fleshed, and should reject females with dull, sunken eyes, very fine or very coarse combs and wattles, narrow backs and shallow bodies, and those that are poorly fleshed. (Fig. 4.) In developing a laying strain four factors should be taken into consideration in observing pullets during the first laying year in order to select them properly for breeders the second year. The first factor is that of earliness of maturity. When the pullets are put into the laying houses in the fall they should be observed carefully as to when they begin laying. which is easily determined by the relative development of the color of the comb and wattles as well us the width of spread between the pubie bones. It is a simple matter to shut the pullets in their houses about once a week during the fall months when they are beginning to lay, and then by catehing the birds, preferably in a catching coop, they can be handled readily, and observations made. If they are in laying condition a cheap, evolored, celluloid band should be put on one leg. Different-colored bands may be used for differeut times of the year, as for instance, pink bands for birds that begin to lay in October, and blue bands for these that begin in November. The second factor in the selection of the laying hen is that of intensity of production. In breeds whose beaks and shanks are normally yellow, as in the Plymouth Rock, Leghorn, and Rhode Ishind Red, those pullets which lay with the greatest intensity after they begin will usunlly bleach out the normal eolor of the beaks and shinks more quickly than pullets that lay only intermittently. Therefore, if the farmer observes his flock rather closely during the fall months,"
+     ]
+    },
+    {
+     "type": "note",
+     "text": "Figure 3. — The White Wyandotte is another popular American breed suitable for farm poultry raising. Like the Barred and White Plymouth Rocks and the Rhode Island Red, it has yellow skin, beak, and shank"
+    },
+    {
+     "type": "prose",
+     "paragraphs": [
+      "s, and lays brown-shelled exgs he can readily determine those birds that are laying at the heaviest rate and they can be marked with celluloid leg bands. The third factor is that of broodiness which, however, doves not usually apply in the breeding of Leghorns. Broodiness is inherited, and sometimes is responsible for materially reducing egg production. In some strains it can be eliminated after a period of years of careful selection by observing the flock carefully during the spring months and marking, with colored bands, those birds which go broody most frequently. This procedure is easily carried out, and will pay for any trouble taken in marking the most persistently brovdy hens. The fourth faetor to be considered in the selection of pullets to be used as breeders in the second year is that of persistence of production in late summer and fall, combined with the time and rate of molting. Jt has been demonstrated, for instance, that the laying pullets which molt early in their pullet laying year are usually poorer layers than the ones which molt late in the fall. Also, fhe early molter eeases egg production early in the summer or fall, whereas the late molter persists in laying well throughout that period and thus makes a good annual record. Differences in persistency of production along birds are also readily demonstrated by the bleached appearance of the Farmers should realize, therefore. that these simple methods of seleeting female breeders will enable them to improve the egg-laying qualities of their ticcks very materially In a few years. The methods inelnde sclecting each year (1) those hens which mature early; (2) those which lay best after they begin: (3) those which seldow go broody; and (4) those which lay well throughout the late summer and fall."
+     ]
+    }
+   ],
+   "id": "sec-07-selection-of-female-breeders"
+  },
+  {
+   "label": "SELECTION OF MALE BREEDERS",
+   "blocks": [
+    {
+     "type": "prose",
+     "paragraphs": [
+      "The seleetion of male breeders is relatively more important than the selection of female breeders, because the offspring of each male are more numerous than the offspring of any female, and the male constitutes one-llalf of the heritage given to all the otfspring. As in the selection of female breeders, so male breeders should be seleeted on the basis of their conforming reasonably well to the standard qualifieations for the breed and variety. What was said concerning the selection of females on the basis of constitutional vigor also applies equally well in the selection of male breeders.",
+      "It would be desirable, of course, to select male breeders from females that have proved to be good layers and breeders. This involves trap-nesting the Lic. 4. — Comparison of the diffcrence between 1 good type of breeding bird on the left nnd a poor type of bird on the right. The bird on the right has a weak constitution. The eare exercised in selecting breeders determines to a laree extent the quality of chicks hatched breeding stock and pedigreciug the chicks, aud is not advocated for the average farm beeause of the extra labor and cost. It should be possible, however, for a farmer to select good male breeders from his flock of eockerels euch year by observing them closely and noting particularly those which possess the best type for breeding, have the greatest constitutional vigor, mature early, and have gcod handling qualities, such as fine texture of skin and good quality of bone. By carefully selecting such male breeders each year the production of the pullet flock each succeeding year should be increased steadily.",
+      "Further information on the culling of breeding and laying stock can be obtained by writing to the United States Department of Agriculture for bulletins on the subject,"
+     ]
+    }
+   ],
+   "id": "sec-08-selection-of-male-breeders"
+  },
+  {
+   "label": "PRODUCING HATCHING EGGS",
+   "blocks": [
+    {
+     "type": "prose",
+     "paragraphs": [
+      "Sinee the best criterion of ability as a suceessful poultry raiser is the number of mature chicks reared in proportion to the number of eggs set, it should he the aim of all who raixe chiekens to get the best possible results. Good chicks 19791L° — 28 — — 2 8 FARMERS' BULLETIN 1524 can not be obtained from poor eggs, and success in incubation depends to a large extent on the quality of hatching eggs produced."
+     ]
+    }
+   ],
+   "id": "sec-09-producing-hatching-eggs"
+  },
+  {
+   "label": "FACTORS INFLUENCING FERTILITY",
+   "blocks": [
+    {
+     "type": "prose",
+     "paragraphs": [
+      "The vitality of poultry used for breeding purposes is of prime importance. Without the highest degree of health, maximum fertility can not be obtained. A sick bird should never be used as a breeder, because constitutional vigor is the basis of success in poultry raising.",
+      "The general treatment given the hens affects the number of fertile eggs produced. Sanitation is essential. The fowls should be fed liberally on wholegome feed and be kept in houses which are dry and provided with plenty of fresh air. It is especially important not to overcrowd the houses and to keep the litter clean and dry during the breeding Season.",
+      "The factor of time between the placing of the male birds in the breeding pen and the saving of eggs for hatching must be considered. A fertile egg may be obtained one day after the time of mating a male to a female, but in the commercial production of fertile eggs about two weeks should elapse from the time the males are placed in the breeding pen. The fertility of eggs remains at a sufficiently high percentage for about five days after the males are taken out of the breeding pen. The number of fertile eggs produced depends on the number of matings during the breeding season, which, in turn, depends to a certain extent on the number of males mated to a given number of females. One male mated to a varying number of females up to about 15 should result in a fairly consistent percentage of fertile eggs.",
+      "Fertility is not an inherited factor. The eggs of a hen may run very high in fertility, but those of her daughters may run extremely low."
+     ]
+    }
+   ],
+   "id": "sec-10-factors-influencing-fertility"
+  },
+  {
+   "label": "FACTORS INFLUENCING HATCHABILITY",
+   "blocks": [
+    {
+     "type": "prose",
+     "paragraphs": [
+      "The vitality of the breeders has a marked influence on the hatching quality of the eggs; birds lacking in constitutional vigor are sure to produce eggs low in hatching quality.",
+      "The influence of breed on hatching quality is most marked between extremes of breed type; for example, the active Leghorn will average better than the more phlegmatic Brahma. Among breeds of the same type. such as Plymouth Rocks, Wyandottes, and Rhode Island Reds, there is no noticeable difference in regard to the hatching quality.",
+      "Pullets may be as good in the hatching quality of their eggs as hens, but great care must be taken in the selection of mature pullet breeders in order that the vitality of the chicks may not be impaired. So far as possible, yearling hens should be used as breeders, because they usually lay large eggs which hatch into larger and stronger chicks than those laid by pullets.",
+      "Though the number of eggs hatched naturally depends on the number of fertile eggs produced, there may be no correlation between fertility and hatching quality in the fertile eggs of any hen. In other words, a hen's eggs may run very low in fertility but practically all the eggs that are fertile may hatch, whereas another hen's eggs may run very high in fertility but very few of the fertile eggs may hatch.",
+      "The hatching quality of eggs is an inherited character. This applies to both the male and female lines. In general, the sooner the eggs are incubated after being laid the better. The hatchability remains fairly constant in eggs held about 10 days. Practical experience suggests that hatching eggs should be held in a temperature of from 50 to 65° F. The best place to keep hatching eggs is a cool, well-ventilated cellar, where they should be turned occasionally; the longer they are held the more frequently they should be turned."
+     ]
+    }
+   ],
+   "id": "sec-11-factors-influencing-hatchability"
+  },
+  {
+   "label": "INCUBATION",
+   "blocks": [
+    {
+     "type": "prose",
+     "paragraphs": [
+      "The fundamental object in incubation is to get the largest possible number of chicks in proportion to the number of eggs set. The problem of incubation, therefore, is an important one, for inefficient management during incubation spoils hatching eggs of good quality, which normally would hatch into good, strong chicks. Whether hens or incubators should be used for incubation depends largely on local circumstances. Detailed information concerning the natural and artificial methods of incubation are given in Farmers' Bulletin 1538 on that subject.2 If early chicks or large numbers of them are required, then the incubator becomes a necessity. Also, there are many sections of the country where the spring season is inclined to be late and the use of an incubator and coal-burning brooder enables farmers to hatch and rear chicks in time to have them develop into October and November layers. The increased use of the incubator is to be encouraged because it is an important factor in the more extensive development of the poultry industry.",
+      "It is very important to hatch the chicks as early as possible. Above all do not hatch late in the season. Inasmuch as winter-egg production is the most profitable branch of the poultry industry, and the average well-bred, generalpurpose chicken does not begin laying until about seven months after being hatched, it is ob-"
+     ]
+    },
+    {
+     "type": "prose",
+     "paragraphs": [
+      "seven months prior to"
+     ]
+    },
+    {
+     "type": "prose",
+     "paragraphs": [
+      "Leghorns and similar breeds may be"
+     ]
+    },
+    {
+     "type": "note",
+     "text": "[Figure 5 of the original, a chart comparing returns from early-hatched and late-hatched pullets, is not reproduced here.]"
+    },
+    {
+     "type": "prose",
+     "paragraphs": [
+      "at avalue of at 4 value of The hatching capacity Tequired for the repro; BIT want tO venue depends: on c= - duction of the flock from the size of the flock to be reproduced as well as on the number of chickens required to be hatched at one time. In the case of the 200-bird flock, for instance, in which 150 pullets are to be placed in the layingAC OE eaeeeere Waa ie houses each year, we ae TERR ETE Lee) Perera Le shall suppose that the 2920 2 ERERESIEG 26 27 28 29 20a {i required number of pul- % lets are to brought off in two hatches. This IN SOUTHERN STATES HATCH 2 WEEKS EARLIER. means that at least 175 sone pullets should be raised"
+     ]
+    }
+   ],
+   "id": "sec-12-incubation"
+  },
+  {
+   "label": "BUYING DAY-OLD CHICKS",
+   "blocks": [
+    {
+     "type": "prose",
+     "paragraphs": [
+      "Because of the very rapid developwnnent of the mammoth hatchery business in the United States, more and more farmers are buying day-old chicks instead of incubating the cggs themselves. It is very important, therefore, that farmers who buy day-old chicks from commercial hatching establishments pay particular attention to the kind of hatchery from which they get their chicks. Day-old chicks of the highest quality are produced in those hatcheries where the breeding flocks supplying the cggs for the hatchery are inspected carefully and culled rigidly, using as breeders only the best birds in the flocks. The poultry plants in which the breeding flocks are maintained should be kept in sanitary condition at all times, and the eggs sent to the hatcheries should be of good size, as well as uniform in shape, shell color, and shell texture. Furthermore, the hatcheries where the incubation is carried out should be kept in strictly sanitary condition and the management of the incubator should be of the kind to produce the highest possible quality of chicks. Farmers are strongly advised to buy only good-quality chicks, because cheap chicks are frequeutly of poor quality and often give very unsatisfactory results.",
+      "Figure 6. — A coal-burning stove brooder is profitable equipment on many farms"
+     ]
+    }
+   ],
+   "id": "sec-13-buying-day-old-chicks"
+  },
+  {
+   "label": "BROODING",
+   "blocks": [
+    {
+     "type": "prose",
+     "paragraphs": [
+      "Given healthy and vigorous chicks as they come from the incubator, it is essential that the conditions of brooding should be of the kind that promotes the most economical growth. The most iniportant factors in brooding, whether artificial or natural, are proper temperature, plenty of room, and sanitation. In hatural brooding, however, the factor of temperature is controlled by the hen, and since a hen can accommodate only a limited nuniber of chicks, there is little danger of overcrowding. Some farmers put froin 20 to 30 chicks with one hen, but 15 is enough. It is because of these conditions in natural brooding that such chicks usually grow better than those brooded artificially. At the saine time, chicks in large numbers, 150 or more, are being. raised artificially With great success, particularly since the introduction of the coal-burning brooder. (Fig. 6.) The use of such a brooder reduces the cost of brooding, lessens the labor, and its use should be of particular value where there is a late spring season. There are a number of good makes on the market, and in most cases thev are simple to operate and give satisfaction. They accommodate from 100 to 300 chicks each for the smaller size, and from 3800 to 500 or more for the larger size.",
+      "Ior the farmer who raises about 400 chicks annnally two brooder stoves are desirable, one for the first hatch and another for the second. For the farmer who raises about 800 chicks annually four brooder stoves are desirable. Each brocder is simply a small stove with a movable hover attached, arranged so that it can be raised or lowered according to the degree of heat required. They are not expensive to operate, and save a great deal of time in caring for the chicks.",
+      "Yards and fenees are necessary for brooding the chicks in order that the old stock may be kept off the range where the chicks rm. This is vitally important; otherwise, the growing chieks are liable to beeome eontaminated with intestinal worms, body liee, and other parasites. Farmers should have plenty of land to give their growing chicks abundance of free range without interfering materially with the other crops. Brooders are often placed in houses which can be moved from one field to another; or they can be placed in different parts of the orchard each year. In this way the chicks are raised on fresh soil, are inclined to grow faster, and should keep relatively free from disease. Grow- Pic. T.-A suitable type of colony brooding-and-rearing house ing chicks require plenty of shade and freedom, and under those conditions, in addition to proper methods of feeding, growth is usually satisfactory.",
+      "For further information on this subject write to the United States Department of Agriculture for Farmers' Bulletin 1538."
+     ]
+    }
+   ],
+   "id": "sec-14-brooding"
+  },
+  {
+   "label": "REARING",
+   "blocks": [
+    {
+     "type": "prose",
+     "paragraphs": [
+      "Great care must be taken from the time the chicks are weaned from the heat of the brooders until they are matured to see that they develop properly. Faulty conditions may so retard growth as to affeet the vitality and vigor of the stoek. The chicks mnst be kept developing at a normal rate throughout the growing season.",
+      "The houses in which chicks are brooded and reared should promote the most efficient growth, provide ample protection from the weather, and be well ventilated. Chickens will not do well if kept in houses whose atmosphere is stnffy.",
+      "At the same time a direct draft never should pass through the house. The main object should be to make the house as comfortable as possible for all occasions, Chicks of different ages should not be raised together. The older ones will crowd the younger. aud poorly developed chickens will result. Separation of the ¢hicks according to sex is also necessary. The time for separating varies according to the breed. Coekerels of the lighter elass, such as Leghorns, should be removed from the pullets when about 8 weeks old, and cockerels of the general-purpose class, such as Plymouth Rocks, may run with the pullets a little longer, The pullets intended for laying should be kept by themselves. They must be eiven proper treatnent to tnsure good laying condition by about the middle of October or the first of November.",
+      "The growth of the pullets to 1aturity should proceed without interruption, because checking of growth at any stage may retard laying at maturity. Influences which are unfavorable to the development of the body will also be 7; par 5 a / =) Ly '> '* lad. vs =\"",
+      "Figure 8. — Moving a colony house to a new location. unfavorable to the proper development ot the reproductive organs, on which egg production depends. Free range on elean soil and plenty of green feed and shade are essential for good growth.",
+      "Avoid disturbances to the flock. If the pullets are moved several times during the growing season it will undoubtedly retard normal growth «and egg laying at maturity. They should always receive regular treatment and earefnl handling, for young pullets are very sensitive to strange objects and conditions, Jun the fall of the year the pullets are moved from summer to winter quarters. This is necessary because the pullets should be raised on free range and on different parts of the farm each sneceeding year. In order that the pullets may lay by November 1 they should be in their winter laying quarters by about September 15 or October 1. They will then have «a good chance to settle down and become acquainted with their new conditions. The moving should be done as quietly as possible.",
+      "Great care should be taken to scleet ouly the best pullets for the laying pen. Do not place a diseased or a very thin pullet in the laying flock.",
+      "The cockerels which are reserved for breeding purposes should be kept separated from the pullets, but should have the same general treatment. Good growth and sound constitutions are essential in the successful rearing of breeding cockerels. The cockerels should be well developed and well matured before they are placed with the females for breeding purposes.",
+      "The chickens, usually cockerels, which are marketed at an early age (from 10 to 14 weeks), are called broilers. Since early maturity is highly desirable in order that plenty of meat may be produced, careful attention must be given to the broilers just before marketing. Cockerels to be sold as broilers are culled out of the chicken flocks at about 8 weeks of age, are kept separately, and fed on a special fattening ration. Otherwise they are treated much the same as other chickens.",
+      "The cockerels which are to be sold as roasters in the fall of the year, after separation from the pullets, should be kept on free range and made to grow as large frames as possible. Quick growth and good size are the essentials in raising good roasters."
+     ]
+    }
+   ],
+   "id": "sec-15-rearing"
+  },
+  {
+   "label": "CAPONIZING",
+   "blocks": [
+    {
+     "type": "prose",
+     "paragraphs": [
+      "In certain sections of the country, especially in the vicinity of the larger markets where there is a demand for capons, farmers may find it profitable - to caponize some of their cockerels each year. Caponizing is an operation which removes the testicles of the bird, making it more docile and giving a tendency to put on flesh more readily than do cockerels. At the same time, in order to have the capons reach the largest weight attainable, they must be kept much longer than cockerels, since capons do not grow much faster than cockerels up to. the time the cockerels reach maturity. Therefore, the production of capons is to be encouraged only where special market prices justify keeping the capons longer than cockerels.",
+      "Further information concerning capons may be had from Farmers' Bulletin 849 on caponizing."
+     ]
+    }
+   ],
+   "id": "sec-16-caponizing"
+  },
+  {
+   "label": "FEEDING CHICKS",
+   "blocks": [
+    {
+     "type": "prose",
+     "paragraphs": [
+      "The essential feature of feeding chicks is to obtain maximum growth with as few losses as possible. To accomplish this the chicks must be fed frequently but only a small quantity each time. It is very important not to allow chicks to overeat, especially for the first 2 or 3 weeks. At hatching time the chicks are supplied with a certain quantity of food material in the yolk sac which has been absorbed into the body just prior to hatching; therefore the chicks should not be fed anything until they are about 60 hours old. If they are fed too soon after hatching, bowel trouble may result. After the chicks are 60 hours old they should be fed about. 5 times daily for the first 2 or 3 weeks, and about 3 times daily thereafter. Several chick rations have been found to be suitable, and for the most part they are made up of scratch grains and mashes. The scratch ration is usually composed of corn and wheat, and while the chicks are young the grains should be cracked fairly fine; after 3 or 4 weeks, however, the chicks can be fed whole wheat and the cracked corn can be coarser. The scratch grains should be scattered in the litter of the brooder house, feeding it 2 or 8 times daily in Such a way that the chicks will have to take plenty of exercise. The mash ration is fed alternately between the scratch rations for the first week or two of itS use, and then dry mash is placed in self-feeding hoppers and kept before the chicks all the time. Besides the grains, chicks need an abundant supply of green feed, which is most readily supplied by keeping the chicks on good grass range (fig. 9), but if the grass gets dry other green feed can best be supplied in the form of sprouted oats, lawn clippings, or ground alfalfa of good quality. Milk in some form is one of the best chick feeds, and should be supplied whenever possible. The particular form in which milk is used does not seem to matter very much. Mineral feed of some kind is also important in order to supply the chicks with plenty of bone-forming material. Minerals may be supplied by adding ground limestone, bone meal, and a small quantity of salt to the ration. ius. 1923. (Revised ed.) A good chick feed for the first two weeks nay be made up of a mixture of the following:"
+     ]
+    },
+    {
+     "type": "note",
+     "text": "[The chick-feed formula printed here in the original is not legible in the scan and is omitted.]"
+    }
+   ],
+   "id": "sec-17-feeding-chicks"
+  },
+  {
+   "label": "FEEDING MARKET POULTRY",
+   "blocks": [
+    {
+     "type": "prose",
+     "paragraphs": [
+      "Whether the murket chickens are killed on the farm, in fattening stations, or at live-poultry-receiving centers, they should first be properly \" fattened.\" Fattening is a finishing process the main object of which is to improve the quality of the lean meat. The accumulation of fatty tissue, as such, is of seeondary importance. When the chicken has been properly fattened much of the water in the flesh is replaced by oil so that, when cooked, the flesh becomes tender and juicy. Improvement in the quality of market chickens leads to higher prices aud greater profits.",
+      "When poultry is well fattened and properly killed and dressed, there are few kinds of meat so wholesome and wel! flavored. Poultry meat is very similar in composition to other kinds of meat, but it is finer grained and generally more tender. In regard to digestibility. it compares well with other meats, and as it is considered more palatable it will always be largely used.",
+      "A roaster of the highest quality is one which is young, plump, and well finished. On the other hand, a thin bird is not attractive When dressed and Is not appetizing when ronsted, The flesh appears shrunken, the bones are prominent, and the meat is dry and tough. Plump birds are nearly always in the greatest demand, and birds of high quality yield the largest profits. Fattening. then, means heavier birds and higher prices. There is usually a difference of 5 cents or more a pound between thin and phunp birds.",
+      "Many farmers in different parts of the country may not be able to fatten their poultry to advantage, because prices received may not pay for the costs of fattening, Furthermore, uniess the farmer can feed his birds properly during the fattening period, he had better not try to fatten them at all. Then, again,;. SO Ae tai 7 many farmers have hot suiliciently good yattry ireet tothe consume, this market facilities to enable them to dis- type of fattening battery is satisfacpose of fattened birds profitably. tory for fattening the surplus stock Under such circumstances it is frequently advisable for the farmer not to fatten his surplus stock, but to sell direct from the range in an unfinished condition.",
+      "When farmers can market their poultry direct to the consuiners or can obtain prices to justify fattening, the following information on general fattening practice should be kept in mind, Best results are obtained by feeding all fattening birds on soft mashes. The gain in weight is greater and the quality of the flesh is superior when wet mashes are used than when the chickens are fed whole grain. The ground grains used to make up the mashes are usually corn meal, oatineal, low-grade flour middlings, and finely ground buckwheat. Various mixtures of these grains give satisfaction, but the actual price of each grain at any particular time determines its value as a fattening feed. With the following ration 1 pound of gain in weight may be obtained from + pounds of grain."
+     ]
+    }
+   ],
+   "id": "sec-18-feeding-market-poultry"
+  },
+  {
+   "label": "FATTENING RATION",
+   "blocks": [
+    {
+     "type": "prose",
+     "paragraphs": [
+      "The ground grains should be mixed thoroughly and the mash mixed and fed with sour skim milk or buttermilk. Milk is excellent for fattening chickens. It tends to develop the tissues and improves the quality of the meat. The proportion of milk to the mash mixture is about 2 pounds of milk to 1 of mash. Give the birds grit once a week during the fattening period.",
+      "Great care should be taken not to feed the birds too much during the first day of the fattening period. Feed very lightly three times a day for the first two or three days, then the rest of the period give them all they will eat three times a day, but do not leave feed before them. The length of time required to fatten poultry properly depends very largely on the age and fleshing condition of the birds when they are put into the fattening pen or crate. Young birds require a longer period for fattening than old birds. Experience has shown that cockerels weighing about 4 pounds each increase 1 pound in flesh after 2 weeks of careful feeding. Experienced fatteners sometimes feed as long as three weeks, but under such circumstances feeding must be done very carefully, especially during the last week. The proper length of time to feed any particular lot of chickens can be determined best by observing the condition of fleshing from day to day and the readiness with which they consume their feed. The best time of the year to fatten poultry is early in the fall in order that they may sell to best advantage when prices are highest. Market-poultry prices are usually highest just before Thanksgiving and Christmas. Another advantage in selling surplus stock fairly early in the season is that considerable quantities of grain and other food materials are saved."
+     ]
+    }
+   ],
+   "id": "sec-19-fattening-ration"
+  },
+  {
+   "label": "FEEDING LAYING STOCK",
+   "blocks": [
+    {
+     "type": "prose",
+     "paragraphs": [
+      "In order to get the greatest returns from the feed supplied, the laying stock must be of the highest quality from the standpoint of breeding. It is the only way to obtain a satisfactory winter egg production. | The usual advance in the price of eggs, particularly fresh eggs, during the fall of the year, is due largely to natural causes. The molting of the yearling stock leaves the pullets practically as the only source of fresh eggs at that time. Pullets, particularly of the heavier breeds, do not generally begin laying before they are well developed, and if for any reason most of them have been hatched late or have not been cared for properly during the growing season a scarcity of fresh eggs is sure to result. | The pullets should be well matured before beginning to lay and they must have well-developed bodies. Undeveloped and immature pullets are common in many farm flocks during October and November. If a bird is to lay well throughout the winter months she should begin laying about the middle of October or the first of November, just as cold weather is approaching. All pullets should be well matured by about the first of October. Pullets of good health and vitality should be the first consideration in building up a laying flock..",
+      "Maximum egg production is largely controlled by the method of feeding as well as by the nature of the feeds given. One of the prime factors in feeding is exercise. The litter in the house should be about 6 inches deep, in which the whole-grain ration should be scattered at feeding time. It is good practice to stir up the litter frequently with a fork. This prevents the straw, or whatever is used for litter, from becoming packed solid and also compels the birds to serateh for the grain. (Fig. 11.):",
+      "Laying hens should be fed a ration of scratch grains, mashes, meat feed, green feed, mineral feed, grit, and drink. |"
+     ]
+    }
+   ],
+   "id": "sec-20-feeding-laying-stock"
+  },
+  {
+   "label": "SCRATCH RATION",
+   "blocks": [
+    {
+     "type": "prose",
+     "paragraphs": [
+      "The following is a good scratch ration: Parts by weight"
+     ]
+    },
+    {
+     "type": "note",
+     "text": "[The scratch-ration formula printed here in the original is not legible in the scan and is omitted. The text notes that it is usually composed of corn and wheat, sometimes with oats.]"
+    },
+    {
+     "type": "prose",
+     "paragraphs": [
+      "The above ration is suitable for most of the year, although it may be changed to equal parts of the three grains mentioned for the warm summer months, as corn is rather fattening. This scratch ration should be fed morning and evening in the litter on the floor. The morning feed should be a light one, to keep the hens scratching most of the morning. The evening feed of scratch grain should be sufficient to have the birds go to roost with full crops."
+     ]
+    }
+   ],
+   "id": "sec-21-scratch-ration"
+  },
+  {
+   "label": "MASH RATION",
+   "blocks": [
+    {
+     "type": "prose",
+     "paragraphs": [
+      "A mash ration should be made up of a mixture of ground grains to which should be added feeds rich in protein and some rich in minerals. The protein feeds are to make up for the deficiency of protein in the ground grains; the minerals are particularly for the purpose of supplying elements necessary for the formation of eggshells and the development of the bones and feathers. A good mash ration may be made up of the following: Parts by weight"
+     ]
+    },
+    {
+     "type": "note",
+     "text": "[The mash-ration formula printed here in the original is not legible in the scan and is omitted. The text explains that a mash is ground grain plus protein feeds such as meat scrap or fish meal, and minerals.]"
+    },
+    {
+     "type": "prose",
+     "paragraphs": [
+      "The mash mixture may be fed either dry or moist. When fed dry it may be placed in self-feeding hoppers where the birds can help themselves at any time.",
+      "Fic, 11. — Rhode Island Red pullets in a well-lighted and well-ventilated laying house, Note the use of electric lights to lengthen the short days of winter. The use of reflectors over the lights would be advisable This method of feeding the mash ration saves labor and also insures all the hens getting a fair share of the feed daily. On the other hand, the mash may be fed moistened with either water or skim milk. The moistened mash is somewhat more palatable than the dry, and the birds may be induced to eat nore, thus increasing egg production. At the same time, care should be taken hot to overfeed on moist mash; otherwise, the birds thay get too fat, this being especially true of the larger breeds. Probably the most satisfactory way of feeding the mash ration is to keep the dry mash in self-feeding hoppers al] the time, and, in addition, to feed limited quantities of moist mash in V-shaped troughs every day.",
+      "Instead of using the scratch and mash rations suggested above, many farmers use commercial scratch and mash rations, of which there are many. Some kind of meat feed is desirable in order to get best results in egg production and also to keep the birds in good condition. Meat feed is necessary, because most of the staple grains do not contain protein enough to supply hens with their normal requirements. For that reason meat scraps or fish meal are used in the dry or wet mash rations. Where milk in some form is available or can be purchased economically, it should be given daily, because it serves an excellent purpose in providing the birds with part of their protein requirements. At the same time it does not entirely take the place of meat scraps or other similar meat feeds but is good as a supplement to the regular diet."
+     ]
+    }
+   ],
+   "id": "sec-22-mash-ration"
+  },
+  {
+   "label": "GREEN FEED",
+   "blocks": [
+    {
+     "type": "prose",
+     "paragraphs": [
+      "Green feed should be available for laying stock at all times. If the birds are not on grass or alfalfa range, green feed can be supplied daily in the form of cabbage, or cut clover, or alfalfa. It should be possible to store cabbage and other green-feed material for use during the winter, but it is well. to give the layers a daily supply of sprouted oats. Pails, small tubs, or tables with perforated holes in the bottom are excellent for sprouting purposes. Soak a small quantity of oats in a pail for 24 hours and then dump them into a second pail, or spread them on the sprouting table. Moisten them slightly and the next day dump them into a third pail or move them along the table, and do this with each supply required for a daily feeding for five days, when the germinated oats are ready for feeding. A liberal supply of green feed daily provides the hens with the required succulence in the ration, tends to keep them in better physical condition, and thus promotes egg production."
+     ]
+    }
+   ],
+   "id": "sec-23-green-feed"
+  },
+  {
+   "label": "MINERALS",
+   "blocks": [
+    {
+     "type": "prose",
+     "paragraphs": [
+      "Birds need more mineral feed in proportion to their total feed requirements than most other classes of animals. This is primarily because the eggshell is largely composed of mineral matter in the form of calcium, and also because the skeleton of the bird requires considerable proportions of various kinds of minerals to keep it in repair. Mineral feed is best supplied in the form of crushed oyster shell, clamshell, or limestone, which supplies the calcium for eggshell formation. Crushed shell or limestone should be kept before the hens all the time. Bone meal may also be used to advantage, especially to supply the phosphates, and is usually mixed in with the mash ration."
+     ]
+    }
+   ],
+   "id": "sec-24-minerals"
+  },
+  {
+   "label": "GRIT",
+   "blocks": [
+    {
+     "type": "prose",
+     "paragraphs": [
+      "In order that chickens may make the most efficient use of their feed,.some form of grit should be fed regularly. The feed consumed by chickens is ground in the gizzard, and in order to be ground most efficiently it should contain pieces of grit or small pieces of gravel, which can easily be provided by purchasing one of the different brands of grit on the market or by providing the birds with gravel."
+     ]
+    }
+   ],
+   "id": "sec-25-grit"
+  },
+  {
+   "label": "WATER AND MILK",
+   "blocks": [
+    {
+     "type": "prose",
+     "paragraphs": [
+      "Fresh water should be supplied every day, and the water fountains should be kept clean and sanitary. Milk is also an excellent drink for chickens, and, besides providing some protein, as mentioned before, it also supplies minerals, a certain quantity of lactic acid, and is one of the best poultry feeds available. So far as is known, there is practically no substitute for milk in some form, and its use is advised wherever it is available or can be purchased economically. The various ways in which milk can be fed include sour skim milk, semisolid, dried skim milk, and dried buttermilk.",
+      "For further information on feeding laying hens write for Farmers' Bulletin 1541 on the subject."
+     ]
+    }
+   ],
+   "id": "sec-26-water-and-milk"
+  },
+  {
+   "label": "ARTIFICIAL LIGHTING",
+   "blocks": [
+    {
+     "type": "prose",
+     "paragraphs": [
+      "The use of artificial lights in the laying houses during the winter has become a common practice on many poultry farms. The lights do not increase the annual production of eggs so much as they increase the proportion of eggs during the fall and winter months, when egg prices are highest. In most parts of the United States lights are used from about the first of November to the latter part of March. 24 pp., illus. 1927. | The outstanding advantage in the use of artificial light is to inerease feed consumption, Which in turn gives rise to increased egg production at the time of the year when best prices prevail; but the exeessive use of lights is not advised.",
+      "For further information on artificial lighting write to the United States Department of Agriculture."
+     ]
+    }
+   ],
+   "id": "sec-27-artificial-lighting"
+  },
+  {
+   "label": "CULLING THE LAYING FLOCK",
+   "blocks": [
+    {
+     "type": "prose",
+     "paragraphs": [
+      "Laying flocks should be culled thoroughly at least once during the summer or early fall. The object of culling at that time of the year is to remova the poorest layers and to select the best for breediug purposes the next year, The method of banding birds with cheap celluloid bands. as outlined, can be taken advantage of at this time.",
+      "The banding of the birds aceording to thetr previous production, as well as the number of times they have gone broody, will assist one to pick out the poorest layers very readily and. at the same time, to select the best layers.",
+      "I'rq. 12. — -A farmer's son culling his flock of White Plymouth Rocks. The boys cau be of great help in culling aud in other work with the farin flock In addition, there are certain other things that should be taken into consideration when the laying flock is culled, Culling should be done very thoroughly in order that no undesirable specimens shall be left in the flo¢k. Health and constitutional vigor are ot great importance and should have first consideration in ecnlling work. Each bird should be examined individually (fig. 12) both in respect to external appearances and from the standpoint of the color and quality of the flesh. When the bird is in good laying condition the combs and wattles are naturally bright red. Good layers lave combs that are waxy in texture, whereas poor layers may liave very fine or very coarse combs, In normally yellow-shanked birds, the beak and shanks of poor layers or of layers that are taking a long rest, are usually bright yellow, whereas the beak and shanks of heavy layers are usually pale yellow or white. The pubie bones of a good layer are usually thin and fiexible and when the hen is in laying condition they are wide apart. In the poor layer, they are frequently thick and rigid, and when the hen is not in laying condition they are relatively close together.",
+      "The handling quality of the layers is also an important point in culling. and that of the skin serves as a very good indication of the laying ability. In a good layer the back is usually wide, of good length, and the skin over the body is soft, pHable. and of good texture. Il a pvor layer the back is narrow aud may be either short or long but frequently lacks good depth and the flesh over the body is usually thick, coarse, and lacking in fineness of texture.",
+      "One other iniportant feature that should be kept in mind in culling is to note the time of the molt. Poor layers usually molt earlier than good ones. Poorlaying hens may begin molting as early as July, whereas heavy layers generally do not commence to molt before September or October. These factors should be kept in mind when culling the laying flock.",
+      "Culling is an economic feature in the proper management of the farm flock (figs. 138 and 14), because if done early enough it will save considerable cost in feeding the birds and at the same time spread the marketing of the surplus hens over a longer period than if the culled hens were all marketed late in the fall, Another distinct advantage of culling is the material improvement in the breeding quality of the flock."
+     ]
+    }
+   ],
+   "id": "sec-28-culling-the-laying-flock"
+  },
+  {
+   "label": "BREAKING UP BROODY HENS",
+   "blocks": [
+    {
+     "type": "prose",
+     "paragraphs": [
+      "One factor of importance in maintaining high egg production during the spring and summer mouths is to break up broody hens as quickly as possible after they become broody. This is vitally important for two reasons: In the first place, if they are allowed to sit on fertile eggs for even a few hours, the germs will develop, which is one cause of heavy loss in marketing eggs from"
+     ]
+    },
+    {
+     "type": "prose",
+     "paragraphs": [
+      "BEAK Ss"
+     ]
+    },
+    {
+     "type": "prose",
+     "paragraphs": [
+      "Pic. 18. — Chart showing points of a poor layer farms. In the second place, the longer a broody hen is allowed to sit on the nest the longer it reqnires to get her back into laying condition and, consequently, the greater the loss in egg production.",
+      "As soon as a hen is observed to remain on the nest at night, she should be renioved and placed in a broody coop where she can be properly fed and watered. The broody coop should have a slat bottom in order that the air may circulate from beneath and thus tend to keep the hen from sitting. The body will be kept cooler and the hen will get over her broodiness. While confined in the coop she should be fed and watered regularly, in order that she may get back into laying condition as quickly as possible, For further information on this subject write to the United States Department of Agriculture for bulletins on culling."
+     ]
+    }
+   ],
+   "id": "sec-29-breaking-up-broody-hens"
+  },
+  {
+   "label": "HOUSING THE LAYING STOCK",
+   "blocks": [
+    {
+     "type": "prose",
+     "paragraphs": [
+      "There are general principles which apply in all eases of poultry-house construction. but, at the same time, local conditions determine to u large extent the exact type which will give good results.",
+      "The first essential feature in housing is comfort for the birds; unless they have comfortable quarters they can not be expected to lay well. A comfortable house provides pleuty of room for the birds, is well supplied with fresh air and, at the sume time, is always dry. The condition of dryness in a house depends on the cirentation of fresh air. Though an abundaut supply of fresh air at all times is essential, it is very importaut to allow no drafts toe blow through the house.",
+      "One ot the surest indications of an improperly ventilated poultry house is the condensation of moisture on the walls and ceilings; moisture is given off by the fowls iu breathing. If this foul, moisture-laden air, which contains earbon dioxide and other injurious gases, is not carried off regularly, the atmosphere of the honse becomes excessively d damp. and during eold weather the dampness collects on the walls and ceilings in the form of frost.",
+      "The position of windows is a very important matter, as they are nsed not only to provide light but also fresh air. Too much glass space teuds to make the house too warm in the daytime and too eold at night; for that reason it has been found most satisfactory to use eotton cloth in place of some of the glass. The cotton sections should be kept opened except during storms and very cold weather. During the warner seasous of the year the windows should be open as inmnch as possible."
+     ]
+    },
+    {
+     "type": "prose",
+     "paragraphs": [
+      "The second essential feature in housing is convenience. The house should be of such size and shape that any work reqnired can be done with greatest ease. The fixtures should provide for every convenienee; windows and cottou curtains should be easily adjustable, hoppers should be of sufficient size to hold a quantity of grain, and nests should be easily accessible and removable.",
+      "The third essential feature in housing is economy. A new poultry house need not be expensive but it should be durable; the more durable the honse the less the per anniun cost of construction per bird.",
+      "The location of the poultry house has much influence on its suecess. It should be so situated that it will give best results, and it should also be convenient for the attendant. It is desirable to have the house in the shelter ot large buildings or trees, which serve as protection against winds. The soil ou which the house is built should be naturally dry and well drained. In regard fo the position of the house, it is best to have it face south or, in some sections, southeast, Of the various materials used in the construction of poultry houses, wood is of chief importance. The wood should be well seasoned because green Inmber is liable to warp, leaving cracks and gaps in the house, which cnuse drafts. Poultry houses are generally constructed of vellow pine. Cotton cloth is used extensively in the fronts of houses, particularly to provide air. Concrete, which is durable and sanitary, should be used for the construction of the foundation and floor, For rooting material, shingles or prepared roofing is used, 29 FARMERS' BULLETIN I524 The size of a poultry house is determined by the number of birds to be housed. Small flocks require more floor space per bird than large flocks, but it is not good commercial practice to keep too many birds in one flock, from 100 to 150 being a good number. <A safe working rule is to allow about 4 square feet of floor space per bird. It is a good plan to give the birds as much room as possible, keeping in mind the cost of construction.",
+      "The nearer square 2 house is — other things being equal — the less lumber is required. <A long, narrow house is colder than a short, deep one, because it has a larger area ot exposed surface and is more inclined to be drafty. The depth of a poultry house should be in proportion to its size and height, but no greater than will now sunlight to reach nearly all parts of the building. Portable houses must be of such depth as to be movable, but the minimum depth for a stationary structure of good size should be about lo feet. The length of a poultry house should be in keeping with the depth. If it is desired to build a long house to acconnnodate a large flock, then the partitions should be placed about every 20 feet, or the house will be drafty.",
+      "The shape of the roof influences the cost of construction. The steeper the pitch the greater the cost of building, particularly a shed-roof house as comg. 15. — The \" Missourl poultry house' has been found to be satisfactory for many sections of the country. 'he gable is filled with straw, which tends to keep the house dry during cold weather pared with a gable, or combination-roof house. On the other hand, the steeper the pitch the lenger it will last. Most roofs are made about one-sixth pitch, but wooden single roofs should be one-fourth pitch. A gable roof allows 2 false ceiling to be put into the house, which is an advantage in many sections of the country, as straw can be packed in the gable and will help keep the house dry, In conjunction with the housing of the laying stock, each house should have two large yards attached to it, so urranged that the fowls can be kept first in one for a considerable time, then in the other. Small, bare yards are objcetionable because the birds do not get enough range or green feed and the soil soon becomes contaminated. Mach yard should be plowed and cultivated occasionally and reseeded to a green crop. In this way the yards over which the laying stock ranges will always be kept sweet And clean. Soil contamination will be prevented and the possibility of having the flocks infested witli worms For further information on this subject ask for Farmers' Bulletin 1554 on poultry-house eonstruction.° ae ee ae aes rs ¢Jvuty, M. A., and Ler, A. R. POULTRY HOUSES AND FIXTURES. U. S, Dept. Agr,"
+     ]
+    }
+   ],
+   "id": "sec-30-housing-the-laying-stock"
+  },
+  {
+   "label": "PREPARING EGGS FOR MARKET",
+   "blocks": [
+    {
+     "type": "prose",
+     "paragraphs": [
+      "Eggs represent the only article of animal food produced in a natural package — the shell: so long as the shell is unbroken the egg can not be adniterated.",
+      "Phe conditions under which eggs are produced on many farms can and should be greatly improved. Such inrprovement would result in higher average prices to the producers, a higher-grade product for the consumers, and the climin:ation, to a great extent, of the present enormous annual waste of the egg crop. Very often the fowls have nnwholesome feed, which affects the odor and flavor of the eggs. Dirty poultry houses and dirty nests are the cause of dirty eggs. Meat spots, blood spots, and bloody eggs can not always be avoided, but they should not be sold with the rest of the eggs. Blood rings and rotten eggs are cuused mostly by having the males with the females during warn weather and by broody hens sitting on the eggs. Musty and moldy eggs result from the storing of eggs in bad places. Hair splits, cheeks, and leakers are caused by rough handling.",
+      "Inc. 16. — A house suitable for use in the South, as it provides plenty of ventilation during the summer, Comfort for the laying stock during the summer is as necessary as in winter It will be noted that most of the conditions which give rise to bad eggs can be improved. If the proper improvements are made it will mean that more good eggs will be sold and much money saved, for every spoiled egg means loss. (Figs. 17 and 18.)",
+      "The following simple set of pvactical rules is suggested, and if they are followed much trouble with which the trade has had to contend will be avoided:",
+      "(1) Producers are strongly advised to keep the hens in comfortable, sanitary houses and give them clean nests.",
+      "(2) Eggs should be gathered regularly, twice daily in warm or very cold weather and once daily at other times of the year.",
+      "(3) The eggs should be stored in a cool place and every precautlon should be taken to keep them out of the sunlight as much as possible.",
+      "(4) All male birds should be kept out of the laying flock. except during the breeding season, and those not held over for a second breeding season should be killed or sold as soon as the breeding season is over."
+     ]
+    }
+   ],
+   "id": "sec-31-preparing-eggs-for-market"
+  },
+  {
+   "label": "PREPARING POULTRY FOR MARKET",
+   "blocks": [
+    {
+     "type": "prose",
+     "paragraphs": [
+      "When the hirds are ready to be killed, they should be deprived of feed for about 24 hours, which will clean out feed from the crops aud intestines. The dressed birds also will keep longer, and will be of better quality. During the period they are not fed they should lave water, which will wash feed particles out of the digestive tract. This is a very important matter — starve before killing."
+     ]
+    },
+    {
+     "type": "prose",
+     "paragraphs": [
+      "Figure 17. — An example of careless poultry management. (Compare with fig. 18)",
+      "One of the best ways to kill a fowl is to bleed it by severing the arteries in the neck. From the ceiling of the room in which the killing is to be done the fowl is suspended by the feet at about the height of the shoulder of the plucker. Any stout cord with a short stick in the end will do to wrap aronnd the bird's feet. In that position it is ready to be bled."
+     ]
+    },
+    {
+     "type": "prose",
+     "paragraphs": [
+      "et Se li Pa ee ea I'1G. 18. — An example of good poultry management. Note separation of roosters from the flock to insure infertile market eggs For this purpose a particular kind of killing knife is desirable. The blade of the knife is a heavy piece ot steel, about 2 inches long, a quarter of an inch wide, and one-eighth of an inch thick on the back. It should be ground to a sharp point with a straight cutting edge, the slope of the point being taken from the back edge rather than from the front. The handle should be fairly stout, so that it can be grasped readily. A strong, sharp jackknife could be used to advantage.",
+      "The head of the fowl is taken in the left hand and the knife in the right hand. With the thumb and forefinger of the left hand the mouth is foreed open by pressure and the knife is inserted into the mouth with the blade pointing toward the back of the head. The knife is then forced up to the juncture ot the head and neck where the arteries come down on each side of the neck; these ave severed and the fowl bleeds freely. For a left-handed person the operation would be performed in the opposite way, Innmediately afterwards the knife is forced into the roof of the mouth. This is done by withdrawing the knite from the juncture of the head and neck and turning it over sv that the back of the knife passes along the upper beak into the groove in the roof of the mouth. It is then imimediately forced into the brain cavity so that the brain is pierced. When this is done properly the bird will squawk and it will also make a convulsive movement which tends to loosen the feathers in the feather muscles. If the brain has not been properly pierced the feathers are hard to pluck and the skin is frequently torn badly.",
+      "Figure 19. — The first operations in dry plucking. Figure 20. — The final operations in dry plucking. As soon as the bird has been bled and the brain pierced, a bleed can, weighted in the bottom, is hooked on to the lower mandible (beak) to euteb the blood. It also prevents the bird from moving the body teo much.",
+      "The sooner the bird is plucked the better. Experts can pluck a fowl] in less than one minute. The birds are always plucked dry; it gives then a much nicer appearance and they will keep longer. (Figs. 19 and 20.)",
+      "In dry plucking, rapidity of movement is necessary. Difterent pluckers have different ways of plucking, but it has been found that the following order is convenient and rapid: Wings, tail, breast, body, back, legs, neck, and finishing of the wings.",
+      "As soon as the blood can las been hooked to the beak, 2 squeezing motion with the fingers around the neck from the base toward the head removes the feathers of the neck.",
+      "Then the wings are held firmly in the left hand, and the main wing feathers are removed with one jevk by the right hand, and the main tail feathers are given a slight twist, which should remove them with ease. The soft teathers covering the breast are removed readily by a sort of rubbing motion, rubbing the same way the feathers nomnally lie. The thighs and legs are easily plucked in much the same manner as the neck, and lastly the back and body of the bird are plucked. After plucking has been completed, pinfeathers may be removed by usiug a dull, round-bladed knife. Care should be taken hot to tear the skin; even small blemishes lower the market value of the dressed bird.",
+      "Wet plucking after scalding the chickens is much simpler than dry plucking, and is satisfactory where the dressed birds are sold locally or are not to be stored. Care should be taken not to have thet water too hot (not more than about 190° I.) or the skin will be hardened or partially scalded, (Fig. 21.)",
+      "After the bird has been dressed the head and feet should be washed with a stiff brush. The vent should be squeezed. and if any feed remains in the crop it should be removed through an opening made just above the shoulders.",
+      "The head should be wrapped in parchment paper. Then the bird is put into a cool place, because it is necessary that the heat pass out of the body as soou as possible after the fowl las been killed. The dressed birds should be hung or laid separate from each other, to allow the air to pass around all parts of the body. Proper cooling prevents bacteria from developing and tends to keep the fowls much longer.",
+      "Write for Bureau of Chemistry Circular No. 61, \"Tow to Kill and Bleed Market Poultry\" and for Miscellaneoux Circular No. 42, \"How to Pick Chickens.\""
+     ]
+    }
+   ],
+   "id": "sec-32-preparing-poultry-for-market"
+  },
+  {
+   "label": "SANITATION",
+   "blocks": [
+    {
+     "type": "prose",
+     "paragraphs": [
+      "The health of poultry is of great importance in its relation to results obtained in poultry raising. The first rule of good poultry keeping is to have healthy and vigorons stock. Every bird in the flock should possess a sound constitution; otherwise it is hnpossible to breed good stock.",
+      "Farm flocks are frequently badly infected with lice. This is unnecessary, because there is a very simple method of treating birds which will completely destroy all lice aud their eggs on the fowls. 1f the birds are properly treated With sodium fluoride, as outlined in Farmers' Bulletin 801, \" Mites and Lice on Poultry,'* which can be obtained hy writing to the United States Department of Agriculture, the birds may be kept practically free from Hee at all MG. 21. — Partial cooking and breaking times.",
+      "of the skin common to scald-picked poultry (left) gives it a less attractive In the matter of housing it has been appearance and a lower keeping qual- poluted ont that the house must be ity than dry-picked poultry (right) clean, dry, well lighted. aud properly ventilated. Every ponltry house and coop should be ¢clenned thoroughly at least once every year. To clean the poultry house, remove the litter and serape the floor thoroughly. Then wash the tloor, roosting quarters, nesting quarters, aud all other parts of the builtding, using a scrubbing brush if necessary to remove all the dirt. To make sure that the honse is cleaned thoroughly, give it another washing over all parts of the interior. After the second washing. if done properly, the house is ready fo be disiufected."
+     ]
+    }
+   ],
+   "id": "sec-33-sanitation"
+  },
+  {
+   "label": "DISINFECTANTS",
+   "blocks": [
+    {
+     "type": "prose",
+     "paragraphs": [
+      "The following brief information concerning disinfectants and their application is taken from Farmers' Bulletin No. 1337, \" Diseases of Poultry.\" which can be obtained by writing to the United States Departinent of Agriculture.' Farmers' Bul. 801, 28 pp, illus. 1926. (Revised ed.)",
+      "Good disinfectants destroy the germs of contagious diseases and some of the external parasites, such as mites, ticks, and in some cases eggs of parasitic worms. The disinfectants should be thoroughly applied to the interior of the houses, worked into all the cracks and crevices, spread over the ceiling and the floor, the roosts, dropping boards, and boxes. The feeding and drinking troughs should be disinfected by pouring boiling water into them and then drying them in the sun. Disinfectants are most easily applied to the walls and ceilings with a spray pump cr with a brush. As it is difficult to keep them from coming into contact with the face and hands, the more harmless ones should be used. Ordinarily, limewash made from freshly slaked lime is excellent and its properties are well known. In the case of an actual outbreak of virulent disease it is well to add to the limewash 6 ounces of crude carbolie acid to each gallon to increase its activity as a disinfectant.",
+      "Kerosene emulsion, which is frequently used to destroy mites, may readily be converted into a disinfectant. To make the emulsion, shave half a pint of hard laundry soap into half a gallen of soft water and boil the mixture until all the soap is dissolved, then remove it to a safe distance from the fire and stir into it at once, while still hot, 2 gallons of kerosene. This makes a thick, creamy emulsion or stock mixture. When it is to be used for killing mites in the houses, 1 quart of the emulsion is mixed with 10 quarts of water. When it is to be used as a disinfectant, stir well, then add 1 pint of crude carbolic acid or crude cresol and again stir until all is well mixed. | The compound solution of cresol is one of the best disinfectants and may be purchased ready for use. It contains 50 per cent of cresol, and 1 pint of it added to 10 quarts of soft water makes a solution of proper strength to apply to the houses or to spray over the ground. A 5 per cent solution of earbolic acid (1 pint of carbolic acid to 10 quarts of water) is about equally efficacious. The choice between the two is a matter of convenience."
+     ]
+    }
+   ],
+   "id": "sec-34-disinfectants"
+  },
+  {
+   "label": "PREDATORY PESTS",
+   "blocks": [
+    {
+     "type": "prose",
+     "paragraphs": [
+      "Aside from the losses sustained through the ravages of various diseases as well as decreased egg production through the birds' being infested with lice and mites, there are other enem'es of the farm flock against which every possible precaution should be taken. Many farmers do not realize, for instance, that a few rats will not only bore holes in the woodwork of a poultry building, but will kill young chickens and also consume considerable quantities of grain, especially if the rats are allowed to increase. Every precaution should be taken, therefore, to keep rats in check as much as possible. This can be done by having the floors and foundations of poultry houses of concrete and occasionally cleaning out the house thoroughly to make sure that no rats are nesting on the inside. Write to the department for Bulletin No. 1533, entitled '\" Rat Control,'' which discusses this subject.",
+      "With respect to hawks, crows, etc., it is not easy to give definite advice, because it is extremely difficult to keep such birds entirely away from the flocks. One helpful method is to have a shotgun handy and use it as occasion requires. Further information about crows and hawks may be obtained from the Bureau of Biological Survey, United States Department of Agriculture."
+     ]
+    },
+    {
+     "type": "note",
+     "text": "A note on old advice: some feed formulas in the scan were illegible and are omitted. Older disinfectant and lice treatments should be replaced with products labeled for poultry. Follow current food-safety practice when handling eggs and dressed birds."
+    }
+   ],
+   "id": "sec-35-predatory-pests"
+  }
+ ]
+}

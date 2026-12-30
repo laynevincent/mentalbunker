@@ -1,0 +1,474 @@
+{
+ "slug": "mule-production",
+ "title": "Mule Production",
+ "fullTitle": "Mule Production (Farmers' Bulletin No. 1341)",
+ "kind": "document",
+ "shelf": "horses-mules",
+ "order": 7,
+ "author": "USDA Bureau of Animal Industry",
+ "date": "1929",
+ "byline": "U.S. Department of Agriculture, Bureau of Animal Industry · Farmers' Bulletin No. 1341 (1929)",
+ "provenance": "us-gov-public-domain",
+ "why": [
+  "The mule is the patient, sure-footed hybrid that built a lot of farms and refused to be hurried while doing it. This bulletin covers breeding, the jack, the brood mare, foaling, feeding, and market classes from cotton mule to mining mule.",
+  "Mules still make sense where footing is rough and fuel is not guaranteed, and the advice about understanding a mule's temperament has not aged a day."
+ ],
+ "sourceNote": "Prepared from the Internet Archive scan of USDA Farmers' Bulletin No. 1341 (1929), a U.S. federal government work in the U.S. public domain. OCR text was cleaned; the state distribution table was re-keyed, and illegible score cards and drawing labels were omitted.",
+ "searchAliases": [
+  "Mule Production",
+  "Mule Production (Farmers' Bulletin No. 1341)",
+  "USDA",
+  "livestock",
+  "Farmers Bulletin"
+ ],
+ "relatedGuides": [
+  {
+   "id": "FG-99",
+   "title": "Horses, Mules & Draft Oxen",
+   "href": "/guides/fg-99-horses-mules-and-draft-oxen/"
+  }
+ ],
+ "sections": [
+  {
+   "label": "DISTRIBUTION OF MULES IN THE UNITED STATES",
+   "blocks": [
+    {
+     "type": "prose",
+     "paragraphs": [
+      "Te IMPORTANCE and popularity of the mule as a work animal is attested by its increased use in our farm operations. In 1910, the number of mules on farms and ranches in this country was 4,209,769. The number on J anuary 1, 1920, increased to 5,432.- 391, and on January 1, 1925, the total was 5,730,608. Of the 5,730,- 608 mules on farms in 1925, 3,350,7 66, or approximately 60 per cent, were in the nine Cotton-Belt States, which in the number of mules rank as follows:"
+     ]
+    },
+    {
+     "type": "prose",
+     "paragraphs": [
+      "Georgia, 337,984; Mississippi, 330,080; Alabama, 300,788; North Carolina, 278,611; South Carolina, 199,283; Louisiana, 173,643; total, 3,350,766."
+     ]
+    },
+    {
+     "type": "prose",
+     "paragraphs": [
+      "The only States outside the Cotton Belt having more than 170,000 head of mules on farms in 1925 were Missouri, with 390,052; Tennessee, with 351,784; Kentucky, with 301,098; and Kansas, with 259,939. The total number of horses on farms in the Cotton-Belt States on January 1, 1925, was 2,239,367, or about 66 per cent as many horses as mules. The only Cotton-Belt State having more horses than mules in 1925 was Oklahoma. assistance from Whit 1, horse-breeding expert in the Remount Service, War Department, and R. S. W itfield, a former employee of the Animal Husbandry Division."
+     ]
+    }
+   ],
+   "id": "sec-01-distribution-of-mules-in-the-united-stat"
+  },
+  {
+   "label": "ADVANTAGES OF THE MULE AS A WORK ANIMAL",
+   "blocks": [
+    {
+     "type": "prose",
+     "paragraphs": [
+      "The mule is a hardy work animal. While this humble creature responds to good treatment and gives best service under favorable conditions of feeding and management, it is his ability to endure hardship and to perform sterling service under adverse conditions that has established him so firmly in American agriculture. Those who are stanch supporters of the mule say that, in comparison with the horse, he will live longer, endure more work and hardship, require less attention and feed, is less liable to digestive disorders, lameness, and disease, is more easily handled in large numbers, 1s less irritable, and is more capable of performing work in the hands of a mediocre or poor horseman. Whether or not all these claims may be ig. 1. — A pair of farm mules.",
+      "substantiated, it is a fact that the mule is well established as a work animal in those sections where climatic conditions are most severe, feed less abundant, and horsemanship is not a prevailing art (Fig. 1)."
+     ]
+    }
+   ],
+   "id": "sec-02-advantages-of-the-mule-as-a-work-animal"
+  },
+  {
+   "label": "SOME PECULIARITIES OF THE MULE",
+   "blocks": [
+    {
+     "type": "prose",
+     "paragraphs": [
+      "The mule is an animal with possibly more eccentricities and undeniable virtues than any other domestic animal. One would naturally expect from his heritage a rather unusual temperament requiring the most thoughtful treatment. The difficulty is to know how to handle the mule in order to keep the desirable qualities of his maternal ancestry in the foreground and to keep subservient the latent donkey characteristics. To treat consistently a conglomeration of stubbornness and willingness, temper and sullenness, contentment and restlessness, slyness and docility, faithfulness and waywardness, with no knowledge of which virtue or vice is going to assert itself next, is a problem which may well tax the qualities of the best horseman. Yet the virtues of the mule have been so evident in times of peace and war that many ardent horse lovers who have been prejudiced against him have come to admire the animal which has no \" pride of ancestry or hope of posterity\" (Fig. 2).",
+      "There are some peculiarities which belong to the mule alone. He does not like to be hurried, worried, or cuffed about; to try to force him to do things against his will is practically impossible and only makes matters worse. The mule must be understood and gently but firmly persuaded to do things out of the ordinary. He is naturally suspicious of everybody who comes around him, and it can be readily observed that he never takes his eye off a person near by, and when the ears begin to wag a little the person watched had better Ma \\\\ Af. p - = \\ — = 7 E =i - =r; a Se al i ol = - 2 ae: 'oe F = == Dice ee ose: Se ee Se ee Fie, 2. — Many mules find their way into the U. S. Army. Good, sound mules with quality are required. This illustration shows representative types of \"lead\" and \"wheel\"? mules in Army service.",
+      "be on the lookout. There seems to be a code system of ear signaling among mules that they all understand. A mean mule can deftly handle his hind legs, and his forelegs are not to be ignored. He has been known to handle his \"mits\" in a clever fashion. The mule seems to have an uncanny way of detecting whether a person is going to treat him harshly or kindly, and his reception is usually in like manner, nor does he forget the persor who inflicts harsh treatment.",
+      "There is a wrong and a right way to lead a mule. A man who looks at a mule and lugs at his head will never make any progress. The mule will not be pulled. He will usually follow quietly, however, 1f a man will walk away in the direction he desires to go. Neither can you \"bully \" mules into going through tight places; they are somewhat like sheep, and if the leader can be induced to go the rest will follow.",
+      "Next to satisfying a hearty appetite the height of mule joy is to roll. A mule will roll at every opportunity and often at inopportune times, when he makes the opportunity suit his own convenience. He dislikes mud and water holes in the road. and is what is known as a sure-footed animal."
+     ]
+    }
+   ],
+   "id": "sec-03-some-peculiarities-of-the-mule"
+  },
+  {
+   "label": "PRODUCTION OF MULES",
+   "blocks": [
+    {
+     "type": "prose",
+     "paragraphs": [
+      "The mule is a hybrid animal having a jackass, commonly called a jack, for a sire and a mare for a dam. When the reverse cross is made and the female ass (or jennet) is bred to a stallion, the off- 1 le 5 pea a a i]",
+      "Figure 3. — A prize-winning jack. Note size of bone and general quality throughout.",
+      "spring is called a \"hinny.\" As the mule will not reproduce, it is necessary to maintain both jacks and mares in order to produce mules."
+     ]
+    }
+   ],
+   "id": "sec-04-production-of-mules"
+  },
+  {
+   "label": "SELECTING THE JACK",
+   "blocks": [
+    {
+     "type": "prose",
+     "paragraphs": [
+      "-«, or droopy ears.",
+      "The importation of jacks, and consequently the production of mules, dates back to colonial times. About 1787 George Washington was presented witha jack by the King of Spain, which was used in the stud at Mount Vernon. Many good mules were produced in those days, and the value of the mule as a work animal was soon recognized by intelligent planters. It has been within the last 40 years, however, that the production of mules has been an extensive enterprise and that much attention has been given to the rearing and selection of the best jack stock.",
+      "The American jack of to-day is a composite of the bloods of some of the best foreign breeds, and in attaining the highest standard of excellence prevailing in the jack stock of America the breeders have emphasized*the valuable utility points so much desired in the best » Jacks, such as size, weight, bone, style, quality, and action. In -\" America jacks are usually spoken of as jennet jacks and mule jacks.",
+      "As these terms imply, jennet jacks are used for mating with jennets for the reproduction of the breed, and mule jacks are used for mating with mares for the production of mules. A good mule jack (Fig. 8) should be not less than 15 hands high and possess plenty of weight, large bone with quality, style, and action. The essential points of conformation in a good jack are a straight, strong back, closely coupled and well muscled over the loin; long and level rump; deep body and spring of rib to allow ample room for lung development. Vigor and strength of constitu- — tion are indicated by a broad chest and large heart girth.",
+      "The legs should be set straight, be well muscled, and have plenty of bone. The length of leg should be in proportion to depth of body, as height obtained by length of leg is undesirable. The size of the bone is very important and should be ample. The size of the bone is usually determined by measuring the cannon bone about half-way between the knee and the fetlock joint. This circumference should be 83 inches in a jack of 15 hands' height. It is very desirable to have large, well-shaped feet. The head should be well proportioned, with the profile of the nose straight or slightly roman. The ears should be long, well set, and alert on a mature animal and should measure, horizontally, 33 inches or more in length from tip"
+     ]
+    },
+    {
+     "type": "prose",
+     "paragraphs": [
+      "Measurements of a good jack.",
+      "[ Weight, 1,200 pounds; height (standard measure), 15 hands, 3 inches.]"
+     ]
+    }
+   ],
+   "id": "sec-05-selecting-the-jack"
+  },
+  {
+   "label": "CARE OF THE JACK",
+   "blocks": [
+    {
+     "type": "prose",
+     "paragraphs": [
+      "The proper care and management of the jack are somewhat exacting, as he is rather peculiar in his likes and dislikes. While a stallion may be spoiled because of his nervous temperament, the jack may be just as quickly spoiled because of his inclination to be slug- gish. The jack should have a caretaker who understands jack management thoroughly. This is very important, as the disposition of the jack is partly controlled by the groom. The jack should be quietly but firmly handled, as a bad disposition in a jack is usually attributable to harsh handling or mismanagement of the animal om, when young. Through continuous observation the. groom should * learn the peculiar individuality of the jack and the little things re- quired for his proper management. — Abundant exercise is one of the big factors in the management of a breeding animal. A roomy, well-ventilated, and well-lighted box stall opening to an exercising paddock is necessary for the proper care of the jack. It is important that the exercising paddock be of good size. In order to insure plenty of exercise, however, it is well to give the jack some road work.: } A young jack intended for siring mules should not be permitted to run with jennets or mules, as this practice usually leads to difficulty in teaching him to serve mares, when used in the stud. Instead the young jack should have fillies or gentle mares for companions. The jack may begin serving mares at the age of 2 or 2} years, but he should not serve more than one mare a day during his first season nor more than 30 for the entire season. A mature jack may serve as many as two mares in a single day provided the two services are — 7 several hours apart. The number of mares a jack should serve during a season depends on the strength and vigor of the individual, but 70 or 80 mares probably is the maximum number that he can serve with satisfactory results. Artificial breeding may be employed if the jack is patronized very heavily. This not only conserves the vitality of the jack but also enables the owner to breed a much larger number of mares. If care and precaution are taken, artificial breeding may be practiced with as much success as breeding in the natural 'way. In fact, some mares which do not conceive from natural servjce are successfully impregnated artificially. It is sometimes advisable to use a stallion for teasing purposes in order to conserve the"
+     ]
+    }
+   ],
+   "id": "sec-06-care-of-the-jack"
+  },
+  {
+   "label": ": FEEDS FOR THE JACK",
+   "blocks": [
+    {
+     "type": "prose",
+     "paragraphs": [
+      "- The jack is a rather sluggish animal, and for this reason his feeds should be slightly laxative in character. Bran, oats, crushed barley, and oil meal are splendid grain feeds to use. Sheaf oats and green feeds are also very satisfactory. Corn should be used only in limited amounts. Many jack breeders obtain good results by feeding sheaf oats, clover, and alfalfa hay. Ded"
+     ]
+    }
+   ],
+   "id": "sec-07-feeds-for-the-jack"
+  },
+  {
+   "label": "THE BROOD MARE",
+   "blocks": [
+    {
+     "type": "prose",
+     "paragraphs": [
+      "~ Sound brood mares of good quality should be selected in order to be successful in producing high-grade mules. Considerable effort is usually expended by the breeders of work horses in selecting good mares for breeding purposes, but no consistent effort is usually made by the mule breeder in exercising the same care in selecting brood mares for the production of mules. The idea-seems to prevail that Fie, 4. — A desirable type of brood mare for producing draft mules. Note the \" breediness,\" substance, and conformation of this mare.",
+      "Figure 5. — A desirable type of light \"mule mare\" for producing mules of quality. Note roominess of body, short back, depth of heart girth, and \" breediness \" of this mare.",
+      "40027° — 29 2 to produce a mule. This is a mistake, for no matter how good the OSes the smaller mares of the light-horse breeds (Figs. 4 and 5). As the mule is a work animal which can not reproduce its kind, it is not essential that mares for producing them be of any fixed breeding.",
+      "Mules from the larger mares of the draft breeds are large and heavy and are excellent for draft purposes, but they are more sluggish and can not stand heat so well as mules produced from mares having light-horse blood in their veins. Experienced breeders state that a very desirable mule mare is one having about one-fourth draft blood. A mare of this breeding will produce good-sized mules, with style, action, and stamina. It seems that type rather than breeding is the prime requisite of a good mule mare. |. In conformation the mule mare should possess all the good quali- ties desired in the brood mare used for producing good work horses.",
+      "Some of the most important points of the good mule mare are: A broad chest and large heart girth, indicating a vigorous consti- tution; a roomy barrel to allow for full development of the fetus; a straight back, strongly muscled over the loins; well-set legs with broad, flat bone, sound and of good quality; large and well-shaped feet; and feminine character, indicating \" breediness.\" 'To sum up, the mare should combine size with quality, type, soundness, and breediness. The last term includes a variety of characteristics which makes the mare a good mother.",
+      "The mare will come in heat, on an average, every 18 to 21 days, and will remain in heat from 2 to 4 days, though exceptional mares vary in this respect and remain in heat only a few hours. The mare usually comes in heat on the ninth day after the foal is dropped. In order to avoid accidents at breeding time, hobbles should always be put on the mare. Conception is more likely to take place if the mate is rested for a few hours at time of service. The mare should be returned to the jack in from 18 to 21 days after service, in order to make sure that conception has taken place. TABLE 1. — Calendar showing time of service and date of foaling based on 840day gestation period for mares.",
+      "Date of foaling.",
+      "Day of month mare is bred. Bred Bred Bred Bred Bred Bred % wy in in in in in in Apr. May. June."
+     ]
+    }
+   ],
+   "id": "sec-08-the-brood-mare"
+  },
+  {
+   "label": "CARE OF THE PREGNANT MARE",
+   "blocks": [
+    {
+     "type": "prose",
+     "paragraphs": [
+      "There should be no sudden changes in feed or work of the mare after she becomes pregnant. She should be given a well-balanced ration of feed that will supply the needs of her own body as well as those of the growing fetus. Feeds that are too fattening should be avoided, also moldy or damaged hay, as there is a suspicion that either may cause abortion. Exercise is a most unportant essential to the health of the pregnant mare, as well as for the development of a strong, healthy foal. The best and most economical way of giving this exercise is by using the mare in regular farm work.",
+      "The pregnant brood mare should not be subjected to hard pulls or severe strains. By using care and judgment the mare may be safely worked up to within a week or ten days of foaling. The average gestation period of mares — that is, the length of time that they carry ie their foals — is about 340 days. This period varies slightly with individual mares. It is important that a careful record be kept of the date of service to the 'ack in order that the time of foaling may be anticipated. A very sure sign that the foal will be dropped in a short while is the appearance of wax on the teats, which usually appears two or three days before parturition. |"
+     ]
+    }
+   ],
+   "id": "sec-09-care-of-the-pregnant-mare"
+  },
+  {
+   "label": "CARE OF MARE AT FOALING TIME",
+   "blocks": [
+    {
+     "type": "prose",
+     "paragraphs": [
+      "About a week or ten days before the foal is expected the mare should be turned into a pasture or paddock, where there is no danger of injury from other animals. If the weather is mild, a paddock or pasture is a desirable place for the foal to be delivered. There is probably less danger of infection in a pasture than in a stable. If desirable conditions for foaling outside can not be provided for, a roomy box stall that has been well cleaned out, disinfected, and.",
+      "bedded with fresh straw should be provided. It is well to observe the mare closely when the foal is expected, in order that assistance may be given in delivery if necessary. It will be necessary for the attendant to be where he can see the mare and yet be unseen by her. Should she need assistance, a veterinarian ~ should be summoned at once. If it is essential that aid be given, the service should be rendered by one who has had experience with and understands the many phases of difficult parturition. Jf the foal has been delivered satisfactorily, the attendant should remove as soon as possible any tissue or matter that may be clogging its nostrils and see that respiration is started. Assistance may be rendered in this respect by blowing into the foal's nostrils and rubbing its sides with a cloth or wisp of straw. As soon as practicable, without disturbing the mare unnecessarily, remove the afterbirth from the proximity of the mare and, if foaling occurred in a stable, clean out the bedding that has been soiled during parturition, sprinkle lime on the floor where the bedding has been removed. and supply fresh bedding.",
+      "To prevent infection, the navel cord of the foal should be saturated with full-strength tincture of iodin or a solution of 1 to 1,000.",
+      "corrosive sublimate, and then dusted with powdered slaked lime. This should be repeated each day until the navel cord drops off.",
+      "normal foal will usually find its own way to the mare's udder soon after arrival. If, however, the foal is weak and unable to stand within two or three hours after birth, it should be assisted in getting its first meal. It is very important that the newborn foal get the.",
+      "first milk from its dam, which is a substance called colostrum. In addition to having the food properties so much needed by the new born, the colostrum also has a purgative effect, which stimulates the action of the digestive tract in eliminating the fecal matter already collected during the period of gestation. If this fecal matter is not eliminated within 24 hours after the colt is born, a dose of castor oil (2 to 4 tablespoons) shaken well in milk should be given and repeated in three or four hours until the desired results are obtained."
+     ]
+    }
+   ],
+   "id": "sec-10-care-of-mare-at-foaling-time"
+  },
+  {
+   "label": "CARE OF MARE AND FOAL",
+   "blocks": [
+    {
+     "type": "prose",
+     "paragraphs": [
+      "The mare should receive bran mashes and light feeds until she has recovered from the effects of foaling and the feverish condition of her system has disappeared. The ration should then be increase gradually until the mare is on full feed. ae When the weather is warm and pleasant, the mare and foal may be turned out on pasture or paddock as soon as the foal is able to follow, as exercise is very beneficial and they will thrive better in the open.",
+      "work again in 10 days or two weeks after the colt is born. When this is done the colt should be confined in a stable or paddock and © not permitted to follow in the fields. The mare and colt will fret for each other for a while, but they will soon become accustomed to separation. When working, the mare should be returned to the Pa Bae vay ek stable once in the forenoon and in the midafternoon to allow the colt to suckle. The mare should be allowed to cool before being 'turned in with the colt, as there is danger of causing the colt to have PF scours and other digestive troubles if the mare is overheated when"
+     ]
+    },
+    {
+     "type": "prose",
+     "paragraphs": [
+      "When the mare is idle during the fly season, it is best to keep her and her foal in a darkened stable in the day and turn them out on pasture at night. The mare should be fed some grain and hay, as grass alone will not supply the needs of her body and also provide a sufficient milk flow for the colt. | The colt usually begins to eat a small amount of grain at the age of three or four weeks. Oatmeal should be the first grain fed and bran may be added later. Best results in feeding grain tggolts in the open are obtained by building a creep under which they may pass at all times and which will prevent the mares or other mature horses from reaching the feed provided for the colts. The colt will eat only a little grain at first, but it is worth much to have it begin eating a small amount as soon as possible, because the. more accus- tomed it becomes to eating grain while young the less trouble there will be at weaning time. The mare may be induced to frequent the creep by giving her an occasional feed near there also."
+     ]
+    }
+   ],
+   "id": "sec-11-care-of-mare-and-foal"
+  },
+  {
+   "label": "WEANING THE COLT",
+   "blocks": [
+    {
+     "type": "prose",
+     "paragraphs": [
+      "Under ordinary conditions the colt is usually weaned when about six months old, but if the mare is working and the colt is thrifty it may be weaned earlier. When the colt has been taught to eat grain early, this separation from its dam need not cause any check in the colt's development. This is a trying time in the life of a colt, however, and it should receive additional feed and care to make up for ~ the loss of the mother's milk from its ration. When the colt is once taken away from the mare, the separation should be made complete.",
+      "The mare requires some individual attention at weaning time. It will be necessary to milk her by hand for a few days to prevent too much milk from collecting in the udder and causing it to become caked and swollen. To assist in the drying-up process, the mare should be milked only partially dry and if the milk flow is maintained the grain ration should be reduced for a few days."
+     ]
+    }
+   ],
+   "id": "sec-12-weaning-the-colt"
+  },
+  {
+   "label": "CARE OF THE COLT AFTER WEANING",
+   "blocks": [
+    {
+     "type": "prose",
+     "paragraphs": [
+      "At no time in the colt's life is pasture more important than at the time of weaning. On being taken away from its dam, the colt needs succulent feed and the best way of supplying this feed is by having a good pasture. Not only is a good pasture necessary for the development of the colt, but it is also necessary if the colt is to be raised in an economical manner. In addition to the pasture the colt should receive liberal amounts of grain and hay. Half of its growth is made during its first year and it should have every advantage possible for its development. Colts like companionship and they do better if several are allowed to run together (Fig. 6)."
+     ]
+    }
+   ],
+   "id": "sec-13-care-of-the-colt-after-weaning"
+  },
+  {
+   "label": "THE ORPHAN COLT",
+   "blocks": [
+    {
+     "type": "prose",
+     "paragraphs": [
+      "It may happen sometimes that the mare dies soon after foaling or fails to give milk enough for her foal. When either of these misfortunes occurs the colt inust be raised by hand, which js a tedious undertaking but is worth while if done properly. As a feed for the orphan colt, the best and most practical substitute for mare's milk is cow's milk after it has been prepared to conform as nearly as possible = a ee ee i = F 4 ae"
+     ]
+    },
+    {
+     "type": "prose",
+     "paragraphs": [
+      "Figure 6. — Mule foals like companionship. A group of weanliugs on pasture.",
+      "in composition to the milk of the mare. This is done by selecting niulk that is low in butterfat and diluting it with one part of fresh water for three parts of milk. Add a tablespoon of sugar and three or four tablespoons of limewater to a pint of this diluted milk and heat to body temperature. Give the foal about a half teacup of this prepared milk at first and at short intervals gradually increase the amount and the length of time between feeding periods as the foal develops. A bottle with a rubber nipple attached is the most convenient way to give milk to the orphan. As the foal suckles frequently in small amounts when following its dam, one should feed it frequently and tlius conform as nearly to natural conditions as possible.",
+      "The utensils used in feeding the orphan foal should be kept scrupulously clean. This can be done by freely utilizing hot water and sunshine, both of which are enemies to germs that collect and"
+     ]
+    }
+   ],
+   "id": "sec-14-the-orphan-colt"
+  },
+  {
+   "label": "SPRING OR FALL COLTS",
+   "blocks": [
+    {
+     "type": "prose",
+     "paragraphs": [
+      "The climatic conditions and nature of the farm work determine largely whether it is best to have the colts come in the spring or in the fall.",
+      "The natural breeding season for mares is in the spring, which is the generally accepted time to have colts. There are, however, several advantages of having fall colts, especially in the South. The fall-born colt comes at a time when the mare can probably be more easily spared from farm work and at a time when flies are not so abundant. Another advantage is that the fall colt is weaned at a time when it can be turned on to pasture and its development is not retarded at this critical time. The spring colt is weaned at a time when the grazing season is practically over."
+     ]
+    }
+   ],
+   "id": "sec-15-spring-or-fall-colts"
+  },
+  {
+   "label": "EDUCATING THE COLT",
+   "blocks": [
+    {
+     "type": "prose",
+     "paragraphs": [
+      "The time to begin the education of the colt is early in its life. It should be halterbroken and taught to be led when a few weeks old. The more the colt is handled when young the fewer difficulties will be encountered later when it is desired to put him to work. | Mules reach maturity at the age of 5 years, but they may be given light work when 3 years old. Care should be taken not to overload young mules. Overtaxing the young animal not only tends to check its development but also causes it to become unreliable as a worker, and possibly balky. A young mule that becomes accustomed to moving a load every time it is called upon"
+     ]
+    }
+   ],
+   "id": "sec-16-educating-the-colt"
+  },
+  {
+   "label": "FEEDING AND CARE OF MULES",
+   "blocks": [
+    {
+     "type": "prose",
+     "paragraphs": [
+      "Too little thought and attention are usually given to the proper methods of management and feeding of mules. Where the use of mules as work stock prevails, the feeding is usually done in a haphazard manner without regard to efficiency and economy. The essentials of a good caretaker are judgment and common sense combined with some knowledge of feeds. The most practical feeds to use are those which are grown on the farm or plantation so far as they provide the essential nutrients for a balanced ration. Corn, oats, and barley are the most widely used grains, as there is hardly a section of the United States where one or more of these grains are not grown. These grains may be combined to make a satisfactory feed or taken singly and supplemented with such feeds as bran, oil meal, or cottonseed meal to make a balanced ration. A. balanced ration is one which will supply the protein and carbohydrate elements in such proportion as to meet as nearly as possible the body requirements of the animal for doing the work which it is to perform.? The same principles that are used in the correct feeding of horses may also be applied to the feeding of mules. As a general rule 1.1 pounds of grain and 14 pounds of hay daily per 100 pounds of live weight will be found to be about the right amount of feed to use for an animal at medium work. The exact quantity of feed depends upon the individual animal and must be"
+     ]
+    },
+    {
+     "type": "prose",
+     "paragraphs": [
+      "While there are many cases in which mules are underfed, there are probably many others in which the owner suffers financially because the mules are fed more high-priced feeds than they really need, through the use of improperly balanced rations. Overfeeding is most likely to be done during the winter months, when the mules are idle. During this period idle mules may be kept in good condition largely on hay and straw and a small amount of grain. Mules that are worked hard and are receiving heavy rations should have their feed allowance diminished when idle. Idle mules thrive better if they are not confined in stables but are kept in the open.",
+      "Digestive disorders are more prevalent among work stock during the spring and summer months than at any other time. This is due to the improper feeding and watering of overheated animals. If the work animal appears to be excessively warm when brought in from work, it should be permitted to cool off before watering or feeding. Attention to such details will prevent many cases of colic. Mules 'sometimes 'suffer in hot weather from heat because they are allowed to eat too much grain or hay. This is most likely to occur when fresh, new hay is being fed. The hay ration should be fed mainly at night so that.there will be several hours in which the mule may partly digest and assimilate this bulky feed before going to work.",
+      "Mules like to:roll after being unharnessed, and they should have © 'a place where they may rest themselves in this way. They will be 'much more comfortable in summer if they are turned out of their stables at night after they have cleaned up their feed. If they are turned on to pasture at night they will sweat more the next day, but the beneficial effects obtained from the grass and being in the open will more than offset the effects of excessive sweating. If unable to provide pasture for the mules at night during the summer, a paddock or lot should be provided where they may be comfortable."
+     ]
+    }
+   ],
+   "id": "sec-17-feeding-and-care-of-mules"
+  },
+  {
+   "label": "JUDGING MULES",
+   "blocks": [
+    {
+     "type": "prose",
+     "paragraphs": [
+      "The general form and appearance of the mule should resemble closely that of a horse, and in judging mules the same general points of perfection are looked for. The nearer the mule approaches the ideal desired in a draft horse the more valuable he is from a market standpoint. In the mule there are certain characteristics derived from his paternal side which are mainly indicated in his bray, disposition, ears, tail, and feet, aside from which the mule does not differ —"
+     ]
+    },
+    {
+     "type": "prose",
+     "paragraphs": [
+      "- Mules vary in height from the little 12-hand pit mules to the Jarge draft mules standing 174 hands. The range in height of various classes of mules is given in another portion of this bulletin under \" Market classes of mules.\"",
+      "The weight of mules varies from 600 pounds to 1,600 pounds. The average weight of the larger type of mules varies between 1,150 and 1,400 pounds and is the range of weight within which the majority of the most marketable mules are classified. — The form of the mule should be compact, with a deep body, broad chest, full flanks, short back, and well-sprung ribs. Light, waspy flanks, long narrow bodies, and long backs are not desirable.",
+      "Quality is rather difficult to define, but is that which every capable judge looks for in any animal. It is indicated in a mule by a trim, fine ear, clean-cut head and joints, flinty flat bone, well-defined tendons, and soft, silky hair. Quality marks the difference between a \"market topper\" and a \"jar head.\" <A short, thick ear, a coarse head, round, spongy bone, and a harsh coat of hair are indications which the judge should discriminate against.",
+      "The natural tendency of the mule is to be lazy and obstinate. An active, energetic mule is much desired.",
+      "It is in the hind quarters of the mule that the greatest faults of conformation are usually found. The croup is often very short Freq, 7. — The poinis of the mule: 1, mouth; 2, nostril; 8, nose; 4, face; 5, eye; 6, forehead: 7, poll; 8, ear; 9, lower jaw; 10, throatlatch; 11, neck; 12, crest: 13, shoulder bed; 14, shoulder; 15, withers; 16, point of shoulder; 17, hreast; 18, arm; 19, elbow; 20, forearm: 21, knees; 22, cannons; 23, fetlocks; 24, pasterns; 25, feet; 26, heart girth: 27, fore flank; 28, underline; 29, hind flank; 30, barrel; 31, back; 382, loin: 33, coupling; 34, hip; 35, croup; 36, tail; 37, buttock; 38, quarters; 39, thigh;",
+      "and steep, the hips sloping, the thighs narrow, and the hind legs sickle shaped. These are faults of conformation that Judges should ° discriminate against sharply. It is in the hind quarters and loins that the draft animal obtains propelling power. These portions of the animal, thercfore, should be correctly built and properly developed. The loins should be broad, short, and thickly muscled; the croup long and level; the hips long, level, and muscular; the thighs thick, cut hocks and flat, dense bone. The mule should stand on good feet"
+     ]
+    },
+    {
+     "type": "prose",
+     "paragraphs": [
+      "While the mule is essentially a draft animal, it is used widely for general utility purposes, especially in the South. Though style and action may not be so important qualities in a mule as they are in the lighter breeds of horses, these qualities add materially to its value. A smart, alert mule, with a long, free stride at the walk and a snappy, balanced trot is highly desired. Figure 7 and the accompanying score card give points in the study of conformation.",
+      "Score Card for the Mule.",
+      "Points given animal",
+      "Scale of points. — Student's 'Corrected score."
+     ]
+    },
+    {
+     "type": "prose",
+     "paragraphs": [
+      "Points given animal judged.",
+      "Scale of points. Standard| Student's Corrected score. score..",
+      "HIND QUARTERS — 32 points:"
+     ]
+    }
+   ],
+   "id": "sec-18-judging-mules"
+  },
+  {
+   "label": "MARKET CLASSES OF MULES",
+   "blocks": [
+    {
+     "type": "prose",
+     "paragraphs": [
+      "Mules are classified according to their use. There are many local market. classifications of mules, but they may be grouped into five general classes. Each class includes mules of a general type, while there are various grades and weights within a specific class.",
+      "The general classes of mules are shown in the table.",
+      "TABLE 2. — Ranges in height and weight of Various classes of mules?"
+     ]
+    },
+    {
+     "type": "prose",
+     "paragraphs": [
+      "Draft..........2222006 16 to174| 1,200 to 1,600 Farm...-..-.----..6- 154 to 16 - 900 to 1,250 Sugar..........----. -| 16 to17 1,150 to 1,300 Cotton............06- 133 to 153 750 to 1,100 Mining............- ae 12 to16 600 to 1,350 Each of the classes is graded according to conformation, soundness, quality, condition, and action into the fcllowing grades: Choice, good, medium, common, inferior."
+     ]
+    },
+    {
+     "type": "prose",
+     "paragraphs": [
+      "Figure 9. — A pair of choice draft mules."
+     ]
+    }
+   ],
+   "id": "sec-19-market-classes-of-mules"
+  },
+  {
+   "label": "DRAFT MULES",
+   "blocks": [
+    {
+     "type": "prose",
+     "paragraphs": [
+      "The draft-mule class includes the largest mules (Figs. 8, 9, 10), standing from 16 to 17½ hands and weighing from 1,200 to 1,600 pounds. Some exceptional draft mules exceed the maximum weight given for this class. They are used largely for heavy teaming in large cities, especially in the warmer climates; for contract jobs, such as road grading and railroad work; and for lumber work. Mules for contract work are usually designated by an appropriate' descriptive name, such, for instance, as \"railroaders.\" The heaviest draft mules find their way to the lumber camps. Contract mules"
+     ]
+    },
+    {
+     "type": "note",
+     "text": "Figure 8. — A choice draft mule. Champion mule at American Royal Livestock Show, Kansas City, Mo., 1922."
+    },
+    {
+     "type": "prose",
+     "paragraphs": [
+      "Figure 10. — A pair of good draft mules.",
+      "must have more quality than lumber mules, but extreme weight is not so essential. The greatest demand for draft mules is for those between the ages of 5 and 8 years.",
+      "There is no special preference in regard to sex. The highest prices paid are for those mules having weight combined with heavy bone, large, well-shaped feet, strong, short backs, closely coupled with abundant muscling over the lom and hind quarters."
+     ]
+    }
+   ],
+   "id": "sec-20-draft-mules"
+  },
+  {
+   "label": "FARM MULES",
+   "blocks": [
+    {
+     "type": "prose",
+     "paragraphs": [
+      "Mules purchased in the market for farm work in the Middle Western States are known as \"farm mules.\" There is more variation in quality and type. in this class than in any other class, as the demand for a specific type is not so well defined (Figs. 11, 12, 18, 14).",
+      "Figure 11. — A pair of large farm mules."
+     ]
+    },
+    {
+     "type": "note",
+     "text": "Figure 14. — Common farm mule,"
+    },
+    {
+     "type": "prose",
+     "paragraphs": [
+      "Fic. 15. — A choice sugar mule, Fig, 16. — A good sugar mule, lig. 17. — Common sugar mule, = ae as Fic. 21. — A team of choice surface mining mules.",
+      "= Fie, 22. — A choice surface mining mule."
+     ]
+    },
+    {
+     "type": "note",
+     "text": "Figure 19. — A good cotton mule."
+    },
+    {
+     "type": "note",
+     "text": "Figure 23. — A choice pit mining mule."
+    },
+    {
+     "type": "prose",
+     "paragraphs": [
+      "Figure 24. — A good pit mining mule.",
+      "Mules in this class may be plain draft mules or cotton mules that lack finish and condition, as the farmer likes to buy mules with a prospect of developing them into more valuable animals. Many of them are worked for a season and then fitted for the market, where they are placed into one of the other specific classes, such as \" drafters,\" \"sugar mules,\" \"cotton mules,\" \" miners,\" or \"railroaders.\""
+     ]
+    }
+   ],
+   "id": "sec-21-farm-mules"
+  },
+  {
+   "label": "SUGAR MULES",
+   "blocks": [
+    {
+     "type": "prose",
+     "paragraphs": [
+      "Sugar mules are those which are purchased for shipment to the sugar plantations of the South. This class of mules is somewhat 'rangy in type and should have quality, style, and finish. The mules in this class are heavier and more compact than cotton mules, but not so heavy as draft mules. The range in weight is from 1,150 to 1,300 pounds. In selecting sugar mules special attention should be given to quality and adaptability to the work. The feet should be large and well shaped. Mare.mules are preferred for the sugar trade (Figs. 15,1617), es"
+     ]
+    }
+   ],
+   "id": "sec-22-sugar-mules"
+  },
+  {
+   "label": "COTTON MULES",
+   "blocks": [
+    {
+     "type": "prose",
+     "paragraphs": [
+      "As the name implies, cotton mules are purchased for cotton plantations. The type (Figs. 18, 19, 20) is somewhat lighter and more angular than the sugar or surface-mining mule and heavier than the pit mule. While there is a gradation of quality and age in this market class, the planters of the South are becoming more and more inclined to increased weight and quality in their mules than prevailed a few years ago. A choice cotton mule weighs about 1,150 pounds and is alert and active, but most mules in this class vary from 750 to 1,100 pounds. The custom in the Cotton Belt is to buy mules in the spring for the crop season and dispose of them in the fall. As they are usually in poor condition following the heavy summer's work, they are sold in the fall for a fraction of the purchase price. These mules are wintered, fattened, and sold back to the planter in the spring. For this reason the age limits within this class are variable. Mules from 5 to 7 years old are preferred, however, for this"
+     ]
+    }
+   ],
+   "id": "sec-23-cotton-mules"
+  },
+  {
+   "label": "MINING MULES",
+   "blocks": [
+    {
+     "type": "prose",
+     "paragraphs": [
+      "There is a wide range in weight among mining mules, varying from 600-pound pit mules to 1,350-pound surface mules (Figs. 21, 22, 23, 24). Good feet and freedom from blemishes are requirements for mules to qualify for top prices for the mining trade."
+     ]
+    },
+    {
+     "type": "note",
+     "text": "A note on old advice: navel treatment with full-strength tincture of iodine is traditional, but current practice favors a dilute antiseptic; ask a veterinarian. Breeding a jack to mares requires experienced handling."
+    }
+   ],
+   "id": "sec-24-mining-mules"
+  }
+ ]
+}
