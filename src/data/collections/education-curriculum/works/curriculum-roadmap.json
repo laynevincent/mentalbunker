@@ -1,0 +1,201 @@
+{
+  "slug": "curriculum-roadmap",
+  "title": "Mental Bunker Curriculum Roadmap",
+  "fullTitle": "The Mental Bunker Self-Study & Homeschool Curriculum Roadmap: Foundations to Advanced",
+  "kind": "essay",
+  "shelf": "roadmap",
+  "order": 1,
+  "author": "Mental Bunker",
+  "date": "2026",
+  "byline": "Original Mental Bunker Study Guide \u00b7 Foundations \u2192 Intermediate \u2192 Advanced",
+  "provenance": "original",
+  "why": [
+    "A stack of great textbooks without a map is just a heavy doorstop. This guide turns nineteen classic public-domain works into a clear, step-by-step curriculum from first phonics to differential calculus and Boolean logic.",
+    "Whether you are teaching kids at the kitchen table, filling in your own gaps on a quiet Tuesday, or keeping an offline schoolhouse ready in a binder, start here for the sequence, pacing, and mastery checks."
+  ],
+  "sourceNote": "Original Mental Bunker curriculum guide (2026). 100% original writing, free to print and share for home and community education.",
+  "searchAliases": [
+    "curriculum",
+    "roadmap",
+    "homeschool",
+    "study guide",
+    "syllabus",
+    "self study",
+    "lesson plan"
+  ],
+  "sections": [
+    {
+      "id": "how-to-use-this-shelf",
+      "label": "1. How to Use This Shelf",
+      "blocks": [
+        {
+          "type": "prose",
+          "paragraphs": [
+            "Civilization is mostly a relay race where each generation hands the next one four things: literacy, numeracy, a working model of physical nature, and the habit of clear argument. Lose any one of those four and even a warehouse full of tools turns into mysterious scrap metal.",
+            "This Vault shelf is designed to be a complete, offline-ready curriculum that works equally well for three kinds of readers: parents homeschooling or supplementing their kids, adults filling in gaps that school glossed over, and small communities needing a one-room schoolhouse library that does not require Wi-Fi, logins, or batteries.",
+            "Do not try to read these books cover-to-cover like novels. Textbooks are workshops, not movies. Keep a notebook and a pencil beside you, work the exercises by hand, narrate what you learned out loud, and refuse to move past a chapter until you can explain its main idea to someone else in plain English."
+          ]
+        },
+        {
+          "type": "note",
+          "text": "Rule of thumb: 45 minutes a day of focused pencil-and-paper study beats four hours of passive skimming. In one year at 45 minutes a day, a motivated learner can clear an entire level of this shelf."
+        }
+      ]
+    },
+    {
+      "id": "stage-1-foundations",
+      "label": "2. Stage I \u2014 Foundations (Ages 5\u201311 or Adult Reset)",
+      "blocks": [
+        {
+          "type": "heading",
+          "text": "Reading, Phonics, and Spelling"
+        },
+        {
+          "type": "prose",
+          "paragraphs": [
+            "Start with _McGuffey's Eclectic Primer_ (1881) for letter sounds, short words, and gentle repetition. Pair it immediately with oral phonics \u2014 have the learner sound out syllables aloud rather than guessing words from pictures. Once the Primer reads smoothly, advance to _McGuffey's First Eclectic Reader_ (1879) for short stories, articulation drills, and sentence cadence.",
+            "Alongside the First Reader, introduce _McGuffey's Eclectic Spelling Book_ (1879) at a pace of one short word list per day. Spelling by syllable structure trains both reading speed and clear pronunciation. Have the student copy five words neatly, spell them aloud without looking, and use two in spoken sentences."
+          ]
+        },
+        {
+          "type": "heading",
+          "text": "Arithmetic and Grammar"
+        },
+        {
+          "type": "prose",
+          "paragraphs": [
+            "For mathematics, work through Augustus De Morgan's _Elements of Arithmetic_ (1846). Unlike drill-only workbooks that hide why carrying, borrowing, and fractions work, De Morgan explains place value, operations, fractions, decimals, ratios, and proportions from first principles. For younger learners, the teacher reads De Morgan's explanation and writes ten fresh practice problems on a slate or scratch pad; older learners can study De Morgan directly.",
+            "Once a student reads comfortably, begin Alonzo Reed and Brainerd Kellogg's _Graded Lessons in English_ (1894). Take two lessons a week. Understanding how subjects, predicates, modifiers, and clauses fit together turns writing from guesswork into carpentry."
+          ]
+        },
+        {
+          "type": "heading",
+          "text": "First Science"
+        },
+        {
+          "type": "prose",
+          "paragraphs": [
+            "Close out Foundations with Thomas Henry Huxley's _Science Primers: Introductory_ (1880). It requires zero prior technical jargon and teaches the single most important scientific habit: watching ordinary things \u2014 water, air, stones, plants \u2014 closely enough to ask why they behave the way they do."
+          ]
+        },
+        {
+          "type": "note",
+          "text": "Foundations Mastery Check: Read a page of prose aloud without stumbling; write a clean one-paragraph letter with correct punctuation; add, subtract, multiply, and divide whole numbers, fractions, and decimals on paper without a calculator; explain what distinguishes a guess from an observed physical law."
+        }
+      ]
+    },
+    {
+      "id": "stage-2-intermediate",
+      "label": "3. Stage II \u2014 Intermediate (Ages 11\u201315 or High School Core)",
+      "blocks": [
+        {
+          "type": "heading",
+          "text": "Literature, Style, and Rhetoric"
+        },
+        {
+          "type": "prose",
+          "paragraphs": [
+            "Move up to _McGuffey's Fourth Eclectic Reader_ (1879) for sustained reading comprehension, vocabulary definitions, historical speeches, and poetry. Read one selection twice a week and summarize its argument in five sentences.",
+            "Next, read William Strunk Jr.'s original 1918 _The Elements of Style_ in a single weekend, then keep it on your desk forever. Its rules \u2014 omit needless words, use definite concrete language, put statements in positive form \u2014 are the fastest writing upgrade in the English language. Follow Strunk with Stratton Brooks and Marietta Hubbard's _Composition-Rhetoric_ (1905) for structured practice in narration, description, exposition, and persuasion."
+          ]
+        },
+        {
+          "type": "heading",
+          "text": "Algebra and Plane Geometry"
+        },
+        {
+          "type": "prose",
+          "paragraphs": [
+            "When arithmetic feels automatic, open George Albert Wentworth's _The First Steps in Algebra_ (1894). Algebra is simply arithmetic where you let a letter stand for a number you have not found yet. Work through linear equations, factoring, fractions, and word problems before touching quadratics.",
+            "In parallel or immediately after algebra, work through Bernhard Marks' _First Lessons in Geometry_ (1868). Marks introduces lines, angles, triangles, polygons, and circles through concrete drawings and paper folding \u2014 the ideal visual bridge before tackling formal Euclidean proofs."
+          ]
+        },
+        {
+          "type": "heading",
+          "text": "Experimental Chemistry and Practical Physics"
+        },
+        {
+          "type": "prose",
+          "paragraphs": [
+            "Read Michael Faraday's _The Chemical History of a Candle_ (1861) slowly \u2014 one lecture per week \u2014 and actually light a candle while you read it. In six evenings Faraday walks you from capillary action in a wick to oxygen, hydrogen, carbon dioxide, and human respiration.",
+            "Pair Faraday with Joseph C. Martindale's _First Lessons in Natural Philosophy for Beginners_ (1872), a crisp question-and-answer physics manual covering gravity, levers, pulleys, fluid pressure, heat, sound, light, electricity, and magnetism. Every concept connects straight back to Mental Bunker's Shop Manuals and Power & Comms Field Guides."
+          ]
+        },
+        {
+          "type": "note",
+          "text": "Intermediate Mastery Check: Write a clear 500-word essay with zero filler; solve linear and quadratic equations and translate word problems into algebra; compute areas, angles, and perimeters of triangles and circles; explain combustion, levers, pressure, and basic circuits from memory."
+        }
+      ]
+    },
+    {
+      "id": "stage-3-advanced",
+      "label": "4. Stage III \u2014 Advanced (Ages 15+ and College-Level Self-Study)",
+      "blocks": [
+        {
+          "type": "heading",
+          "text": "Deductive Geometry and Calculus"
+        },
+        {
+          "type": "prose",
+          "paragraphs": [
+            "Now take on _The First Six Books of the Elements of Euclid_ (ed. John Casey, 1885). Abraham Lincoln famously studied Euclid by candlelight until he knew what it meant to 'demonstrate' a proposition. Do not merely read the proofs \u2014 cover the proof with an index card and try to reconstruct the steps yourself.",
+            "Once algebra and basic geometry are solid, open Silvanus P. Thompson's _Calculus Made Easy_ (1910/1914). Thompson's immortal motto \u2014 'What one fool can do, another can' \u2014 strips away centuries of academic intimidation. You will learn derivatives, rates of change, maxima and minima, and integration with a smile on your face."
+          ]
+        },
+        {
+          "type": "heading",
+          "text": "Modern Chemistry and Systematic Botany"
+        },
+        {
+          "type": "prose",
+          "paragraphs": [
+            "Antoine-Laurent de Lavoisier's _Elements of Chemistry_ (1790, trans. Robert Kerr) is the book that turned alchemy into modern chemistry: conservation of mass, systematic naming of compounds, acids, bases, gases, and laboratory apparatus. Even where 18th-century theory later evolved, Lavoisier's experimental discipline is timeless.",
+            "For life sciences \u2014 and practical survival literacy \u2014 study Asa Gray's _The Elements of Botany_ (1887). Knowing how roots, stems, leaves, flowers, pollination, and plant families work makes gardening, seed saving, and wild foraging ten times more reliable."
+          ]
+        },
+        {
+          "type": "heading",
+          "text": "Symbolic Logic and Economic Reasoning"
+        },
+        {
+          "type": "prose",
+          "paragraphs": [
+            "George Boole's _An Investigation of the Laws of Thought_ (1854) shows how logical reasoning obeys exact algebraic rules \u2014 the same Boolean algebra that later made digital circuits and computers possible. Read the opening chapters carefully even if you treat the later probability chapters as a long-term challenge.",
+            "Round out the advanced shelf with Fr\u00e9d\u00e9ric Bastiat's _Economic Sophisms_ (1845, trans. Patrick James Stirling, 1873). Bastiat's sharp, witty essays \u2014 including the famous Candlemakers' Petition \u2014 train you to spot hidden costs, broken-window fallacies, and bad civic math in five seconds flat."
+          ]
+        },
+        {
+          "type": "note",
+          "text": "Advanced Mastery Check: Reconstruct core Euclidean proofs from axioms; differentiate and integrate standard polynomials and trig functions; explain conservation of mass and acid-base reactions; identify major plant structures and families; evaluate an argument using formal logic and opportunity-cost reasoning."
+        }
+      ]
+    },
+    {
+      "id": "weekly-schedule-and-crosslinks",
+      "label": "5. Sample Weekly Schedule & Mental Bunker Cross-Links",
+      "blocks": [
+        {
+          "type": "heading",
+          "text": "A Practical 5-Day Rhythm"
+        },
+        {
+          "type": "prose",
+          "paragraphs": [
+            "Monday through Thursday: 30 minutes of Mathematics (De Morgan -> Wentworth -> Marks -> Euclid -> Thompson), 30 minutes of Language & Rhetoric (McGuffey -> Reed & Kellogg -> Strunk -> Brooks), and 30 minutes of Science or Logic (Huxley -> Faraday -> Martindale -> Lavoisier -> Gray -> Boole -> Bastiat).",
+            "Friday is Review and Shop Day: close the books, take a one-page written or oral narration test on the week's lessons, and apply one principle with your hands \u2014 build a lever, light Faraday's candle, classify five backyard plants with Gray, or pair your math with a Mental Bunker Field Guide on carpentry, solar power, or homestead water systems."
+          ]
+        },
+        {
+          "type": "heading",
+          "text": "Pairing This Shelf With Wing 1 Field Guides"
+        },
+        {
+          "type": "prose",
+          "paragraphs": [
+            "Education sticks fastest when theory meets the workbench. Pair Martindale's Natural Philosophy with Wing 1 Power & Comms and Shop Manuals; pair Asa Gray's Botany with Wing 1 Food, Water & Wildcraft gardening and foraging guides; pair De Morgan, Wentworth, and Marks with Wing 1 Homestead Construction timber framing and layout; and pair Bastiat and Strunk with Wing 1 Rebuilding & Civilization and Vault V-07 U.S. Foundational Documents."
+          ]
+        }
+      ]
+    }
+  ]
+}

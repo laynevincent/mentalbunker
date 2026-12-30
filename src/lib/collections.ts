@@ -9,6 +9,9 @@ import foundationalManifest from '../data/collections/us-foundational-documents-
 import sacredMeta from '../data/collections/sacred-texts/collection.json';
 import sacredIndex from '../data/collections/sacred-texts/index.json';
 import sacredManifest from '../data/collections/sacred-texts-manifest.json';
+import educationMeta from '../data/collections/education-curriculum/collection.json';
+import educationIndex from '../data/collections/education-curriculum/index.json';
+import educationManifest from '../data/collections/education-curriculum-manifest.json';
 
 export interface ShelfMeta {
   id: string;
@@ -197,7 +200,15 @@ const sacredTexts: CollectionRecord = {
 };
 
 /** Add the next multi-volume Vault work here. Pages and the archive read this list. */
-const COLLECTIONS: CollectionRecord[] = [shakespeare, foundational, sacredTexts];
+const educationCurriculum: CollectionRecord = {
+  ...(educationMeta as Omit<CollectionRecord, 'works' | 'manifest' | 'workCount'>),
+  wing: 'vault',
+  works: educationIndex.works as IndexWork[],
+  manifest: educationManifest as CollectionManifest,
+  workCount: educationIndex.workCount,
+};
+
+const COLLECTIONS: CollectionRecord[] = [shakespeare, foundational, sacredTexts, educationCurriculum];
 
 export function allCollections(): CollectionRecord[] {
   return COLLECTIONS;
