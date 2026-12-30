@@ -1,0 +1,52 @@
+{
+  "id": "v-11",
+  "slug": "v-11-education-and-curriculum",
+  "guideId": "V-11",
+  "title": "Education & Curriculum: Foundations to Advanced",
+  "category": "foundational-science",
+  "dataDir": "education-curriculum",
+  "summary": "A complete, self-contained K-through-college public-domain curriculum organized from Foundations to Intermediate to Advanced: phonics, spelling, grammar, rhetoric, arithmetic, algebra, geometry, calculus, physics, chemistry, botany, formal logic, and political economy, paired with an original Mental Bunker study roadmap.",
+  "why": [
+    "If the internet blinks out for a month \u2014 or if you simply want to teach a kid (or yourself) how the world actually works without twenty subscription logins \u2014 you need a real sequence of books that starts with the alphabet and ends with differential calculus and Boolean logic.",
+    "Modern textbooks are mostly copyright-locked, bloated with sidebars, and rewritten every three years to defeat the used-book market. The pre-1931 classics gathered here were written for one-room schoolhouses, kitchen tables, and self-taught mechanics. They assume you have a pencil, a slate, and a willingness to think \u2014 and they explain their subjects with a clarity that still puts most modern editions to shame.",
+    "Start with the Mental Bunker Curriculum Roadmap to map your track, then work through Foundations, Intermediate, and Advanced at your own pace. Every text is 100% copyright-clean (U.S. public domain pre-1931 or original Mental Bunker writing) and ships as both a clean web edition and a print-ready US Letter PDF."
+  ],
+  "canonNote": "Twenty works across four shelves: one original Mental Bunker curriculum roadmap plus nineteen verified pre-1931 U.S. public-domain textbooks and foundational treatises (published 1790\u20131918). Project Gutenberg headers, footers, and license boilerplate have been stripped; LaTeX and HTML source editions have been normalized to clean prose and Unicode mathematics for reliable web and US Letter print reading.",
+  "sourceNote": "Nineteen pre-1931 U.S. public-domain works sourced from Project Gutenberg plain-text, HTML, and TeX archives (all originally published 1790\u20131918, verified U.S. public domain) with all Project Gutenberg boilerplate removed, plus one original Mental Bunker curriculum roadmap (2026). Formatted for web and US Letter PDF by Mental Bunker.",
+  "provenance": "us-public-domain-pre-1931",
+  "updated": "2026-12-30",
+  "hubSubtitle": "Foundations \u2192 Intermediate \u2192 Advanced \u00b7 20 works \u00b7 Web + print-ready PDF",
+  "zipLabel": "Download V-11 Education & Curriculum (ZIP)",
+  "zipNote": "20 individual US Letter PDFs, a README, and a manifest. Omnibus volumes are separate downloads below.",
+  "files": {
+    "prefix": "education-curriculum",
+    "zip": "education-curriculum-complete.zip",
+    "omnibus": {
+      "foundations": "education-vol-1-foundations.pdf",
+      "intermediate": "education-vol-2-intermediate.pdf",
+      "advanced": "education-vol-3-advanced.pdf"
+    }
+  },
+  "shelves": [
+    {
+      "id": "roadmap",
+      "title": "Curriculum Roadmap",
+      "blurb": "Start here: an original Mental Bunker study sequence showing how to move from first letters and counting all the way to calculus, chemistry, and formal logic."
+    },
+    {
+      "id": "foundations",
+      "title": "Foundations",
+      "blurb": "Reading, phonics, spelling, elementary English grammar, conceptual arithmetic, and first principles of science \u2014 the bedrock every higher subject rests on."
+    },
+    {
+      "id": "intermediate",
+      "title": "Intermediate",
+      "blurb": "Upper-grade reading, crisp prose and rhetoric, introductory algebra and plane geometry, experimental chemistry, and everyday physics."
+    },
+    {
+      "id": "advanced",
+      "title": "Advanced",
+      "blurb": "Euclid's Elements, differential and integral calculus, Lavoisier's chemistry, systematic botany, George Boole's symbolic logic, and Fr\u00e9d\u00e9ric Bastiat's economic reasoning."
+    }
+  ]
+}

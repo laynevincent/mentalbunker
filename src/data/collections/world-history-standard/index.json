@@ -1,0 +1,219 @@
+{
+  "source": "Project Gutenberg (pre-1931 U.S. public-domain editions, boilerplate removed)",
+  "sourceNote": "All ten works are U.S. public-domain editions published before 1931 (1776–1922), prepared from Project Gutenberg plain-text editions with all Project Gutenberg headers, footers, licenses, and trademarks removed. Original Mental Bunker introductions, page layout, and print stylesheets are copyright-clean original writing.",
+  "workCount": 10,
+  "works": [
+    {
+      "slug": "herodotus-histories-vol-1",
+      "title": "The Histories (Volume I: Books I–IV)",
+      "fullTitle": "The History of Herodotus — Volume I (Books I–IV)",
+      "kind": "document",
+      "shelf": "ancient-greece",
+      "order": 1,
+      "words": 162390,
+      "sections": [
+        "Opening",
+        "VOLUME I",
+        "PREFACE",
+        "BOOK I. THE FIRST BOOK OF THE HISTORIES, CALLED CLIO",
+        "BOOK II. THE SECOND BOOK OF THE HISTORIES, CALLED EUTERPE",
+        "BOOK III. THE THIRD BOOK OF THE HISTORIES, CALLED THALEIA",
+        "BOOK IV. THE FOURTH BOOK OF THE HISTORIES, CALLED MELPOMENE"
+      ],
+      "author": "Herodotus",
+      "date": "c. 430 BCE (trans. 1890)"
+    },
+    {
+      "slug": "thucydides-peloponnesian-war",
+      "title": "History of the Peloponnesian War",
+      "fullTitle": "The History of the Peloponnesian War",
+      "kind": "document",
+      "shelf": "ancient-greece",
+      "order": 2,
+      "words": 204638,
+      "sections": [
+        "Part 1: Opening",
+        "Part 2: CHAPTER II",
+        "Part 3: CHAPTER IV",
+        "Part 4: CHAPTER VI",
+        "Part 5: CHAPTER VIII",
+        "Part 6: CHAPTER X",
+        "Part 7: CHAPTER XII",
+        "Part 8: CHAPTER XIV",
+        "Part 9: CHAPTER XVI",
+        "Part 10: CHAPTER XVIII",
+        "Part 11: CHAPTER XX",
+        "Part 12: CHAPTER XXII",
+        "Part 13: CHAPTER XXIV",
+        "CHAPTER XXVI"
+      ],
+      "author": "Thucydides",
+      "date": "c. 400 BCE (trans. 1874)"
+    },
+    {
+      "slug": "xenophon-anabasis",
+      "title": "Anabasis (The March Up Country)",
+      "fullTitle": "Anabasis — The March of the Ten Thousand",
+      "kind": "document",
+      "shelf": "ancient-greece",
+      "order": 3,
+      "words": 94861,
+      "sections": [
+        "Opening",
+        "BOOK I",
+        "BOOK II",
+        "BOOK III",
+        "BOOK IV",
+        "BOOK V",
+        "BOOK VI",
+        "BOOK VII"
+      ],
+      "author": "Xenophon",
+      "date": "c. 370 BCE (trans. 1890)"
+    },
+    {
+      "slug": "caesar-gallic-war",
+      "title": "The Gallic War (De Bello Gallico)",
+      "fullTitle": "Commentaries on the Gallic War and Civil Wars",
+      "kind": "document",
+      "shelf": "rome-late-antiquity",
+      "order": 4,
+      "words": 159779,
+      "sections": [
+        "Opening",
+        "INTRODUCTION",
+        "BOOK I",
+        "BOOK II",
+        "BOOK III",
+        "BOOK IV",
+        "BOOK V",
+        "BOOK VI",
+        "BOOK VII",
+        "BOOK VIII",
+        "PREFACE",
+        "BOOK I",
+        "BOOK II",
+        "BOOK III"
+      ],
+      "author": "Julius Caesar",
+      "date": "c. 50 BCE (trans. 1869)"
+    },
+    {
+      "slug": "tacitus-germania-agricola",
+      "title": "The Germany and the Agricola",
+      "fullTitle": "The Germany and the Agricola of Tacitus",
+      "kind": "document",
+      "shelf": "rome-late-antiquity",
+      "order": 5,
+      "words": 48782,
+      "sections": [
+        "Opening",
+        "INTRODUCTION"
+      ],
+      "author": "Cornelius Tacitus",
+      "date": "98 CE (trans. 1897)"
+    },
+    {
+      "slug": "gibbon-decline-and-fall-vol-1",
+      "title": "Decline and Fall of the Roman Empire (Vol. I)",
+      "fullTitle": "The History of the Decline and Fall of the Roman Empire — Volume I",
+      "kind": "document",
+      "shelf": "rome-late-antiquity",
+      "order": 6,
+      "words": 267860,
+      "sections": [
+        "Part 1: Opening",
+        "Part 2: Chapter IV: The Cruelty, Follies And",
+        "Part 3: Chapter IX: State Of Germany Until T",
+        "Part 4: Chapter XIV: Six Emperors At The Sam",
+        "Part 5: Chapter I: The Extent Of The Empire ",
+        "Part 6: Chapter III: The Constitution In The",
+        "Part 7: Chapter V: Sale Of The Empire To Did",
+        "Part 8: Chapter VII: Tyranny Of Maximin, Reb",
+        "Part 9: Chapter IX: State Of Germany Until T",
+        "Part 10: Chapter X: Emperors Decius, Gallus, ",
+        "Part 11: Chapter XII: Reigns Of Tacitus, Prob",
+        "Part 12: Chapter XIII: Reign Of Diocletian An",
+        "Part 13: Chapter XIV: Six Emperors At The Sam",
+        "Part 14: Chapter XV: Progress Of The Christia"
+      ],
+      "author": "Edward Gibbon",
+      "date": "1776"
+    },
+    {
+      "slug": "einhard-lives-of-charlemagne",
+      "title": "Early Lives of Charlemagne",
+      "fullTitle": "Early Lives of Charlemagne, by Eginhard and the Monk of St. Gall",
+      "kind": "document",
+      "shelf": "medieval-renaissance",
+      "order": 7,
+      "words": 44220,
+      "sections": [
+        "Opening",
+        "INTRODUCTION",
+        "PART I HIS EXPLOITS AT HOME AND ABROAD",
+        "PART II PRIVATE LIFE AND CHARACTER OF CHARLEMAGNE",
+        "BOOK I CONCERNING THE PIETY OF CHARLES AND HIS CARE OF THE CHURCH",
+        "BOOK II CONCERNING THE WARS AND MILITARY EXPLOITS OF CHARLES"
+      ],
+      "author": "Einhard & Notker the Stammerer",
+      "date": "c. 830 / 884 (trans. 1905)"
+    },
+    {
+      "slug": "burckhardt-renaissance-italy",
+      "title": "Civilization of the Renaissance in Italy",
+      "fullTitle": "The Civilisation of the Renaissance in Italy",
+      "kind": "document",
+      "shelf": "medieval-renaissance",
+      "order": 8,
+      "words": 216253,
+      "sections": [
+        "Part 1: Opening",
+        "Part 2: CHAPTER V",
+        "Part 3: CHAPTER I",
+        "Part 4: CHAPTER III",
+        "Part 5: CHAPTER X",
+        "Part 6: CHAPTER V",
+        "Part 7: CHAPTER III",
+        "Part 8: CHAPTER I",
+        "Part 9: CHAPTER III",
+        "Part 10: CHAPTER X",
+        "Part 11: CHAPTER III",
+        "Part 12: CHAPTER X",
+        "Part 13: CHAPTER VI",
+        "Part 14: CHAPTER V",
+        "Part 15: CHAPTER IV"
+      ],
+      "author": "Jacob Burckhardt",
+      "date": "1860 (trans. 1878)"
+    },
+    {
+      "slug": "wells-short-history-of-the-world",
+      "title": "A Short History of the World",
+      "fullTitle": "A Short History of the World",
+      "kind": "document",
+      "shelf": "global-synthesis",
+      "order": 9,
+      "words": 119729,
+      "sections": [
+        "Opening"
+      ],
+      "author": "H. G. Wells",
+      "date": "1922"
+    },
+    {
+      "slug": "van-loon-story-of-mankind",
+      "title": "The Story of Mankind",
+      "fullTitle": "The Story of Mankind",
+      "kind": "document",
+      "shelf": "global-synthesis",
+      "order": 10,
+      "words": 129204,
+      "sections": [
+        "Opening"
+      ],
+      "author": "Hendrik Willem van Loon",
+      "date": "1921"
+    }
+  ]
+}

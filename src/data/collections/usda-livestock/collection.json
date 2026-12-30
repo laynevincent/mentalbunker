@@ -1,0 +1,68 @@
+{
+ "id": "v-12",
+ "slug": "v-12-usda-livestock-manuals",
+ "guideId": "V-12",
+ "title": "USDA & Government Livestock Manuals",
+ "wing": "vault",
+ "category": "homestead-agriculture",
+ "dataDir": "usda-livestock",
+ "summary": "Eighteen public-domain U.S. government manuals on cattle, hogs, sheep, goats, horses, mules, poultry, hay, breeding, barns, fences, and livestock health, cleaned for reading and paired with the Farm & Ranch field guides.",
+ "why": [
+  "Before the feed store and the veterinarian were a phone call away, the Department of Agriculture mailed farmers plain manuals on how to keep animals alive, fed, housed, and useful. These are those manuals: Farmers' Bulletins from 1918 to 1941, the big Special Reports on diseases of horses and cattle, and the Army's 1941 horseshoeing manual.",
+  "They are practical, occasionally funny without meaning to be, and still useful for the parts of animal care that have not changed: feed, water, shelter, fences, clean hands, and paying attention. Where an old remedy is outdated or unsafe, a short note says so."
+ ],
+ "canonNote": "Work count: 18 public-domain U.S. government manuals. USDA Farmers' Bulletin No. 1535, Farm Horseshoeing (1927), was reviewed and left off because its scan mixes figure labels into the text; TM 2-220 covers horseshoeing more completely. TM 8-450, Veterinary Administration (1941), was reviewed and left off because it is administrative forms rather than animal care.",
+ "sourceNote": "All eighteen works are U.S. federal government publications and are in the U.S. public domain. Bulletin texts were prepared from Internet Archive scans and cleaned from OCR; the two Special Reports were prepared from Project Gutenberg plain-text editions with Gutenberg boilerplate removed. Original Mental Bunker introductions, caution notes, page layout, and print stylesheets are copyright-clean original writing.",
+ "provenance": "us-gov-public-domain",
+ "updated": "2026-12-30",
+ "hubSubtitle": "Eight shelves · 18 manuals · Web + print-ready PDF",
+ "zipLabel": "Download USDA & Government Livestock Manuals (ZIP)",
+ "zipNote": "18 individual print-ready US Letter PDFs, a README, and a manifest.json with SHA-256 checksums.",
+ "files": {
+  "prefix": "usda-livestock",
+  "zip": "usda-livestock-complete.zip",
+  "omnibus": {}
+ },
+ "shelves": [
+  {
+   "id": "cattle",
+   "title": "Cattle",
+   "blurb": "Beef herds and dairy cows, from the bull pen to the milk pail."
+  },
+  {
+   "id": "hogs",
+   "title": "Hogs",
+   "blurb": "Swine production from breeding stock to sanitation."
+  },
+  {
+   "id": "sheep-goats",
+   "title": "Sheep & Goats",
+   "blurb": "Farm sheep for beginners, and milk goats for the small dairy."
+  },
+  {
+   "id": "horses-mules",
+   "title": "Horses, Mules & Shoeing",
+   "blurb": "Work horses, mule production, and the Army horseshoer's manual."
+  },
+  {
+   "id": "poultry",
+   "title": "Poultry",
+   "blurb": "The farm flock, from hatching eggs to the egg basket."
+  },
+  {
+   "id": "pasture-breeding",
+   "title": "Hay & Breeding",
+   "blurb": "Making hay, and the essentials of animal breeding."
+  },
+  {
+   "id": "health",
+   "title": "Livestock Health",
+   "blurb": "Diseases of sheep, horses, and cattle, read with modern caution."
+  },
+  {
+   "id": "barns-fences",
+   "title": "Barns, Hog Lots & Fences",
+   "blurb": "Dairy barns, beef barns, hog-lot equipment, and farm fences."
+  }
+ ]
+}

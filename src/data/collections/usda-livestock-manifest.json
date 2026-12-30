@@ -1,0 +1,178 @@
+{
+  "collectionId": "v-12",
+  "slug": "v-12-usda-livestock-manuals",
+  "title": "USDA & Government Livestock Manuals",
+  "generated": "2026-12-30",
+  "workCount": 18,
+  "zip": {
+    "filename": "usda-livestock-complete.zip",
+    "bytes": 4418936,
+    "sha256": "911c0962ac74e92aefb32a7393e2a507021eb549fad733dd88fe32c6ce5c0dcf",
+    "contents": "README.txt, manifest.json, and pdfs/ — 18 print-ready US Letter PDFs."
+  },
+  "omnibus": [],
+  "works": [
+    {
+      "slug": "beef-production-on-the-farm",
+      "title": "Beef Production on the Farm",
+      "shelf": "cattle",
+      "filename": "beef-production-on-the-farm.pdf",
+      "bytes": 56009,
+      "pages": 8,
+      "sha256": "5824ed13f708b84af3c4b658afefcf095b20891604f9359a7d215b59a71779c3"
+    },
+    {
+      "slug": "care-and-management-of-dairy-cows",
+      "title": "Care and Management of Dairy Cows",
+      "shelf": "cattle",
+      "filename": "care-and-management-of-dairy-cows.pdf",
+      "bytes": 104450,
+      "pages": 19,
+      "sha256": "aac5e3cb250b98c29dd14394ea175141203519a0bf20ce57fb1c3dab335f4555"
+    },
+    {
+      "slug": "swine-production",
+      "title": "Swine Production",
+      "shelf": "hogs",
+      "filename": "swine-production.pdf",
+      "bytes": 92325,
+      "pages": 17,
+      "sha256": "ff1d92252ae5dc1f432c992688d4864dd2e149fef9e684daa41485e8e9992ada"
+    },
+    {
+      "slug": "farm-sheep-raising-for-beginners",
+      "title": "Farm Sheep Raising for Beginners",
+      "shelf": "sheep-goats",
+      "filename": "farm-sheep-raising-for-beginners.pdf",
+      "bytes": 82326,
+      "pages": 14,
+      "sha256": "a582adc6e4944dea2327ec364b05ef0c5bcb912926f44a5985f2da00f7ceb873"
+    },
+    {
+      "slug": "milk-goats",
+      "title": "Milk Goats",
+      "shelf": "sheep-goats",
+      "filename": "milk-goats.pdf",
+      "bytes": 96175,
+      "pages": 18,
+      "sha256": "dd7a0093960a0632427d8e504190b4169dffc16e7c00cb5fb08bffec908abae2"
+    },
+    {
+      "slug": "care-and-management-of-farm-work-horses",
+      "title": "Care and Management of Farm Work Horses",
+      "shelf": "horses-mules",
+      "filename": "care-and-management-of-farm-work-horses.pdf",
+      "bytes": 62200,
+      "pages": 10,
+      "sha256": "f19238395792e987fc0f3ad5cf208863ecc1fc52247696a74be289d90de26e48"
+    },
+    {
+      "slug": "mule-production",
+      "title": "Mule Production",
+      "shelf": "horses-mules",
+      "filename": "mule-production.pdf",
+      "bytes": 65104,
+      "pages": 11,
+      "sha256": "20a5b8f267dd5d72c333714fd954816ebae051f35f0df8fa618a46d3a23a332c"
+    },
+    {
+      "slug": "tm-2-220-the-horseshoer",
+      "title": "The Horseshoer (TM 2-220)",
+      "shelf": "horses-mules",
+      "filename": "tm-2-220-the-horseshoer.pdf",
+      "bytes": 197834,
+      "pages": 49,
+      "sha256": "1ffe3bdfab6a17811a8cf04891d659a981f0a3edb18335d2fc3a9aa7343c95a5"
+    },
+    {
+      "slug": "farm-poultry-raising",
+      "title": "Farm Poultry Raising",
+      "shelf": "poultry",
+      "filename": "farm-poultry-raising.pdf",
+      "bytes": 99832,
+      "pages": 19,
+      "sha256": "66a14fa1b06c5142b37704e5eaa3284fd4acab029a5bbb45d7b8517ab3ebeb7f"
+    },
+    {
+      "slug": "haymaking",
+      "title": "Haymaking",
+      "shelf": "pasture-breeding",
+      "filename": "haymaking.pdf",
+      "bytes": 84497,
+      "pages": 15,
+      "sha256": "ccd426dcf2c024f32db2d2f293ee2e3683c27ceba19a960e6115f44795cb87db"
+    },
+    {
+      "slug": "essentials-of-animal-breeding",
+      "title": "Essentials of Animal Breeding",
+      "shelf": "pasture-breeding",
+      "filename": "essentials-of-animal-breeding.pdf",
+      "bytes": 88592,
+      "pages": 15,
+      "sha256": "e0770e4e7284ca8885fd72a8c719e552107b6fb753d5a4b06300de4ac338d1fb"
+    },
+    {
+      "slug": "diseases-of-sheep",
+      "title": "Diseases of Sheep",
+      "shelf": "health",
+      "filename": "diseases-of-sheep.pdf",
+      "bytes": 113651,
+      "pages": 24,
+      "sha256": "a420554a0736237bc524bb47e13950e9be88b5ca0a27da560629146b9210a0a6"
+    },
+    {
+      "slug": "special-report-diseases-of-the-horse",
+      "title": "Special Report on Diseases of the Horse",
+      "shelf": "health",
+      "filename": "special-report-diseases-of-the-horse.pdf",
+      "bytes": 1623517,
+      "pages": 368,
+      "sha256": "a535f4245e023f282365cca058c021927d234a3d98531c5c4335eda58ba110c1"
+    },
+    {
+      "slug": "special-report-diseases-of-cattle",
+      "title": "Special Report on Diseases of Cattle",
+      "shelf": "health",
+      "filename": "special-report-diseases-of-cattle.pdf",
+      "bytes": 1440539,
+      "pages": 337,
+      "sha256": "9064b9d69771fb80d0aae434da6bfccb2ea17ba73f103647e30f702635680034"
+    },
+    {
+      "slug": "dairy-barn-construction",
+      "title": "Dairy Barn Construction",
+      "shelf": "barns-fences",
+      "filename": "dairy-barn-construction.pdf",
+      "bytes": 55940,
+      "pages": 8,
+      "sha256": "e2ef08f00e704206b114f55799272d41e1df3c223792d4bb9c1562c61097a957"
+    },
+    {
+      "slug": "beef-cattle-barns",
+      "title": "Beef Cattle Barns",
+      "shelf": "barns-fences",
+      "filename": "beef-cattle-barns.pdf",
+      "bytes": 51785,
+      "pages": 7,
+      "sha256": "6a6fa8332ba968673ee589d77c085729305fd9b0b03aee6c9c14a26748b8e6b0"
+    },
+    {
+      "slug": "hog-lot-equipment",
+      "title": "Hog-Lot Equipment",
+      "shelf": "barns-fences",
+      "filename": "hog-lot-equipment.pdf",
+      "bytes": 55144,
+      "pages": 8,
+      "sha256": "34a13598682030d4645e0fde181f51803ec57609fac3319e642abc78da6c7a61"
+    },
+    {
+      "slug": "farm-fences",
+      "title": "Farm Fences",
+      "shelf": "barns-fences",
+      "filename": "farm-fences.pdf",
+      "bytes": 117316,
+      "pages": 23,
+      "sha256": "6d00cbeeef7ee84d94a67c97e8289ba51cefa291626346c61b467ba1d420fee9"
+    }
+  ]
+}

@@ -1,0 +1,224 @@
+{
+  "collectionId": "v-11",
+  "slug": "v-11-education-and-curriculum",
+  "title": "Education & Curriculum: Foundations to Advanced",
+  "generated": "2026-12-30",
+  "workCount": 20,
+  "zip": {
+    "filename": "education-curriculum-complete.zip",
+    "bytes": 7091723,
+    "sha256": "fd8b2b9b54f9fb3d15ca0d2d84660d3eb9e879ff5d2d0b9d5e57bf0d36178741",
+    "contents": "README.txt, manifest.json, and pdfs/ \u2014 one US Letter PDF for every work. The three omnibus volumes are separate downloads, not inside this ZIP."
+  },
+  "omnibus": [
+    {
+      "id": "foundations",
+      "title": "Volume I: Roadmap & Foundations",
+      "filename": "education-vol-1-foundations.pdf",
+      "bytes": 1406309,
+      "pages": 398,
+      "sha256": "fdba9131d9ae7ef33bd2e84bbfd7f3de62a0cbe6680980279bf237365ceb3cdf",
+      "works": 7
+    },
+    {
+      "id": "intermediate",
+      "title": "Volume II: Intermediate Curriculum",
+      "filename": "education-vol-2-intermediate.pdf",
+      "bytes": 2245350,
+      "pages": 737,
+      "sha256": "fff838efd89b399514e2678f28136e9e6f1464f242092e0f29b3c778ad05dad0",
+      "works": 7
+    },
+    {
+      "id": "advanced",
+      "title": "Volume III: Advanced Curriculum",
+      "filename": "education-vol-3-advanced.pdf",
+      "bytes": 3362516,
+      "pages": 1005,
+      "sha256": "c84794661b3a2a085560559463c5ff06eb8c4844e1f5be1bcc713864a555c8cb",
+      "works": 6
+    }
+  ],
+  "works": [
+    {
+      "slug": "curriculum-roadmap",
+      "title": "Mental Bunker Curriculum Roadmap",
+      "shelf": "roadmap",
+      "filename": "curriculum-roadmap.pdf",
+      "bytes": 40705,
+      "pages": 4,
+      "sha256": "bf415455c113f22be4422b40c14fa01c35334bcd8208fbdb2fee8d8dcef13408"
+    },
+    {
+      "slug": "mcguffey-eclectic-primer",
+      "title": "McGuffey's Eclectic Primer",
+      "shelf": "foundations",
+      "filename": "mcguffey-eclectic-primer.pdf",
+      "bytes": 50781,
+      "pages": 16,
+      "sha256": "564538c90d97463765b5937835e47580bd6da8ac5fc21ff81a85546ba65c409a"
+    },
+    {
+      "slug": "mcguffey-first-reader",
+      "title": "McGuffey's First Eclectic Reader",
+      "shelf": "foundations",
+      "filename": "mcguffey-first-reader.pdf",
+      "bytes": 73144,
+      "pages": 23,
+      "sha256": "de674dc49d6f988ac4d8a529d870722559fa583b06ff89621f65a4998e45565f"
+    },
+    {
+      "slug": "mcguffey-eclectic-spelling-book",
+      "title": "McGuffey's Eclectic Spelling Book",
+      "shelf": "foundations",
+      "filename": "mcguffey-eclectic-spelling-book.pdf",
+      "bytes": 182554,
+      "pages": 51,
+      "sha256": "2c7a3d9db97b6acb0008f0d6b452d6146fc790f31cf9252becae744779fe4ebd"
+    },
+    {
+      "slug": "de-morgan-elements-of-arithmetic",
+      "title": "Elements of Arithmetic",
+      "shelf": "foundations",
+      "filename": "de-morgan-elements-of-arithmetic.pdf",
+      "bytes": 544657,
+      "pages": 141,
+      "sha256": "4e4b9c5de68646a89d4606e87952362646759241350bff930523900d98ce6c82"
+    },
+    {
+      "slug": "reed-kellogg-graded-lessons-english",
+      "title": "Graded Lessons in English",
+      "shelf": "foundations",
+      "filename": "reed-kellogg-graded-lessons-english.pdf",
+      "bytes": 444199,
+      "pages": 121,
+      "sha256": "b8f990cb39fcaf618d0ca999204fb9048569f679ef39a42febaaa6c0a2be0998"
+    },
+    {
+      "slug": "huxley-introductory-science-primer",
+      "title": "Science Primers: Introductory",
+      "shelf": "foundations",
+      "filename": "huxley-introductory-science-primer.pdf",
+      "bytes": 164843,
+      "pages": 40,
+      "sha256": "f47b186bb580d96f75f5f89da4e67d075ba154bd19add0340e5835354c0b7f90"
+    },
+    {
+      "slug": "mcguffey-fourth-reader",
+      "title": "McGuffey's Fourth Eclectic Reader",
+      "shelf": "intermediate",
+      "filename": "mcguffey-fourth-reader.pdf",
+      "bytes": 408045,
+      "pages": 111,
+      "sha256": "813ad52918d91322f3eb061f64090d5f0edc53e6ba5f0652b09b1afb1c552c60"
+    },
+    {
+      "slug": "strunk-elements-of-style",
+      "title": "The Elements of Style (1918)",
+      "shelf": "intermediate",
+      "filename": "strunk-elements-of-style.pdf",
+      "bytes": 132745,
+      "pages": 36,
+      "sha256": "45bd5d7c7b607a08d3e5246d2b59fc8889b227db42bd050bbab30d136fe56b13"
+    },
+    {
+      "slug": "brooks-composition-rhetoric",
+      "title": "Composition-Rhetoric",
+      "shelf": "intermediate",
+      "filename": "brooks-composition-rhetoric.pdf",
+      "bytes": 855959,
+      "pages": 234,
+      "sha256": "6f1cf594e5f670659bedc84da3e74630683022adc03f4fba4400bae6ea210e0a"
+    },
+    {
+      "slug": "wentworth-first-steps-in-algebra",
+      "title": "The First Steps in Algebra",
+      "shelf": "intermediate",
+      "filename": "wentworth-first-steps-in-algebra.pdf",
+      "bytes": 246592,
+      "pages": 107,
+      "sha256": "c08e677d21d5ee9c217e3983e2af230516a124204b16dff208d4f6912cb82b55"
+    },
+    {
+      "slug": "marks-first-lessons-in-geometry",
+      "title": "First Lessons in Geometry",
+      "shelf": "intermediate",
+      "filename": "marks-first-lessons-in-geometry.pdf",
+      "bytes": 169806,
+      "pages": 72,
+      "sha256": "a58e01f74508477e7752b860f42ef926481011de2bc87619bb5e789fd873b12c"
+    },
+    {
+      "slug": "faraday-chemical-history-of-a-candle",
+      "title": "The Chemical History of a Candle",
+      "shelf": "intermediate",
+      "filename": "faraday-chemical-history-of-a-candle.pdf",
+      "bytes": 231333,
+      "pages": 51,
+      "sha256": "00068b7134f9f6c93b8e3c72cd2722cff79a3d8effa6d191840d11009001b323"
+    },
+    {
+      "slug": "martindale-natural-philosophy",
+      "title": "First Lessons in Natural Philosophy",
+      "shelf": "intermediate",
+      "filename": "martindale-natural-philosophy.pdf",
+      "bytes": 272933,
+      "pages": 124,
+      "sha256": "f209aec8dcf93b8fce6b054826d8d4b0f2b66bcde13e62ea66f5d03dfd40f078"
+    },
+    {
+      "slug": "euclid-elements-books-1-6",
+      "title": "The Elements of Euclid (Books I\u2013VI)",
+      "shelf": "advanced",
+      "filename": "euclid-elements-books-1-6.pdf",
+      "bytes": 473367,
+      "pages": 161,
+      "sha256": "df6f3e4e997e755e2bc495e84407e9376d8d46501f80854f6988839b5b971740"
+    },
+    {
+      "slug": "thompson-calculus-made-easy",
+      "title": "Calculus Made Easy",
+      "shelf": "advanced",
+      "filename": "thompson-calculus-made-easy.pdf",
+      "bytes": 250618,
+      "pages": 89,
+      "sha256": "111e6412a058f6d281a148965bb7000d055f209f25d6088a57315e919208669d"
+    },
+    {
+      "slug": "lavoisier-elements-of-chemistry",
+      "title": "Elements of Chemistry",
+      "shelf": "advanced",
+      "filename": "lavoisier-elements-of-chemistry.pdf",
+      "bytes": 652030,
+      "pages": 171,
+      "sha256": "5ca5a2e3ab4789e1c2209d6f5779ccb82bfd00be8b9709b7a101a3d57676d3e9"
+    },
+    {
+      "slug": "gray-elements-of-botany",
+      "title": "The Elements of Botany",
+      "shelf": "advanced",
+      "filename": "gray-elements-of-botany.pdf",
+      "bytes": 608697,
+      "pages": 167,
+      "sha256": "09112423e84ee7416af800398f25b3db705f76dc9437200185244594cf801a21"
+    },
+    {
+      "slug": "boole-laws-of-thought",
+      "title": "An Investigation of the Laws of Thought",
+      "shelf": "advanced",
+      "filename": "boole-laws-of-thought.pdf",
+      "bytes": 872434,
+      "pages": 266,
+      "sha256": "6858fad751dea3a2e73b12e3e16caca651a674648bd494f369e882aee28acd42"
+    },
+    {
+      "slug": "bastiat-economic-sophisms",
+      "title": "Economic Sophisms",
+      "shelf": "advanced",
+      "filename": "bastiat-economic-sophisms.pdf",
+      "bytes": 556921,
+      "pages": 149,
+      "sha256": "9e79a9b45e04465795081278b1c334f96935e11d1043c3bf7622338cffa4dcda"
+    }
+  ]
+}

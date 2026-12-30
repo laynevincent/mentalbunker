@@ -1,0 +1,115 @@
+{
+  "collectionId": "v-10",
+  "slug": "v-10-world-history-alternate",
+  "title": "World History — Alternate Narrative",
+  "generated": "2026-12-30",
+  "workCount": 11,
+  "zip": {
+    "filename": "world-history-alternate-complete.zip",
+    "bytes": 4862326,
+    "sha256": "b4329c0f1feeb044d571ff2ee083a9abb18553345dc523fb2e23f03d833fc608",
+    "contents": "README.txt, manifest.json, and pdfs/ — 11 print-ready US Letter PDFs."
+  },
+  "omnibus": [],
+  "works": [
+    {
+      "slug": "plato-timaeus",
+      "title": "Timaeus",
+      "shelf": "lost-continents",
+      "filename": "plato-timaeus.pdf",
+      "bytes": 384471,
+      "pages": 82,
+      "sha256": "bc85abdd58871398d4f3801c3bbe78100fa29defd3f467ded6f8a8c93699da20"
+    },
+    {
+      "slug": "plato-critias",
+      "title": "Critias",
+      "shelf": "lost-continents",
+      "filename": "plato-critias.pdf",
+      "bytes": 70039,
+      "pages": 12,
+      "sha256": "ddc60c68deb432e207e4bbd5b200b55dee1ec11de51651eddcd01a6f55b6282d"
+    },
+    {
+      "slug": "donnelly-atlantis",
+      "title": "Atlantis: The Antediluvian World",
+      "shelf": "lost-continents",
+      "filename": "donnelly-atlantis.pdf",
+      "bytes": 840957,
+      "pages": 191,
+      "sha256": "cbfc3d7735fccbadcf5eccd2b7099e1a75bd2d20d535a0b2fb1ec6559696afb1"
+    },
+    {
+      "slug": "scott-elliot-atlantis-lemuria",
+      "title": "The Story of Atlantis and the Lost Lemuria",
+      "shelf": "lost-continents",
+      "filename": "scott-elliot-atlantis-lemuria.pdf",
+      "bytes": 249186,
+      "pages": 53,
+      "sha256": "1db1ff71e8da83e9e7553d41ec138245302650eb29ca130511eee6a53a8f0a7d"
+    },
+    {
+      "slug": "le-plongeon-sacred-mysteries-mayas",
+      "title": "Sacred Mysteries Among the Mayas and the Quiches",
+      "shelf": "lost-continents",
+      "filename": "le-plongeon-sacred-mysteries-mayas.pdf",
+      "bytes": 276698,
+      "pages": 58,
+      "sha256": "069a89834bea1b2c22924cca8b57337672b0556b01dc8bbf9ee9976d9a1bc6f9"
+    },
+    {
+      "slug": "donnelly-ragnarok",
+      "title": "Ragnarok: The Age of Fire and Gravel",
+      "shelf": "megaliths-catastrophism",
+      "filename": "donnelly-ragnarok.pdf",
+      "bytes": 852716,
+      "pages": 216,
+      "sha256": "f6e2d5ba02e4b99733e2530f00ca6da136801179cdca5d5c4bdbae482a8124ae"
+    },
+    {
+      "slug": "lockyer-stonehenge-astronomically-considered",
+      "title": "Stonehenge Astronomically Considered",
+      "shelf": "megaliths-catastrophism",
+      "filename": "lockyer-stonehenge-astronomically-considered.pdf",
+      "bytes": 548533,
+      "pages": 138,
+      "sha256": "5742c6e76d58c8e4b194574822c8ae7f97287a7b38a99e7e7d357aa64e88795b"
+    },
+    {
+      "slug": "stukeley-stonehenge-british-druids",
+      "title": "Stonehenge, a Temple Restor'd to the British Druids",
+      "shelf": "megaliths-catastrophism",
+      "filename": "stukeley-stonehenge-british-druids.pdf",
+      "bytes": 371736,
+      "pages": 62,
+      "sha256": "4e83a09349b359fe6ad1c258b1f933f722149bf6e5536ba24a01960f00adc1eb"
+    },
+    {
+      "slug": "baldwin-ancient-america",
+      "title": "Ancient America",
+      "shelf": "megaliths-catastrophism",
+      "filename": "baldwin-ancient-america.pdf",
+      "bytes": 402888,
+      "pages": 88,
+      "sha256": "114052fde206023f7928e918b7397550a323f11bcb9d603a728e4f82823be849"
+    },
+    {
+      "slug": "fort-book-of-the-damned",
+      "title": "The Book of the Damned",
+      "shelf": "anomalies-heterodox",
+      "filename": "fort-book-of-the-damned.pdf",
+      "bytes": 714602,
+      "pages": 176,
+      "sha256": "7a720839539a2aec05c638fb08a219dbad4f355ae228b54570c322990e6f170e"
+    },
+    {
+      "slug": "symmes-concentric-spheres",
+      "title": "Symmes's Theory of Concentric Spheres",
+      "shelf": "anomalies-heterodox",
+      "filename": "symmes-concentric-spheres.pdf",
+      "bytes": 222233,
+      "pages": 45,
+      "sha256": "b71adcd28624419e3cddda2efef13976bd31e8695da85883878d40429d4d7f6f"
+    }
+  ]
+}

@@ -1,0 +1,1068 @@
+{
+ "slug": "farm-fences",
+ "title": "Farm Fences",
+ "fullTitle": "Farm Fences (Farmers' Bulletin No. 1832)",
+ "kind": "document",
+ "shelf": "barns-fences",
+ "order": 18,
+ "author": "USDA",
+ "date": "1941",
+ "byline": "U.S. Department of Agriculture · Farmers' Bulletin No. 1832 (1941)",
+ "provenance": "us-gov-public-domain",
+ "why": [
+  "A thorough 1941 manual on farm fences: rail, board, stone, barbed wire, woven wire, electric fences, posts and preservatives, bracing, stretching, gates, cattle guards, and maintenance.",
+  "Good fences still make good neighbors, and a corner post that is not braced still becomes a suggestion."
+ ],
+ "sourceNote": "Prepared from the Internet Archive scan of USDA Farmers' Bulletin No. 1832 (1941), a U.S. federal government work in the U.S. public domain regardless of date. Text came from the scan's OCR layer and was cleaned; illegible specification tables were omitted.",
+ "searchAliases": [
+  "Farm Fences",
+  "Farm Fences (Farmers' Bulletin No. 1832)",
+  "USDA",
+  "livestock",
+  "Farmers Bulletin"
+ ],
+ "relatedGuides": [
+  {
+   "id": "FG-93",
+   "title": "Stockades, Palisades, Corrals, Fencing & Heavy Gates",
+   "href": "/guides/fg-93-stockades-palisades-corrals-fencing-and-heavy-gates/"
+  }
+ ],
+ "sections": [
+  {
+   "label": "INTRODUCTION",
+   "blocks": [
+    {
+     "type": "prose",
+     "paragraphs": [
+      "FENCES have grown up with the country. Changes in the material used in their construction coincide with industrial developments and with the spread of agriculture to regions varying in natural resources and conditions. Colonial farmers fenced with stone walls when they needed a convenient place to pile the stone removed from fields, or they used rails and sometimes the uprooted stumps of trees piled in a tangled row. Hedges were used rather early, and George Washington's interest in them as a means of stopping breachy cattle led him to import seedlings and to try out several promising shrubs and trees.",
+      "The invention of machinery for the manufacture of wire at low cost greatly increased the use of barbed-wire and woven-wire fences. In 1874, 5 tons, or 10 miles, of barbed wire were manufactured. Ten years later the quantity had increased to 62,500 tons, or 250,000 miles. In 1935, 51 years later, according to United States census, 195,996 tons of barbed wire, valued at $10,772,272, was manufactured; 33,992 tons of poultry netting, valued at $3,868,750; and 229,137 tons of woven wire, valued at $17,338,853. The earlier wire weighed approximately 1,000 pounds per mile, whereas that now made weighs 400 pounds. The heavier wire probably had longer life, but it also cost more than the light wire now\" sold. In the early days, the cost of fencing was almost prohibitive, often more than the lands or cattle were worth; hence cowboys or shepherds tended the herds or flocks. Cheapening the cost of production and improving the designs have made simple fencing generally available.",
+      "A well-built fence is good insurance against lawsuits and promotes good relationship between neighbors by avoiding petty annoyances.",
+      "1 The laws of most States define what constitutes a legal partition fence, a fence along a highway, or adjacent to a railway. However, no general laws are in effect, and local sources must be consulted.",
+      "Midwestern States, because of the large areas requiring fencing, are inclined to be liberal but in most cases hold the owner liable for any damage done by his livestock. The motorist in the Southern States is well advised to avoid the killing of livestock on highways both because of risk to his own property and life and also because of the high cost of damage suits. Livestock on the arterial highways are all too common and are always a menace, but laws relating thereto vary considerably in the different States.",
+      "In certain areas where little livestock is kept, fences along highways are omitted and crops are grown up to the right-of-way.",
+      "Serious problems are introduced by high-speed traffic on highways. Although paved highways are very helpful in hauling crops to market, the farmer finds it increasingly difficult to provide safe entrance or exit from fields along the highway. To reduce these risks he must carefully select the locations of exits and often make lanes to and from the pastures.",
+      "The area of land occupied by fences is an important factor in the selection of the type of fencing, particularly if the land is of high value. In marginal, cut-over, and low-priced land, the unit cost of fencing is of more importance than the type. The amount of land used by fences varies with the type of fence, size of field, and kind of crop grown. Cultivated row crops require wider strips for turning implements than do hay or grain crops, since a mower or binder can cut close to the fence line. Little land is wasted where pasture or orchards are divided by wire fences. Woven- wire or smooth- wire fences require less turning space than barbed wire, while stone, hedge, and rail fences require strips varying from 6 to 10 feet or more. A surprising amoimt of hedge fence is still used notwithstanding the wide strips of land they render unfit for crops. Hedge, stone, and rail fences have high maintenance cost for trimming and for clearing of brush and weeds."
+     ]
+    }
+   ],
+   "id": "sec-01-introduction"
+  },
+  {
+   "label": "KINDS OF FENCES: RAIL FENCES",
+   "blocks": [
+    {
+     "type": "prose",
+     "paragraphs": [
+      "The zigzag, worm, or Virginia rail fence, as it is variously named, is found in most States east of the Missouri River and in some of the Western States. When well-built on a solid footing, it is substantial, and where labor and wood are plentiful it makes a cheap fence. It is useful as a temporary fence since it may be moved as the fields are cleared or extended.",
+      "The stability of a rail fence depends on the manner of bracing."
+     ]
+    },
+    {
+     "type": "note",
+     "text": "Figure 1 shows different types of rail fences. The zigzag type, A and Bj are the most common in southern areas. They are built 6 to 11 rails high with two braces or stakes either in the angles or corners. The rails are usually 1 1 feet long and are laid at an angle which advances the fence 8 feet. A width of base of 4K to 5 feet is necessary to withstand high winds. The heaviest rails are placed on top to give added weight and decrease breakage from climbing the fence."
+    },
+    {
+     "type": "prose",
+     "paragraphs": [
+      "Stakes are also used with straight rail fences (fig. 1, C). The stakes are tied together with wire, usually in three places. The fence"
+     ]
+    },
+    {
+     "type": "note",
+     "text": "Figure 1. — A, A high zigzag rail fence having 11 rails and braces in the angle: B, a rail fence of average height with stakes in the corners; C, a straight rail fence with stakes driven and wired together; D, chestnut rails in mortised posts."
+    },
+    {
+     "type": "note",
+     "text": "Figure 2.~ — A, A board fence and posts treated with creosote — boards are removable; B, a substantial plank fence around a barn lot. Note the joints on alternate posts; C, sl common design for a five-board fence with cleat boards and post caps."
+    },
+    {
+     "type": "prose",
+     "paragraphs": [
+      "l-'AKM FK^sCES line in this case requires fewer rails per mile and is easier to keep clean, and less ground is wasted than with the zigzag form. P'igure 1, D, shows another form of straight rail fence with mortised wood posts. Concrete posts are sometimes used."
+     ]
+    }
+   ],
+   "id": "sec-02-kinds-of-fences-rail-fences"
+  },
+  {
+   "label": "BOARD FENCES",
+   "blocks": [
+    {
+     "type": "prose",
+     "paragraphs": [
+      "Many board fences are found in Virginia and Kentucky, particularly where horses are raised extensively. When painted white or whitewashed, such fences make an attractive framing for a farmstead. Painting adds to the cost of maintaining them.^ The boards and posts are sometimes creosoted; this increases their durability but fives the fence a less attractive appearance. A special cleat having ored holes through which sixtypenny spikes are driven to clamp and support the boards is shown in figure 2/A. In case of fire or iov other reasons, the cleats may be easily loosened and the boards removed. The use and position of the double board at the bottom lessens the danger of injuries to horses^ legs.",
+      "When planks are used, three to six planks are well spiked or bolted to a substantial post to form a safe fence for a paddock or barn lot (fig. 2, B). Planks should be on the paddock side of the post to prevent loosening by stock crowding against the fence. One-inch boards 6 or 8 inches wide are nailed on with tenpenny galvanized or cut nails, which last longer than common wire nails and are less likely to split the board. Four to six boards are commonly used in a single panel. With the lighter boards, cleats and post caps are often used (fig. 2, C). For paddocks a cap board extending from post to post is sometimes used."
+     ]
+    }
+   ],
+   "id": "sec-03-board-fences"
+  },
+  {
+   "label": "STONE FENCES",
+   "blocks": [
+    {
+     "type": "prose",
+     "paragraphs": [
+      "Stone fences are as varied as the kinds of stone available for their construction. In portions of the Atlantic Coast States more than 30 percent of the fences are of stone. Stone fences harbor vermin and pests and are difficult to keep free from trash, brush, and weeds. They vary in height from 3K to 5 feet depending upon the livestock confined. They should be built on a substantial and well-drained foundation. Stone fences are made with loose flat, or quarried stone or field boulders. To lay a loose stone fence and to properly tie and chink the large stones with smaller ones requires some skill. Stone fences may be made with full mortar joints or occasional mortar ties. Various styles of construction are showm in figure 3."
+     ]
+    }
+   ],
+   "id": "sec-04-stone-fences"
+  },
+  {
+   "label": "BARBED-WIRE AND WOVEN-WIRE FENCES",
+   "blocks": [
+    {
+     "type": "prose",
+     "paragraphs": [
+      "The two most important types of farm fences are barbed wire and woven wire. Barbed-wire fences are especially useful in areas where stone and timber are scarce. A survey made in Illinois in 1929 revealed that barbed wire constituted 61 percent of the fences on grain farms, 77 percent on general farms, and 79 percent on dairy farms, while on hog farms 52 percent of the fences contained some woven wire in their construction (see table 9, p. 31). Barbed wire predominates in most livestock areas."
+     ]
+    }
+   ],
+   "id": "sec-05-barbed-wire-and-woven-wire-fences"
+  },
+  {
+   "label": "BARBED WIRE",
+   "blocks": [
+    {
+     "type": "prose",
+     "paragraphs": [
+      "There are seven principal styles of barbed wire. Standard gage of wire strands are 12 and 12)^ with a 14-gage wire for the barbs. Some manufacturers also make a two- and four-point light-gage wire with strands of No. 14 wire. In table 1 it is noted that barbed wire is made with both two and four points spaced 3 or 4 inches apart for hog wire and 5 or 6 inches for cattle wire. Flat barbs usually are obtainable only in two-point form. Short- and long-point barbs are available to a limited extent. The styles shown in table 1 seem ample to meet all ordinary needs of the farm, and it appears likely that the number of these styles will be reduced in the future. Flat ribbon wire is used for horse enclosures and by some railroads. Table 2 gives data regarding various sizes of wire used for fences.",
+      "Table 1. — Specifications of harhed wire commonly used for farm fencing Barbs Wire gage Wire gage Barbs Points Points Shape Spacing Barbs Spacing Strand Strand Shape Barbs (number) (number)",
+      "Inches",
+      "Inches",
+      "Half round",
+      "5 (cattle) - Round.",
+      "5 (cattle) - [6 (cattle) - 4 (hog)..r3 (hog)...",
+      "No barbs.",
+      "6 (cattle) - 12^2 3 (hog)..- 12^2 14 Flat- 5 (cattle).",
+      "1 Styles shown in these groups meet Federal Standard Specifications RR-F-22], adopted May 1934.",
+      "* Provides lighter than standard weight for special uses.",
+      "Table 2. — Sizes and weights of wire commonly used in farm fencing Weight per — Weight per Surface area Length per Gage No.",
+      "Diameter per pound",
+      "100 feet pound",
+      "Square feet",
+      "Inches",
+      "Pounds",
+      "Pounds",
+      "Pounds",
+      "In southern areas barbed wire is objectionable because of the screwworm fly, which lays its eggs in open wounds.",
+      "Barbed wire, in the past, was sold in spools either of 80 rods or 100 pounds of wire, but the 100-pound spool as a standard has now (January 1, 1938) been discontinued by wire manufacturers. In comparing quality and prices, weight is important, but the farmer wants to know 287673° — 41 2 the length of fence he can build. Hence all spools should have tags showing length as well as weight. An 80-rod spool of barbed wire weighs approximately 74 to 76 pounds."
+     ]
+    },
+    {
+     "type": "note",
+     "text": "Figure 4, A, illustrates a well-built barbed-wire fence with five lines, while figure 4, B, shows a four-line barbed-wire fence which is"
+    },
+    {
+     "type": "note",
+     "text": "Figure 4. — A, A well-built five-line barbed-wire fence on cedar posts, suitable for cattle; B, many four-line barbed-wire fences are badly stretched by stock reaching through and require frequent repair."
+    },
+    {
+     "type": "prose",
+     "paragraphs": [
+      "continually strained and requires restapling and restretching at frequent intervals.",
+      "The first woven-wire fencing was made in the early eighties. Then followed a period when line wires were stretched on posts and properly spaced, and the stays woven in by hand-cranked apparatus with spools of wire which revolved about these line wires. Now most woven wire is factory-made. For field fences the rectangular (fig. 5) or diamond mesh (fig. 14) are most common. Single and double loop, full or half hexagon, or slight variations are used for paddocks, lawns, gardens, and poultry yards. The close-mesh rectangular, diamond, or chain link are used for nonclimbable guard fences and for lawns. Standard heights for poultry nettings range from 12 to 72 inches for the lighter specifications and for the heavier from 26 to 55 inches.",
+      "To reduce the number of styles and the cost of production and sales, the United States Department of Commerce in 1924 promulgated, 61\""
+     ]
+    },
+    {
+     "type": "note",
+     "text": "Figure 5.^ — Simplified-practice standards in woven-wire fencing combined with barbed wire for good construction of farm fences: Ay Fence with a single top line of barbed wire and wide-width woven fencing of 55 inches, 11 bars, and 12-inch spacing of stays; similar to A except for 47-inch width of woven fencing: C, D, and £J, also show variations in width and number of lines of barbed wire with 6-inch spacing of stays. Bottom line of barbed wire used for hogs."
+    },
+    {
+     "type": "prose",
+     "paragraphs": [
+      "in cooperation with fence manufacturers, Simplified-Practice Recommendations No. 9. The standard styles commonly used on farms (fig. 5) are numbered 1155, 1047, 939, 832, and 726. Special styles sometimes are made in sizes 958, 849, and 741. The first one or two digits represent the number of line wires and the last two the height in inches; i. e., 1155 has 11 horizontal wires and is 55 inches in height. In standard fencing the vertical stay wires are spaced 6 or 12 inches. Cheap fencing sometimes has wider spacings and smaller wire. This fact should be remembered in comparing the prices of fencing.",
+      "Full-gage Nos. 9, 11, 12)^, and 14)^ are used for standard livestock fencing and 13 and 14K for poultry and garden fences. Standard specifications are designated in accordance with the size of the stay wire used, as shown in table 3. For extra-heavy wire, specification No. 7 is used. However, the specifications given in the table meet all ordinary requirements on the farm. The heavier wire gives longer service and lowers the annual cost of maintenance. As shown by table 2, the smaller wire has greater surface area per pound of wire and hence is more subject to damage from corrosion.",
+      "Table 3. — Standard specifications for woven-wire fences Wire-gage Nos. used for Wire -gage Nos. used for Specification No. — Specification No. — Item Item 9 141.2 11 9 11 141.^ Intermediates Top bar 9 9 10 11 12M 9 11 141/^ Bottom bar 9 Stays.",
+      "Stay wires are made stiflF or flexible, and either form may be had from most manufacturers. The flexible stay is said to absorb shocks more readily while the stiff stay (fig. 23) tends to keep the fence more erect. The advantages of these characteristics are limited by the quality of wire and the workmanship used.",
+      "Another feature of a good woven wire is that of tension curves. These curves are built into the line wires for the purpose of providing for contraction and expansion due to temperature changes. These curves are in some cases offset as much as three-eighths of an inch with a spacing every 6 inches (fig. 5). In stretching the fence they serve as a guide with respect to the amount of wire tension applied during erection. This is discussed on page 43. If the wire is of high quality and not excessively stretched it is elastic enough to expand and contract with temperature changes without becoming permanently elongated."
+     ]
+    },
+    {
+     "type": "note",
+     "text": "Figure 6 illustrates a well-built woven- wire fence; figure 7 shows how the fence may be crowded down by stock when the top strand of barbed wire is omitted."
+    }
+   ],
+   "id": "sec-06-barbed-wire"
+  },
+  {
+   "label": "CORROSION OF WIRE",
+   "blocks": [
+    {
+     "type": "prose",
+     "paragraphs": [
+      "All iron rusts in moist air unless protected. Early manufacturers used red paint or lacquer to prevent corrosion, but now galvanizing (coating with zinc) is the principal protection used. Good zinc is one of the best coatings known, and new methods of application are being constantly devised.",
+      "Small electric currents flow whenever two dissimilar metals such as iron and zinc or two pieces of iron of different composition are wetted by a salt solution. This is called electrolysis. All rain water contains some salts, and that near the seacoast has heavier concentration than that inland. Water collected during a thunderstorm is rich in salts that induce electrolysis. It is thought that weeds and grasses tend to ground these charges and to neutrahze their oxidizing or corrosive effects. This may explain the principal action but does not provide a measure of why some wires rust faster than others. The presence of salts suggests a reason for the shorter life of wire fencing near the seacoast.",
+      "The first step in successful poultry raising is sanitation. Good fencing is of prime importance in the maintenance of sanitary condi-",
+      "tions about pens and house. Separation of diseased stock, breeding stock, chicks from older birds, and pullets from hens usually can be secured by poultry fencing. Wire cloth or netting is used for sun parlors, floors, and roosts."
+     ]
+    },
+    {
+     "type": "note",
+     "text": "Figure 6. — A well-built woven-wire fence, showing line l)race and concrete anchor post with cleat board to retain fence line on curve."
+    },
+    {
+     "type": "prose",
+     "paragraphs": [
+      "-Top line of barbed wire oniitted; result — fence crowded down by The Department of Commerce standards for poultry fencing provided principally for fences of sufficient strength to resist stock and are made in speciflcation 13 and 14/2 with 6-inch spacing of stays.",
+      "and in three height specifications, Nos. 2158, 1948, and 1635 (fig. 8), Tliere are no other set standards for poultry fencing and netting."
+     ]
+    },
+    {
+     "type": "note",
+     "text": "Figure 7.livestock."
+    },
+    {
+     "type": "prose",
+     "paragraphs": [
+      "2158 21 bars 58Inch 5\"",
+      "2\" for poultry.",
+      "The kinds of poultry fencing shown in one catalog would require the dealer to carry more than 70 different rolls of the fencing. Rolls are usually 150 feet long, but some are 10 or 20 rods long. There appears"
+     ]
+    },
+    {
+     "type": "note",
+     "text": "Figure 8. — Common forms of woven fencing showing spacing commonly used"
+    },
+    {
+     "type": "note",
+     "text": "Figure 9. — Poultry fence showing a woll-l>race(l steel corner post. The fence"
+    },
+    {
+     "type": "prose",
+     "paragraphs": [
+      "to be no need for such a large number of variations. Simplification of poultry-fence styles would in the long run result in lower prices to the consumer.",
+      "Heavy poultry fencing may be obtained in heights of 36, 48, 60, and 72 inches and poultry netting in heights of 12, 18, 24, 30, 36, 42, 48, 60, and 72 niches. Poultry fencing with stays spaced 3, 4, or 6 inches are available. Where small chicks are to be confined, the first six bars from the bottom vary from 1 inch apart to Iji and 1% inches apart, the space gradually increasing with the height (fig. 8).",
+      "The height of fencing for heavy breeds may be 48 or 60 inches, but for the lighter breeds a height of 72 inches is preferable. A single wire on a bracket facing the pen side placed above the wire netting is eft'ective in discouraging birds from flying out of the pen."
+     ]
+    },
+    {
+     "type": "note",
+     "text": "Figure 9 shows a poultry-yard fence with a well-braced corner."
+    },
+    {
+     "type": "prose",
+     "paragraphs": [
+      "For small poultry yards and small back yards, poultry netting serves for a short time, but the poultry specialist will find that wire fencing with heavier specification will have a longer life and give more satisfactory service."
+     ]
+    }
+   ],
+   "id": "sec-07-corrosion-of-wire"
+  },
+  {
+   "label": "ADAPTING WIRE FENCES TO SPECIAL NEEDS",
+   "blocks": [
+    {
+     "type": "prose",
+     "paragraphs": [
+      "The choice of a fence is determined by the type of farming and size of farm. Horses, cattle, hogs, sheep, and poultry are found in all parts of the United States, but the relative importance of each class of animal varies. In the Corn Belt, horses, cattle, sheep, and hogs may at times be found together in the same pasture or in adjacent fields. Hence a high woven-wire fence such as that shown in figure 5, A and B, is commonly found in this area. The narrow woven-wire fence is also common; the 26-inch fence with three barbed wires above, or a 32-inch fence with two strings of barbed wire (fig. 5, D and E) may be used. Either is satisfactory for hogs and sheep. Barbed wire alone, because it tears the fleece, is less suitable for sheep, particularly in small lots or pastures."
+     ]
+    },
+    {
+     "type": "note",
+     "text": "Figure 10. — A movable fence on steel post useful in hogging down corn."
+    },
+    {
+     "type": "prose",
+     "paragraphs": [
+      "Since the purpose of the top strmg of barbed wire is to prevent stock from crowding down the fence, a string of barbed wire with points spaced 3 or 4 inches apart should be used on top of woven wire, as shown in figure 6. A barbed wire 2 or 3 inches above the ground is used for hog fences in permanent pastures to discourage rooting. A if- Post"
+     ]
+    }
+   ],
+   "id": "sec-08-adapting-wire-fences-to-special-needs"
+  },
+  {
+   "label": "WOVEN-WIRE FENCE",
+   "blocks": [
+    {
+     "type": "note",
+     "text": "Figure 1L — Three economical types of sheep fences: Upper, combination wire and boards; middle, a movable slat or snow fence; lower, a portable fence useful for pasture and soiling crops and temporary lots."
+    },
+    {
+     "type": "prose",
+     "paragraphs": [
+      "common practice in the Corn Belt is that of hogging down corn. For this purpose a temporary fence such as that shown in figure 10 is often used. To secure a hog-tight fence with barbed wire alone requires six strings of wire, which often costs more to build and maintain than does a woven-wire fence. Barbed wire with four points and 3-inch spacing is designed principally for hogs (fig. 5).",
+      "Forms C to E (fig. 5) are commonly used for hogs. The 26-inch woven wire is preferable when used for temporary hog fence in a cornfield (fig. 10), since it may be easily rolled between corn rows. There is little difference in cost of construction between form D, having three lines of barbed wire, and form having four lines, and the cost of upkeep of the former is less.",
+      "In the Western States large permanent pastures are fenced with but three strands of barbed wire, and in some sections of low-priced land two strands are used to hold cattle on a given area. Such fences do not restrain all individuals, and those with ^ ^fence-busting^' propensities should be provided with yokes or other devices for keeping within bounds.",
+      "If fences are not used, sheep must be carefully herded, which often involves considerable expense. In many cases it is possible to use temporary fences (fig. 11, B and C), In constructing such fences fewer posts are required for sheep than for hogs.",
+      "Sometimes it is worth while to build fences for protection against coyotes and dogs (fig. 12), which sometimes cause large losses as is revealed by a report from 200 farmers of North Dakota. Thirty-four percent reported losses from coyotes and 42 percent from dogs. Of the total number of sheep kept there was a loss of one-third of 1 percent due to coyotes and one-fourth of 1 percent due to dogs. To restrict sheep only requires a comparatively simple fence, but to protect sheep from predatory animals requires more expensive construction. The extended arm (fig. 12) discourages dogs from jumping over the fence. In some of the sheep-raising sections of Texas an apron of 18 inches of woven wire is laid on the ground, fastened to the woven wire adjacent to the ground, and weighted down with rocks or stakes so as to prevent burrowing below the fence line. The fence shown in figure 13 has such an apron. Woven-wire fences (figs. 13 and 14) are particularly valuable for large sheep lots or pastures. Standard woven-wire"
+     ]
+    },
+    {
+     "type": "note",
+     "text": "Figure 12. — A dog- or coyote-proof fence used in range-sheep production."
+    },
+    {
+     "type": "prose",
+     "paragraphs": [
+      "Standard specifications are often used for sheep fences, but in semiarid and high-plateau regions lighter wire is commonly used."
+     ]
+    },
+    {
+     "type": "note",
+     "text": "Figure 15 suggests forms of fencing suitable for various purposes and in many cases their advantages are obvious."
+    },
+    {
+     "type": "note",
+     "text": "Figure 13. — A dogproof sheep fence with wide spacing of posts. The wires between posts are supported on wooden stays."
+    },
+    {
+     "type": "note",
+     "text": "Figure 14. — A diamond-mesh fence for a sheep paddock or orchard. The ladder-form stile saves fence and clothes repair."
+    },
+    {
+     "type": "prose",
+     "paragraphs": [
+      "Protection of young orchards, nurseries, or truck gardens from rabbits and other rodents is often necessarv. Large areas may be most efiectively protected by using iK-inch mesh or finer-mesh nettmg about 3 feet high. Where only a small number of scattered trees are to be protected shields or netting are placed around the trunk and afford considerable protection. For protection against cottontails, 1-inch mesh poultry netting or wire cloth 18 inches wide is used. To keep out jack rabbits and in regions of heavy snow, higher shields are needed to prevent the rabbits from reaching the trunks or limbs above the shield. Veneer boards, heavy building paper, gunny sacks, or cloth wrappings are also of temporary help.",
+      "A pen or creep is used for separate feeding of small pigs. This pen should have two or more openings which permit pigs to enter but keep the older hogs out (fig. 16)."
+     ]
+    },
+    {
+     "type": "note",
+     "text": "Figure 15. — Useful forms of fences: A, An attractive lawn fence adds beauty to the farnistead: B, a safe bull pen is good life insurance; C, a windbreak on the feed lot is a feed saver."
+    }
+   ],
+   "id": "sec-09-woven-wire-fence"
+  },
+  {
+   "label": "ELECTRIC FENCES",
+   "blocks": [
+    {
+     "type": "prose",
+     "paragraphs": [
+      "An electric fence is a barrier of one or more wires carrying sufficient voltage to cause a disagreeable shock to persons and animals that touch it. The principle is not new, since electrical shocking devices of various kinds have been used for more than 30 years and the electric fence has been manufactured commercially for more than 20 years. Electricity in appreciable quantity, even at extremely low voltage, is dangerous if improperly used.",
+      "The common tendency to try devices of low first cost and improved design has, in many cases, resulted in the use of inferior products or unsafe construction of electric fences. Accidents to persons and livestock have revealed the need for regulations which will reasonably safeguard the user against dangerous and unreliable equipment. Present knowledge about the effect of electric shock is too limited to justify definite statements as to proper safeguards, but among those generally accepted are the following:"
+     ]
+    },
+    {
+     "type": "note",
+     "text": "Figure 16. — Design for construction of creep for small pigs."
+    },
+    {
+     "type": "prose",
+     "paragraphs": [
+      "effectively with whatever voltage is used. On the other hand, if the amperage is not properly limited by the controlling device, even low voltages may cause dangerous shock if the subject is standing on wet ground or in contact with a grounded object. The amount of current required to cause \"freezing\" to the conductor varies with different people, but one one-hundredth of an ampere — 10 milliamperes — seems to be the maximum permissible limit to avoid ''freezing.\"",
+      "2. Interrupted current with duration of charge not to exceed one-tenth of a second. The intervals between charges should be long enough to afford time for the victim to free himself.",
+      "3. Controlling mechanism designed so that the circuit-breaking device cannot stop in closed position.",
+      "4. Current controller to be sealed in a tamperproof box.",
+      "5. Housing and nonconducting parts of controller to be effectively grounded.",
+      "6. No device of poor construction to be approved.",
+      "7. Full instructions for installation and use to be furnished by the manufacturer of electric fences with each controller. These instructions should be followed faithfully.",
+      "8. The fence to be equipped with lightning arrestors to prevent loss of property and livestock.",
+      "The principal uses of electric fences are:",
+      "1. For supplementary fencing or for temporarily enclosing pastures, feed lots, or haystacks or for dividing off fields of corn or other crops to be hogged down.",
+      "2. For placing inside bull pens to decrease the damage to the usual heavy fences which safety demands should always be used.",
+      "3. To discourage prowlers and predatory animals.",
+      "4. For the fencing of marginal land which does not warrant investment in the usual permanent fencing; for areas where good fence posts are scarce; and for rocky land where it is hard to dig post holes.",
+      "5. As a protective measure against depredation of wildlife, electric fences have been used with variable success. Four charged wires have kept bears out of apiaries; and two wires may keep deer and antelope away from haystacks.",
+      "Advantages claimed for the electric fence are:",
+      "1. Low cost. The relative cost of an electric fence and a conventional barbedwire fence will vary with the length of the fence. In long fences the cost of extra wires and posts may more than equal the cost of the controller and connections. Although fewer posts are required for the electric fence, the properly constructed fence includes insulators. The amount of electrical energy consumed by the electric fence is practically negligible, but this item may be offset in part at least by the cost of keeping the vegetation cut along the fence.",
+      "2. One wire required. This claim may be correct where stock of one kind and one size are to be restrained but not if the stock is of different kinds and sizes.",
+      "3. Easily moved.",
+      "The principal disadvantages of electric fences are:",
+      "1. There is danger of loss of human lives as well as of livestock.",
+      "2. Livestock require initial training to respect charged wires.",
+      "3. The current may cease to flow and the stock get out, resulting in damage to the owner's or his neighbor's property.",
+      "4. An electric fence cannot be depended upon to stop infuriated bulls or stampeded animals.",
+      "5. Weeds, grass, or shrubbery may ground the fence wire; and it may be necessary to cut weeds and grass several times a season.",
+      "6. Some types of electric fences need adjustment to weather conditions; dry soils require higher voltage, which, in turn, with some designs, increases the potential danger if the voltage is not reduced when wet weather comes.",
+      "7. Some units may cause interference with radio reception.",
+      "It is dangerous to use electric-fence controllers constructed by untrained and unskilled workmen. Unless the builder of such devices is thoroughly familiar with the requirements and characteristics and has the necessary equipment and tools to construct them, he will likely have difficulty in manufacturing controllers that will come up to the generally accepted standards; nor would he be likely to obtain approval from the State electrical inspection service (in States where inspection is compulsory) for the use of his device without first submitting it to some recognized laboratory for test.",
+      "Fatalities resulting from electric fences have been instrumental in causing some States to set up regulations concerning their use. Before buying or installing an electric-fence controller investigate local and State ordinances, ascertain whether their use is permitted and what the regulations are concerning their installation and use.",
+      "Many engineers believe that, no matter how carefully these devices are designed and built, they are subject to mechanical break-down or to insulation failure and that the same precautionary measures should apply to the use of the electric fence as to any other uninsulated or unprotected electric conductor. For these reasons the user of an electric fence should become familiar with precautionary measures.",
+      "A severe electric shock, regardless of the source of electricity, is likely to paralyze the muscles that control breathing or to interfere with the regular rhythmic beating of the heart. To resuscitate from electric shock use the same methods of restoring respiration as in cases of asphyxiation from gas or drowning and call a doctor at once."
+     ]
+    }
+   ],
+   "id": "sec-10-electric-fences"
+  },
+  {
+   "label": "FENCE POSTS: WOOD POSTS",
+   "blocks": [
+    {
+     "type": "prose",
+     "paragraphs": [
+      "Three classes of material are commonly used for fence posts; wood, metal, and concrete. Bois d'arc, or Osage-orange, black locust, red cedar, oak, and catalpa are the most durable wood posts but are not available in all sections. Other native woods are used in areas suitable for their growth. In many areas the farm woods are an important source of fence posts. Waste or otherwise untillable land may be used for woodland. The best trees should be selected for posts and the lower grades for firewood. The local or State forestry department can recommend the best species to grow in a given area.",
+      "Where timber is plentiful, the use of wood posts naturally predominates over that of other materials. Posts low in first cost are often not the cheapest when length of service is considered. Hence the farmer should select the most durable post available or treat the less durable wood. Posts should last as long as the fencing attached to it, or the maintenance cost will be high.",
+      "The different species of wood may be divided into three classes:",
+      "(1) The most durable, which give good service without treatment;",
+      "(2) durable woods which gives fair service without treatment but may be economically treated to increase their life; and (3) comparatively short-lived species that must be treated to give satisfactory service.",
+      "In the first or most durable class are Osage-orange or bois d'arc, red cedar, chestnut, black locust, and catalpa, with an average life of from 15 to 30 years or more; in the second class white oak, cypress, mulberry, sassafrass, black walnut, tamarack, cherry, hackberry, bur oak, hemlock, white walnut or butternut, and redbud, with a life from 8 to 16 years; in the third class elm, larch, honeylocust, and sap cypress, with a life from 4 to 8 years; pine, willow, ash, birch, cottonwood, aspen, maple, hickory, ironwood, sycamore, sugartree, dogwood, and persimmon, lasting from 3 to 6 years. Boxelder, basswood, gum, and bay are of little value untreated, and the cost of treating is ofttimes not economical. Humid climates, because of drying and",
+      "wetting, are naturally more destructive to wood posts than are semihumid or arid climates. However, in arid regions the portion of post above ground dries out excessively and permits entrance of fungi into the cracks which eventually may cause destruction of the post.",
+      "The practice of seasoning posts is variable and its value not fully demonstrated. However, peeling and seasoning is generally recommended. The wood between the sapwood and heartwood is the most durable and the sapwood is least durable. Posts cut before the sap begins to run are more durable than those cut while the sap is running.",
+      "Tops of posts are often given a slope of not less than one-fourth pitch with the high side next to the wire. Some posts have double pitchy while the top of a round post may be tapered. It is thought that a post of this shape sheds water better and so lasts longer."
+     ]
+    }
+   ],
+   "id": "sec-11-fence-posts-wood-posts"
+  },
+  {
+   "label": "PRESERVATIVE TREATMENT",
+   "blocks": [
+    {
+     "type": "prose",
+     "paragraphs": [
+      "The advisability of treating wood fence posts depends upon the available supply and the cost of posts of durable woods as compared with that of treated but less durable woods. In many localities pressure-treated creosoted posts are available. Such posts are highly resistant to rot and to termite and other insect damage and are superior to most home-treated posts. Their cost varies widely according to distance from the treating plant and differences in freight rates. In choosing between pressure-treated and hometreated posts, consideration should be given to cost and quality and availability of home facilities, materials, and labor.",
+      "Preservative treatment makes possible the economical use of homegrown material otherwise unsuitable for posts. The cost of creosote treatment varies widely, from a few cents to 15 or 18 cerits per post. The cost per gallon of small quantities of preservatives may be three times as much as that of preservatives purchased in sizable lots. The longer life of treated posts may justify the cost of treatment. Equipment for treating fence posts can often be purchased jointly by two or more farmers. Information on the different preservative treatments can be obtained from the State agricultural colleges or from Farmers' Bulletin 744, Preservative Treatment of Farm Timbers.",
+      "Different forms of home treatment are available. The principal ones are as follows: Carbolineum; creosote; zinc chloride; charring; and filling post holes with gravel for drainage. Different kinds of salts, acid, and limewater, mercuric cholride, sodium fluoride, and other substances have been tried but are not used extensively. A preservative should be safe for use and reasonably cheap, penetrate the wood readily, be noncorrosive to metals, not wash out easily, and be poisonous to fungi and insects.",
+      "In southern climates or where conditions are favorable to decay, treatment of the entire post is feasible. Elsewhere treatment of tops and butts is practical and economical. In the butt treatment a portion of the post 1 foot above and that below the ground line is treated, in accordance with the soil conditions (p. 23). Carbolineum and creosote may be applied with a brush, but the tank treatment is generally preferable. Zinc chloride is usually not recommended for brush treatment and is not as satisfactory as good creosote.",
+      "Table 4 is based on experiments made in Missouri with 26 varieties of wood posts for a period of 23% years. While the results shown apply to the conditions under which the tests were made, the table is FARMERS' BULLETIIS^ 1832 of value as showing the comparative durability of different kinds of wood without treatment or with one of the treatments listed. The annual service costs were computed by adding 4 cents for setting and the cost of the treatment to the initial' cost of the post and dividing by the years of service obtained. The last three columns indicate which treatment gave the longest life and the least annual service cost. For example hickory posts lasted 12 years when creosoted 2^ hours (G) but gave the lowest annual service cost when treated with carbolineum (D). When untreated, they lasted only 3.6 years, as shown by the third column.",
+      "Table 4. — Comparison of different wood posts with respect to costj durahilityy efficiency of treatment^^ and annual service cost as observed over a period of ^3% years in Missouri ^ Annual service cost 3 for kind of treatment Best treatment indicated No treatment Creosoted For longest For life Kind of wood Carbo- Set in Butts Tank least Local charred lineum gravel an- Check Brush Test cost nual 1 life of cost' hour hours Kind Life post (D)",
+      "A White Cedar",
+      "A Catalpa.-",
+      "(') Black locust",
+      "3. 62 Sassafras",
+      "' Letters A to G are used for convenience in designation of test treatment.",
+      "2 Data compiled from Bulletin 374 Missouri Agricultural Experiment Station, Effect of Treatment of Fence Posts.",
+      "3 Annual post cost per year equals sum of first cost, cost of treatment, and setting cost divided by years of service.",
+      "* No failures observed during period of test.",
+      "5 The grade used in the tests is unknown and may have varied widely from that now sold under this or a similar name.",
+      "Paints as a general rule retard but do not prevent decay. The result obtained by such coating is largely that of improving the appearance or increasing the visibility of the fence (fig. 17). Dipping posts in cement paint or paste is mostly wasted effort.",
+      "Setting posts in concrete is usually bad practice since the post shrinks from the concrete, leaving a crack for moisture to enter, with little opportunity for the absorbed moisture to evaporate, thus causing the post to quickly rot at the junction line of the two materials. With durable woods or treated posts the stability and convenience of concrete for anchorage often justifies its use. The concrete collar",
+      "should extend well above ground, and the top edge should be sloped so as to pre good dramage."
+     ]
+    }
+   ],
+   "id": "sec-12-preservative-treatment"
+  },
+  {
+   "label": "SIZE OF POSTS",
+   "blocks": [
+    {
+     "type": "prose",
+     "paragraphs": [
+      "The size of wood posts varies consich^rably with the strength and durabihty of the species used. Line posts of Osao-e-orange are sometimes as small as inches in diameter. With other woods line posts are commonly 4, 5, or 6 inches, and corner posts and gateposts 8 to 12 inches in diameter. The least dimension for split posts is usually not ImB thm 5 ineiias. Large posts usually last longer than smaller posts of the same wood.",
+      "Posts usually are set 2]^ feet in the ground and extend about 6 inches above the top wire. The over-all length, of course, depends on the height of the fence but is generally 7, 7%, or 8 feet for line posts, while gateposts and brace posts are of sufficient length to meet the service required.",
+      "In stiff dry soil, the post usually decays first just below the top of the ground. In porous or sandy ^soil they usually rot from the top down. Posts that are in continually damp soil rot very slowly, while in soils with widely varying moisture content they are likely to rot most rapidly at the ground line. In shallow or rocky soil it is often impraetieal to set posts in the ground, and special types of posts are required (figs. 18 and 19)."
+     ]
+    }
+   ],
+   "id": "sec-13-size-of-posts"
+  },
+  {
+   "label": "METAL POSTS",
+   "blocks": [
+    {
+     "type": "prose",
+     "paragraphs": [
+      "Metal posts are made of steel, or alloyed steel, and wrought iron. Copper-bearing steel or rust-resistant alloys are desirable if the added alloy is sufficient to prevent corrosion. Metal posts may be obtained either painted or galvanized. No authentic tests of long standing are available on the comparative dumbility of such posts. However, observations made at the South Dakota and the Arkansas Agricultural Colleges showed that galvanized posts were in good condition after 10 years, whereas the painted posts had lost about 80 percent of their coating and were rusting badly."
+     ]
+    },
+    {
+     "type": "note",
+     "text": "Figure 17. — Creosoted posts with painted tops, together with intermediate stays increase the visibility of fence for horse pastures."
+    },
+    {
+     "type": "prose",
+     "paragraphs": [
+      "In a given locality a painted metal post may be obtained for 35 cents; the same post galvanized would cost about 50 cents. The high cost of metal posts is a disadvantage, but there are certain advantages which tend to offset this. Metal posts protect stock against Ughtning"
+     ]
+    },
+    {
+     "type": "note",
+     "text": "Figure 18. — In shallow soil above rock, posts may be set in sills and braced."
+    },
+    {
+     "type": "note",
+     "text": "Figure 19. — Rock-filled corner post or gatepost for stony land."
+    },
+    {
+     "type": "prose",
+     "paragraphs": [
+      "by grounding the current, they are light in weight and easily handled and may be easily driven into most soils, which reduces the labor and cost of setting. Like concrete posts, metal posts permit the burning of weeds and trash in the fence line. However, this burning should always be done on a day when the wind is blowing away from the fence to prevent damage to the galvanizing on the wires and posts.",
+      "Metal posts are made of two different weights and in four general shapes or forms: The angle iron; tee form in light, heavy, and deformed; channel, or U-bar, of various shapes; and the pipe, or coldrolled circular split form. A number of devices are employed for fastening the wires to the metal posts (fig. 20). These various shapes may be punched, perforated, lipped, studded, or otherwise deformed. Decreasing the area of contact of post and line wire for the purpose of drainage and reducing rust is accomplished by deformation or embossing. If the posts are lipped (fig. 20, F) so as to provide selffasteners, the metal must be sufficiently ductile to stand bending without breaking. The weights of the common forms of metal posts are given in table 5.",
+      "Table 5. — Approximate weight and sizes of common metal posts for farm fencing"
+     ]
+    },
+    {
+     "type": "note",
+     "text": "Figure 20.^ — Steel farm fence posts, showing typical shape, wire binders, and surface treatment. Shapes or forms: Angles, C and /; tee's, D, G, H, and 7; channel or U-bar, B and E', circular F. Binders: Twisted wire, C; staples, D and /; slip on, G and /; clip and twist, B, E, H; lipped, F. Surfaces: Studded, Cand G; embossed, Ay C, E; channelled, A, By I; perforated or punched, B, D, and J."
+    },
+    {
+     "type": "prose",
+     "paragraphs": [
+      "Weight for posts of length indicated Nominal size Shape 63-^ 7 7^^ 8 6 9 10 11 0 feet feet feet feet feet feet feet feet feet feet Lb.",
+      "Objections to steel posts are the lack of resistance to the pressure of stock and the ease with which lightweight posts are bent. In order to resist the pressure of the stock crowding the fence, anchor plates bo) ted, clamped, or riveted to the base of the post are used to help retain fence alinement. These are usually in three general forms: Flat plate, bent plate, and split wing, as shown in figure 21. bent; and C, split wing.",
+      "In some areas close to oil fields, boiler factories, or repair shops used pipe may be obtained at reasonable prices for fence posts. These should be at least 1% inches in diameter for line posts and larger for corner posts. Heavy corner posts or gateposts can be made of pipes 6 or 8 inches in diameter filled with concrete."
+     ]
+    },
+    {
+     "type": "note",
+     "text": "Figure 21. — Common forms of steel-post anchors: A, Flat plate; B, flat plate"
+    },
+    {
+     "type": "note",
+     "text": "Figure 22. — Methods of driving steel posts: Aj Post maul or sledge with driving cap protecting top of post; B, driving post with weighted sleeve."
+    },
+    {
+     "type": "prose",
+     "paragraphs": [
+      "Metal posts may be easily and quickly driven in heavy clay soils with an ordinary 12- to 16-pound steel sledge or post maul, in which case a driving cap (fig. 22, A) is used. In lighter soils, a 16-pound sleeve driver that can be operated by one man may be used (fig. 22, jB). This method of setting posts, where feasible, saves considerable labor over that of digging and tamping holes."
+     ]
+    }
+   ],
+   "id": "sec-14-metal-posts"
+  },
+  {
+   "label": "CONCRETE POSTS",
+   "blocks": [
+    {
+     "type": "prose",
+     "paragraphs": [
+      "Concrete posts, when properly made, will give satisfactory service."
+     ]
+    },
+    {
+     "type": "note",
+     "text": "Figure 23 shows a post that is more than 20 years old. Where sand and gravel are available and farm labor and equipment can be used advantageously, concrete posts can be made on the farm. Bulletins that give directions for making the posts may be obtained from local cement dealers or the Portland Cement Association. Success in making concrete posts depends on proper mixing and the use of suitable aggregate, the kind of rehiforcing used and its proper placing,"
+    },
+    {
+     "type": "note",
+     "text": "Figure 23. — Concrete fence post supporting woven wire fence with stiff stays. W ire fastener molded in posts arc seldom in position to fit line wires."
+    },
+    {
+     "type": "prose",
+     "paragraphs": [
+      "care in handling green posts, proper curing or seasoning before use, and careful handling to avoid breaking or cracking.^ Unless these principles are observed, failure is likely to result.",
+      "Concrete gateposts and corner posts are made in various sizes and shapes (figs. 24 and 25) to fit various conditions. These are usually cast in place and should be thoroughly cured before the fence is attached. It is essential that they be made of good concrete and properly reinforced.",
+      "Nails, staples, twisted wire, and various forms of clips are used to fasten boards and wire fencing to the posts. In the days when nails and wire were difficult to obtain, mortised posts (fig. 1, D) were often used.",
+      "No. 9 wire is ordinarily used for fence staples. The length and style will vary with the hardness of the wood post used: %- and 1-inch FiGXJRE 24. -A concrete corner })Ost with a wing brace. The pipe bolted to the ])ost permits tension adjustment of the fence line. are satisfactory for bois d'arc, while 1%- and U^-inch staples are used for the softer woods. Less splitting of the wood will occur if the staples are driven in diagonally to the grain. They should be set so as to hold the wire securely but should not be buried in the post, as this often nicks or bends the wire^ and results in rapid corrosion. Staples for poultry netting vary widely in their requirements, but special staples for steel posts (fig. 20, J) are made of No. 10 gage. The fence should be fastened to the post in such a way as to allow for contraction and expansion and distribution of strain caused by the crowding of stock.",
+      "Tables 6 and 7 are convenient for estimating the quantity of staples and fasteners needed to build 80 rods of fence. These tables are based on an allowance of seven staples per post, which is the average number used for the styles shown in figure 5. In estimating for a 2-, 3-, or 4-line barbed-wire fence, corresponding reductions should, of course, be made."
+     ]
+    },
+    {
+     "type": "note",
+     "text": "Figure 25. — A precast gatepost with a concrete brace. Tension in fence wire ig adjustable, and brace wire is fitted with a turnbuckle."
+    },
+    {
+     "type": "prose",
+     "paragraphs": [
+      "Table 6. — Quantity ^ of staples required for various spacing of posts Staples of size indicated for 80 rods of fence Posts per Post spacing (feet)",
+      "Table 7. — Number of staples ^ per pound according to length and gage For poultry netting For fence wire Staples per Staples per Length (inches)",
+      "Wire gage",
+      "Length (inches)",
+      "Wire gage pound pound Number Number Number Number 14 480 ^::=:=^ 9 152 14 1 416 9 108 14 1^ 352 9 1 87 10 84 9 IVz 72 1 Wire staples for steel posts, see fig. 20, J, The use of metal and concrete posts has caused the development of many new fasteners or clips. Figure 20 shows several of the common forms now in use. Each manufacturer furnishes special clips particularly suited for his post. A fastener should provide good drainage of water, be easy to fasten or remove, and retain a minimum of dirt as it hastens corrosion. In the lipped form (fig. 20, F) a tap with the hammer serves to fasten the wire. Such forms must permit the fastening or removal of wire several times without danger of breaking.",
+      "Previously, several forms of fasteners were used on concrete posts: Inserts cast in post (fig. 23), bolted nailing strips on the side (fig. 6), or wire wrapped around the post (fig. 25). The latter method is most commonly used at present."
+     ]
+    }
+   ],
+   "id": "sec-15-concrete-posts"
+  },
+  {
+   "label": "SPACING OF POSTS",
+   "blocks": [
+    {
+     "type": "prose",
+     "paragraphs": [
+      "^ The life of the fence and the maintenance cost are closely associated with the size and spacing of the fence posts. Most of the better fences observed had a spacing of about 12 feet and many miles of field fences are built with a spacing of 1 rod. In large pastures in the West where unit acreage per head is large, spacings up to 50 feet are sometimes used, the wires in between the posts being supported by wood stays or smaller posts, similar to those in figure 13. From tables 8 and 10 it may be seen that it is cheaper to add a single strand of wire at a cost of 4 to 5 cents per rod than to space the posts closer. In areas where post timber is scarce this is a common practice. In land where rock underlies shallow soil the task of digging post holes may be reduced by using fences like those shown in figures 18 and 26; in some cases stone anchors or piles of stone are used (fig. 19)."
+     ]
+    },
+    {
+     "type": "note",
+     "text": "Figure 26. — A panel fence suitable for stony land."
+    },
+    {
+     "type": "prose",
+     "paragraphs": [
+      "The size of stays or small intermediate posts varies considerably. Stays Iji to 2K inches in diameter are used in sheep areas to reduce the cost of fencing and maintain an upright fence (fig. 13). Stays are also used in horse areas not only to hold up the wires but also to increase the visibility of the fence (fig 17). Wire droppers sometimes are twisted into the line wires to give greater stiffness to the fence and to reduce the spread between wires, but this practice may hasten the corrosion of the line wires. In dry areas the practice is less objectionable than in humid areas.",
+      "If heavy livestock are to be confined in small lots or pastures the posts are often set 8 feet apart, which greatly increases the service life of the fence. Closer spacing of posts is required for hogs than for sheep, although the same height of fence may be used for both."
+     ]
+    },
+    {
+     "type": "note",
+     "text": "Figure 27 shows clearly that the shape of the field affects materially the length of fencing required per unit area and emphasizes the importance of this factor when laying out fields. Ten acres in the form of a square requires 160 rods, whereas if the width is but onefourth the length, 200 rods are required to fence the same area. As the size of the field increases the requirement per acre decreases."
+    },
+    {
+     "type": "note",
+     "text": "Figure 27. — Arrange fields so as to permit economy of fencing and cultivation."
+    },
+    {
+     "type": "prose",
+     "paragraphs": [
+      "Table 8. — Cost per rod for various spacings of posts costing SO, 50, and 80 cents each in the order mentioned Spacing of posts in feet 8 mi 10 12 Dollars Dollars Dollars Dollars 0.49 0. 41 0.30 0. 62.50.82 1. 03.68 1. 65 1.32 1. 10.80"
+     ]
+    }
+   ],
+   "id": "sec-16-spacing-of-posts"
+  },
+  {
+   "label": "LIFE OF FENCES",
+   "blocks": [
+    {
+     "type": "prose",
+     "paragraphs": [
+      "The life of farm fences is difficult to determine because of the wide variation in conditions affecting its length of service. The data given in table 9 and on page 22 are of value in weighing the effects of certain factors. However, in general, the life of a fence depends upon the weight or gage of wire.",
+      "Table 9. — Distribution, life, and use of woven-wire and harhed-wire fencing on different types of farms in Illinois ^ Grain Item Dairy Livestock Mixed Average size of farm.",
+      ". acres Fence per acre.,rods 5. 12 6. 18 6.8 6.03 - Woven wire.",
+      "percent",
+      "Excellent",
+      "Over 20 years.",
+      "Condition:",
+      "Excellent",
+      "62.8 published.",
+      "The service given by different widths of woven wire ^ has been found to be as follows: 26 inches, 17.2 years; 32 inches, 17 years; 36 inches, 18.3 years; 39 inches, 18.8 years; 42 inches, 19.9 years; 45 inches, 21.7 years; 47 inches, 18.9 years.",
+      "The following tabulation indicates the service given by different weights of woven-wire fencing:",
+      "Size of wire: Years"
+     ]
+    },
+    {
+     "type": "prose",
+     "paragraphs": [
+      "No. 7 top, No. 9 bottom laterals, and stays No. 11 or No. 12 20 No. 9 top and bottom No. 10 laterals and stays 19 No. 9 top and bottom, No. 11 laterals and stays 18 No. 9 top and bottom, No. 12 laterals and stays 17 No. 9 top and bottom, No. 11 laterals. No. 12 stays 18 No. 10 top and bottom, No. 11 laterals and stays 17 No. 11 top and bottom, No. 12 laterals and stays 15 No. 12 top and bottom, No. 14 laterals and stays 13"
+     ]
+    }
+   ],
+   "id": "sec-17-life-of-fences"
+  },
+  {
+   "label": "COST OF FENCING",
+   "blocks": [
+    {
+     "type": "prose",
+     "paragraphs": [
+      "The initial cost of large-size wire is more than that of the smaller sizes, but it is more economical in the long run because of its longer life. The cost of construction for the heavier fencing is practically the same as that for the lighter weights. Also the greater widths are more durable than the narrow ones, and the cost of maintenance is less.",
+      "The number of rods of fence that may be erected in a day, will vary with the soil condition, topography, efficiency of labor, and type of fence erected. No single table of cost data can be prepared which will enable a farmer to make a close estimate of the cost of any fence for any locality. However, table 10 in combination with the other tables will permit of fair estimates covering a wide range of conditions.",
+      "Table 10 is based on a wage of $1.50 per day. Wages paid to skilled fence crews may often be higher, but because of their skill and superior equipment they may do the work at a lower unit cost than common labor.",
+      "Data are given for an average day's work under the conditions specified, and a comparison of estimated cost of fence construction using the typical fences shown in figure 5 and with posts set 1 rod apart. The prices assumed are not average prices but are well within the range of farm prices. If the unit price of fence is known, estimates of cost of fencing for other specifications than those given in table 11 may be made by comparing with the price per rod.",
+      "3 From U. S. Dept. Agr. Bull. 321, Cost of Fencing Farms in the North Central States. Out of print.",
+      "cDt>: 1 CO M Ti5 «5 1-: OS PI?2g; g§^^^5f5S I I I ^!"
+     ]
+    }
+   ],
+   "id": "sec-18-cost-of-fencing"
+  },
+  {
+   "label": "CONSTRUCTION METHODS",
+   "blocks": [
+    {
+     "type": "prose",
+     "paragraphs": [
+      "Good workmanship is an important factor in determinino; the life and service of a farm fence. A careless or loosely biult fence will be costly to maintain and will cause frequent annoyance.",
+      "After the fence line has hem located, the ground should be cleared of all obstructions such as stones, stumps, brush, and trash. When the corners are located, a line of sight poles may be erected at important points or a line stretched. The locations of the post holes are then established along this line and marked with pegs, where exact spacing is necessary. The spacing and depth of post holes are governed by the factors previously discussed (p. 30). An auger, (fig. 28, B) is conmionly used to make post holes in a loose soil or the l^lack loams of the Corn Belt, while in heavy clays, a spade or digger is used In stony land it is sometimes necessary to blast.",
+      "Steel posts are commonly driven to the desired depth. Occasionally wood posts are sharpened and driven. A driving cap of steel or iron is employed to protect the top end of steel posts when driven with a maul, (fig. 22, A). A wood block may be used for the same purpose in driving wood posts. In driving posts with a sledge or maul the work can be done more easily if the driver stands 2 or 3 feet above the ground. A wagon may be used for this purpose as well as for hauling the posts."
+     ]
+    },
+    {
+     "type": "note",
+     "text": "Figure 28. — Various tools used in the construction of farm fences: A, Spade; B, post auger; C, post tamper; 2), round-pointed shovel; E', spoon shovel for removing dirt; F, two-jack fence stretcher."
+    },
+    {
+     "type": "prose",
+     "paragraphs": [
+      "One man using a sliding sleeve of approximately 17 pounds weight (fig. 22, B) may set steel posts at the desired depth. If long lines of fence are to be erected the use of motor-operated drivers or augers may be justified.",
+      "The appearance of the fence line is often marred by setting the posts in irregular alinement or at different heights and spacings. When steel posts are used the fence may be stretched before driving the line post. The fence will maintain alignment and help in obtaining even spacing. The tops of wood posts may be cut off evenly after they have been lined and set. On fairly level ground the post may be set at a regular height by a gage mark on the tamping bar.",
+      "A good tamping bar may be made either of steel or wood faced with steel (fig. 28, (7). A steel bar 1 inch in diameter or an old piece of shafting pointed on one end and with a fiat head welded or upset on the other end is very useful. The pointed end may be used in starting holes for driven posts and for removing rock or other obstructions from holes. Posts must be firmly set in order to maintain an erect position. A small amount of soil should be backfilled at a time and well tamped before more is added."
+     ]
+    }
+   ],
+   "id": "sec-19-construction-methods"
+  },
+  {
+   "label": "BRACING POSTS",
+   "blocks": [
+    {
+     "type": "prose",
+     "paragraphs": [
+      "Failures of corner posts are all too common and greatly decrease the life and serviceability of the fence. It is highly important that corner brace posts be firmly set. If concrete is used it must be thoroughly set before the fence is stretched. Posts must not only resist the impact of stock but also, in some localities, the heaving action of frost."
+     ]
+    },
+    {
+     "type": "note",
+     "text": "Figure 29 helps to reveal the action of normal forces or strains which may be placed on corner and brace posts. Tests prove that a woven-wire stretcher may exert a force of more than 10,000 pounds and that many brace posts fail under a strain of 6,000 pounds or even less. Hence the importance of proper tension of wire and proper bracing of posts is obvious."
+    },
+    {
+     "type": "note",
+     "text": "Figure 29, A, illustrates a wide woven-wire fence used as line wires to put a uniform or evenly distributed load on the post or an equivalent single load at point/. The reaction of the post and braces to the pull of the fence is opposite to that of the fence stretcher and of equal stress. To resist these forces there must be equal resistance offered by the soil to movement of post at point e and to overturning at This overturning action may be transmitted to c along the dotted line and thus to point a or directly to h if the member cd is omitted. Any movement of point d tends to lift point a or & out of the ground. Resistance to movement of point c equal to that of d may be opposed by a brace, ce, which is m compression, and hence this member must have stiffness, such as a 4- by 4-inch brace or a piece of pipe. The other members, ac and hd, are in tension and hence may be held by a wire or rod."
+    },
+    {
+     "type": "prose",
+     "paragraphs": [
+      "The angle hce of the brace is important, since if the posts are too close, less bracing and more uplifting of the post he occurs. Thus, if in figure 29, B, we apply the load at the center (/) with a brace ce at an angle of 45°, the horizontal pull and the uplifting component are equal, as represented by the arrows, and c revolves about e, with a lever arm of the resultant force applied at point /. If the angle is larger than 45° more uplifting and less bracing occurs, but more bracing is obtained if the angle is less than 45° (fig. 29, C), This results in less uplift and more bracing and is further decreased in D. However, the flatness of the angle may be overdone as the brace shown in figure 29, E, which obtains only the added ground resistance of the second post with no change in the uplift motion.",
+      "- Steel post y. Steel angles^ 57 /K>V/y<vV>A'^v//^o//\\sv/V<xV>>/,NVAv^^ Li [] K The brace post should not be closer than 8 feet, but 10 feet is better and permits the use of a brace 12 feet long. In order to reduce the uplift, the top end of the diagonal brace should not be too close to the top of post.",
+      "Some of the more common and most effective forms of bracing are shown in figure 29, jP to J. Borm C is more efficient than D since the"
+     ]
+    },
+    {
+     "type": "note",
+     "text": "Figure 29. — Principles of and general forms for bracing fence posts: The load or strain of a fence line applied uniformly to post de, or concentrated at point /, illustrates the compression and tension members of fence bracing; jB, C, I), and E compare the lifting and horizontal component forces of a fence strain on the brace post as affected by an^e of brace of 45° or less; F, post braced with a strut and wire to an anchor or deadman; G and /, post braced by strut and tie; cleats used to resist movement of individual post, horizontally or vertically; /, a less effective form of bracing than G; K, an effective form commonly used for bracing steel posts."
+    },
+    {
+     "type": "prose",
+     "paragraphs": [
+      "far:\\l fences brace resists better the overturning' of corner post. Form F is similar to G but mucli more efficient since the tie is fastened to an anchor, or deadman, and the uplift on the corner post is greatly reduced. The brace post carries the fence tension load and permits a smaller corner post. A further use of this principle is shown in figure 30. The form / (fig. 29) is least efficient of all; K is a very eft'ective form used for steel posts and consists of pipes or angle irons. Other forms for steel posts are shown in figures 9 and 35. Cedar posts such as are shown in figure 31 when well-braced should last for years."
+     ]
+    },
+    {
+     "type": "note",
+     "text": "Figure 25 shows the use of an inexpensive turnbuckle, which is an improvement over a twisted wire and permits adjustment of the tie when necessary."
+    }
+   ],
+   "id": "sec-20-bracing-posts"
+  },
+  {
+   "label": "POST ANCHORS",
+   "blocks": [
+    {
+     "type": "prose",
+     "paragraphs": [
+      "The purpose of an anchor or bearing plate is threefold; to resist strain of fence tension, impact of livestock, and frost heaving. Movement of brace posts may be resisted by use of bearing boards which press against the earth. They are placed on opposite sides of the post (fig. 29, G, Hj and /). These boards also aid in resisting frost action and are effective as long as the bolts or spikes hold. Anchorage for the tie wires may take the form of a deadman or an improved form of buried plate (figs. 30 and 32) bearing against undisturbed soil. The latter may be used in the corner post hole, or a special hole may be dug. Plates are firmly fastened to steel posts (fig. 21) pointed so as to permit driving and deformed so as to resist pressure against"
+     ]
+    },
+    {
+     "type": "note",
+     "text": "Figure 30. — A good corner post bracing using deadmen anchors for brace wires."
+    },
+    {
+     "type": "note",
+     "text": "Figure 31. — Corner post of cedar with pipe struts."
+    },
+    {
+     "type": "note",
+     "text": "Figure 32. — A buried plate anchor, with a driven tie rod."
+    },
+    {
+     "type": "prose",
+     "paragraphs": [
+      "swaying or tipping. Because of the small size of steel posts, bearing plates (fig. 21) are used to resist the pressure of livestock. Figure 33 shows a firm anchor attached to the bottom end of a steel post which may be revolved and expanded so as to cut into the soil to form a base and serve as an anchor against heaving by frost. Figure 34 shows a somewhat different anchor consisting of two angle irons driven below the surface of the soil and fastened to the post by a suitable joint. Line posts are braced about every 40 rods (fig. 35). Such bracing will increase the life of the fence.",
+      "Special bracing and anchorage are required whenever fence lines depart from straight lines or on stretches (fig. 36) where there is a turning and uplifting action of a post caused by a pull from two directions. This is best resisted by a tie or brace acting in the direction of the resultant force, that is, set so as to equally divide the angle between the fences. While such a brace is sometimes in the way, it is more effective than a tie.",
+      "Posts set in low spots or valleys are sometimes weighted (figs. 37 and 38) so as to offset the uplift due to wire tension. Boards or cross"
+     ]
+    },
+    {
+     "type": "note",
+     "text": "Figure 35. — A braced post in the fence line increases the life of a fence."
+    },
+    {
+     "type": "note",
+     "text": "Figure 36. — Braces are necessary on curves."
+    },
+    {
+     "type": "prose",
+     "paragraphs": [
+      "cleats as shown in figure 29, H, or posts anchored in concrete are also used."
+     ]
+    }
+   ],
+   "id": "sec-21-post-anchors"
+  },
+  {
+   "label": "SPLICING",
+   "blocks": [
+    {
+     "type": "prose",
+     "paragraphs": [
+      "The open loop should not be used in splicing a wire as the square corners formed tend to cut, causing the wire to break more readily. The sphce called Western Union has been found most lasting after years of service (fig. 39). Such a splice can be made easily with the tool shown in figure 40, A. When the stays are 12 inches apart there is usually suflacient wire available to make a good spHce between stays, but with stays 6 inches or less apart less wire is available, and the form shown in figure 39 is used."
+     ]
+    },
+    {
+     "type": "note",
+     "text": "Figure 37. — A weighted corner post in a low, soft spot."
+    },
+    {
+     "type": "note",
+     "text": "Figure 38. — Setting posts in depression. A, use of cleat; B, stone or other"
+    },
+    {
+     "type": "prose",
+     "paragraphs": [
+      "heavy anchor. with splicing tool."
+     ]
+    }
+   ],
+   "id": "sec-22-splicing"
+  },
+  {
+   "label": "UNROLLING AND STRETCHING WOVEN-WIRE FENCE",
+   "blocks": [
+    {
+     "type": "prose",
+     "paragraphs": [
+      "The first step is to partially unroll enough fence to fasten to the corner or starting post. Fasten the ends of the wires around the post and tie them firmly, being careful to get the stay wires vertical. Unroll the fence, keeping the bottom wire close to the post and the inner side of the roll next to the post, so that the wire will cling to the post when stretched."
+     ]
+    },
+    {
+     "type": "note",
+     "text": "Figure 39. — The Western Union spHce, suitable for woven wire, is easily made"
+    },
+    {
+     "type": "note",
+     "text": "Figure 40. — Convenient fence tools: A, Splicing tool; B, a double-crimp tool; and C, a single-crimp tool."
+    },
+    {
+     "type": "prose",
+     "paragraphs": [
+      "The wire should, if possible, be placed on the side of the posts next to the livestock; this prevents the staples from being pulled by the crowding of the livestock. Along highways the wire is usually nailed on the side next to the highway to permit stretching the wire without the interference of cross fences.",
+      "Stretching should not begin until all concrete is properly set and the posts firmly bedded. Line posts may be set after the fence has been stretched. It is necessary to have a strong stretcher with dependable clamps which will not slip and cause injury to the wire or operator.",
+      "Stretchers used for barbed wire are of three general types — block and fall, lever, or geared. Stretchers for woven wire may have one or two jacks (fig. 41), which are anchored to a convenient tree or temporary post set for the purpose. Figure 42 shows a fence being stretched with a single-jack stretcher. The single jack is satisfactory for narrow fencing such as ordinary hog wire, but two should be used for greater widths."
+     ]
+    },
+    {
+     "type": "note",
+     "text": "Figure 41. — Geared double-jack woven-wire stretcher."
+    },
+    {
+     "type": "prose",
+     "paragraphs": [
+      "In fastening end wires to corner posts and gateposts, pipe or bars draw^n taut by means of bolts are often used (figs. 24 and 25). These also provide a means for releasing or tightening wire tension according to seasonal demand, wliich is important in some sections. Using turnbuckles (fig. 25) is a novel feature in tightening brace wire and is said by the Oklahoma Agricultural Experiment Station to be well worth while. In removing slack from fence lines the crimpers shown in Wires should not be fastened directly to trees. If a tree is in a fence line, spikes may be driven into the tree and the fence wired to these, or a strip 2 inches thick may be nailed to the trunk and the fence fastened to this."
+     ]
+    },
+    {
+     "type": "note",
+     "text": "Figure 42. — Stretching the fence with a single-jack stretcher."
+    },
+    {
+     "type": "prose",
+     "paragraphs": [
+      "After the fence has been unrolled the clamp bar of the stretcher should' be firmly anchored to the fence. Secure the bar in a vertical position parallel to the stays and at a distance from the corner post which will permit the cutting and tying of wires around the post. An equal number of wires should be placed above and below the jack so as to obtain an even pull. Attach the chain to the pull post which has been previously set (fig. 42). Check the fence line to remove any snags and continue the stretching until the proper tension is obtained, which is when the curvature of the tension loops has been reduced about one-half. Stretch the line tightly but do not pull out the tension curves. Fences are more often understretched than overstretched."
+     ]
+    },
+    {
+     "type": "note",
+     "text": "Figure 40, B and C, are important new tools aiding in maintenance of fence lines."
+    },
+    {
+     "type": "prose",
+     "paragraphs": [
+      "The fence may now be fastened firmly to the anchor post, if the fence is being built on an even terrain; otherwise it will be necessary to attach it to the line posts and intermediate anchor posts at the controlling points, such as hills and valleys, as illustrated in figure 38. In this case it will be necessary to release the strain on the stretcher as additional length of fence is required.",
+      "The top wire is then cut and tied around the corner post and made taut with a single wire or end stretcher; the bottom wire and other line wires are then fastened in order.",
+      "Do not stretch the wire around a corner, but cut and tie at all angles sharper than 45^. A good pair of wire cutters or pliers are essential. Special fence pliers in one of several forms may be obtained and are very convenient (fig. 43). Ordinarily not more than one roll, or 40 rods, is stretched at one time, and the brace posts are set up at these points. Somewhat more skill is required to stretch longer lines, but lines up to one-half mile have been successfully handled. Anchor posts and some labor and time in traveling back and forth may be saved by stretching between the ends of two rolls after the fencing has been properly lined up, leaving sufficient wire in the center to properly splice the rolls (p. 41).",
+      "The woven wire is then fastened to each line post and the barbed wire unrolled and stretched. When two or more lines are to be used, a reel or sled is convenient for unrolling two wires at a time. A cart may be easier to move about, but the sled is somewhat safer to handle."
+     ]
+    }
+   ],
+   "id": "sec-23-unrolling-and-stretching-woven-wire-fenc"
+  },
+  {
+   "label": "LIGHTNING PROTECTION",
+   "blocks": [
+    {
+     "type": "prose",
+     "paragraphs": [
+      "Many cattle are killed by lightning carried along a fence. In areas subjected to frequent thunderstorms it is an excellent practice to ground the fence line about every 40 rods, particularly in fence corners, where cattle are inclined to collect. Grounding a wire fence in the vicinity of high-voltage power lines is a safety precaution that should not be neglected. When steel posts are used, the fence is automatically grounded. The best way to ground a fence on wood posts is to insert steel posts or pipes at intervals along a line. The single wire sometimes stapled vertically to the post is short-lived and generally useless as a lightning conductor."
+     ]
+    },
+    {
+     "type": "note",
+     "text": "Figure 43. — A combination tool handy for fencing, consisting of a plier, staple puller, wire cutter, splicer, and emergency hammer."
+    }
+   ],
+   "id": "sec-24-lightning-protection"
+  },
+  {
+   "label": "GATES AND ENTRANCES",
+   "blocks": [
+    {
+     "type": "prose",
+     "paragraphs": [
+      "The location of the gate is of more importance than its construction, since it must be convenient to fields or barn lot, and safe if next to a highway. The choice of a gate and its construction depend upon its use.",
+      "The entrance to a roadway must be well-drained to prevent erosion and to permit all-weather use; approaches should have an inner radius of not less than 30 feet and up to 40 feet where tractor and trailer are used. Square turns with a small turning space may be satisfactory for horso-drawn vehicles, but easy curves are required for motor vehicles (fig. 44). Driving straight ahead is preferable to backing and turning."
+     ]
+    },
+    {
+     "type": "note",
+     "text": "Figure 45. — A hidden farm entrance is dangerous to farmer and traveler."
+    },
+    {
+     "type": "prose",
+     "paragraphs": [
+      "The importance of a safe entrance ofi' a main highway increases as the speed of travel on highways increases. Figure 45 shows a dangerous farm entrance since the highway is hidden from the driver's view by trees. A slow-moving vehicle or farm implement in coming out of such an entrance may block the highway and endanger both farmer and motorist. Figure 46 shows an improved field entrance with an offset extending inward beyond the main fence Hne. Such an offset must extend at least 20 feet back from the highway to provide for all implements likely to be used. A level entrance or one on a gentle slope is less trying on the brakes and far safer than one located on a hillside.",
+      "Culverts may be built large enough for use as cattle underpasses. If built solely as a cattle pass they are necessarily expensive but may be justified for registered stock. Whether a lane is advantageous depends upon its cost, the saving of labor, and needed protection of livestock. The shape of the farm and position of fields also must be considered. The width of pasture lanes may vary from 20 to 50 feet. Loss of crop acreage, value of land, amount of livestock and the need for such a lane will determine the proper width. Lanes less than a rod wide are difficult to keep in grass where used regularly by several head of stock."
+     ]
+    },
+    {
+     "type": "note",
+     "text": "Figure 47 shows how stock may be safeguarded from traffic by means of a lane parallel to the highway."
+    },
+    {
+     "type": "prose",
+     "paragraphs": [
+      "A pleasing entrance adds much to the attractiveness of a farmstead. A well-designed entrance can do much to advertise the farm and farm products. Figures 44 and 59 illustrate these possibilities. Stone, brick, and concrete, either separately or in combination, can be used. The choice of design depends in part upon availability of material and labor."
+     ]
+    },
+    {
+     "type": "note",
+     "text": "Figure 46. — The gate set back about 20 feet from fence line adds to the safety of the entrance to field and pasture."
+    },
+    {
+     "type": "prose",
+     "paragraphs": [
+      "The cheapest form of wire gate (fig. 48) is made of three or four strands of wire fastened to a wood or steel bar and held by loops of wire at the gatepost. In a timbered section pole gates (fig. 49) may be economically used for fields entered infrequently. The sliding form of simple board gate is cheap and may be used for cultivated fields (fig. 50). Entrances to farmstead and barn lots are much used and should have gates that are substantial and easy to operate."
+     ]
+    },
+    {
+     "type": "note",
+     "text": "Figure 49. — A simple pole gate for an isolated pasture."
+    },
+    {
+     "type": "prose",
+     "paragraphs": [
+      "Driveway and entrance gate, may be had in several forms, wood or steel, plain or ornamental. The ordinary farm entrance gate is usually a swinging gate and may swing either or both ways."
+     ]
+    },
+    {
+     "type": "note",
+     "text": "Figure 50. — A cheap three-board sliding gate operated without hinges."
+    },
+    {
+     "type": "prose",
+     "paragraphs": [
+      "A gate that drags on the ground is difficult to operate. A few hours of labor spent in the construction and proper hanging of a gate will save time and much aggravation."
+     ]
+    },
+    {
+     "type": "note",
+     "text": "Figure 51. — A good farm gate hung on strong liinges."
+    },
+    {
+     "type": "prose",
+     "paragraphs": [
+      "The width of the gate will vary with its use, the size of the herd, and the kind and width of implements to be passed. The common widths are 8, 10, 12, 14, and 16 feet. The minimum track width is usually 8 feet; turning and entering at the same time calls for greater",
+      "width and a radius not less than 30 feet. Binders and combines or loaded hay wagons require widths from 14 to 16 feet for convenient entrance. (Jates from feed lots, etc., usually close from the lot side, while entrance gates to farmsteads should swing both ways. A single swinging gate (fig. 51) is more convenient to operate than a double gate.",
+      "Lightweight gates increase the ease of operation, but gates of too light construction are easily broken by stock crowding against them or by being struck by automobiles or trucks. Figure 52 illustrates a substantial gate guarding an entrance through which large herds must pass. The planks on the fence adjacent to the gate lessen the risk of damage.",
+      "The common heights of farm gates are 48, 50, and 55 inches. Steel gates often weigh less than 100 pounds; wood gates may weigh 200 pounds or more."
+     ]
+    },
+    {
+     "type": "note",
+     "text": "Figure 52. — A substantial ranch gate with reinforced gateposts."
+    }
+   ],
+   "id": "sec-25-gates-and-entrances"
+  },
+  {
+   "label": "BRACING GATES",
+   "blocks": [
+    {
+     "type": "prose",
+     "paragraphs": [
+      "The object of bracing is to prevent the sagging and racking of the gate. Bolts and well clinched cut nails should be used. Rods or wire may be used to prevent racking or to support the weight of the gate as shown in figure 53. A well-braced gate is easy to operate and is durable. Many braces are pooi'ly placed, and the strength added is entirely dependent upon the resistance to slippage of bolts and nails. The efficient brace for a gate is a prop (fig. 54), and it gains strength by the stiffness of this member as well as firmness of anchorage by bolts and nails. The cross braces in figures 52 and 53 decrease racking and add stiffness to resist shock from livestock.",
+      "With steel gates distortion may be prevented by using adjustable wire ties or rods as in figure 55, A and B. Using steel rods gives a more positive grip of hinges and makes the gate lighter.",
+      "Yard and paddock gates must be substantial to withstand frequent shocks from livestock confined in small enclosures (fig. 52). Some con- FAKMERS\" BULLETIN 183 2"
+     ]
+    }
+   ],
+   "id": "sec-26-bracing-gates"
+  },
+  {
+   "label": "GATE",
+   "blocks": [
+    {
+     "type": "note",
+     "text": "Figure 54. — Detailed plan of gate."
+    },
+    {
+     "type": "note",
+     "text": "Figure 55. — Two forms of steel gates: A, A light gate of pipe frame and diamoiid-mesh wire with wire tie; B, a steel gate of angle iron and woven wire — cross ties and stays of light angle iron."
+    }
+   ],
+   "id": "sec-27-gate"
+  },
+  {
+   "label": "CATTLE GUARDS AND AUTOMATIC GATES",
+   "blocks": [
+    {
+     "type": "prose",
+     "paragraphs": [
+      "Cattle guards and automatic gates are very handy for use with automobiles and trucks. Cattle guards, as shown in figures 57 and Figure o(). A siiujjle board gate with angle-iron braces and overhead wire ties for gateposts."
+     ]
+    },
+    {
+     "type": "note",
+     "text": "Figure 57. — A cattle guard of iron pipe. The pipes may be removed for cleaning. Wire guards are sufficient for sheep and goats."
+    },
+    {
+     "type": "prose",
+     "paragraphs": [
+      "58, are very useful for automobiles and may be built strong enough for trucks by using discarded steel rails or small I-beams. Pipes vary from!}( to 2 inches in diameter and are spaced from 6 to 9 inches center to center. Too-wide spacing causes severe jolting and may bring; about damage to the supports from loaded trucks. The grated area is from 4 to 6 feet wide and forms an efrective })arrier for the larger livestock. Goats and sheep will walk through if a smooth path 2 inches or more in width is provided. They are effectively restricted by wire oi metal wings, as shown in figures 57 and 58.",
+      "The open central space (fig. 58) and the V-shaped covering on the timbers are further obstacles respected by goats. The pit 12 to 18 inches below the grate or bars is part of the guard. The question of the drainage of this pit is important. If mosquitos or weeds become troublesome, kerosene, crankcase oil, or chemicals may be used. The"
+     ]
+    },
+    {
+     "type": "note",
+     "text": "Figure 58. — A goatproof cattle guard with metal shields. The central opening permits cleaning and discourages goats and sheep from crossing."
+    },
+    {
+     "type": "prose",
+     "paragraphs": [
+      "FiGUBB 60. — An automatic sliding gate operated from the automobile.",
+      "bars should be removable so that the i)it may be cleaned occasionally. Wliere pits are too objectionable a raised ramp may be used, but a level ramp is usually preferred."
+     ]
+    },
+    {
+     "type": "note",
+     "text": "Figure 61. — A ljuniper gate partially open; it may be locked open for the free passage of cattle or trucks. The gate swings from a chain or cable and closes by gravity."
+    },
+    {
+     "type": "prose",
+     "paragraphs": [
+      "Automatic gates for automobiles or other vehicles are made in three forms — swinging, tilting, and sliding. They may be operated by a pull rod, as shown in figures 59 and 60, or by a lever or cam operated",
+      "by a car or truck. The bumper or swiuorin^ gate shown in figure 61 may be pushed open by cars. Any form of vehicle or Uvestock may pass through tliis gate when open, wliereas a second gate is necessary when the cattle-guard form (fig. 58 ) is used. Such gates swing from a central support of chains or cable and are very convenient under some conditions, but fenders, door handles, and truck bodies as well as the gate may suffer damage when the gate is carelessly or unskillfully operated.",
+      "The balanced or weighted gate ofi'ers some advantages since it is easily operated and less substantial gateposts may be used. An early form used a rock weight on an extended arm of the top rail of the gate. Figure 62 shows an improved modern form, wiiich is balanced and is adjustable with respect to height. This permits the passage of small livestock underneath or its use over snowdrifts."
+     ]
+    },
+    {
+     "type": "note",
+     "text": "Figure 62. — A balanced gate adjustable as to height shown m raised position. Dotted lines show the position of the gate and weight when lowered."
+    }
+   ],
+   "id": "sec-28-cattle-guards-and-automatic-gates"
+  },
+  {
+   "label": "GATEPOSTS AND HARDWARE",
+   "blocks": [
+    {
+     "type": "prose",
+     "paragraphs": [
+      "Gateposts should be substantial, usually not less than 10 or 12 inches in diameter and should be set in the ground at least 4 feet and firmly anchored. Gateposts that creep and spread apart cause much difficulty with gate latches. Frost action, gate weight, and fence tension all combine to produce movement of gateposts. Gateposts may be permanently tied together, as in figure 56, to prevent creeping. When gateposts are set they should, at least temporarily, be tied together and so held until firmly tamped or set. The chain used in The use of lag screws for hinge anchors is unsatisfactory, particularly with heavy gates. Water causes rotting and weakening of the wood, permitting the screws topull out. Hook bolts extending through the post are more satisfactory. Unauthorized entrance by lifting the ^ate from its hiiiires niiiy be ]}revento(l by tiiniiiig the top fiook down. The strap lunges shown in figure 52 are extra long, and all sharp edges are flattened and beveled so as to avoid injury to livestock. The simple hook shown in figure 54 may be used when the gate opens one way. In many cases a gate latch in the form of a hook and bolt may be made to support the outer end of the gate and thus reduce the strain on gateposts. A supporting block under the corner of the gate may also be used."
+     ]
+    },
+    {
+     "type": "note",
+     "text": "Figure 63. — A sliding gate latch notched to make it stock proof. Padlock and chain prevent theft of stock."
+    }
+   ],
+   "id": "sec-29-gateposts-and-hardware"
+  },
+  {
+   "label": "MAINTENANCE OF FENCES",
+   "blocks": [
+    {
+     "type": "prose",
+     "paragraphs": [
+      "Maintenance is an important item to consider in choosing a fence for a given condition. The total cost of fencing includes interest, repairs, depreciation, interest on the land occupied by the fence row, and the cost of cleaning fence rows and keeping down weeds. Cheap materials and cheap construction lead to high cost of maintenance and a short-lived fence. Annual depreciation of fences lasting 20 years is only 5 percent, whereas if the life of the fence is 15 years the depreciation is 6.6 percent. In permanent fences good grades of material and good workmanship are cheapest in the long run. Studies made in the Northeastern States and the Corn Belt reveal that the annual cost of maintenance may vary from 4 to 6 cents per rod of ware fencing, or from about 50 to 60 cents an acre. These data represent approximate averages and may be widely altered by specific conditions."
+     ]
+    },
+    {
+     "type": "note",
+     "text": "Figure 63 insures a safe lock and permits the use of a padlock when desired. Large snaps made with rust-resistant bolts in place of padlocks are sometimes used."
+    },
+    {
+     "type": "prose",
+     "paragraphs": [
+      "Spring and fall are the most favorable seasons to inspect fences, drive down posts heaved by winter frosts, repair, relocate, or abolish fences. In moving a fence line the removal and re-use of the wire or disposal is often a problem. Old barbed wire may be rolled on old barrels. Wire that is unsatisfactory for re-use may be placed in ditches or fastened to stakes to decrease soil erosion, but in any case should not be left in fence corners or any place where it may be a menace to livestock.",
+      "The re-use of fence posts in relocating fences is often determined by the difficulty of removing sound posts. Post pullers may be purchased, or a puller similar to figure 64 may be made. A tractor or a team of horses with a chain and pole is often useful.",
+      "Along highways the soil sometimes erodes and slides into the ditch, making it necessary to shift the fence line. The cooperation of the highway authorities in sodding or planting vines or shrubs to reduce soil washing will aid in such cases. The use of tile in place of ditches is also helpful. In other cases there appears to be little help outside of moving the fence back from the property line."
+     ]
+    },
+    {
+     "type": "note",
+     "text": "Figure 64. — Suggestions for pulling fence posts: Ay A home-made wood-frame post puller; B, a steel form of puller; C, a form for pulling a post with a team or tractor."
+    },
+    {
+     "type": "prose",
+     "paragraphs": [
+      "It is always helpful to have the highway fence lines seeded to grass or hay crops which keep down weeds and can be mowed easily. Road engineers now pay more attention to leaving banks so that they may be taken care of easily. Careless smokers often start fires which cause heavy losses of fences and crops. Many farmers plow a strip several furrows wide along the fence line as a fireguard."
+     ]
+    },
+    {
+     "type": "note",
+     "text": "A note on old advice: electric-fence guidance predates modern controllers and safety standards; use approved controllers and follow current safety practice. Handle treated posts and preservatives with current precautions. Barbed wire is hazardous to horses."
+    }
+   ],
+   "id": "sec-30-maintenance-of-fences"
+  }
+ ]
+}

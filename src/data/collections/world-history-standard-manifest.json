@@ -1,0 +1,106 @@
+{
+  "collectionId": "v-09",
+  "slug": "v-09-world-history-standard",
+  "title": "World History — Standard Narrative",
+  "generated": "2026-12-30",
+  "workCount": 10,
+  "zip": {
+    "filename": "world-history-standard-complete.zip",
+    "bytes": 8502550,
+    "sha256": "8b6cb0f3ca1b64ef707c33e348286fae7e9337248905a277ee9c96644619053a",
+    "contents": "README.txt, manifest.json, and pdfs/ — 10 print-ready US Letter PDFs."
+  },
+  "omnibus": [],
+  "works": [
+    {
+      "slug": "herodotus-histories-vol-1",
+      "title": "The Histories (Volume I: Books I–IV)",
+      "shelf": "ancient-greece",
+      "filename": "herodotus-histories-vol-1.pdf",
+      "bytes": 841686,
+      "pages": 195,
+      "sha256": "3cf369bc90fd38da2739f8058b595c80a17f32a1983f1344619c358e045bca74"
+    },
+    {
+      "slug": "thucydides-peloponnesian-war",
+      "title": "History of the Peloponnesian War",
+      "shelf": "ancient-greece",
+      "filename": "thucydides-peloponnesian-war.pdf",
+      "bytes": 1107212,
+      "pages": 238,
+      "sha256": "1d8d5188b900bd7dfa297a83f166512a22cbc3eb26ce4d98a47d8063ab1982a7"
+    },
+    {
+      "slug": "xenophon-anabasis",
+      "title": "Anabasis (The March Up Country)",
+      "shelf": "ancient-greece",
+      "filename": "xenophon-anabasis.pdf",
+      "bytes": 530128,
+      "pages": 111,
+      "sha256": "9ea0f4c52ffff053cc67ba08a9120cd7e179d7bf2a76c4ef22576528d5276b09"
+    },
+    {
+      "slug": "caesar-gallic-war",
+      "title": "The Gallic War (De Bello Gallico)",
+      "shelf": "rome-late-antiquity",
+      "filename": "caesar-gallic-war.pdf",
+      "bytes": 916632,
+      "pages": 198,
+      "sha256": "95643f58a6ae05529a5ec60af2856dbba40bae5e7162e65e1d120829c7392b5e"
+    },
+    {
+      "slug": "tacitus-germania-agricola",
+      "title": "The Germany and the Agricola",
+      "shelf": "rome-late-antiquity",
+      "filename": "tacitus-germania-agricola.pdf",
+      "bytes": 319121,
+      "pages": 65,
+      "sha256": "02c3cf80a9304512a3c50cb154d5ead944c0358c502ed263961e69519094f47b"
+    },
+    {
+      "slug": "gibbon-decline-and-fall-vol-1",
+      "title": "Decline and Fall of the Roman Empire (Vol. I)",
+      "shelf": "rome-late-antiquity",
+      "filename": "gibbon-decline-and-fall-vol-1.pdf",
+      "bytes": 1646487,
+      "pages": 345,
+      "sha256": "9e1c0e1d0cfa965e48c374f27793405327ddddf76d3f5dcfca9b07c334d99f16"
+    },
+    {
+      "slug": "einhard-lives-of-charlemagne",
+      "title": "Early Lives of Charlemagne",
+      "shelf": "medieval-renaissance",
+      "filename": "einhard-lives-of-charlemagne.pdf",
+      "bytes": 271327,
+      "pages": 57,
+      "sha256": "4c9f700dc7f2ffa175e8dc0ad1f269acaca09fa1ac614128fec5049dab300a2e"
+    },
+    {
+      "slug": "burckhardt-renaissance-italy",
+      "title": "Civilization of the Renaissance in Italy",
+      "shelf": "medieval-renaissance",
+      "filename": "burckhardt-renaissance-italy.pdf",
+      "bytes": 1448720,
+      "pages": 303,
+      "sha256": "e6734237299eb389010e11d03746e8d1cf3727c6b7e7590741f6b97f8f4de191"
+    },
+    {
+      "slug": "wells-short-history-of-the-world",
+      "title": "A Short History of the World",
+      "shelf": "global-synthesis",
+      "filename": "wells-short-history-of-the-world.pdf",
+      "bytes": 795897,
+      "pages": 218,
+      "sha256": "fb223d78cd5007c7212518bae1c7d1b7ae9e53dbff30c40c0326187ebc42793a"
+    },
+    {
+      "slug": "van-loon-story-of-mankind",
+      "title": "The Story of Mankind",
+      "shelf": "global-synthesis",
+      "filename": "van-loon-story-of-mankind.pdf",
+      "bytes": 752949,
+      "pages": 168,
+      "sha256": "ed15119dc93c254ac971d7ebcf216911b8594698982d418399f79e5fd6052dc2"
+    }
+  ]
+}

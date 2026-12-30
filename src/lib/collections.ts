@@ -9,6 +9,18 @@ import foundationalManifest from '../data/collections/us-foundational-documents-
 import sacredMeta from '../data/collections/sacred-texts/collection.json';
 import sacredIndex from '../data/collections/sacred-texts/index.json';
 import sacredManifest from '../data/collections/sacred-texts-manifest.json';
+import worldHistoryStdMeta from '../data/collections/world-history-standard/collection.json';
+import worldHistoryStdIndex from '../data/collections/world-history-standard/index.json';
+import worldHistoryStdManifest from '../data/collections/world-history-standard-manifest.json';
+import worldHistoryAltMeta from '../data/collections/world-history-alternate/collection.json';
+import worldHistoryAltIndex from '../data/collections/world-history-alternate/index.json';
+import worldHistoryAltManifest from '../data/collections/world-history-alternate-manifest.json';
+import educationMeta from '../data/collections/education-curriculum/collection.json';
+import educationIndex from '../data/collections/education-curriculum/index.json';
+import educationManifest from '../data/collections/education-curriculum-manifest.json';
+import usdaLivestockMeta from '../data/collections/usda-livestock/collection.json';
+import usdaLivestockIndex from '../data/collections/usda-livestock/index.json';
+import usdaLivestockManifest from '../data/collections/usda-livestock-manifest.json';
 
 export interface ShelfMeta {
   id: string;
@@ -197,7 +209,47 @@ const sacredTexts: CollectionRecord = {
 };
 
 /** Add the next multi-volume Vault work here. Pages and the archive read this list. */
-const COLLECTIONS: CollectionRecord[] = [shakespeare, foundational, sacredTexts];
+const worldHistoryStandard: CollectionRecord = {
+  ...(worldHistoryStdMeta as Omit<CollectionRecord, 'works' | 'manifest' | 'workCount'>),
+  wing: 'vault',
+  works: worldHistoryStdIndex.works as IndexWork[],
+  manifest: worldHistoryStdManifest as CollectionManifest,
+  workCount: worldHistoryStdIndex.workCount,
+};
+
+const worldHistoryAlternate: CollectionRecord = {
+  ...(worldHistoryAltMeta as Omit<CollectionRecord, 'works' | 'manifest' | 'workCount'>),
+  wing: 'vault',
+  works: worldHistoryAltIndex.works as IndexWork[],
+  manifest: worldHistoryAltManifest as CollectionManifest,
+  workCount: worldHistoryAltIndex.workCount,
+};
+
+const educationCurriculum: CollectionRecord = {
+  ...(educationMeta as Omit<CollectionRecord, 'works' | 'manifest' | 'workCount'>),
+  wing: 'vault',
+  works: educationIndex.works as IndexWork[],
+  manifest: educationManifest as CollectionManifest,
+  workCount: educationIndex.workCount,
+};
+
+const usdaLivestock: CollectionRecord = {
+  ...(usdaLivestockMeta as Omit<CollectionRecord, 'works' | 'manifest' | 'workCount'>),
+  wing: 'vault',
+  works: usdaLivestockIndex.works as IndexWork[],
+  manifest: usdaLivestockManifest as CollectionManifest,
+  workCount: usdaLivestockIndex.workCount,
+};
+
+const COLLECTIONS: CollectionRecord[] = [
+  shakespeare,
+  foundational,
+  sacredTexts,
+  worldHistoryStandard,
+  worldHistoryAlternate,
+  educationCurriculum,
+  usdaLivestock,
+];
 
 export function allCollections(): CollectionRecord[] {
   return COLLECTIONS;

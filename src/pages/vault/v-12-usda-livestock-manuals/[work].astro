@@ -1,0 +1,71 @@
+---
+import Base from '../../../layouts/Base.astro';
+import WorkReader from '../../../components/WorkReader.astro';
+import { collectionBySlug, readWork, type IndexWork } from '../../../lib/collections';
+
+export function getStaticPaths() {
+  const collection = collectionBySlug('v-12-usda-livestock-manuals');
+  if (!collection) return [];
+  return collection.works.map((work) => ({
+    params: { work: work.slug },
+    props: { work: work },
+  }));
+}
+
+interface Props {
+  work: IndexWork;
+}
+
+interface RelatedGuide {
+  id: string;
+  title: string;
+  href: string;
+}
+
+const collection = collectionBySlug('v-12-usda-livestock-manuals');
+if (!collection) {
+  throw new Error('V-12 collection is not registered');
+}
+const { work: listed } = Astro.props;
+const work = readWork(collection, listed.slug) as ReturnType<typeof readWork> & {
+  relatedGuides?: RelatedGuide[];
+};
+const related = work.relatedGuides ?? [];
+---
+
+<Base
+  title={work.title}
+  description={`${work.title}, from USDA & Government Livestock Manuals. U.S. Government Public Domain.`}
+  footerNote={`${collection.guideId} · ${work.title}`}
+>
+  <WorkReader collection={collection} work={work} />
+  {related.length > 0 && (
+    <aside class="related-guides" aria-label="Paired field guides">
+      <h2>Paired field guides</h2>
+      <p>This manual is a historical companion to the Mental Bunker field guides below. The guides carry current practice; the manual shows how the work was taught a century ago.</p>
+      <ul>
+        {related.map((g) => (
+          <li><a href={g.href}>{g.id} · {g.title}</a></li>
+        ))}
+      </ul>
+    </aside>
+  )}
+</Base>
+
+<style>
+  .related-guides {
+    max-width: 46rem;
+    margin: 2rem auto 3rem;
+    padding: 1rem 1.25rem;
+    border: 1px solid #c9b89a;
+    background: #f7f1e4;
+  }
+  .related-guides h2 {
+    margin-top: 0;
+    font-size: 1.15rem;
+  }
+  .related-guides ul {
+    margin: 0.5rem 0 0;
+    padding-left: 1.2rem;
+  }
+</style>

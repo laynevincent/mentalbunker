@@ -12,7 +12,8 @@
     "build:archive": "python3 scripts/build-archive.py",
     "build:shakespeare": "python3 scripts/build-shakespeare.py",
     "build:foundational": "python3 scripts/foundational_parse.py && python3 scripts/build-foundational.py",
-    "build:sacred-texts": "python3 scripts/sacred_texts_parse.py && python3 scripts/build-sacred-texts.py"
+    "build:sacred-texts": "python3 scripts/sacred_texts_parse.py && python3 scripts/build-sacred-texts.py",
+    "build:education": "python3 scripts/education_parse.py && python3 scripts/build-education.py"
   },
   "engines": {
     "node": ">=22"
